@@ -2,14 +2,27 @@
 <aas:environment xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:aas="https://admin-shell.io/aas/3/1">
 	<aas:assetAdministrationShells>
 		<aas:assetAdministrationShell>
+			<aas:idShort>Procurement</aas:idShort>
 			<aas:id>Procurement</aas:id>
 			<aas:assetInformation>
 				<aas:assetKind>Type</aas:assetKind>
 			</aas:assetInformation>
+			<aas:submodels>
+				<aas:reference>
+					<aas:type>ModelReference</aas:type>
+					<aas:keys>
+						<aas:key>
+							<aas:type>Submodel</aas:type>
+							<aas:value>Procurement</aas:value>
+						</aas:key>
+					</aas:keys>
+				</aas:reference>
+			</aas:submodels>
 		</aas:assetAdministrationShell>
 	</aas:assetAdministrationShells>
 	<aas:submodels>
 		<aas:submodel>
+			<aas:idShort>Procurement</aas:idShort>
 			<aas:displayName>
 				<aas:langStringNameType>
 					<aas:language>en</aas:language>
@@ -27,6 +40,15 @@
 				</aas:langStringTextType>
 			</aas:description>
 			<aas:id>Procurement</aas:id>
+			<aas:semanticId>
+				<aas:type>ExternalReference</aas:type>
+				<aas:keys>
+					<aas:key>
+						<aas:type>GlobalReference</aas:type>
+						<aas:value>http://www.omg.org/spec/CASCaRA/activities/Procurement</aas:value>
+					</aas:key>
+				</aas:keys>
+			</aas:semanticId>
 			<aas:submodelElements>
 				<aas:entity>
 					<aas:idShort>AngularDimension</aas:idShort>
@@ -411,6 +433,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_shownIn_ModelView</aas:idShort>
@@ -443,6 +483,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelView</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_relatesTo_ModelAnnotation</aas:idShort>
@@ -475,6 +533,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_MechanicalComponent</aas:idShort>
@@ -497,6 +573,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Body</aas:idShort>
@@ -519,6 +613,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Face</aas:idShort>
@@ -541,6 +653,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Face</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Edge</aas:idShort>
@@ -563,6 +693,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Edge</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_implements_Function</aas:idShort>
@@ -595,6 +743,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_specifiedBy_Reference</aas:idShort>
@@ -627,6 +793,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -825,6 +1009,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/BendingSpecification</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -1056,6 +1258,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Body_partOf_MechanicalComponent</aas:idShort>
@@ -1088,6 +1308,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Body_madeOf_Material</aas:idShort>
@@ -1120,6 +1358,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Material</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -1407,6 +1663,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Cleanliness</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Cleanliness_appliesTo_Body</aas:idShort>
@@ -1429,6 +1703,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Cleanliness</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Cleanliness_appliesTo_Face</aas:idShort>
@@ -1451,6 +1743,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Cleanliness</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Face</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Cleanliness_appliesTo_Edge</aas:idShort>
@@ -1473,6 +1783,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Cleanliness</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Edge</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Cleanliness_specifiedBy_Reference</aas:idShort>
@@ -1505,6 +1833,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Cleanliness</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -1792,6 +2138,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_shownIn_ModelView</aas:idShort>
@@ -1824,6 +2188,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelView</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_relatesTo_ModelAnnotation</aas:idShort>
@@ -1856,6 +2238,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_MechanicalComponent</aas:idShort>
@@ -1878,6 +2278,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Body</aas:idShort>
@@ -1900,6 +2318,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Face</aas:idShort>
@@ -1922,6 +2358,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Face</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Edge</aas:idShort>
@@ -1944,6 +2398,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Edge</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_implements_Function</aas:idShort>
@@ -1976,6 +2448,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_specifiedBy_Reference</aas:idShort>
@@ -2008,6 +2498,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -2305,6 +2813,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ElectricElectronicComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>SystemComponent_partOf_SystemComponent</aas:idShort>
@@ -2337,6 +2863,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>SystemComponent_usedIn_SystemComponent</aas:idShort>
@@ -2369,6 +2913,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ElectricElectronicComponent_usedAtLocationIn_MechanicalComponent</aas:idShort>
@@ -2401,6 +2963,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ElectricElectronicComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>SystemComponent_specializes_SystemComponent</aas:idShort>
@@ -2433,6 +3013,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>SystemComponent_ownedBy_Actor</aas:idShort>
@@ -2465,6 +3063,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Actor</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>SystemComponent_fulfils_Requirement</aas:idShort>
@@ -2497,6 +3113,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>SystemComponent_implements_Function</aas:idShort>
@@ -2529,6 +3163,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>SystemComponent_provides_ComponentInterface</aas:idShort>
@@ -2551,6 +3203,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -2815,6 +3485,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentConnection_usedIn_SystemComponent</aas:idShort>
@@ -2847,6 +3535,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentConnection_specializes_ComponentConnection</aas:idShort>
@@ -2879,6 +3585,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentConnection_connects_SystemComponent</aas:idShort>
@@ -2911,6 +3635,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentConnection_connects_ComponentInterface</aas:idShort>
@@ -2943,6 +3685,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ElectricElectronicConnection_connects_ElectricElectronicComponent</aas:idShort>
@@ -2975,6 +3735,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ElectricElectronicConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ElectricElectronicComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentConnection_provides_ComponentInterface</aas:idShort>
@@ -2997,6 +3775,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -3284,6 +4080,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentInterface_partOf_SystemComponent</aas:idShort>
@@ -3316,6 +4130,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentInterface_usedIn_SystemComponent</aas:idShort>
@@ -3348,6 +4180,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ElectricElectronicPort_usedAtLocationIn_MechanicalComponent</aas:idShort>
@@ -3380,6 +4230,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ElectricElectronicPort</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentInterface_specializes_ComponentInterface</aas:idShort>
@@ -3412,6 +4280,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentInterface_operatedBy_Role</aas:idShort>
@@ -3444,6 +4330,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Role</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentInterface_typeOf_ComponentConnection</aas:idShort>
@@ -3466,6 +4370,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -3697,6 +4619,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Gearing</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Gearing_appliesTo_MechanicalComponent</aas:idShort>
@@ -3719,6 +4659,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Gearing</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Gearing_appliesTo_Body</aas:idShort>
@@ -3741,6 +4699,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Gearing</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Gearing_appliesTo_Face</aas:idShort>
@@ -3763,6 +4739,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Gearing</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Face</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Gearing_appliesTo_Edge</aas:idShort>
@@ -3785,6 +4779,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Gearing</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Edge</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Gearing_specifiedBy_Reference</aas:idShort>
@@ -3817,6 +4829,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Gearing</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -4137,6 +5167,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_shownIn_ModelView</aas:idShort>
@@ -4169,6 +5217,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelView</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_relatesTo_ModelAnnotation</aas:idShort>
@@ -4201,6 +5267,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>GeometricTolerance_relatesTo_Datum</aas:idShort>
@@ -4233,6 +5317,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/GeometricTolerance</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Datum</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_MechanicalComponent</aas:idShort>
@@ -4255,6 +5357,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Body</aas:idShort>
@@ -4277,6 +5397,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Face</aas:idShort>
@@ -4299,6 +5437,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Face</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Edge</aas:idShort>
@@ -4321,6 +5477,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Edge</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_implements_Function</aas:idShort>
@@ -4353,6 +5527,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_specifiedBy_Reference</aas:idShort>
@@ -4385,6 +5577,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -4649,6 +5859,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/HeatTreatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/HeatTreatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>HeatTreatedArea_appliesTo_MechanicalComponent</aas:idShort>
@@ -4671,6 +5899,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/HeatTreatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>HeatTreatedArea_appliesTo_Body</aas:idShort>
@@ -4693,6 +5939,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/HeatTreatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>HeatTreatedArea_appliesTo_Face</aas:idShort>
@@ -4715,6 +5979,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/HeatTreatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Face</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>HeatTreatedArea_appliesTo_Edge</aas:idShort>
@@ -4737,6 +6019,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/HeatTreatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Edge</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>HeatTreatedArea_applies_HeatTreatment</aas:idShort>
@@ -4769,6 +6069,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/HeatTreatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/HeatTreatment</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>HeatTreatedArea_implements_Function</aas:idShort>
@@ -4801,6 +6119,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/HeatTreatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>HeatTreatedArea_specifiedBy_Reference</aas:idShort>
@@ -4833,6 +6169,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/HeatTreatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -5130,6 +6484,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Hole</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Hole_usedAtLocationIn_MechanicalComponent</aas:idShort>
@@ -5162,6 +6534,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Hole</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Hole_implements_Function</aas:idShort>
@@ -5194,6 +6584,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Hole</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Hole_specifiedBy_Reference</aas:idShort>
@@ -5226,6 +6634,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Hole</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -5523,6 +6949,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>JoiningElement_partOf_MechanicalComponent</aas:idShort>
@@ -5555,6 +6999,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/JoiningElement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentConnection_usedIn_SystemComponent</aas:idShort>
@@ -5587,6 +7049,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>JoiningElement_usedAtLocationIn_MechanicalComponent</aas:idShort>
@@ -5619,6 +7099,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/JoiningElement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentConnection_specializes_ComponentConnection</aas:idShort>
@@ -5651,6 +7149,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentConnection_connects_SystemComponent</aas:idShort>
@@ -5683,6 +7199,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentConnection_connects_ComponentInterface</aas:idShort>
@@ -5715,6 +7249,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>JoiningElement_connects_MechanicalComponent</aas:idShort>
@@ -5747,6 +7299,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/JoiningElement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>JoiningElement_appliesTo_Edge</aas:idShort>
@@ -5769,6 +7339,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/JoiningElement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Edge</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>JoiningElement_appliesTo_Body</aas:idShort>
@@ -5791,6 +7379,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/JoiningElement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>JoiningElement_appliesTo_MechanicalComponent</aas:idShort>
@@ -5813,6 +7419,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/JoiningElement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>JoiningElement_appliesTo_Face</aas:idShort>
@@ -5835,6 +7459,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/JoiningElement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Face</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>JoiningElement_applies_JoiningProcess</aas:idShort>
@@ -5867,6 +7509,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/JoiningElement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/JoiningProcess</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>JoiningElement_implements_Function</aas:idShort>
@@ -5899,6 +7559,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/JoiningElement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>JoiningElement_madeOf_Material</aas:idShort>
@@ -5931,6 +7609,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/JoiningElement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Material</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ComponentConnection_provides_ComponentInterface</aas:idShort>
@@ -5953,6 +7649,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentConnection</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>JoiningElement_specifiedBy_Reference</aas:idShort>
@@ -5985,6 +7699,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/JoiningElement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -6216,6 +7948,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingOperation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingOperation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ManufacturingOperation_usedIn_ManufacturingOperation</aas:idShort>
@@ -6248,6 +7998,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingOperation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingOperation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ManufacturingOperation_specializes_ManufacturingOperation</aas:idShort>
@@ -6280,6 +8048,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingOperation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingOperation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ManufacturingOperation_createdBy_Person</aas:idShort>
@@ -6312,6 +8098,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingOperation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Person</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ManufacturingOperation_appliesTo_MechanicalComponent</aas:idShort>
@@ -6344,6 +8148,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingOperation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ManufacturingOperation_ownedBy_Role</aas:idShort>
@@ -6376,6 +8198,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingOperation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Role</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ManufacturingOperation_ownedBy_Plant</aas:idShort>
@@ -6408,6 +8248,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingOperation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Plant</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ManufacturingOperation_follows_ManufacturingOperation</aas:idShort>
@@ -6440,6 +8298,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingOperation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingOperation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ManufacturingOperation_uses_ManufacturingEquipmentComponent</aas:idShort>
@@ -6472,6 +8348,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingOperation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingEquipmentComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ManufacturingOperation_specifiedBy_Reference</aas:idShort>
@@ -6504,6 +8398,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ManufacturingOperation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -6890,6 +8802,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_shownIn_ModelView</aas:idShort>
@@ -6922,6 +8852,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelView</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_relatesTo_ModelAnnotation</aas:idShort>
@@ -6954,6 +8902,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_MechanicalComponent</aas:idShort>
@@ -6976,6 +8942,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Body</aas:idShort>
@@ -6998,6 +8982,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Face</aas:idShort>
@@ -7020,6 +9022,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Face</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Edge</aas:idShort>
@@ -7042,6 +9062,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Edge</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_implements_Function</aas:idShort>
@@ -7074,6 +9112,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_specifiedBy_Reference</aas:idShort>
@@ -7106,6 +9162,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -7327,6 +9401,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/LubriatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>LubriatedArea_appliesTo_Body</aas:idShort>
@@ -7349,6 +9441,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/LubriatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>LubriatedArea_appliesTo_Face</aas:idShort>
@@ -7371,6 +9481,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/LubriatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Face</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>LubriatedArea_appliesTo_Edge</aas:idShort>
@@ -7393,6 +9521,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/LubriatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Edge</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>LubriatedArea_madeOf_Material</aas:idShort>
@@ -7425,6 +9571,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/LubriatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Material</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>LubriatedArea_specifiedBy_Reference</aas:idShort>
@@ -7457,6 +9621,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/LubriatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -7688,6 +9870,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MarkingLabeling</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MarkingLabeling</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>MarkingLabeling_appliesTo_MechanicalComponent</aas:idShort>
@@ -7710,6 +9910,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MarkingLabeling</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>MarkingLabeling_appliesTo_Body</aas:idShort>
@@ -7732,6 +9950,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MarkingLabeling</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>MarkingLabeling_appliesTo_Face</aas:idShort>
@@ -7754,6 +9990,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MarkingLabeling</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Face</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>MarkingLabeling_appliesTo_Edge</aas:idShort>
@@ -7776,6 +10030,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MarkingLabeling</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Edge</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>MarkingLabeling_specifiedBy_Reference</aas:idShort>
@@ -7808,6 +10080,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MarkingLabeling</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -8237,6 +10527,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Material</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Material</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Material_composedOf_Substance</aas:idShort>
@@ -8269,6 +10577,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Material</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Substance</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Material_specifiedBy_Reference</aas:idShort>
@@ -8301,6 +10627,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Material</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -8631,6 +10975,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>SystemComponent_usedIn_SystemComponent</aas:idShort>
@@ -8663,6 +11025,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>MechanicalComponent_usedAtLocationIn_MechanicalComponent</aas:idShort>
@@ -8695,6 +11075,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>SystemComponent_specializes_SystemComponent</aas:idShort>
@@ -8727,6 +11125,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>SystemComponent_ownedBy_Actor</aas:idShort>
@@ -8759,6 +11175,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Actor</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>SystemComponent_fulfils_Requirement</aas:idShort>
@@ -8791,6 +11225,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>SystemComponent_implements_Function</aas:idShort>
@@ -8823,6 +11275,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>MechanicalComponent_madeOf_Material</aas:idShort>
@@ -8855,6 +11325,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Material</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>SystemComponent_provides_ComponentInterface</aas:idShort>
@@ -8877,6 +11365,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -9141,6 +11647,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/PaintedCoatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/PaintedCoatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>PaintedCoatedArea_appliesTo_MechanicalComponent</aas:idShort>
@@ -9163,6 +11687,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/PaintedCoatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>PaintedCoatedArea_appliesTo_Body</aas:idShort>
@@ -9185,6 +11727,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/PaintedCoatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>PaintedCoatedArea_appliesTo_Face</aas:idShort>
@@ -9207,6 +11767,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/PaintedCoatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Face</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>PaintedCoatedArea_appliesTo_Edge</aas:idShort>
@@ -9229,6 +11807,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/PaintedCoatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Edge</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>PaintedCoatedArea_implements_Function</aas:idShort>
@@ -9261,6 +11857,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/PaintedCoatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>PaintedCoatedArea_madeOf_Material</aas:idShort>
@@ -9293,6 +11907,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/PaintedCoatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Material</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>PaintedCoatedArea_specifiedBy_Reference</aas:idShort>
@@ -9325,6 +11957,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/PaintedCoatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -9612,6 +12262,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_shownIn_ModelView</aas:idShort>
@@ -9644,6 +12312,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelView</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_relatesTo_ModelAnnotation</aas:idShort>
@@ -9676,6 +12362,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_MechanicalComponent</aas:idShort>
@@ -9698,6 +12402,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Body</aas:idShort>
@@ -9720,6 +12442,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Face</aas:idShort>
@@ -9742,6 +12482,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Face</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_appliesTo_Edge</aas:idShort>
@@ -9764,6 +12522,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Edge</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_implements_Function</aas:idShort>
@@ -9796,6 +12572,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>ModelAnnotation_specifiedBy_Reference</aas:idShort>
@@ -9828,6 +12622,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -10158,6 +12970,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Thread</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Thread_appliesTo_MechanicalComponent</aas:idShort>
@@ -10180,6 +13010,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Thread</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Thread_appliesTo_Body</aas:idShort>
@@ -10202,6 +13050,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Thread</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Body</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Thread_appliesTo_Face</aas:idShort>
@@ -10224,6 +13090,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Thread</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Face</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Thread_appliesTo_Edge</aas:idShort>
@@ -10246,6 +13130,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Thread</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Edge</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Thread_specifiedBy_Reference</aas:idShort>
@@ -10278,6 +13180,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Thread</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>

@@ -2,14 +2,27 @@
 <aas:environment xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:aas="https://admin-shell.io/aas/3/1">
 	<aas:assetAdministrationShells>
 		<aas:assetAdministrationShell>
+			<aas:idShort>PerformProductionFailureModesAndEffectsPFmea</aas:idShort>
 			<aas:id>PerformProductionFailureModesAndEffectsPFmea</aas:id>
 			<aas:assetInformation>
 				<aas:assetKind>Type</aas:assetKind>
 			</aas:assetInformation>
+			<aas:submodels>
+				<aas:reference>
+					<aas:type>ModelReference</aas:type>
+					<aas:keys>
+						<aas:key>
+							<aas:type>Submodel</aas:type>
+							<aas:value>PerformProductionFailureModesAndEffectsPFmea</aas:value>
+						</aas:key>
+					</aas:keys>
+				</aas:reference>
+			</aas:submodels>
 		</aas:assetAdministrationShell>
 	</aas:assetAdministrationShells>
 	<aas:submodels>
 		<aas:submodel>
+			<aas:idShort>PerformProductionFailureModesAndEffectsPFmea</aas:idShort>
 			<aas:displayName>
 				<aas:langStringNameType>
 					<aas:language>en</aas:language>
@@ -21,6 +34,15 @@
 				</aas:langStringNameType>
 			</aas:displayName>
 			<aas:id>PerformProductionFailureModesAndEffectsPFmea</aas:id>
+			<aas:semanticId>
+				<aas:type>ExternalReference</aas:type>
+				<aas:keys>
+					<aas:key>
+						<aas:type>GlobalReference</aas:type>
+						<aas:value>http://www.omg.org/spec/CASCaRA/activities/PerformProductionFailureModesAndEffectsPFmea</aas:value>
+					</aas:key>
+				</aas:keys>
+			</aas:semanticId>
 			<aas:submodelElements>
 				<aas:entity>
 					<aas:idShort>Deviation</aas:idShort>
@@ -382,6 +404,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_usedIn_Deviation</aas:idShort>
@@ -414,6 +454,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_specializes_Deviation</aas:idShort>
@@ -446,6 +504,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_affects_Function</aas:idShort>
@@ -478,6 +554,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_causes_Deviation</aas:idShort>
@@ -510,6 +604,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_causedBy_Event</aas:idShort>
@@ -542,6 +654,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Event</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_detectedBy_Task</aas:idShort>
@@ -574,6 +704,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Task</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_preventedBy_Task</aas:idShort>
@@ -606,6 +754,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Task</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_appliesTo_BendingSpecification</aas:idShort>
@@ -628,6 +794,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/BendingSpecification</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_appliesTo_HeatTreatedArea</aas:idShort>
@@ -650,6 +834,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/HeatTreatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_appliesTo_MarkingLabeling</aas:idShort>
@@ -672,6 +874,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/MarkingLabeling</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_appliesTo_PaintedCoatedArea</aas:idShort>
@@ -694,6 +914,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/PaintedCoatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_appliesTo_JoiningElement</aas:idShort>
@@ -716,6 +954,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/JoiningElement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_appliesTo_Hole</aas:idShort>
@@ -738,6 +994,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Hole</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_appliesTo_Gearing</aas:idShort>
@@ -760,6 +1034,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Gearing</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_appliesTo_Thread</aas:idShort>
@@ -782,6 +1074,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Thread</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_appliesTo_Cleanliness</aas:idShort>
@@ -804,6 +1114,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Cleanliness</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_appliesTo_ModelAnnotation</aas:idShort>
@@ -826,6 +1154,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_appliesTo_SystemComponent</aas:idShort>
@@ -848,6 +1194,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_appliesTo_KinematicJoint</aas:idShort>
@@ -870,6 +1234,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/KinematicJoint</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Deviation_appliesTo_LubriatedArea</aas:idShort>
@@ -892,6 +1274,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/LubriatedArea</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -1156,6 +1556,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Function_usedIn_Function</aas:idShort>
@@ -1188,6 +1606,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Function_specializes_Function</aas:idShort>
@@ -1220,6 +1656,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Function_ownedBy_Role</aas:idShort>
@@ -1252,6 +1706,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Role</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Function_ownedBy_UseCase</aas:idShort>
@@ -1284,6 +1756,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/UseCase</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Function_satisfies_Requirement</aas:idShort>
@@ -1316,6 +1806,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Function_follows_Function</aas:idShort>
@@ -1348,6 +1856,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Function_uses_Function</aas:idShort>
@@ -1380,6 +1906,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Function_realizes_UseCase</aas:idShort>
@@ -1412,6 +1956,24 @@
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Function</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/UseCase</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>

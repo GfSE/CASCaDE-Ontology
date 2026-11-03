@@ -1,0 +1,2069 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<aas:aasenv xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:aas="https://admin-shell.io/aas/3/0">
+	<aas:assetAdministrationShells>
+		<aas:assetAdministrationShell>
+			<aas:idShort>PerformAndDocumentSimulation</aas:idShort>
+			<aas:identification>PerformAndDocumentSimulation</aas:identification>
+			<aas:submodelRefs>
+				<aas:submodelRef>
+					<aas:keys>
+						<aas:key type="Submodel">PerformAndDocumentSimulation</aas:key>
+					</aas:keys>
+				</aas:submodelRef>
+			</aas:submodelRefs>
+			<aas:assetInformation>
+				<aas:assetKind>Type</aas:assetKind>
+			</aas:assetInformation>
+		</aas:assetAdministrationShell>
+	</aas:assetAdministrationShells>
+	<aas:conceptDescriptions/>
+	<aas:submodels>
+		<aas:submodel>
+			<aas:idShort>PerformAndDocumentSimulation</aas:idShort>
+			<aas:displayName>
+				<aas:langString lang="en">Perform and document Simulation</aas:langString>
+				<aas:langString lang="de">Simulation durchführen und dokumentieren</aas:langString>
+			</aas:displayName>
+			<aas:description>
+				<aas:langString lang="en">Simulation execution includes performing the simulation as well as documenting and summarizing the simulation results.</aas:langString>
+			</aas:description>
+			<aas:identification>PerformAndDocumentSimulation</aas:identification>
+			<aas:semanticId>
+				<aas:keys>
+					<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/activities/PerformAndDocumentSimulation</aas:key>
+				</aas:keys>
+			</aas:semanticId>
+			<aas:submodelElements>
+				<aas:submodelElement>
+					<aas:entity>
+						<aas:idShort>Body</aas:idShort>
+						<aas:displayName>
+							<aas:langString lang="en">Body</aas:langString>
+							<aas:langString lang="de">Körper</aas:langString>
+						</aas:displayName>
+						<aas:description>
+							<aas:langString lang="en">Geometric representation of the component</aas:langString>
+							<aas:langString lang="de">Geometrische Repräsentation der mechanischen Komponente</aas:langString>
+						</aas:description>
+						<aas:semanticId>
+							<aas:keys>
+								<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Body</aas:key>
+							</aas:keys>
+						</aas:semanticId>
+						<aas:entityType>SelfManagedEntity</aas:entityType>
+						<aas:statements>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>identifier</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Identifier</aas:langString>
+										<aas:langString lang="de">Identifikator</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Unambiguous identifier of the element</aas:langString>
+										<aas:langString lang="de">Eindeutiger Identifikator des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/identifier</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>number</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Number</aas:langString>
+										<aas:langString lang="de">Nummer</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Legible number or name of the element, i. e. part number</aas:langString>
+										<aas:langString lang="de">Lesbare Nummer oder Name des Elements, z. B. Sachnummer</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/number</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>title</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Title</aas:langString>
+										<aas:langString lang="de">Titel</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Title of the element</aas:langString>
+										<aas:langString lang="de">Titel des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/title</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>type</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Type</aas:langString>
+										<aas:langString lang="de">Typ</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Type of an element</aas:langString>
+										<aas:langString lang="de">Typ eines Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/type</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>volume</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Volume</aas:langString>
+										<aas:langString lang="de">Volumen</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Geometric volumen of the element</aas:langString>
+										<aas:langString lang="de">Geometrisches Volumen des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/volume</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:double</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Body_dependsOn_Body</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">depends on</aas:langString>
+										<aas:langString lang="de">basiert auf</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Body this body depends on</aas:langString>
+										<aas:langString lang="de">Körper, auf dem dieser Körper basiert</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Body.dependsOn.Body</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Body</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Body</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Body_partOf_MechanicalComponent</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">part of</aas:langString>
+										<aas:langString lang="de">Bestandteil von</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Parent mechanical component</aas:langString>
+										<aas:langString lang="de">Übergeordnete Mechanische Komponente</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Body.partOf.MechanicalComponent</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Body</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Body_madeOf_Material</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">made of</aas:langString>
+										<aas:langString lang="de">hergestellt aus</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Material assigned to the mechanical component</aas:langString>
+										<aas:langString lang="de">Werkstoff, der dieser mechanischen Komponente zugeordnet ist</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Body.madeOf.Material</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Body</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Material</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+						</aas:statements>
+					</aas:entity>
+				</aas:submodelElement>
+				<aas:submodelElement>
+					<aas:entity>
+						<aas:idShort>Material</aas:idShort>
+						<aas:displayName>
+							<aas:langString lang="en">Material</aas:langString>
+							<aas:langString lang="de">Werkstoff</aas:langString>
+						</aas:displayName>
+						<aas:description>
+							<aas:langString lang="en">Material assigned to the mechanical component</aas:langString>
+							<aas:langString lang="de">Werkstoff, das dieser mechanischen Komponente zugeordnet ist</aas:langString>
+						</aas:description>
+						<aas:semanticId>
+							<aas:keys>
+								<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Material</aas:key>
+							</aas:keys>
+						</aas:semanticId>
+						<aas:entityType>SelfManagedEntity</aas:entityType>
+						<aas:statements>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>identifier</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Identifier</aas:langString>
+										<aas:langString lang="de">Identifikator</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Unambiguous identifier of the element</aas:langString>
+										<aas:langString lang="de">Eindeutiger Identifikator des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/identifier</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>number</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Number</aas:langString>
+										<aas:langString lang="de">Nummer</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Legible number or name of the element, i. e. part number</aas:langString>
+										<aas:langString lang="de">Lesbare Nummer oder Name des Elements, z. B. Sachnummer</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/number</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>title</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Title</aas:langString>
+										<aas:langString lang="de">Titel</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Title of the element</aas:langString>
+										<aas:langString lang="de">Titel des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/title</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>description</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Description</aas:langString>
+										<aas:langString lang="de">Beschreibung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Description of the element</aas:langString>
+										<aas:langString lang="de">Beschreibung des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/description</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>type</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Type</aas:langString>
+										<aas:langString lang="de">Typ</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Type of an element</aas:langString>
+										<aas:langString lang="de">Typ eines Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/type</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>density</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Density</aas:langString>
+										<aas:langString lang="de">Dichte</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Specific density of the material</aas:langString>
+										<aas:langString lang="de">Spezifische Dichte des Werkstoffs</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/density</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:double</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>thermalExpansion</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Thermal Expansion</aas:langString>
+										<aas:langString lang="de">Thermische Ausdehnung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Thermal expansion of the material</aas:langString>
+										<aas:langString lang="de">Thermische Ausdehnung des Werkstoffs</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/thermalExpansion</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:double</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>elasticLimit</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Elastic Limit</aas:langString>
+										<aas:langString lang="de">Elastitizitätsgrenze</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Elastic limit of the material</aas:langString>
+										<aas:langString lang="de">Elastizitätsgrenze des Werkstoffs</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/elasticLimit</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:double</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>tensileStrength</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Tensile Strength</aas:langString>
+										<aas:langString lang="de">Zugfestigkeit</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Tensile strength of the material</aas:langString>
+										<aas:langString lang="de">Zugfestigkeit des Werkstoffs</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/tensileStrength</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:double</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>elongationAtBreak</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Elongation at Break</aas:langString>
+										<aas:langString lang="de">Bruchdehnung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Elongation of the material at break</aas:langString>
+										<aas:langString lang="de">Bruchdehnung des Werkstoffs</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/elongationAtBreak</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:double</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>flammability</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Flammability</aas:langString>
+										<aas:langString lang="de">Entflammbarkeit</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Flammability of the material</aas:langString>
+										<aas:langString lang="de">Entflammbarkeit des Werkstoffs</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/flammability</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Material_specializes_Material</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">specializes</aas:langString>
+										<aas:langString lang="de">spezialisiert</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">More generic item</aas:langString>
+										<aas:langString lang="de">Verallgemeinertes Element</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Material.specializes.Material</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Material</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Material</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Material_composedOf_Substance</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">composed of</aas:langString>
+										<aas:langString lang="de">zusammengesetzt aus</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Substances this material is composed of</aas:langString>
+										<aas:langString lang="de">Substanzen, aus denen sich dieser Werkstoff zusammensetzt</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Material.composedOf.Substance</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Material</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Substance</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Material_specifiedBy_Reference</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">specified by</aas:langString>
+										<aas:langString lang="de">spezifiziert durch</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Reference specifying this element</aas:langString>
+										<aas:langString lang="de">Referenz die dieses Element spezifiziert</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Material.specifiedBy.Reference</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Material</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+						</aas:statements>
+					</aas:entity>
+				</aas:submodelElement>
+				<aas:submodelElement>
+					<aas:entity>
+						<aas:idShort>MechanicalComponent</aas:idShort>
+						<aas:displayName>
+							<aas:langString lang="en">Mechanical Component</aas:langString>
+							<aas:langString lang="de">Mechanische Komponente</aas:langString>
+						</aas:displayName>
+						<aas:description>
+							<aas:langString lang="en">Represents a single mechanical part, an assembly or the entire product</aas:langString>
+							<aas:langString lang="de">Repräsentiert ein mechanisches Einzelteil, eine Baugruppe oder das gesamte Produkt</aas:langString>
+						</aas:description>
+						<aas:semanticId>
+							<aas:keys>
+								<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:key>
+							</aas:keys>
+						</aas:semanticId>
+						<aas:entityType>SelfManagedEntity</aas:entityType>
+						<aas:statements>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>identifier</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Identifier</aas:langString>
+										<aas:langString lang="de">Identifikator</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Unambiguous identifier of the element</aas:langString>
+										<aas:langString lang="de">Eindeutiger Identifikator des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/identifier</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>number</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Number</aas:langString>
+										<aas:langString lang="de">Nummer</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Legible number or name of the element, i. e. part number</aas:langString>
+										<aas:langString lang="de">Lesbare Nummer oder Name des Elements, z. B. Sachnummer</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/number</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>title</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Title</aas:langString>
+										<aas:langString lang="de">Titel</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Title of the element</aas:langString>
+										<aas:langString lang="de">Titel des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/title</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>description</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Description</aas:langString>
+										<aas:langString lang="de">Beschreibung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Description of the element</aas:langString>
+										<aas:langString lang="de">Beschreibung des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/description</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>type</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Type</aas:langString>
+										<aas:langString lang="de">Typ</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Type of an element</aas:langString>
+										<aas:langString lang="de">Typ eines Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/type</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>dateTime</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">DateTime</aas:langString>
+										<aas:langString lang="de">Datum und Zeit</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Date and time of the element</aas:langString>
+										<aas:langString lang="de">Datum und -zeit des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/dateTime</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:dateTime</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>mass</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Mass</aas:langString>
+										<aas:langString lang="de">Gewicht</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Mass of the mechanical component</aas:langString>
+										<aas:langString lang="de">Gewicht der mechanischen Komponente</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/mass</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:double</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>revision</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Revision</aas:langString>
+										<aas:langString lang="de">Revision</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Revisionskennung des Elements</aas:langString>
+										<aas:langString lang="de">Revision identifier of the element</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/revision</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>SystemComponent_partOf_SystemComponent</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">part of</aas:langString>
+										<aas:langString lang="de">Bestandteil von</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Parent element</aas:langString>
+										<aas:langString lang="de">Übergeordnetes Element</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent.partOf.SystemComponent</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>SystemComponent_usedIn_SystemComponent</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">used in</aas:langString>
+										<aas:langString lang="de">verwendet in</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Context element of the usage</aas:langString>
+										<aas:langString lang="de">Kontext-Element der Verwendung</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent.usedIn.SystemComponent</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>MechanicalComponent_usedAtLocationIn_MechanicalComponent</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">used at location in</aas:langString>
+										<aas:langString lang="de">verwendet an Position in</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Context element of a located usage</aas:langString>
+										<aas:langString lang="de">Kontext-Element einer ortsbezogenen Verwendung</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent.usedAtLocationIn.MechanicalComponent</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>SystemComponent_specializes_SystemComponent</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">specializes</aas:langString>
+										<aas:langString lang="de">spezialisiert</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">More generic item</aas:langString>
+										<aas:langString lang="de">Verallgemeinertes Element</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent.specializes.SystemComponent</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>SystemComponent_ownedBy_Actor</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">owned by</aas:langString>
+										<aas:langString lang="de">gehört</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Actor owning this element</aas:langString>
+										<aas:langString lang="de">Akteur, dem dieses Element gehört</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent.ownedBy.Actor</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Actor</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>SystemComponent_fulfils_Requirement</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">fulfils</aas:langString>
+										<aas:langString lang="de">erfüllt</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Requirement implemented by the component. According to systems engineering best-practice, a requirement should first be answered by a function, and the function will be implemented by a component. This direct relation should therefore only be used if no functions have been defined.</aas:langString>
+										<aas:langString lang="de">Anforderung, die durch die Komponente erfüllt wird. Gemäß Systems-Engineering-Best-Practice sollte eine Anforderung zunächst durch eine Funktion beantwortet werden, und die Funktion wird durch eine Komponente implementiert. Dieser direkte Bezug sollte daher nur verwendet werden, wenn keine Funktionen definiert wurden.</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent.fulfils.Requirement</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>SystemComponent_implements_Function</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">implements</aas:langString>
+										<aas:langString lang="de">implementiert</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Product function implemented by the component</aas:langString>
+										<aas:langString lang="de">Produktfunktion, die durch diese Komponente erfüllt wird</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent.implements.Function</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>MechanicalComponent_madeOf_Material</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">made of</aas:langString>
+										<aas:langString lang="de">hergestellt aus</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Material assigned to the mechanical component</aas:langString>
+										<aas:langString lang="de">Werkstoff, der dieser mechanischen Komponente zugeordnet ist</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent.madeOf.Material</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/MechanicalComponent</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Material</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>SystemComponent_provides_ComponentInterface</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">provides</aas:langString>
+										<aas:langString lang="de">stellt bereit</aas:langString>
+									</aas:displayName>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent.provides.ComponentInterface</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/ComponentInterface</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+						</aas:statements>
+					</aas:entity>
+				</aas:submodelElement>
+				<aas:submodelElement>
+					<aas:entity>
+						<aas:idShort>ValidationBoundaryCondition</aas:idShort>
+						<aas:displayName>
+							<aas:langString lang="en">Validation Boundary Condition</aas:langString>
+							<aas:langString lang="de">Validierungs-Randbedingung</aas:langString>
+						</aas:displayName>
+						<aas:description>
+							<aas:langString lang="en">Validation boundary condition, i. e. force, pressure, temperature or time.</aas:langString>
+							<aas:langString lang="de">Randbedingung für eine Validierung, z. B. Kraft, Druck, Temperatur und Zeit</aas:langString>
+						</aas:description>
+						<aas:semanticId>
+							<aas:keys>
+								<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/ValidationBoundaryCondition</aas:key>
+							</aas:keys>
+						</aas:semanticId>
+						<aas:entityType>SelfManagedEntity</aas:entityType>
+						<aas:statements>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>identifier</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Identifier</aas:langString>
+										<aas:langString lang="de">Identifikator</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Unambiguous identifier of the element</aas:langString>
+										<aas:langString lang="de">Eindeutiger Identifikator des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/identifier</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>number</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Number</aas:langString>
+										<aas:langString lang="de">Nummer</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Legible number or name of the element, i. e. part number</aas:langString>
+										<aas:langString lang="de">Lesbare Nummer oder Name des Elements, z. B. Sachnummer</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/number</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>title</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Title</aas:langString>
+										<aas:langString lang="de">Titel</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Title of the element</aas:langString>
+										<aas:langString lang="de">Titel des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/title</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>description</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Description</aas:langString>
+										<aas:langString lang="de">Beschreibung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Description of the element</aas:langString>
+										<aas:langString lang="de">Beschreibung des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/description</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>type</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Type</aas:langString>
+										<aas:langString lang="de">Typ</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Type of an element</aas:langString>
+										<aas:langString lang="de">Typ eines Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/type</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+						</aas:statements>
+					</aas:entity>
+				</aas:submodelElement>
+				<aas:submodelElement>
+					<aas:entity>
+						<aas:idShort>ValidationCriterium</aas:idShort>
+						<aas:displayName>
+							<aas:langString lang="en">Validation Criterium</aas:langString>
+							<aas:langString lang="de">Validierungskriterium</aas:langString>
+						</aas:displayName>
+						<aas:description>
+							<aas:langString lang="en">A specific validation criterium as part of a validation plan.</aas:langString>
+							<aas:langString lang="de">Ein spezifisches Validierungskriterium als Teil eines Validierungsplans.</aas:langString>
+						</aas:description>
+						<aas:semanticId>
+							<aas:keys>
+								<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/ValidationCriterium</aas:key>
+							</aas:keys>
+						</aas:semanticId>
+						<aas:entityType>SelfManagedEntity</aas:entityType>
+						<aas:statements>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>identifier</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Identifier</aas:langString>
+										<aas:langString lang="de">Identifikator</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Unambiguous identifier of the element</aas:langString>
+										<aas:langString lang="de">Eindeutiger Identifikator des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/identifier</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>number</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Number</aas:langString>
+										<aas:langString lang="de">Nummer</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Legible number or name of the element, i. e. part number</aas:langString>
+										<aas:langString lang="de">Lesbare Nummer oder Name des Elements, z. B. Sachnummer</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/number</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>title</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Title</aas:langString>
+										<aas:langString lang="de">Titel</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Title of the element</aas:langString>
+										<aas:langString lang="de">Titel des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/title</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>description</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Description</aas:langString>
+										<aas:langString lang="de">Beschreibung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Description of the element</aas:langString>
+										<aas:langString lang="de">Beschreibung des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/description</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>type</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Type</aas:langString>
+										<aas:langString lang="de">Typ</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Type of an element</aas:langString>
+										<aas:langString lang="de">Typ eines Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/type</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>ValidationCriterium_validates_Requirement</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">validates</aas:langString>
+										<aas:langString lang="de">validiert</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Requirement validated by this validation criterium</aas:langString>
+										<aas:langString lang="de">Anforderung, die durch dieses Validierungskriterium validiert wird</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/ValidationCriterium.validates.Requirement</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/ValidationCriterium</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>ValidationCriterium_validates_Function</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">validates</aas:langString>
+										<aas:langString lang="de">validiert</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Requirement validated by this validation criterium</aas:langString>
+										<aas:langString lang="de">Anforderung, die durch dieses Validierungskriterium validiert wird</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/ValidationCriterium.validates.Function</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/ValidationCriterium</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>ValidationCriterium_specifiedBy_Reference</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">specified by</aas:langString>
+										<aas:langString lang="de">spezifiziert durch</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Reference specifying this element</aas:langString>
+										<aas:langString lang="de">Referenz die dieses Element spezifiziert</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/ValidationCriterium.specifiedBy.Reference</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/ValidationCriterium</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+						</aas:statements>
+					</aas:entity>
+				</aas:submodelElement>
+				<aas:submodelElement>
+					<aas:entity>
+						<aas:idShort>ValidationPlan</aas:idShort>
+						<aas:displayName>
+							<aas:langString lang="en">Validation Plan</aas:langString>
+							<aas:langString lang="de">Validierungsplan</aas:langString>
+						</aas:displayName>
+						<aas:description>
+							<aas:langString lang="en">A specific executable test that examines all aspects including inputs and outputs of a system and then provides a detailed description of the steps that should be taken, the results that should be achieved, and other elements that should be identified. Steps explained in a test case include all details even if they are assumed to be common knowledge. Test cases are used as a technical explanation and reference guide for systems.
+https://intranet.prostep.org/display/PROJ/Glossary</aas:langString>
+							<aas:langString lang="de">Ein spezifischer, ausführbarer Test, der alle Aspekte, einschließlich der Eingaben und Ausgaben eines Systems, untersucht und dann eine detaillierte Beschreibung der Schritte, die durchgeführt werden sollten, der Ergebnisse, die erzielt werden sollten, und anderer Elemente, die identifiziert werden sollten, liefert. Die in einem Testfall erläuterten Schritte umfassen alle Details, auch wenn sie als allgemein bekannt vorausgesetzt werden. Testfälle werden als technische Erklärung und Referenz für Systeme verwendet.</aas:langString>
+						</aas:description>
+						<aas:semanticId>
+							<aas:keys>
+								<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/ValidationPlan</aas:key>
+							</aas:keys>
+						</aas:semanticId>
+						<aas:entityType>SelfManagedEntity</aas:entityType>
+						<aas:statements>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>identifier</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Identifier</aas:langString>
+										<aas:langString lang="de">Identifikator</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Unambiguous identifier of the element</aas:langString>
+										<aas:langString lang="de">Eindeutiger Identifikator des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/identifier</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>number</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Number</aas:langString>
+										<aas:langString lang="de">Nummer</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Legible number or name of the element, i. e. part number</aas:langString>
+										<aas:langString lang="de">Lesbare Nummer oder Name des Elements, z. B. Sachnummer</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/number</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>title</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Title</aas:langString>
+										<aas:langString lang="de">Titel</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Title of the element</aas:langString>
+										<aas:langString lang="de">Titel des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/title</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>description</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Description</aas:langString>
+										<aas:langString lang="de">Beschreibung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Description of the element</aas:langString>
+										<aas:langString lang="de">Beschreibung des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/description</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>type</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Type</aas:langString>
+										<aas:langString lang="de">Typ</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Type of an element</aas:langString>
+										<aas:langString lang="de">Typ eines Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/type</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+						</aas:statements>
+					</aas:entity>
+				</aas:submodelElement>
+				<aas:submodelElement>
+					<aas:entity>
+						<aas:idShort>ValidationResult</aas:idShort>
+						<aas:displayName>
+							<aas:langString lang="en">Validation Result</aas:langString>
+							<aas:langString lang="de">Validierungsergebnis</aas:langString>
+						</aas:displayName>
+						<aas:description>
+							<aas:langString lang="en">Ergebnis einer Validierung</aas:langString>
+							<aas:langString lang="de">Result of a validation</aas:langString>
+						</aas:description>
+						<aas:semanticId>
+							<aas:keys>
+								<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/ValidationResult</aas:key>
+							</aas:keys>
+						</aas:semanticId>
+						<aas:entityType>SelfManagedEntity</aas:entityType>
+						<aas:statements>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>identifier</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Identifier</aas:langString>
+										<aas:langString lang="de">Identifikator</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Unambiguous identifier of the element</aas:langString>
+										<aas:langString lang="de">Eindeutiger Identifikator des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/identifier</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>number</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Number</aas:langString>
+										<aas:langString lang="de">Nummer</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Legible number or name of the element, i. e. part number</aas:langString>
+										<aas:langString lang="de">Lesbare Nummer oder Name des Elements, z. B. Sachnummer</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/number</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>title</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Title</aas:langString>
+										<aas:langString lang="de">Titel</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Title of the element</aas:langString>
+										<aas:langString lang="de">Titel des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/title</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>description</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Description</aas:langString>
+										<aas:langString lang="de">Beschreibung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Description of the element</aas:langString>
+										<aas:langString lang="de">Beschreibung des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/description</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>type</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Type</aas:langString>
+										<aas:langString lang="de">Typ</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Type of an element</aas:langString>
+										<aas:langString lang="de">Typ eines Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/type</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+						</aas:statements>
+					</aas:entity>
+				</aas:submodelElement>
+				<aas:submodelElement>
+					<aas:entity>
+						<aas:idShort>ValidationRun</aas:idShort>
+						<aas:displayName>
+							<aas:langString lang="en">Validation Run</aas:langString>
+							<aas:langString lang="de">Validierungslauf</aas:langString>
+						</aas:displayName>
+						<aas:description>
+							<aas:langString lang="en">Vorgang einer Validierung</aas:langString>
+							<aas:langString lang="de">Process of a validation</aas:langString>
+						</aas:description>
+						<aas:semanticId>
+							<aas:keys>
+								<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/ValidationRun</aas:key>
+							</aas:keys>
+						</aas:semanticId>
+						<aas:entityType>SelfManagedEntity</aas:entityType>
+						<aas:statements>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>identifier</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Identifier</aas:langString>
+										<aas:langString lang="de">Identifikator</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Unambiguous identifier of the element</aas:langString>
+										<aas:langString lang="de">Eindeutiger Identifikator des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/identifier</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>number</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Number</aas:langString>
+										<aas:langString lang="de">Nummer</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Legible number or name of the element, i. e. part number</aas:langString>
+										<aas:langString lang="de">Lesbare Nummer oder Name des Elements, z. B. Sachnummer</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/number</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>title</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Title</aas:langString>
+										<aas:langString lang="de">Titel</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Title of the element</aas:langString>
+										<aas:langString lang="de">Titel des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/title</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>description</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Description</aas:langString>
+										<aas:langString lang="de">Beschreibung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Description of the element</aas:langString>
+										<aas:langString lang="de">Beschreibung des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/description</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>type</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Type</aas:langString>
+										<aas:langString lang="de">Typ</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Type of an element</aas:langString>
+										<aas:langString lang="de">Typ eines Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/type</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>dateTime</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">DateTime</aas:langString>
+										<aas:langString lang="de">Datum und Zeit</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Date and time of the element</aas:langString>
+										<aas:langString lang="de">Datum und -zeit des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/dateTime</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:dateTime</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>ValidationRun_executes_ValidationPlan</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">executes</aas:langString>
+										<aas:langString lang="de">führt aus</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Validation plan executed by the validation run</aas:langString>
+										<aas:langString lang="de">Validierungsplan, den der Validierungslauf ausführt</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/ValidationRun.executes.ValidationPlan</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/ValidationRun</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/ValidationPlan</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>ValidationRun_ownedBy_Actor</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">owned by</aas:langString>
+										<aas:langString lang="de">gehört</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Actor owning this element</aas:langString>
+										<aas:langString lang="de">Akteur, dem dieses Element gehört</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/ValidationRun.ownedBy.Actor</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/ValidationRun</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Actor</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+						</aas:statements>
+					</aas:entity>
+				</aas:submodelElement>
+				<aas:submodelElement>
+					<aas:entity>
+						<aas:idShort>VerificationResult</aas:idShort>
+						<aas:displayName>
+							<aas:langString lang="en">Verification Result</aas:langString>
+							<aas:langString lang="de">Verifikationsergebnis</aas:langString>
+						</aas:displayName>
+						<aas:description>
+							<aas:langString lang="en">Represents an inspection result for an inspection criterium</aas:langString>
+							<aas:langString lang="de">Repräsentiert ein Prüfergebnis für ein Prüfkriterium</aas:langString>
+						</aas:description>
+						<aas:semanticId>
+							<aas:keys>
+								<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/VerificationResult</aas:key>
+							</aas:keys>
+						</aas:semanticId>
+						<aas:entityType>SelfManagedEntity</aas:entityType>
+						<aas:statements>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>identifier</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Identifier</aas:langString>
+										<aas:langString lang="de">Identifikator</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Unambiguous identifier of the element</aas:langString>
+										<aas:langString lang="de">Eindeutiger Identifikator des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/identifier</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>number</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Number</aas:langString>
+										<aas:langString lang="de">Nummer</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Legible number or name of the element, i. e. part number</aas:langString>
+										<aas:langString lang="de">Lesbare Nummer oder Name des Elements, z. B. Sachnummer</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/number</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>title</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Title</aas:langString>
+										<aas:langString lang="de">Titel</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Title of the element</aas:langString>
+										<aas:langString lang="de">Titel des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/title</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>description</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Description</aas:langString>
+										<aas:langString lang="de">Beschreibung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Description of the element</aas:langString>
+										<aas:langString lang="de">Beschreibung des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/description</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>type</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Type</aas:langString>
+										<aas:langString lang="de">Typ</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Type of an element</aas:langString>
+										<aas:langString lang="de">Typ eines Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/type</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>deviation</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Deviation</aas:langString>
+										<aas:langString lang="de">Abweichung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Deviation from specification</aas:langString>
+										<aas:langString lang="de">Abweichung von der Spezifikation</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/deviation</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>VerificationResult_partOf_VerificationRun</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">part of</aas:langString>
+										<aas:langString lang="de">Bestandteil von</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Parent verification run</aas:langString>
+										<aas:langString lang="de">Übergeordneter Verifikationslauf</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/VerificationResult.partOf.VerificationRun</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/VerificationResult</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/VerificationRun</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+						</aas:statements>
+					</aas:entity>
+				</aas:submodelElement>
+				<aas:submodelElement>
+					<aas:entity>
+						<aas:idShort>VerificationRun</aas:idShort>
+						<aas:displayName>
+							<aas:langString lang="en">Verification Run</aas:langString>
+							<aas:langString lang="de">Verifikationslauf</aas:langString>
+						</aas:displayName>
+						<aas:description>
+							<aas:langString lang="en">Represents an inspection run that collects inspection results for each inspection characteristic allocated to an inspection plan.</aas:langString>
+							<aas:langString lang="de">Repräsentiert einen Prüflauf, der Prüfergebnisse für jedes einem Prüfplan zugeordnete Prüfmerkmal sammelt.</aas:langString>
+						</aas:description>
+						<aas:semanticId>
+							<aas:keys>
+								<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/VerificationRun</aas:key>
+							</aas:keys>
+						</aas:semanticId>
+						<aas:entityType>SelfManagedEntity</aas:entityType>
+						<aas:statements>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>identifier</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Identifier</aas:langString>
+										<aas:langString lang="de">Identifikator</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Unambiguous identifier of the element</aas:langString>
+										<aas:langString lang="de">Eindeutiger Identifikator des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/identifier</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>number</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Number</aas:langString>
+										<aas:langString lang="de">Nummer</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Legible number or name of the element, i. e. part number</aas:langString>
+										<aas:langString lang="de">Lesbare Nummer oder Name des Elements, z. B. Sachnummer</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/number</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>title</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Title</aas:langString>
+										<aas:langString lang="de">Titel</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Title of the element</aas:langString>
+										<aas:langString lang="de">Titel des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/title</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>description</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Description</aas:langString>
+										<aas:langString lang="de">Beschreibung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Description of the element</aas:langString>
+										<aas:langString lang="de">Beschreibung des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/description</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>type</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Type</aas:langString>
+										<aas:langString lang="de">Typ</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Type of an element</aas:langString>
+										<aas:langString lang="de">Typ eines Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/type</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>dateTime</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">DateTime</aas:langString>
+										<aas:langString lang="de">Datum und Zeit</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Date and time of the element</aas:langString>
+										<aas:langString lang="de">Datum und -zeit des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/dateTime</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:dateTime</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>VerificationRun_executes_VerificationPlan</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">executes</aas:langString>
+										<aas:langString lang="de">führt aus</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Verification plan executed by the verification run</aas:langString>
+										<aas:langString lang="de">Verifikationsplan, den der Verifikationslauf ausführt</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/VerificationRun.executes.VerificationPlan</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/VerificationRun</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/VerificationPlan</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>VerificationRun_ownedBy_Actor</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">owned by</aas:langString>
+										<aas:langString lang="de">gehört</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Actor owning this element</aas:langString>
+										<aas:langString lang="de">Akteur, dem dieses Element gehört</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/VerificationRun.ownedBy.Actor</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/VerificationRun</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Actor</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+						</aas:statements>
+					</aas:entity>
+				</aas:submodelElement>
+			</aas:submodelElements>
+		</aas:submodel>
+	</aas:submodels>
+</aas:aasenv>

@@ -1,0 +1,1152 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<aas:aasenv xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:aas="https://admin-shell.io/aas/3/0">
+	<aas:assetAdministrationShells>
+		<aas:assetAdministrationShell>
+			<aas:idShort>PerformProductionFailureModesAndEffectsPFmea</aas:idShort>
+			<aas:identification>PerformProductionFailureModesAndEffectsPFmea</aas:identification>
+			<aas:submodelRefs>
+				<aas:submodelRef>
+					<aas:keys>
+						<aas:key type="Submodel">PerformProductionFailureModesAndEffectsPFmea</aas:key>
+					</aas:keys>
+				</aas:submodelRef>
+			</aas:submodelRefs>
+			<aas:assetInformation>
+				<aas:assetKind>Type</aas:assetKind>
+			</aas:assetInformation>
+		</aas:assetAdministrationShell>
+	</aas:assetAdministrationShells>
+	<aas:conceptDescriptions/>
+	<aas:submodels>
+		<aas:submodel>
+			<aas:idShort>PerformProductionFailureModesAndEffectsPFmea</aas:idShort>
+			<aas:displayName>
+				<aas:langString lang="en">Perform production failure modes and effects (P-FMEA)</aas:langString>
+				<aas:langString lang="de">Produktions-Fehlermöglichkeits- und Einflussanalyse durchführen (P-FMEA)</aas:langString>
+			</aas:displayName>
+			<aas:identification>PerformProductionFailureModesAndEffectsPFmea</aas:identification>
+			<aas:semanticId>
+				<aas:keys>
+					<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/activities/PerformProductionFailureModesAndEffectsPFmea</aas:key>
+				</aas:keys>
+			</aas:semanticId>
+			<aas:submodelElements>
+				<aas:submodelElement>
+					<aas:entity>
+						<aas:idShort>Deviation</aas:idShort>
+						<aas:displayName>
+							<aas:langString lang="en">Deviation</aas:langString>
+							<aas:langString lang="de">Abweichung</aas:langString>
+						</aas:displayName>
+						<aas:description>
+							<aas:langString lang="en">Represents a system, product or component deviation. A deviation affects a function. Deviations are typically managed in an FMEA.</aas:langString>
+							<aas:langString lang="de">Repräsentiert eine Abweichung eines Systems, Produkts oder einer Komponente. Eine Abweichung beeinträchtigt eine Funktion. Abweichungen werden typischerweise in einer FMEA verwaltet.</aas:langString>
+						</aas:description>
+						<aas:semanticId>
+							<aas:keys>
+								<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+							</aas:keys>
+						</aas:semanticId>
+						<aas:entityType>SelfManagedEntity</aas:entityType>
+						<aas:statements>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>identifier</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Identifier</aas:langString>
+										<aas:langString lang="de">Identifikator</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Unambiguous identifier of the element</aas:langString>
+										<aas:langString lang="de">Eindeutiger Identifikator des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/identifier</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>number</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Number</aas:langString>
+										<aas:langString lang="de">Nummer</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Legible number or name of the element, i. e. part number</aas:langString>
+										<aas:langString lang="de">Lesbare Nummer oder Name des Elements, z. B. Sachnummer</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/number</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>title</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Title</aas:langString>
+										<aas:langString lang="de">Titel</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Title of the element</aas:langString>
+										<aas:langString lang="de">Titel des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/title</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>description</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Description</aas:langString>
+										<aas:langString lang="de">Beschreibung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Description of the element</aas:langString>
+										<aas:langString lang="de">Beschreibung des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/description</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>type</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Type</aas:langString>
+										<aas:langString lang="de">Typ</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Type of an element</aas:langString>
+										<aas:langString lang="de">Typ eines Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/type</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>severity</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Severity</aas:langString>
+										<aas:langString lang="de">Schwere</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Severity of a function failure when it occurs.</aas:langString>
+										<aas:langString lang="de">Schwere einer Fehlfunktion für den Fall, dass sie eintritt.</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/severity</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:double</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>occurrence</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Occurrence</aas:langString>
+										<aas:langString lang="de">Auftreten</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Risk of a function failure to occur.</aas:langString>
+										<aas:langString lang="de">Risiko für das Auftreten einer Fehlfunktion.</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/occurrence</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:double</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>detection</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Detection</aas:langString>
+										<aas:langString lang="de">Entdeckung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Probability of a function failure to be detected</aas:langString>
+										<aas:langString lang="de">Wahrscheinlichkeit, dass das Auftreten einer Fehlfunktion erkannt wird</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/detection</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:double</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>revision</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Revision</aas:langString>
+										<aas:langString lang="de">Revision</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Revisionskennung des Elements</aas:langString>
+										<aas:langString lang="de">Revision identifier of the element</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/revision</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_partOf_Deviation</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">part of</aas:langString>
+										<aas:langString lang="de">Bestandteil von</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Parent element</aas:langString>
+										<aas:langString lang="de">Übergeordnetes Element</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.partOf.Deviation</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_usedIn_Deviation</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">used in</aas:langString>
+										<aas:langString lang="de">verwendet in</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Context element of the usage</aas:langString>
+										<aas:langString lang="de">Kontext-Element der Verwendung</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.usedIn.Deviation</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_specializes_Deviation</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">specializes</aas:langString>
+										<aas:langString lang="de">spezialisiert</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">More generic item</aas:langString>
+										<aas:langString lang="de">Verallgemeinertes Element</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.specializes.Deviation</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_affects_Function</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">affects</aas:langString>
+										<aas:langString lang="de">beeinträchtigt</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Product function affected by this product function failure</aas:langString>
+										<aas:langString lang="de">Produktfunktion, die von dieser Produkt-Fehlfunktion beeinträchtigt wird</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.affects.Function</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_causes_Deviation</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">causes</aas:langString>
+										<aas:langString lang="de">ruft hervor</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Product function failure caused by this product function failure</aas:langString>
+										<aas:langString lang="de">Produkt-Fehlfunktion, die von dieser Fehlfunktion hervorgerufen wird</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.causes.Deviation</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_causedBy_Event</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">caused by</aas:langString>
+										<aas:langString lang="de">hervorgerufen von</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Event causing this function failure</aas:langString>
+										<aas:langString lang="de">Ereignis, das diese Fehlfunktion hervorruft</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.causedBy.Event</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Event</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_detectedBy_Task</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">detected by</aas:langString>
+										<aas:langString lang="de">erkannt durch</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Detection task for the function failure</aas:langString>
+										<aas:langString lang="de">Aufgabe zur Erkennung einer Fehlfunktion</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.detectedBy.Task</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Task</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_preventedBy_Task</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">prevented by</aas:langString>
+										<aas:langString lang="de">vermieden durch</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Detection task for the function failure</aas:langString>
+										<aas:langString lang="de">Aufgabe zur Erkennung einer Fehlfunktion</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.preventedBy.Task</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Task</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_appliesTo_BendingSpecification</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">applies to</aas:langString>
+										<aas:langString lang="de">betrifft</aas:langString>
+									</aas:displayName>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.appliesTo.BendingSpecification</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/BendingSpecification</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_appliesTo_HeatTreatedArea</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">applies to</aas:langString>
+										<aas:langString lang="de">betrifft</aas:langString>
+									</aas:displayName>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.appliesTo.HeatTreatedArea</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/HeatTreatedArea</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_appliesTo_MarkingLabeling</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">applies to</aas:langString>
+										<aas:langString lang="de">betrifft</aas:langString>
+									</aas:displayName>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.appliesTo.MarkingLabeling</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/MarkingLabeling</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_appliesTo_PaintedCoatedArea</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">applies to</aas:langString>
+										<aas:langString lang="de">betrifft</aas:langString>
+									</aas:displayName>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.appliesTo.PaintedCoatedArea</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/PaintedCoatedArea</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_appliesTo_JoiningElement</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">applies to</aas:langString>
+										<aas:langString lang="de">betrifft</aas:langString>
+									</aas:displayName>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.appliesTo.JoiningElement</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/JoiningElement</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_appliesTo_Hole</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">applies to</aas:langString>
+										<aas:langString lang="de">betrifft</aas:langString>
+									</aas:displayName>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.appliesTo.Hole</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Hole</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_appliesTo_Gearing</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">applies to</aas:langString>
+										<aas:langString lang="de">betrifft</aas:langString>
+									</aas:displayName>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.appliesTo.Gearing</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Gearing</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_appliesTo_Thread</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">applies to</aas:langString>
+										<aas:langString lang="de">betrifft</aas:langString>
+									</aas:displayName>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.appliesTo.Thread</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Thread</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_appliesTo_Cleanliness</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">applies to</aas:langString>
+										<aas:langString lang="de">betrifft</aas:langString>
+									</aas:displayName>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.appliesTo.Cleanliness</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Cleanliness</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_appliesTo_ModelAnnotation</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">applies to</aas:langString>
+										<aas:langString lang="de">betrifft</aas:langString>
+									</aas:displayName>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.appliesTo.ModelAnnotation</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/ModelAnnotation</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_appliesTo_SystemComponent</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">applies to</aas:langString>
+										<aas:langString lang="de">betrifft</aas:langString>
+									</aas:displayName>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.appliesTo.SystemComponent</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_appliesTo_KinematicJoint</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">applies to</aas:langString>
+										<aas:langString lang="de">betrifft</aas:langString>
+									</aas:displayName>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.appliesTo.KinematicJoint</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/KinematicJoint</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Deviation_appliesTo_LubriatedArea</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">applies to</aas:langString>
+										<aas:langString lang="de">betrifft</aas:langString>
+									</aas:displayName>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Deviation.appliesTo.LubriatedArea</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Deviation</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/LubriatedArea</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+						</aas:statements>
+					</aas:entity>
+				</aas:submodelElement>
+				<aas:submodelElement>
+					<aas:entity>
+						<aas:idShort>Function</aas:idShort>
+						<aas:displayName>
+							<aas:langString lang="en">Function</aas:langString>
+							<aas:langString lang="de">Funktion</aas:langString>
+						</aas:displayName>
+						<aas:description>
+							<aas:langString lang="en">A system, product or component function describes the way a system works or performs a specific task.</aas:langString>
+							<aas:langString lang="de">Eine System-, Produkt- oder Komponentenfunktion beschreibt die Art und Weise, wie ein System arbeitet oder eine bestimmte Aufgabe ausführt.</aas:langString>
+						</aas:description>
+						<aas:semanticId>
+							<aas:keys>
+								<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+							</aas:keys>
+						</aas:semanticId>
+						<aas:entityType>SelfManagedEntity</aas:entityType>
+						<aas:statements>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>identifier</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Identifier</aas:langString>
+										<aas:langString lang="de">Identifikator</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Unambiguous identifier of the element</aas:langString>
+										<aas:langString lang="de">Eindeutiger Identifikator des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/identifier</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>number</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Number</aas:langString>
+										<aas:langString lang="de">Nummer</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Legible number or name of the element, i. e. part number</aas:langString>
+										<aas:langString lang="de">Lesbare Nummer oder Name des Elements, z. B. Sachnummer</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/number</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>title</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Title</aas:langString>
+										<aas:langString lang="de">Titel</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Title of the element</aas:langString>
+										<aas:langString lang="de">Titel des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/title</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>description</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Description</aas:langString>
+										<aas:langString lang="de">Beschreibung</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Description of the element</aas:langString>
+										<aas:langString lang="de">Beschreibung des Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/description</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>type</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Type</aas:langString>
+										<aas:langString lang="de">Typ</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Type of an element</aas:langString>
+										<aas:langString lang="de">Typ eines Elements</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/type</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:property>
+									<aas:idShort>revision</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">Revision</aas:langString>
+										<aas:langString lang="de">Revision</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Revisionskennung des Elements</aas:langString>
+										<aas:langString lang="de">Revision identifier of the element</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/revision</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:valueType>xs:string</aas:valueType>
+								</aas:property>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Function_partOf_Function</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">part of</aas:langString>
+										<aas:langString lang="de">Bestandteil von</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Parent element</aas:langString>
+										<aas:langString lang="de">Übergeordnetes Element</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Function.partOf.Function</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Function_usedIn_Function</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">used in</aas:langString>
+										<aas:langString lang="de">verwendet in</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Context element of the usage</aas:langString>
+										<aas:langString lang="de">Kontext-Element der Verwendung</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Function.usedIn.Function</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Function_specializes_Function</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">specializes</aas:langString>
+										<aas:langString lang="de">spezialisiert</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">More generic item</aas:langString>
+										<aas:langString lang="de">Verallgemeinertes Element</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Function.specializes.Function</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Function_ownedBy_Role</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">owned by</aas:langString>
+										<aas:langString lang="de">gehört</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Role owning this element</aas:langString>
+										<aas:langString lang="de">Rolle, der dieses Element gehört</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Function.ownedBy.Role</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Role</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Function_ownedBy_UseCase</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">owned by</aas:langString>
+										<aas:langString lang="de">gehört</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Plant this manufacturing operation is owned by</aas:langString>
+										<aas:langString lang="de">Werk, dem dieser Fertigungsschritt gehört</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Function.ownedBy.UseCase</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/UseCase</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Function_satisfies_Requirement</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">satisfies</aas:langString>
+										<aas:langString lang="de">erfüllt</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Requirement satisfied by this function</aas:langString>
+										<aas:langString lang="de">Anforderung, die durch diese Funktion erfüllt wird</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Function.satisfies.Requirement</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Function_follows_Function</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">follows</aas:langString>
+										<aas:langString lang="de">folgt nach</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">In a sequence of product functions, specifies the previous product function.</aas:langString>
+										<aas:langString lang="de">Spezifiziert in einer Sequenz von Funktionen eine Produktfunktion, auf welche diese Produktfunktion folgt.</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Function.follows.Function</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Function_uses_Function</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">uses</aas:langString>
+										<aas:langString lang="de">verwendet</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Function used by this Function</aas:langString>
+										<aas:langString lang="de">Funktion, die von dieser Funktion verwendet wird</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Function.uses.Function</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+							<aas:submodelElement>
+								<aas:relationshipElement>
+									<aas:idShort>Function_realizes_UseCase</aas:idShort>
+									<aas:displayName>
+										<aas:langString lang="en">realizes</aas:langString>
+										<aas:langString lang="de">realisiert</aas:langString>
+									</aas:displayName>
+									<aas:description>
+										<aas:langString lang="en">Use cases realized with this function</aas:langString>
+										<aas:langString lang="de">Use-Case, den diese Funktion realisiert</aas:langString>
+									</aas:description>
+									<aas:semanticId>
+										<aas:keys>
+											<aas:key type="GlobalReference">http://www.omg.org/spec/CASCaRA/ontology/Function.realizes.UseCase</aas:key>
+										</aas:keys>
+									</aas:semanticId>
+									<aas:first>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/Function</aas:key>
+										</aas:keys>
+									</aas:first>
+									<aas:second>
+										<aas:keys>
+											<aas:key type="Entity">http://www.omg.org/spec/CASCaRA/ontology/UseCase</aas:key>
+										</aas:keys>
+									</aas:second>
+								</aas:relationshipElement>
+							</aas:submodelElement>
+						</aas:statements>
+					</aas:entity>
+				</aas:submodelElement>
+			</aas:submodelElements>
+		</aas:submodel>
+	</aas:submodels>
+</aas:aasenv>

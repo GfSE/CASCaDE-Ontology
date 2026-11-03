@@ -2,14 +2,27 @@
 <aas:environment xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:aas="https://admin-shell.io/aas/3/1">
 	<aas:assetAdministrationShells>
 		<aas:assetAdministrationShell>
+			<aas:idShort>RequirementsEngineering</aas:idShort>
 			<aas:id>RequirementsEngineering</aas:id>
 			<aas:assetInformation>
 				<aas:assetKind>Type</aas:assetKind>
 			</aas:assetInformation>
+			<aas:submodels>
+				<aas:reference>
+					<aas:type>ModelReference</aas:type>
+					<aas:keys>
+						<aas:key>
+							<aas:type>Submodel</aas:type>
+							<aas:value>RequirementsEngineering</aas:value>
+						</aas:key>
+					</aas:keys>
+				</aas:reference>
+			</aas:submodels>
 		</aas:assetAdministrationShell>
 	</aas:assetAdministrationShells>
 	<aas:submodels>
 		<aas:submodel>
+			<aas:idShort>RequirementsEngineering</aas:idShort>
 			<aas:displayName>
 				<aas:langStringNameType>
 					<aas:language>en</aas:language>
@@ -28,6 +41,15 @@ Description based on: https://en.wikipedia.org/wiki/Requirements_engineering</aa
 				</aas:langStringTextType>
 			</aas:description>
 			<aas:id>RequirementsEngineering</aas:id>
+			<aas:semanticId>
+				<aas:type>ExternalReference</aas:type>
+				<aas:keys>
+					<aas:key>
+						<aas:type>GlobalReference</aas:type>
+						<aas:value>http://www.omg.org/spec/CASCaRA/activities/RequirementsEngineering</aas:value>
+					</aas:key>
+				</aas:keys>
+			</aas:semanticId>
 			<aas:submodelElements>
 				<aas:entity>
 					<aas:idShort>Requirement</aas:idShort>
@@ -300,6 +322,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Requirement_specializes_Requirement</aas:idShort>
@@ -332,6 +372,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Requirement_derivedFrom_Requirement</aas:idShort>
@@ -364,6 +422,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Requirement_createdBy_Person</aas:idShort>
@@ -396,6 +472,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Person</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Requirement_ownedBy_Role</aas:idShort>
@@ -428,6 +522,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Role</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Requirement_satisfies_Requirement</aas:idShort>
@@ -460,6 +572,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Requirement_relatedTo_Requirement</aas:idShort>
@@ -492,6 +622,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Requirement_relatedTo_SystemComponent</aas:idShort>
@@ -524,6 +672,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/SystemComponent</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Requirement_specifiedBy_Reference</aas:idShort>
@@ -556,6 +722,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Requirement</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Reference</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -756,6 +940,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Role</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Role</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Role_usedIn_Role</aas:idShort>
@@ -788,6 +990,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Role</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Role</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>Role_specializes_Role</aas:idShort>
@@ -820,6 +1040,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Role</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Role</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>
@@ -1051,6 +1289,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/UseCase</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/UseCase</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>UseCase_specializes_UseCase</aas:idShort>
@@ -1083,6 +1339,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/UseCase</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/UseCase</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>UseCase_requires_UseCase</aas:idShort>
@@ -1105,6 +1379,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/UseCase</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/UseCase</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>UseCase_derivedFrom_UseCase</aas:idShort>
@@ -1137,6 +1429,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/UseCase</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/UseCase</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>UseCase_createdBy_Person</aas:idShort>
@@ -1169,6 +1479,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/UseCase</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Person</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 						<aas:relationshipElement>
 							<aas:idShort>UseCase_ownedBy_Role</aas:idShort>
@@ -1201,6 +1529,24 @@ https://intranet.prostep.org/display/PROJ/Glossary</aas:text>
 									</aas:key>
 								</aas:keys>
 							</aas:semanticId>
+							<aas:first>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/UseCase</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:first>
+							<aas:second>
+								<aas:type>ModelReference</aas:type>
+								<aas:keys>
+									<aas:key>
+										<aas:type>Entity</aas:type>
+										<aas:value>http://www.omg.org/spec/CASCaRA/ontology/Role</aas:value>
+									</aas:key>
+								</aas:keys>
+							</aas:second>
 						</aas:relationshipElement>
 					</aas:statements>
 				</aas:entity>

@@ -1,10 +1,13 @@
+# imports: https://www.omg.org/spec/CASCaRA/metamodel/
 # imports: https://www.omg.org/spec/CASCaRA/references/
 # imports: https://www.omg.org/spec/Commons/AboutCommons/
 
-@prefix : <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/> .
+@prefix : <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/Simulation/> .
 @prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
-@prefix cas-fld: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/> .
 @prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
+@prefix cas-sim: <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/Simulation/> .
+@prefix cas-sys: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
+@prefix cas-ver: <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/> .
 @prefix cmns-abt: <https://www.omg.org/spec/Commons/AboutCommons/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -13,14 +16,13 @@
 @prefix qudt: <http://qudt.org/schema/qudt/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix unit: <http://qudt.org/vocab/unit/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/>
+<https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/Simulation/>
 	a owl:Ontology ;
-	rdfs:label "Domain Ontology Shapes Graph" ;
+	rdfs:label "Domain Ontology" ;
 	dcterms:abstract "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice." ;
 	dcterms:contributor
 		"Alvarez Rodriguez, José Maria, UC3 Madrid" ,
@@ -86,7 +88,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-11-03T18:00:52.52Z" ;
+	dcterms:created "2026-11-25T10:11:17.17Z" ;
 	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
 Copyright (c) 2024-2026 :em engineering methods AG
 Copyright (c) 2024-2026 88solutions
@@ -146,57 +148,99 @@ Copyright (c) 2019-2026 ZF Friedrichshafen
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT""" ;
-	dcterms:title "CASCaRA Domain Ontology Shapes Graph" ;
+	dcterms:title "CASCaRA Domain Ontology" ;
 	owl:imports
+		<https://www.omg.org/spec/CASCaRA/metamodel/> ,
 		<https://www.omg.org/spec/CASCaRA/references/> ,
 		<https://www.omg.org/spec/Commons/AboutCommons/>
 		;
 	owl:version "20261101" ;
-	owl:versionIRI cas-fld:20261101 ;
-	owl:imports <https://www.omg.org/spec/CASCaRA/metamodel/> ;
+	owl:versionIRI cas-sim:20261101 ;
 	.
 
-cas-fld:HydraulicPneumaticConnection_Shape
-	a sh:NodeShape ;
-	sh:targetClass cas-fld:HydraulicPneumaticConnection ;
+cas-sim:SimulationComponent
+	a owl:Class ;
+	rdfs:subClassOf cas-sys:SystemComponent ;
+	rdfs:label
+		"Simulation Component"@en ,
+		"Simulationskomponente"@de
+		;
+	dcterms:modified "2026-11-01T20:54:09.09Z"^^xsd:dateTime ;
+	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
+	skos:definition
+		"represents a component in a simulation"@en ,
+		"repräsentiert eine Komponente in einer Simulation"@de
+		;
 	.
 
-cas-fld:HydraulicPneumaticConnection_connects_MechanicalComponent_Shape
-	a sh:NodeShape ;
-	sh:property
+cas-sim:SimulationComponent_partOf_VerificationPlan
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ver:VerificationPlan ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
-			a sh:PropertyShape ;
-			sh:class cas-fld:HydraulicPneumaticConnection ;
-			sh:maxCount "1"^^xsd:integer ;
-			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sim:SimulationComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
-	sh:targetClass cas-fld:HydraulicPneumaticConnection_connects_MechanicalComponent ;
+	rdfs:label
+		"Simulation Component part of Verification Plan"@en ,
+		"Simulationskomponente Bestandteil von Verifikationsplan"@de
+		;
+	dcterms:modified "2026-11-01T20:54:56.56Z"^^xsd:dateTime ;
+	skos:definition
+		"Parent verification plan this characteristic is allocated to"@en ,
+		"Übergeordneter Verifikationsplan"@de
+		;
 	.
 
-cas-fld:HydraulicPneumaticPort_Shape
-	a sh:NodeShape ;
-	sh:targetClass cas-fld:HydraulicPneumaticPort ;
+cas-sim:SimulationInterface
+	a owl:Class ;
+	rdfs:subClassOf cas-sys:ComponentInterface ;
+	rdfs:label
+		"Simulation Interface"@en ,
+		"Simulations-Schnittstelle"@de
+		;
+	dcterms:modified "2026-11-01T20:55:14.14Z"^^xsd:dateTime ;
+	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
+	skos:definition
+		"represents an interface in a simulation"@en ,
+		"repräsentiert eine Schnittstelle in einer Simulation"@de
+		;
 	.
 
-cas-fld:HydraulicPneumaticPort_usedAtLocationIn_MechanicalComponent_Shape
-	a sh:NodeShape ;
-	sh:property
+cas-sim:SimulationInterface_partOf_VerificationPlan
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ver:VerificationPlan ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
-			a sh:PropertyShape ;
-			sh:class cas-fld:HydraulicPneumaticPort ;
-			sh:maxCount "1"^^xsd:integer ;
-			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sim:SimulationInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
-	sh:targetClass cas-fld:HydraulicPneumaticPort_usedAtLocationIn_MechanicalComponent ;
+	rdfs:label
+		"Simulation Interface part of Verification Plan"@en ,
+		"Simulations-Schnittstelle Bestandteil von Verifikationsplan"@de
+		;
+	dcterms:modified "2026-11-01T20:54:56.56Z"^^xsd:dateTime ;
+	skos:definition
+		"Parent verification plan this characteristic is allocated to"@en ,
+		"Übergeordneter Verifikationsplan"@de
+		;
 	.
 

@@ -4,12 +4,12 @@
 
 @prefix : <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/> .
 @prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
+@prefix cas-arch: <https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/> .
+@prefix cas-ctx: <https://www.omg.org/spec/CASCaRA/ontology/ContextElements/> .
 @prefix cas-mech: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/> .
-@prefix cas-org: <https://www.omg.org/spec/CASCaRA/ontology/Organization/> .
 @prefix cas-proc: <https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/> .
 @prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
 @prefix cas-sys: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
-@prefix cas-ver: <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/> .
 @prefix cmns-abt: <https://www.omg.org/spec/Commons/AboutCommons/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -90,7 +90,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-11-03T18:00:52.52Z" ;
+	dcterms:created "2026-11-25T10:11:17.17Z" ;
 	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
 Copyright (c) 2024-2026 :em engineering methods AG
 Copyright (c) 2024-2026 88solutions
@@ -195,7 +195,6 @@ cas-mech:AngularDimension
 		"Represents a size"@en ,
 		"Repräsentiert ein Größenmaß"@de
 		;
-	cas:color "#FF8000" ;
 	.
 
 cas-mech:BendingSpecification
@@ -233,27 +232,6 @@ cas-mech:BendingSpecification
 		"Represents a spatial bending specification that applies a bending angle around an axis."@en ,
 		"Stellt eine räumliche Biegespezifikation dar, die einen Biegewinkel um eine Achse anwendet."@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill transparent outline">
-		<path d="M 6.4245493 14.625588 A 1.886614 2.4633343 0 0 0 5.9358003 14.542146 L 0.13488939 14.504196 A 1.886614 2.4633343 0 0 1 2.0215002 16.967114 A 1.886614 2.4633343 0 0 1 0.23688812 19.427731 L 5.8636213 19.463628 A 1.886614 2.4633343 0 0 0 5.9358974 19.469013 A 1.886614 2.4633343 0 0 0 7.8224111 17.005064 A 1.886614 2.4633343 0 0 0 6.4245493 14.625588 z " transform="rotate(-18.29735)"/>
-		<path d="M 17.036964 9.9999466 A 2.4113973 1.0649394 0.34025889 0 1 17.043585 10.042987 C 17.043658 10.029929 17.045019 10.016911 17.045023 10.003844 C 17.04237 10.002451 17.03962 10.00133 17.036964 9.9999466 z M 12.227949 10.086335 C 12.260609 10.504195 12.013908 11.578842 10.954497 11.944256 A 2.5193616 1.8480979 65.404798 0 1 11.439978 11.868874 A 2.5193616 1.8480979 65.404798 0 1 13.628945 13.688236 A 2.5193616 1.8480979 65.404798 0 1 12.885807 16.584225 C 15.347097 15.528387 16.995403 12.939572 17.043033 10.12714 A 2.4113973 1.0649394 0.34025889 0 1 14.676353 11.12626 A 2.4113973 1.0649394 0.34025889 0 1 12.227949 10.086335 z " transform="matrix(0.99999782,0.00208875,-0.06306807,0.99800923,0,0)"/>
-		<path d="M -5.7085307 11.745642 L -5.7300219 11.74617 A 2.4114254 1.0632826 90 0 1 -5.7085332 11.749549 L -5.7085307 11.745642 z M -5.7300219 11.74617 L -10.0224 11.851568 A 2.4114254 1.0632826 90 0 0 -10.102495 11.839863 A 2.4114254 1.0632826 90 0 0 -11.16492 14.250716 A 2.4114254 1.0632826 90 0 0 -10.101704 16.66211 A 2.4114254 1.0632826 90 0 0 -10.033318 16.652618 L -10.033334 16.676056 L -5.7116494 16.569939 L -5.7116469 16.566032 A 2.4114254 1.0632826 90 0 1 -5.7292318 16.568417 A 2.4114254 1.0632826 90 0 1 -6.7924471 14.157024 A 2.4114254 1.0632826 90 0 1 -5.7300219 11.74617 z " transform="matrix(0.02455465,-0.99969849,0.99999979,-6.46262e-4,0,0)"/>
-		<ellipse cx="-5.7297206" cy="14.157617" rx="1.0632826" ry="2.4114254" transform="matrix(0.02455465,-0.99969849,0.99999979,-6.46262e-4,0,0)"/>
-		<ellipse cx="0.13421729" cy="16.968302" rx="1.886614" ry="2.4633343" transform="rotate(-18.29735)"/>
-	</g>
-	<g class="fill transparent outline">
-		<path d="M 13.291508 14.66839 C 13.141827 14.61671 12.987842 14.589278 12.833028 14.586728 L 12.833641 14.584873 L 12.802759 14.584948 L 5.9358003 14.542146 A 1.886614 2.4633343 0 0 1 6.4245493 14.625588 A 1.886614 2.4633343 0 0 1 7.8224111 17.005064 A 1.886614 2.4633343 0 0 1 5.9488632 19.467129 L 12.802857 19.511815 C 13.84495 19.511742 14.68963 18.408516 14.68937 17.047865 C 14.689452 15.933089 14.116143 14.957187 13.291508 14.66839 z " transform="rotate(-18.29735)"/>
-	</g>
-	<g class="outline strong">
-		<path transform="matrix(0.99999782,0.00208871,-0.06306922,0.99800915,0,0)" d="m 3.7527445,17.01367 8.1092315,-2.722694 c 1.707421,-0.61973 2.848656,-2.374766 2.848944,-4.285896 L 14.331799,3.9939038"/>
-	</g>
-	<g class="outline">
-		<path d="m 11.511327,14.048076 9.047004,-2.964784"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:BendingSpecification_specifiedBy_Reference
@@ -261,8 +239,16 @@ cas-mech:BendingSpecification_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:BendingSpecification ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -316,19 +302,6 @@ cas-mech:Body
 		"Geometric representation of the component"@en ,
 		"Geometrische Repräsentation der mechanischen Komponente"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<polygon points="19.5,16.4 19.5,7.34 12,9.5 12,18.88"/>
-		<polygon points="4.5,16.4 4.5,7.34 12,9.5 12,18.88"/>
-		<polygon points="4.5,7.34 12,5.13 19.5,7.34 12,9.5"/>
-	</g>
-	<g class="fill transparent outline strong">
-		<polygon points="4.5,16.4 12,18.88 19.5,16.4 19.5,7.34 12,5.12 4.5,7.34"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:Body_dependsOn_Body
@@ -336,8 +309,16 @@ cas-mech:Body_dependsOn_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -356,8 +337,16 @@ cas-mech:Body_madeOf_Material
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Material ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -376,8 +365,16 @@ cas-mech:Body_partOf_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -442,19 +439,6 @@ cas-mech:Cleanliness
 		"Technical cleanliness of a set of faces"@en ,
 		"Technische Sauberkeit für eine Gruppe von Teilflächen"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<polygon points="19.5,16.4 19.5,7.34 12,9.5 12,18.88"/>
-		<polygon points="4.5,16.4 4.5,7.34 12,9.5 12,18.88"/>
-		<polygon points="4.5,7.34 12,5.13 19.5,7.34 12,9.5"/>
-	</g>
-	<g class="fill transparent outline strong">
-		<path d="M 12,18.88 V 9.5 l 7.5,-2.16 v 9.06 z" />
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:Cleanliness_appliesTo_Body
@@ -462,8 +446,16 @@ cas-mech:Cleanliness_appliesTo_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Cleanliness ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -478,8 +470,16 @@ cas-mech:Cleanliness_appliesTo_Edge
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Cleanliness ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Edge ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -494,8 +494,16 @@ cas-mech:Cleanliness_appliesTo_Face
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Cleanliness ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Face ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -510,8 +518,16 @@ cas-mech:Cleanliness_appliesTo_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Cleanliness ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -526,8 +542,16 @@ cas-mech:Cleanliness_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Cleanliness ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -554,19 +578,6 @@ cas-mech:Datum
 		"Represents a tolerancing datum or datum target"@en ,
 		"Repräsentiert einen Toleranzbezug oder eine Bezugsstelle"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<rect x="9" y="5" width="6" height="4.5"/>
-		<line x1="12" y1="9.5" x2="8.75" y2="15.13"/>
-	</g>
-	<g class="fill">
-		<polygon points="6.75,18.59 9.62,15.63 7.88,14.63"/>
-		<path d="M 12.99,8.23 H 12.56 L 12.39,7.78 H 11.6 l -0.16,0.45 h -0.42 l 0.77,-1.97 h 0.42 L 13,8.23 Z M 12.26,7.45 11.99,6.72 11.72,7.45 Z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:Edge
@@ -599,20 +610,6 @@ cas-mech:Edge
 		"Edge on the geometric representation of the component"@en ,
 		"Kante der geometrische Repräsentation einer mechanischen Komponente"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill transparent">
-		<path d="M 16.759766,7.0175781 6,4.5 v 11.777344 l 10.759766,2.888672 z"/>
-	</g>
-	<g class="outline">
-		<path d="M 16.759766,7.0175781 6,4.5 v 11.777344 l 10.759766,2.888672"/>
-	</g>
-	<g class="outline strong">
-		<path d="M 18,19.5 18,7.3076255"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:Edge_partOf_Body
@@ -620,8 +617,16 @@ cas-mech:Edge_partOf_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Edge ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -666,13 +671,6 @@ cas-mech:Face
 		"Face on the geometric representation of the component"@en ,
 		"Teilfläche der geometrische Repräsentation der mechanischen Komponente"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill transparent outline strong">
-		<polygon points="6,16.27643 18,19.5 18,7.3076255 6,4.5"/>
-	</g>
-</svg>''' ;
 	.
 
 cas-mech:Face_partOf_Body
@@ -680,8 +678,16 @@ cas-mech:Face_partOf_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Face ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -736,18 +742,6 @@ cas-mech:Gearing
 		"Gearing specification"@en ,
 		"Verzahnungsspezifikation"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill transparent">
-		<path d="M16 3 C15.75 3.01 15.49 3.03 15.24 3.05 C14.8 4.03 14.51 5.07 14.4 6.14 A10 10 -90 0 0 12.46 6.68 C11.83 5.8 11.06 5.04 10.18 4.41 C9.95 4.51 9.72 4.62 9.5 4.74 C9.28 4.88 9.07 5.02 8.87 5.17 C8.97 6.24 9.25 7.29 9.69 8.27 A10 10 -90 0 0 8.27 9.69 C7.29 9.25 6.24 8.98 5.17 8.87 C5.02 9.08 4.88 9.29 4.74 9.5 C4.62 9.72 4.51 9.95 4.41 10.18 C5.04 11.06 5.8 11.83 6.67 12.46 A10 10 -90 0 0 6.14 14.4 C5.07 14.51 4.03 14.8 3.05 15.24 C3.03 15.49 3.01 15.75 3 16 C3.01 16.25 3.03 16.51 3.05 16.76 C4.03 17.2 5.07 17.49 6.14 17.6 A10 10 -90 0 0 6.67 19.53 C5.8 20.17 5.04 20.94 4.41 21.82 C4.43 21.88 4.47 21.94 4.49 22 L22 22 L22 4.5 C21.94 4.47 21.88 4.44 21.82 4.41 C20.95 5.04 20.18 5.79 19.56 6.66 A10 10 -90 0 0 17.6 6.13 C17.48 5.07 17.2 4.03 16.76 3.05 C16.51 3.03 16.25 3.01 16 3 z M16 12 A4 4 -90 0 1 20 16 A4 4 -90 0 1 16 20 A4 4 -90 0 1 12 16 A4 4 -90 0 1 16 12 z"/>
-	</g>
-	<g class="outline">
-		<path d="M23.13 5.17 C22.93 5.02 22.72 4.88 22.5 4.75 C22.28 4.63 22.05 4.52 21.82 4.41 C20.95 5.04 20.18 5.79 19.56 6.66 C18.92 6.42 18.27 6.24 17.6 6.13 C17.48 5.07 17.2 4.03 16.76 3.05 C16.51 3.03 16.25 3.01 16 3 C15.75 3.01 15.49 3.03 15.24 3.05 C14.8 4.03 14.51 5.07 14.4 6.14 C13.74 6.25 13.09 6.43 12.46 6.68 C11.83 5.8 11.06 5.04 10.18 4.41 C9.95 4.51 9.72 4.62 9.5 4.74 c-0.21 0.14 -0.42 0.28 -0.63 0.43 c0.1 1.07 0.38 2.12 0.82 3.1 c-0.52 0.42 -1 0.9 -1.42 1.42 c-0.98 -0.44 -2.03 -0.71 -3.1 -0.82 c-0.15 0.21 -0.29 0.42 -0.43 0.63 c-0.12 0.22 -0.23 0.45 -0.33 0.68 c0.63 0.88 1.39 1.65 2.26 2.28 c-0.24 0.63 -0.42 1.28 -0.54 1.94 c-1.06 0.11 -2.11 0.4 -3.08 0.84 c-0.03 0.25 -0.04 0.5 -0.05 0.76 c0.01 0.25 0.03 0.51 0.05 0.76 c0.98 0.44 2.02 0.73 3.08 0.84 c0.11 0.66 0.29 1.31 0.53 1.93 c-0.87 0.63 -1.64 1.4 -2.27 2.28 c0.1 0.23 0.21 0.46 0.33 0.68 c0.14 0.21 0.28 0.42 0.43 0.63"/>
-		<line x1="10" y1="16" x2="22" y2="16"/>
-		<line x1="16" y1="10" x2="16" y2="22"/>
-	</g>
-</svg>''' ;
 	.
 
 cas-mech:Gearing_appliesTo_Body
@@ -755,8 +749,16 @@ cas-mech:Gearing_appliesTo_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Gearing ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -771,8 +773,16 @@ cas-mech:Gearing_appliesTo_Edge
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Edge ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Gearing ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -787,8 +797,16 @@ cas-mech:Gearing_appliesTo_Face
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Face ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Gearing ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -803,8 +821,16 @@ cas-mech:Gearing_appliesTo_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Gearing ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -819,8 +845,16 @@ cas-mech:Gearing_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Gearing ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -839,8 +873,16 @@ cas-mech:Gearing_usedAtLocationIn_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Gearing ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -894,28 +936,6 @@ cas-mech:GeometricInterference
 		"Interference (proximity, contact or clash) between two component instances"@en ,
 		"Überschneidung (Nähe, Kontakt oder Kollision) zwischen zwei Komponenteninstanzen"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill transparent outline">
-		<polygon points="10.46,13.98 15.5,12.49 15.5,10.78 13.04,10.05 8,11.54 8,13.14"/>
-	</g>
-	<g class="outline">
-		<path d="M15.85 10.31 l4.15 1.22 l-6 1.73 m-0.6 -3.32 l0.6 -0.18 l1.2 0.35"/>
-		<path d="M13.04 11.65 l-2.31 0.68 m-0.54 0.16 l-0.45 0.13 m-0.5 0.15 l-0.76 0.22 m4.56 -1.76 l0 -1.19 m2.46 2.44 l-2.46 -0.84"/>
-		<path d="M10.46 13.98 l0 -1.74 l5.04 -1.47 m-7.5 0.76 l1.24 0.36 m0.48 0.14 l0.74 0.21"/>
-		<polygon points="20,18.79 20,11.54 14,13.27 14,20.85"/>
-		<polyline points="11.08,12.43 14,13.27 14,20.85 8,18.79 8,14.13"/>
-		<polygon points="3.5,12.29 3.5,5.04 9.5,6.77 9.5,14.27"/>
-		<polyline points="15.5,10.49 15.5,5.04 9.5,6.77 9.5,14.27"/>
-		<polygon points="3.5,5.04 9.5,3.27 15.5,5.04 9.5,6.77"/>
-		<polyline points="9.27,10.48 3.5,12.29 9.5,14.27 9.95,14.12"/>
-		<line x1="10.17" y1="10.64" x2="9.74" y2="10.49"/>
-		<line x1="12.43" y1="11.42" x2="11.06" y2="10.95"/>
-		<polygon points="14,20.85 8,18.79 14,16.73 20,18.79"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:GeometricInterference_interferesWith_MechanicalComponent
@@ -923,8 +943,16 @@ cas-mech:GeometricInterference_interferesWith_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:GeometricInterference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -943,8 +971,16 @@ cas-mech:GeometricInterference_partOf_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:GeometricInterference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -979,26 +1015,6 @@ cas-mech:GeometricTolerance
 		"Represents a geometric tolerance, such as form, position, orientation, or runout"@en ,
 		"Repräsentiert eine geometrische Toleranz wie z. B. Form, Ort, Richtung und Lauf"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<rect x="3" y="5" width="6" height="4.5"/>
-		<rect x="9" y="5" width="6" height="4.5"/>
-		<rect x="15" y="5" width="6" height="4.5"/>
-		<line x1="4.5" y1="8.5" x2="6" y2="6"/>
-		<line x1="6" y1="8.5" x2="7.5" y2="6"/>
-	</g>
-	<g class="outline">
-		<line x1="12" y1="9.5" x2="8.75" y2="15.13"/>
-	</g>
-	<g class="fill">
-		<polygon points="6.75,18.59 9.62,15.63 7.88,14.63"/>
-		<path d="M10.85 6.25 c0.19 0 0.34 0.07 0.45 0.2 c0.13 0.16 0.19 0.43 0.19 0.8 c0 0.37 -0.06 0.64 -0.19 0.8 c-0.11 0.13 -0.25 0.2 -0.45 0.2 c-0.19 0 -0.35 -0.07 -0.46 -0.22 c-0.12 -0.15 -0.18 -0.41 -0.18 -0.79 c0 -0.37 0.06 -0.64 0.19 -0.8 c0.11 -0.13 0.25 -0.2 0.45 -0.2 z m0 0.31 c-0.05 0 -0.09 0.01 -0.12 0.04 c-0.04 0.03 -0.06 0.08 -0.08 0.16 c-0.03 0.1 -0.04 0.26 -0.04 0.49 c0 0.23 0.01 0.39 0.03 0.48 c0.02 0.09 0.05 0.14 0.09 0.17 c0.04 0.03 0.08 0.04 0.12 0.04 c0.05 0 0.09 -0.01 0.12 -0.04 c0.04 -0.03 0.06 -0.08 0.08 -0.16 c0.03 -0.1 0.04 -0.26 0.04 -0.49 c0 -0.23 -0.01 -0.39 -0.03 -0.48 c-0.02 -0.09 -0.05 -0.14 -0.09 -0.17 c-0.04 -0.03 -0.08 -0.04 -0.12 -0.04 z m0.97 1.66 l0 -0.38 l0.38 0 l0 0.38 l-0.38 0 z m1.96 -0.35 l0 0.35 l-1.32 0 c0.01 -0.13 0.06 -0.26 0.13 -0.38 c0.07 -0.12 0.21 -0.28 0.42 -0.47 c0.17 -0.16 0.27 -0.27 0.31 -0.32 c0.05 -0.08 0.08 -0.15 0.08 -0.23 c0 -0.08 -0.02 -0.15 -0.07 -0.19 c-0.05 -0.05 -0.11 -0.07 -0.19 -0.07 c-0.08 0 -0.14 0.02 -0.19 0.07 c-0.05 0.05 -0.07 0.13 -0.08 0.24 l-0.38 -0.04 c0.02 -0.21 0.09 -0.36 0.21 -0.45 c0.12 -0.09 0.27 -0.14 0.44 -0.14 c0.19 0 0.35 0.05 0.46 0.16 c0.11 0.1 0.17 0.24 0.17 0.39 c0 0.09 -0.02 0.17 -0.05 0.25 c-0.03 0.08 -0.08 0.16 -0.15 0.25 c-0.05 0.06 -0.13 0.14 -0.25 0.25 c-0.12 0.11 -0.19 0.18 -0.23 0.22 c-0.03 0.04 -0.06 0.07 -0.08 0.1 l0.75 0 z"/>
-		<path d="M18.99 8.23 l-0.43 0 l-0.17 -0.45 l-0.79 0 l-0.16 0.45 l-0.42 0 l0.77 -1.97 l0.42 0 l0.79 1.97 z m-0.73 -0.78 l-0.27 -0.73 l-0.27 0.73 l0.54 0 z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:GeometricTolerance_relatesTo_Datum
@@ -1006,8 +1022,16 @@ cas-mech:GeometricTolerance_relatesTo_Datum
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Datum ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:GeometricTolerance ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1067,27 +1091,6 @@ cas-mech:HeatTreatedArea
 		"Area where a heat treatment must be applied"@en ,
 		"Bereich, der wärmebehandelt werden muss"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<polygon points="4.5,16.4 4.5,7.34 12,9.5 12,18.88"/>
-		<path d="M 17.636399,7.8767172 12,9.5 4.5,7.34 12,5.13 17.985497,6.8937264"/>
-	</g>
-	<g class="fill transparent">
-		<path d="M 17.576172 7.8945312 L 12 9.5 L 12 18.880859 L 16.796875 17.294922 A 3 3 0 0 1 16.5 16 A 3 3 0 0 1 17.572266 13.705078 L 17.572266 7.9746094 A 1.9288408 1.9288408 0 0 1 17.576172 7.8945312 z "/>
-	</g>
-	<g class="outline strong">
-		<path d="M 16.775124,17.301026 12,18.88 V 9.5000004 l 5.629094,-1.6211792"/>
-	</g>
-	<g class="fill transparent">
-		<path d="m 18.5,13 v 1.271484 A 2,2 0 0 0 17.5,16 a 2,2 0 0 0 2,2 2,2 0 0 0 2,-2 2,2 0 0 0 -1,-1.730469 V 13 Z"/>
-	</g>
-	<g class="outline">
-		<path d="m 19.5,7 a 1,1 0 0 0 -1,1 v 6.271484 A 2,2 0 0 0 17.5,16 a 2,2 0 0 0 2,2 2,2 0 0 0 2,-2 2,2 0 0 0 -1,-1.730469 V 8 a 1,1 0 0 0 -1,-1 z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:HeatTreatedArea_appliesTo_Body
@@ -1095,8 +1098,16 @@ cas-mech:HeatTreatedArea_appliesTo_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:HeatTreatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1111,8 +1122,16 @@ cas-mech:HeatTreatedArea_appliesTo_Edge
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Edge ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:HeatTreatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1127,8 +1146,16 @@ cas-mech:HeatTreatedArea_appliesTo_Face
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Face ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:HeatTreatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1143,8 +1170,16 @@ cas-mech:HeatTreatedArea_appliesTo_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:HeatTreatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1159,8 +1194,16 @@ cas-mech:HeatTreatedArea_applies_HeatTreatment
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-proc:HeatTreatment ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:HeatTreatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1179,8 +1222,16 @@ cas-mech:HeatTreatedArea_implements_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:HeatTreatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1199,8 +1250,16 @@ cas-mech:HeatTreatedArea_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:HeatTreatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1219,8 +1278,16 @@ cas-mech:HeatTreatedArea_usedIn_HeatTreatedArea
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:HeatTreatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:HeatTreatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1285,19 +1352,6 @@ cas-mech:Hole
 		"A cylindrical or conical hole in a part, typically used as a mechanical interface to other mechanical components."@en ,
 		"Ein zylindrisches oder konisches Loch in einem Teil. Repräsentiert typischerweise eine mechanische Schnittstelle zu anderen mechanischen Komponenten."@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill transparent outline">
-		<path d="M 3 9.5 L 3 17.5 L 10 17.5 L 12 17.5 L 21 17.5 L 21 9.5 L 15 9.5 L 14 10.5 L 14 13.5 L 12 14.5 L 10 13.5 L 10 10.5 L 9 9.5 L 3 9.5 z "/>
-	</g>
-	<g class="outline">
-		<line x1="12" y1="6" x2="12" y2="18"/>
-		<path d="m 9,9.5 h 6"/>
-	<path d="m 10,10.5 h 4"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:Hole_implements_Function
@@ -1305,8 +1359,16 @@ cas-mech:Hole_implements_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Hole ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1325,8 +1387,16 @@ cas-mech:Hole_partOf_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Hole ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1345,8 +1415,16 @@ cas-mech:Hole_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Hole ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1365,8 +1443,16 @@ cas-mech:Hole_usedAtLocationIn_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Hole ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1400,23 +1486,6 @@ cas-mech:JoiningElement
 		"Represents a joining element such as a welding spot, a rivet, etc."@en ,
 		"Repräsentiert eine Fügeverbindung wie z. B. einen Schweißpunkt, einen Niet, etc."@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill transparent outline">
-		<path d="M15 9.5 c-0.77 -0.76 -1.83 -1.23 -3 -1.23 c-1.17 0 -2.23 0.47 -3 1.23 l1 1 l0 3 l-1 1 c0.77 0.76 1.83 1.23 3 1.23 c1.17 0 2.23 -0.47 3 -1.23 l-1 -1 l0 -3 l1 -1 z"/>
-	</g>
-	<g class="fill transparent">
-		<path d="M3 12 l7 0 l0 1.5 l-1 1 l-6 0 l0 -2.5 z m11 0 l7 0 l0 2.5 l-6 0 l-1 -1 l0 -1.5 z"/>
-		<path d="M3 9.5 l6 0 l1 1 l0 1.5 l-7 0 l0 -2.5 z m18 0 l0 2.5 l-7 0 l0 -1.5 l1 -1 l6 0 z"/>
-	</g>
-	<g class="outline">
-		<line x1="3" y1="9.5" x2="21" y2="9.5"/>
-		<line x1="3" y1="12" x2="21" y2="12"/>
-		<line x1="3" y1="14.5" x2="21" y2="14.5"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:JoiningElement_appliesTo_Body
@@ -1424,8 +1493,16 @@ cas-mech:JoiningElement_appliesTo_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:JoiningElement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1440,8 +1517,16 @@ cas-mech:JoiningElement_appliesTo_Edge
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Edge ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:JoiningElement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1456,8 +1541,16 @@ cas-mech:JoiningElement_appliesTo_Face
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Face ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:JoiningElement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1472,8 +1565,16 @@ cas-mech:JoiningElement_appliesTo_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:JoiningElement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1488,8 +1589,16 @@ cas-mech:JoiningElement_applies_JoiningProcess
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-proc:JoiningProcess ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:JoiningElement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1508,8 +1617,16 @@ cas-mech:JoiningElement_connects_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:JoiningElement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1528,8 +1645,16 @@ cas-mech:JoiningElement_implements_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:JoiningElement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1548,8 +1673,16 @@ cas-mech:JoiningElement_madeOf_Material
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:JoiningElement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Material ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1568,8 +1701,16 @@ cas-mech:JoiningElement_partOf_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:JoiningElement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1588,8 +1729,16 @@ cas-mech:JoiningElement_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:JoiningElement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1608,8 +1757,16 @@ cas-mech:JoiningElement_usedAtLocationIn_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:JoiningElement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1636,21 +1793,6 @@ cas-mech:KinematicJoint
 		"Represents a kinematic joint between a pair of component instances"@en ,
 		"Stellt eine kinematische Verbindung zwischen einem Paar von Komponenteninstanzen dar"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<line x1="12.25" y1="12.83" x2="17" y2="4.61"/>
-	</g>
-	<g class="fill transparent outline">
-		<circle cx="11" cy="15" r="2.5"/>
-	</g>
-	<g class="outline">
-		<path d="M7 19 l8 0 l-2.23 -2.23 c-0.45 0.45 -1.08 0.73 -1.77 0.73 c-0.69 0 -1.32 -0.28 -1.77 -0.73 l-2.23 2.23 z"/>
-		<line x1="5" y1="19" x2="17" y2="19"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:KinematicJoint_appliesTo_Body
@@ -1658,8 +1800,16 @@ cas-mech:KinematicJoint_appliesTo_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:KinematicJoint ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1674,8 +1824,16 @@ cas-mech:KinematicJoint_appliesTo_Edge
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Edge ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:KinematicJoint ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1690,8 +1848,16 @@ cas-mech:KinematicJoint_appliesTo_Face
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Face ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:KinematicJoint ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1706,8 +1872,16 @@ cas-mech:KinematicJoint_appliesTo_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:KinematicJoint ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1722,8 +1896,16 @@ cas-mech:KinematicJoint_connects_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:KinematicJoint ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1742,8 +1924,16 @@ cas-mech:KinematicJoint_implements_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:KinematicJoint ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1762,8 +1952,16 @@ cas-mech:KinematicJoint_partOf_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:KinematicJoint ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1782,8 +1980,16 @@ cas-mech:KinematicJoint_usedAtLocationIn_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:KinematicJoint ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1827,26 +2033,6 @@ cas-mech:KinematicMechanism
 		"Represents a kinematic mechanism "@en ,
 		"Repräsentiert einen kinematischen Mechanismus"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<circle cx="7" cy="16" r="1.5"/>
-		<circle cx="4.93" cy="8.27" r="1.5"/>
-		<circle cx="16" cy="16" r="1.5"/>
-		<circle cx="18.85" cy="5.37" r="1.5"/>
-		<line x1="16.39" y1="14.55" x2="18.46" y2="6.82"/>
-		<line x1="6.61" y1="14.55" x2="5.32" y2="9.72"/>
-		<line x1="6.4" y1="7.97" x2="17.38" y2="5.68"/>
-		<line x1="13" y1="18.5" x2="19" y2="18.5"/>
-		<line x1="4" y1="18.5" x2="10" y2="18.5"/>
-	</g>
-	<g class="fill transparent outline">
-		<path d="M13.5 18.5 l5 0 l-1.44 -1.44 l0 0 c-0.27 0.27 -0.65 0.44 -1.06 0.44 c-0.41 0 -0.79 -0.17 -1.06 -0.44 l0 0 l-1.44 1.44 z"/>
-		<path d="M4.5 18.5 l5 0 l-1.44 -1.44 l0 0 c-0.27 0.27 -0.65 0.44 -1.06 0.44 c-0.41 0 -0.79 -0.17 -1.06 -0.44 l0 0 l-1.44 1.44 z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:KinematicMechanism_partOf_MechanicalComponent
@@ -1854,8 +2040,16 @@ cas-mech:KinematicMechanism_partOf_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:KinematicMechanism ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1904,18 +2098,6 @@ cas-mech:KinematicMotion
 		"Represents a kinematic motion"@en ,
 		"Repräsentiert eine kinematische Bewegung"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="fill">
-		<polygon points="9.11,17 9.11,7 17.77,12"/>
-		<polygon points="16.5,3 12,4.5 12,1.5"/>
-	</g>
-	<g class="outline">
-		<path d="M21 12 c0 4.97 -4.03 9 -9 9 c-4.97 0 -9 -4.03 -9 -9 c0 -4.97 4.03 -9 9 -9"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:KinematicMotion_involves_MechanicalComponent
@@ -1923,8 +2105,16 @@ cas-mech:KinematicMotion_involves_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:KinematicMotion ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1943,8 +2133,16 @@ cas-mech:KinematicMotion_partOf_KinematicMechanism
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:KinematicMechanism ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:KinematicMotion ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1998,29 +2196,6 @@ cas-mech:KinematicSensor
 		"Represents a kinematic sensor"@en ,
 		"Repräsentiert einen kinematischen Sensor"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<line x1="12.25" y1="12.83" x2="17" y2="4.61"/>
-	</g>
-	<g class="fill transparent outline">
-		<circle cx="11" cy="15" r="2.5"/>
-	</g>
-	<g class="outline">
-		<line x1="11" y1="11.5" x2="11" y2="9.5"/>
-		<line x1="11.91" y1="11.62" x2="12.42" y2="9.69"/>
-		<line x1="10.09" y1="11.62" x2="9.58" y2="9.69"/>
-		<line x1="9.25" y1="11.97" x2="8.25" y2="10.24"/>
-		<line x1="8.52" y1="12.53" x2="7.11" y2="11.11"/>
-		<line x1="7.97" y1="13.25" x2="6.24" y2="12.25"/>
-	</g>
-	<g class="outline">
-		<path d="M7 19 l8 0 l-2.23 -2.23 c-0.45 0.45 -1.08 0.73 -1.77 0.73 c-0.69 0 -1.32 -0.28 -1.77 -0.73 l-2.23 2.23 z"/>
-		<line x1="5" y1="19" x2="17" y2="19"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:KinematicSensor_observes_KinematicJoint
@@ -2028,8 +2203,16 @@ cas-mech:KinematicSensor_observes_KinematicJoint
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:KinematicJoint ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:KinematicSensor ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2048,8 +2231,16 @@ cas-mech:KinematicSensor_partOf_KinematicMechanism
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:KinematicMechanism ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:KinematicSensor ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2068,8 +2259,16 @@ cas-mech:KinematicSensor_usedAtLocationIn_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:KinematicSensor ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2118,19 +2317,6 @@ cas-mech:LinearDimension
 		"Represents a linear dimension"@en ,
 		"Repräsentiert ein lineares Größenmaß"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<circle cx="8.5" cy="16.5" r="4.5"/>
-		<path d="m12.673 9.1 2.388-4.132"/>
-	</g>
-	<g class="fill">
-		<path d="m13.543 9.6-1.74-1-1.13 3.96z"/>
-		<path d="M11.158 3.643q0 .39-.278.672-.278.278-.667.278h-.02l-.097.375h-.37l.121-.453q-.575-.249-.575-.872 0-.4.273-.673.141-.14.302-.204.166-.068.366-.068l.082.004.054-.21.058-.194h.37l-.14.502q.52.263.52.843zm-.887.594-.024.112-.083-.112h.049zm.536-.6q0-.291-.253-.486-.069.277-.142.545-.073.268-.141.541.21-.014.36-.17.176-.176.176-.43zm-.6-.593.03-.108.083.108h-.103zm0 0q-.238.004-.413.175-.171.17-.171.419 0 .156.078.287.083.132.229.23zm2.421 1.73h-.438V3.122q-.24.224-.565.332v-.397q.171-.057.372-.212.201-.158.276-.367h.355zm1.395-2.295q.332 0 .519.237.223.28.223.93 0 .649-.225.932-.185.234-.517.234-.334 0-.538-.255-.204-.258-.204-.915 0-.645.225-.929.185-.234.517-.234zm0 .363q-.08 0-.142.052-.062.05-.097.18-.045.17-.045.573 0 .402.04.553.041.15.102.2.062.05.142.05.08 0 .142-.05.062-.052.096-.183.045-.168.045-.57 0-.402-.04-.552-.04-.151-.103-.201-.06-.052-.14-.052Zm2.462 1.376v-.593h-.598v-.41h.598V2.62h.399v.594h.6v.41h-.6v.593zm-.598.555v-.41h1.597v.41zm2.549-2.294q.332 0 .519.237.223.28.223.93 0 .649-.225.932-.185.234-.517.234-.333 0-.538-.255-.204-.258-.204-.915 0-.645.225-.929.185-.234.517-.234zm0 .363q-.08 0-.142.052-.062.05-.096.18-.046.17-.046.573 0 .402.04.553.041.15.102.2.063.05.142.05.08 0 .142-.05.062-.052.096-.183.046-.168.046-.57 0-.402-.04-.552-.041-.151-.104-.201-.06-.052-.14-.052Zm1.128 1.931v-.438h.438v.438zm1.914 0h-.438v-1.65q-.24.224-.566.332v-.397q.172-.057.373-.212.2-.158.276-.367h.355z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:LubriatedArea
@@ -2173,7 +2359,6 @@ cas-mech:LubriatedArea
 		"Area where lubrication must be applied"@en ,
 		"Bereich, auf den ein Schmiermittel aufgetragen werden muss"@de
 		;
-	cas:color "#FF8000" ;
 	.
 
 cas-mech:LubriatedArea_appliesTo_Body
@@ -2181,8 +2366,16 @@ cas-mech:LubriatedArea_appliesTo_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:LubriatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2197,8 +2390,16 @@ cas-mech:LubriatedArea_appliesTo_Edge
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Edge ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:LubriatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2213,8 +2414,16 @@ cas-mech:LubriatedArea_appliesTo_Face
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Face ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:LubriatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2229,8 +2438,16 @@ cas-mech:LubriatedArea_appliesTo_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:LubriatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2245,8 +2462,16 @@ cas-mech:LubriatedArea_madeOf_Material
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:LubriatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Material ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2265,8 +2490,16 @@ cas-mech:LubriatedArea_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:LubriatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2320,22 +2553,6 @@ cas-mech:MarkingLabeling
 		"Markierung oder Beschriftung in einem definierten Bereich"@de ,
 		"Marking or labeling on a defined area"@en
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<polygon points="19.5,16.4 19.5,7.34 12,9.5 12,18.88"/>
-		<polygon points="4.5,16.4 4.5,7.34 12,9.5 12,18.88"/>
-		<polygon points="4.5,7.34 12,5.13 19.5,7.34 12,9.5"/>
-	</g>
-	<g class="fill transparent outline strong">
-		<path d="M 12,18.88 V 9.5 l 7.5,-2.16 v 9.06 z" />
-	</g>
-	<g class="fill">
-		<path d="m 18.508098,15.004758 -0.838632,0.286223 -0.580285,-1.451393 -2.559617,0.87359 -0.580286,1.847493 -0.798886,0.272658 2.154211,-6.653347 1.049284,-0.3581175 z m -1.661366,-1.758098 -1.03736,-2.551355 -1.041334,3.260808 z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:MarkingLabeling_appliesTo_Body
@@ -2343,8 +2560,16 @@ cas-mech:MarkingLabeling_appliesTo_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:MarkingLabeling ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2359,8 +2584,16 @@ cas-mech:MarkingLabeling_appliesTo_Edge
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Edge ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:MarkingLabeling ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2375,8 +2608,16 @@ cas-mech:MarkingLabeling_appliesTo_Face
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Face ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:MarkingLabeling ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2391,8 +2632,16 @@ cas-mech:MarkingLabeling_appliesTo_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:MarkingLabeling ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2407,8 +2656,16 @@ cas-mech:MarkingLabeling_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:MarkingLabeling ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2427,8 +2684,16 @@ cas-mech:MarkingLabeling_usedIn_MarkingLabeling
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:MarkingLabeling ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MarkingLabeling ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2516,38 +2781,6 @@ cas-mech:Material
 		"Material assigned to the mechanical component"@en ,
 		"Werkstoff, das dieser mechanischen Komponente zugeordnet ist"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<line x1="6.73" y1="12.6" x2="4.65" y2="11.4"/>
-		<line x1="10.88" y1="11.4" x2="8.8" y2="12.6"/>
-		<line x1="7.77" y1="14.4" x2="7.77" y2="16.8"/>
-		<line x1="8.8" y1="18.6" x2="10.88" y2="19.8"/>
-		<line x1="12.96" y1="19.8" x2="15.04" y2="18.6"/>
-		<line x1="16.08" y1="16.8" x2="16.08" y2="14.4"/>
-		<line x1="15.04" y1="12.6" x2="12.96" y2="11.4"/>
-		<line x1="17.12" y1="12.6" x2="19.2" y2="11.4"/>
-		<line x1="20.24" y1="9.6" x2="20.24" y2="7.2"/>
-		<line x1="19.2" y1="5.4" x2="17.12" y2="4.2"/>
-		<line x1="15.04" y1="4.2" x2="12.96" y2="5.4"/>
-		<line x1="11.92" y1="7.2" x2="11.92" y2="9.6"/>
-	</g>
-	<g class="fill">
-		<circle cx="16.08" cy="3.6" r="0.9"/>
-		<circle cx="11.92" cy="6" r="0.9001"/>
-		<circle cx="20.24" cy="6" r="0.9001"/>
-		<circle cx="20.24" cy="10.8" r="0.9001"/>
-		<circle cx="16.08" cy="13.2" r="0.9"/>
-		<circle cx="11.92" cy="10.8" r="0.9002"/>
-		<circle cx="3.61" cy="10.8" r="0.9001"/>
-		<circle cx="7.76" cy="13.2" r="0.9001"/>
-		<circle cx="7.76" cy="18" r="0.9"/>
-		<circle cx="11.92" cy="20.4" r="0.9"/>
-		<circle cx="16.08" cy="18" r="0.9002"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:Material_composedOf_Substance
@@ -2555,8 +2788,16 @@ cas-mech:Material_composedOf_Substance
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Material ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Substance ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2575,8 +2816,16 @@ cas-mech:Material_specializes_Material
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Material ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Material ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2595,8 +2844,16 @@ cas-mech:Material_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Material ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2630,19 +2887,6 @@ cas-mech:MechanicalComponent
 		"Represents a single mechanical part, an assembly or the entire product"@en ,
 		"Repräsentiert ein mechanisches Einzelteil, eine Baugruppe oder das gesamte Produkt"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<polygon points="19.5,16.4 19.5,7.34 12,9.5 12,18.88"/>
-		<polygon points="4.5,16.4 4.5,7.34 12,9.5 12,18.88"/>
-		<polygon points="4.5,7.34 12,5.13 19.5,7.34 12,9.5"/>
-	</g>
-	<g class="fill transparent outline strong">
-		<polygon points="4.5,16.4 12,18.88 19.5,16.4 19.5,7.34 12,5.12 4.5,7.34"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:MechanicalComponent_madeOf_Material
@@ -2650,8 +2894,16 @@ cas-mech:MechanicalComponent_madeOf_Material
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Material ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2670,8 +2922,16 @@ cas-mech:MechanicalComponent_usedAtLocationIn_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -2735,19 +2995,6 @@ cas-mech:ModelAnnotation
 		"A text annotation, dimension, tolerance, surface specification, etc. with relation to product geometry"@en ,
 		"Eine Textannotation, Dimension, Toleranz, Oberflächenangabe, etc. mit Bezug zur Produktgeometrie"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<rect x="8" y="5" width="8" height="4.5"/>
-		<line x1="12" y1="9.5" x2="8.75" y2="15.13"/>
-	</g>
-	<g class="fill">
-		<polygon points="6.75,18.59 9.62,15.63 7.88,14.63"/>
-		<path d="m6.75 18.59 2.87-2.96-1.74-1zM9.198 8.122v-1.91h.375l.781 1.276V6.213h.358v1.909h-.386l-.77-1.245v1.245zm1.835-.711q0-.182.09-.353.09-.17.253-.26.166-.09.369-.09.314 0 .514.204.2.203.2.514 0 .314-.202.521-.202.206-.51.206-.19 0-.363-.086-.172-.086-.262-.251-.09-.167-.09-.405zm.375.02q0 .205.097.314.098.11.241.11t.24-.11q.097-.109.097-.317 0-.203-.097-.313-.097-.11-.24-.11t-.24.11q-.098.11-.098.315zm1.972-.692v.292h-.25v.557q0 .17.007.198.008.027.032.045.026.019.063.019.05 0 .147-.036l.031.284q-.127.055-.289.055-.099 0-.178-.033-.08-.033-.117-.086-.037-.053-.051-.143-.012-.064-.012-.258v-.602h-.168v-.292h.168v-.275l.367-.213v.488zm1.055.943.364.06q-.07.201-.222.307-.151.104-.38.104-.36 0-.533-.236-.137-.188-.137-.476 0-.344.18-.538.18-.195.454-.195.31 0 .487.204.179.203.171.624h-.917q.004.163.089.254.085.09.21.09.087 0 .145-.047.059-.047.089-.151zm.02-.37q-.003-.159-.081-.241-.078-.083-.19-.083-.12 0-.198.087-.078.087-.077.237z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:ModelAnnotation_appliesTo_Body
@@ -2755,6 +3002,10 @@ cas-mech:ModelAnnotation_appliesTo_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
 			a owl:Restriction ;
@@ -2775,6 +3026,10 @@ cas-mech:ModelAnnotation_appliesTo_Edge
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Edge ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
 			a owl:Restriction ;
@@ -2795,6 +3050,10 @@ cas-mech:ModelAnnotation_appliesTo_Face
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Face ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
 			a owl:Restriction ;
@@ -2815,6 +3074,10 @@ cas-mech:ModelAnnotation_appliesTo_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
 			a owl:Restriction ;
@@ -2835,11 +3098,15 @@ cas-mech:ModelAnnotation_implements_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
-		] ,
-		[
 			a owl:Restriction ;
 			owl:onProperty cas:linksSource ;
 			owl:onClass cas-mech:ModelAnnotation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
 			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
@@ -2859,6 +3126,10 @@ cas-mech:ModelAnnotation_partOf_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
 			a owl:Restriction ;
@@ -2911,11 +3182,15 @@ cas-mech:ModelAnnotation_shownIn_ModelView
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
-		] ,
-		[
 			a owl:Restriction ;
 			owl:onProperty cas:linksSource ;
 			owl:onClass cas-mech:ModelAnnotation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:ModelView ;
 			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
@@ -2935,6 +3210,10 @@ cas-mech:ModelAnnotation_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
 			a owl:Restriction ;
@@ -2994,20 +3273,6 @@ cas-mech:ModelView
 		"Represents a view of product geometry, including the definition of the viewpoint, and the visibility of components and annotations"@en ,
 		"Stellt eine Ansicht der Produktgeometrie dar, einschließlich der Definition des Blickpunkts und der Sichtbarkeit mechanischer Komponenten und Annotationen"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<polygon points="20.86,15.65 20.86,7.08 13.77,9.13 13.77,17.99"/>
-		<polygon points="6.68,15.65 6.68,7.08 13.77,9.13 13.77,17.99"/>
-		<polygon points="6.68,7.08 13.77,4.99 20.86,7.08 13.77,9.13"/>
-	</g>
-	<g class="fill transparent outline strong">
-		<polygon points="3.14,16.67 10.23,19.01 10.23,10.15 3.14,8.11"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:ModelView_partOf_MechanicalComponent
@@ -3015,8 +3280,16 @@ cas-mech:ModelView_partOf_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:ModelView ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3075,19 +3348,6 @@ cas-mech:PaintedCoatedArea
 		"Beschreibung einer Lackierung oder Beschichtung für diese mechanische Komponente"@de ,
 		"Description of a painting or coating for this mechanical component"@en
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<polygon points="19.5,16.4 19.5,7.34 12,9.5 12,18.88"/>
-		<polygon points="4.5,16.4 4.5,7.34 12,9.5 12,18.88"/>
-		<polygon points="4.5,7.34 12,5.13 19.5,7.34 12,9.5"/>
-	</g>
-	<g class="fill transparent outline strong">
-		<path d="M 12,18.88 V 9.5 l 7.5,-2.16 v 9.06 z" />
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:PaintedCoatedArea_appliesTo_Body
@@ -3095,8 +3355,16 @@ cas-mech:PaintedCoatedArea_appliesTo_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:PaintedCoatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3111,8 +3379,16 @@ cas-mech:PaintedCoatedArea_appliesTo_Edge
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Edge ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:PaintedCoatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3127,8 +3403,16 @@ cas-mech:PaintedCoatedArea_appliesTo_Face
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Face ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:PaintedCoatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3143,8 +3427,16 @@ cas-mech:PaintedCoatedArea_appliesTo_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:PaintedCoatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3159,8 +3451,16 @@ cas-mech:PaintedCoatedArea_implements_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:PaintedCoatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3179,8 +3479,16 @@ cas-mech:PaintedCoatedArea_madeOf_Material
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Material ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:PaintedCoatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3199,8 +3507,16 @@ cas-mech:PaintedCoatedArea_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:PaintedCoatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3219,8 +3535,16 @@ cas-mech:PaintedCoatedArea_usedIn_PaintedCoatedArea
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:PaintedCoatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:PaintedCoatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3269,24 +3593,6 @@ cas-mech:Substance
 		"Chemical substance a material is composed of"@en ,
 		"Chemische Substanz, aus der ein Werkstoff zusammensetzt ist"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<line x1="10.73" y1="12.6" x2="8.65" y2="11.4"/>
-		<line x1="14.88" y1="11.4" x2="12.8" y2="12.6"/>
-		<line x1="11.77" y1="14.4" x2="11.77" y2="16.8"/>
-		<line x1="15.92" y1="7.2" x2="15.92" y2="9.6"/>
-	</g>
-	<g class="fill">
-		<circle cx="15.92" cy="6" r="0.9001"/>
-		<circle cx="15.92" cy="10.8" r="0.9002"/>
-		<circle cx="7.61" cy="10.8" r="0.9001"/>
-		<circle cx="11.76" cy="13.2" r="0.9001"/>
-		<circle cx="11.76" cy="18" r="0.9"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:SurfaceTexture
@@ -3307,18 +3613,6 @@ cas-mech:SurfaceTexture
 		"Represents surface texture such as roughness and waviness"@en ,
 		"Repräsentiert die Oberflächenbeschaffenheit wie z. B. Rauheit und Welligkeit"@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<path d="M20 9.25H9.714l-4 7-1.714-3h3.429"/>
-		<line x1="4.5" x2="7" y1="12" y2="12"/>
-	</g>
-	<g class="fill">
-		<path d="M10.486 12.818V10.53h.972q.367 0 .533.062.167.06.267.219.1.157.1.36 0 .258-.152.426-.151.167-.453.211.15.087.247.192.098.105.264.372l.28.446h-.553l-.334-.498q-.178-.267-.244-.336-.066-.07-.139-.095-.073-.026-.232-.026h-.094v.955zm.462-1.32h.342q.332 0 .415-.029.083-.028.13-.097.046-.068.046-.171 0-.116-.062-.186-.061-.072-.173-.09-.057-.008-.338-.008h-.36zm2.17.168-.398-.072q.067-.24.23-.356.165-.115.488-.115.293 0 .437.07.143.069.201.176.06.106.06.392l-.005.512q0 .219.02.323.022.103.08.222h-.434q-.017-.044-.042-.13-.011-.039-.016-.051-.112.11-.24.164-.128.054-.274.054-.256 0-.404-.138-.147-.14-.147-.352 0-.14.067-.25.068-.11.188-.168.122-.06.35-.103.307-.058.426-.108v-.044q0-.126-.063-.179-.062-.055-.236-.055-.117 0-.182.047-.066.045-.106.16zm.587.356q-.085.028-.267.067-.183.039-.24.076-.085.061-.085.155 0 .092.069.16.068.066.175.066.118 0 .226-.078.08-.059.104-.145.018-.056.018-.214zm2.399-1.502q.332 0 .52.237.223.281.223.932 0 .65-.225.934-.186.234-.518.234-.334 0-.539-.256-.204-.258-.204-.916 0-.647.225-.93.185-.235.518-.235zm0 .364q-.08 0-.142.051-.063.05-.097.181-.045.17-.045.573 0 .403.04.555.041.15.102.2.062.05.142.05.08 0 .142-.05.062-.052.097-.183.045-.169.045-.572 0-.402-.04-.552-.041-.152-.104-.202-.06-.051-.14-.051zm1.13 1.934v-.439h.439v.439zm1.917 0h-.439v-1.653q-.24.225-.566.332V11.1q.171-.056.373-.212.201-.158.276-.367h.356z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:Thread
@@ -3377,28 +3671,6 @@ cas-mech:Thread
 		"A threaded hole or shaft on a part, typically used as a mechanical interface to other mechanical components."@en ,
 		"Eine Innen- oder Außengewinde an einem Bauteil. Repräsentiert typischerweise eine mechanische Schnittstelle zu anderen mechanischen Komponenten."@de
 		;
-	cas:color "#FF8000" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill transparent outline">
-		<path xmlns="http://www.w3.org/2000/svg" d="M 8 6 L 9 6.9 L 8 8 L 9 8.9 L 8 10 L 9 10.9 L 8 12 L 9 12.9 L 8 14 L 9 14.9 L 8 16 L 9.1 17 L 16 17 L 15.1 16 L 16 15 L 15 13.9 L 16 13 L 15 11.9 L 16 11 L 15 9.9 L 16 9 L 15 7.9 L 16 7 L 14.9 6"/>
-	</g>
-	<g class="outline">
-		<line x1="12" y1="6" x2="12" y2="18"/>
-		<line x1="9" y1="6.9" x2="14.9" y2="6"/>
-		<line x1="8" y1="8" x2="16" y2="7"/>
-		<line x1="9" y1="8.9" x2="15" y2="7.9"/>
-		<line x1="8" y1="10" x2="16" y2="9"/>
-		<line x1="9" y1="10.9" x2="15" y2="9.9"/>
-		<line x1="8" y1="12" x2="16" y2="11"/>
-		<line x1="9" y1="12.9" x2="15" y2="11.9"/>
-		<line x1="8" y1="14" x2="16" y2="13"/>
-		<line x1="9" y1="14.9" x2="15" y2="13.9"/>
-		<line x1="8" y1="16" x2="16" y2="15"/>
-		<line x1="9.1" y1="17" x2="15" y2="15.9"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-mech:Thread_appliesTo_Body
@@ -3406,8 +3678,16 @@ cas-mech:Thread_appliesTo_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Thread ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3422,8 +3702,16 @@ cas-mech:Thread_appliesTo_Edge
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Edge ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Thread ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3438,8 +3726,16 @@ cas-mech:Thread_appliesTo_Face
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Face ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Thread ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3454,8 +3750,16 @@ cas-mech:Thread_appliesTo_MechanicalComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Thread ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3470,8 +3774,16 @@ cas-mech:Thread_partOf_Body
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Body ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Thread ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3490,8 +3802,16 @@ cas-mech:Thread_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-mech:Thread ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -3857,390 +4177,5 @@ cas-mech:volume
 		"Geometric volumen of the element"@en ,
 		"Geometrisches Volumen des Elements"@de
 		;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:ModelAnnotation ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:ModelAnnotation ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:ModelAnnotation ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:ModelAnnotation ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-sys:ComponentConnection ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-sys:ComponentConnection ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-sys:ComponentConnection ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-sys:ComponentConnection ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-sys:ComponentConnection ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-sys:ComponentConnection ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:ComponentConnection ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:ComponentConnection ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:ComponentConnection ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:ComponentConnection ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:ComponentConnection ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-sys:SystemComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-proc:duration ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-proc:temperature ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:city ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:costCenter ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:country ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:firstname ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:lastname ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:mail ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:phone ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:street ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:title ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:zipCode ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-sys:detection ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-sys:occurrence ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-sys:severity ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-ver:deviation ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/dateTime> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/endDateTime> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/revision> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/startDateTime> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/url> ;
-	owl:someValuesFrom xsd:string ;
 	.
 

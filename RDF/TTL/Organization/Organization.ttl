@@ -4,12 +4,8 @@
 
 @prefix : <https://www.omg.org/spec/CASCaRA/ontology/Organization/> .
 @prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
-@prefix cas-mech: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/> .
 @prefix cas-org: <https://www.omg.org/spec/CASCaRA/ontology/Organization/> .
-@prefix cas-proc: <https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/> .
 @prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
-@prefix cas-sys: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
-@prefix cas-ver: <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/> .
 @prefix cmns-abt: <https://www.omg.org/spec/Commons/AboutCommons/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -90,7 +86,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-11-03T18:00:52.52Z" ;
+	dcterms:created "2026-11-25T10:11:17.17Z" ;
 	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
 Copyright (c) 2024-2026 :em engineering methods AG
 Copyright (c) 2024-2026 88solutions
@@ -190,20 +186,6 @@ cas-org:Actor
 		"Abstract class for an actor. Derived, specific classes are person and organization unit."@en ,
 		"Abstrakte Klasse für einen Akteur. Abgeleitete konkrete Ausprägungen sind Person und Organisationseinheit."@de
 		;
-	cas:color "#C0C0C0" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill transparent outline">
-		<circle cx="12" cy="8.25" r="4.5"/>
-	</g>
-	<g class="fill transparent">
-		<path d="M21 20.25 c0 -3.53 -2.03 -6.58 -4.99 -8.06 c-1.02 1.04 -2.44 1.68 -4.01 1.68 c-1.57 0 -2.99 -0.64 -4.01 -1.68 c-2.96 1.48 -4.99 4.53 -4.99 8.06 l18 0 z"/>
-	</g>
-	<g class="outline">
-		<path d="m 21,20.25 c 0,-3.53 -2.03,-6.58 -4.99,-8.06 -1.02,1.04 -2.44,1.68 -4.01,1.68 -1.57,0 -2.99,-0.64 -4.01,-1.68 C 5.03,13.67 3,16.72 3,20.25"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-org:Actor_locatedIn_Place
@@ -211,11 +193,15 @@ cas-org:Actor_locatedIn_Place
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
-		] ,
-		[
 			a owl:Restriction ;
 			owl:onProperty cas:linksSource ;
 			owl:onClass cas-org:Actor ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Place ;
 			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
@@ -271,21 +257,6 @@ cas-org:Event
 		;
 	dcterms:modified "2026-06-06T18:40:03.03Z"^^xsd:dateTime ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
-	cas:color "#C0C0C0" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<rect x="6" y="4" width="12" height="4"/>
-	</g>
-	<g class="outline fill transparent">
-		<rect x="6" y="9" width="12" height="10"/>
-	</g>
-	<g class="fill">
-		<rect x="8" y="2" width="1" height="4" rx="0.5"/>
-		<rect x="15" y="2" width="1" height="4" rx="0.5"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-org:Event_locatedIn_Place
@@ -293,11 +264,15 @@ cas-org:Event_locatedIn_Place
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
-		] ,
-		[
 			a owl:Restriction ;
 			owl:onProperty cas:linksSource ;
 			owl:onClass cas-org:Event ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Place ;
 			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
@@ -398,19 +373,6 @@ cas-org:OrganizationUnit
 		"An organization unit is part of a corporate structure. It comprises persons as well as sub-organization units."@en ,
 		"Eine Organisationseinheit ist Teil einer Unternehmensstruktur. Sie umfasst sowohl Personen als auch untergeordnete Organisationseinheiten."@de
 		;
-	cas:color "#C0C0C0" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill">
-		<circle cx="12" cy="7.67" r="2.95"/>
-		<circle cx="5.44" cy="10.29" r="2.95"/>
-		<circle cx="18.56" cy="10.29" r="2.95"/>
-		<path d="M1.5 13.52 c0.29 -0.26 0.6 -0.49 0.93 -0.68 c0.72 0.85 1.8 1.39 3 1.39 c1.2 0 2.28 -0.54 3 -1.39 c1.74 1.03 2.9 2.92 2.9 5.09 l0 0 l0 0 l0 1.64 l-9.84 0 l0 -6.04 z"/>
-		<path d="M12.66 17.92 c0 -2.16 1.17 -4.06 2.9 -5.09 c0.72 0.85 1.8 1.39 3 1.39 c1.2 0 2.28 -0.54 3 -1.39 c0.33 0.2 0.65 0.43 0.93 0.68 l0 6.04 l-9.84 0 l0 -1.64 l0 0 l0 0 z"/>
-		<path d="M9.36 10.58 c-0.04 0.51 -0.17 0.99 -0.38 1.43 c1.42 0.85 2.51 2.2 3.02 3.81 c0.51 -1.6 1.6 -2.95 3.02 -3.81 c-0.21 -0.43 -0.34 -0.91 -0.38 -1.41 c-0.7 0.63 -1.62 1.01 -2.63 1.01 c-1.02 0 -1.95 -0.39 -2.64 -1.02 z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-org:OrganizationUnit_partOf_OrganizationUnit
@@ -481,15 +443,6 @@ cas-org:Person
 		"Represents a real person, but may also be a system user that appears in source data."@en ,
 		"Repräsentiert eine natürliche Person, kann aber auch einen System-User repräsentieren, der in Quelldaten erscheint."@de
 		;
-	cas:color "#C0C0C0" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill">
-		<circle cx="12" cy="8.25" r="4.5"/>
-		<path d="M21 20.25 c0 -3.53 -2.03 -6.58 -4.99 -8.06 c-1.02 1.04 -2.44 1.68 -4.01 1.68 c-1.57 0 -2.99 -0.64 -4.01 -1.68 c-2.96 1.48 -4.99 4.53 -4.99 8.06 l18 0 z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-org:Person_memberOf_OrganizationUnit
@@ -497,11 +450,15 @@ cas-org:Person_memberOf_OrganizationUnit
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
-		] ,
-		[
 			a owl:Restriction ;
 			owl:onProperty cas:linksTarget ;
 			owl:onClass cas-org:OrganizationUnit ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-org:Person ;
 			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
@@ -562,14 +519,6 @@ cas-org:Place
 		;
 	dcterms:modified "2026-04-01T17:55:56.56Z"^^xsd:dateTime ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
-	cas:color "#C0C0C0" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill transparent outline">
-		<path d="M12 2 C8.69 2 6 4.69 6 8 C6 12.5 12 22 12 22 C12 22 18 12.5 18 8 C18 4.69 15.31 2 12 2 Z M12 10.5 A2.5 2.5 0 1 1 12 5.5 A2.5 2.5 0 0 1 12 10.5 Z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-org:Place_partOf_Place
@@ -577,8 +526,16 @@ cas-org:Place_partOf_Place
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-org:Place ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Place ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -605,13 +562,6 @@ cas-org:Plant
 		"A plant that provides manufacturing capabilities and resources and executes manufacuring operations."@en ,
 		"Ein Produktionswerk, das Fertigungskapazitäten und Ressourcen bereitstellt und Fertigungsvorgänge ausführt."@de
 		;
-	cas:color "#C0C0C0" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill transparent outline">
-		<path d="m15.87 17.39 h4.16 v2.74 h-4.16 z m-5.8 0 h4.16 v2.74 h-4.16 z m-6.14 0 h4.16 v2.74 H3.93 Z M2 22 H22 V10.04 l-8.01 4.05 v-3.93 L5.98 14.15 L5.35 2 H2.68 L2 14.4 Z"/>
-	</g>
-</svg>''' ;
 	.
 
 cas-org:Project
@@ -634,16 +584,6 @@ cas-org:Project
 		"Represents a project or sub-project"@en ,
 		"Repräsentiert ein Projekt oder Teilprojekt"@de
 		;
-	cas:color "#C0C0C0" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill">
-		<polygon points="3.5,5 15.5,5 16.5,6.5 15.5,8 3.5,8"/>
-		<polygon points="7.5,10 19.5,10 20.5,11.5 19.5,13 7.5,13"/>
-		<polygon points="11.5,15 19.5,15 20.5,16.5 19.5,18 11.5,18"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-org:Role
@@ -683,22 +623,6 @@ https://intranet.prostep.org/display/PROJ/Glossary"""@en ,
 		"""Eine definierte Funktion, die von einem Mitglied des Projektteams auszuführen ist, z. B. Testen, Ablegen, Prüfen, Codieren.
 https://intranet.prostep.org/display/PROJ/Glossary"""@de
 		;
-	cas:color "#C0C0C0" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill">
-		<circle cx="12" cy="10.29" r="2.95"/>
-		<path d="M9.01 12.84 c0.72 0.86 1.8 1.39 3 1.39 c1.2 0 2.28 -0.54 3 -1.39 c1.74 1.03 2.9 2.92 2.9 5.09 l0 0 l0 0 l0 1.64 l-11.81 0 l0 -1.64 l0 0 l0 0 c0 -2.17 1.16 -4.06 2.9 -5.09 z"/>
-	</g>
-	<g class="fill transparent outline">
-		<circle cx="5.44" cy="7.66" r="2.95"/>
-		<circle cx="18.56" cy="7.66" r="2.95"/>
-	</g>
-	<g class="outline">
-		<path d="M8.07 10.58 c-0.7 0.64 -1.63 1.02 -2.65 1.02 c-1.2 0 -2.28 -0.54 -3 -1.39 c-0.34 0.19 -0.64 0.43 -0.92 0.68"/>
-		<path d="M15.93 10.58 c0.7 0.64 1.63 1.02 2.65 1.02 c1.2 0 2.28 -0.54 3 -1.39 c0.34 0.19 0.64 0.43 0.92 0.68"/>
-	</g>
-</svg>''' ;
 	.
 
 cas-org:Role_partOf_Role
@@ -706,8 +630,16 @@ cas-org:Role_partOf_Role
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-org:Role ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Role ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -726,8 +658,16 @@ cas-org:Role_specializes_Role
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-org:Role ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Role ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -746,8 +686,16 @@ cas-org:Role_usedIn_Role
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-org:Role ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Role ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -774,21 +722,6 @@ cas-org:Task
 		"A task is a definite piece of work assigned to a person or organisation"@en ,
 		"Eine Aufgabe ist eine definierte Handlung, die einer Person oder Organisation zugewiesen wird."@de
 		;
-	cas:color "#C0C0C0" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill">
-		<path d="M10 5.75 c0.41 0 0.75 -0.34 0.75 -0.75 c0 -0.41 -0.34 -0.75 -0.75 -0.75 c-0.41 0 -0.75 0.34 -0.75 0.75 c0 0.41 0.34 0.75 0.75 0.75 z m-3 1.75 l6 0 l0 -4 l-6 0 l0 4 z"/>
-		<polygon points="10.03,16.05 12.54,15.08 20.16,6.69 18.39,5.07 10.75,13.46"/>
-	</g>
-	<g class="outline">
-		<path d="M12.99 5 l3.01 0 l0 1.85 m-9.02 -1.85 l-2.98 0 l0 15 l12 0 l0 0 l0 -8.03"/>
-		<line x1="6" y1="15" x2="9.52" y2="15"/>
-		<line x1="6" y1="12.5" x2="10.37" y2="12.5"/>
-		<line x1="6" y1="10" x2="12.61" y2="10"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-org:Task_createdBy_Person
@@ -796,6 +729,10 @@ cas-org:Task_createdBy_Person
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Person ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
 			a owl:Restriction ;
@@ -963,295 +900,5 @@ cas-org:zipCode
 		"Postleitzahl des Akteurs"@de ,
 		"ZIP code number of the actor"@en
 		;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-org:Actor ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-org:Actor ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-org:Actor ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-org:Actor ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-org:Actor ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-org:Event ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-org:Task ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-org:Task ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-proc:duration ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-proc:temperature ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:bendingAngle ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:classification ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:density ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:elasticLimit ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:elongationAtBreak ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:flammability ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:handedness ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:hardness ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:lowerTolerance ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:lowerTolerance ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:mass ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:nominalValue ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:nominalValue ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:particleDensity ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:particleSize ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:pitch ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:side ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:spacing ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:tensileStrength ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:thermalExpansion ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:thickness ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:tipAngle ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:toleranceValue ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:upperTolerance ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:upperTolerance ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:volume ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-sys:detection ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-sys:occurrence ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-sys:severity ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-ver:deviation ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/dateTime> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/length> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/nominalDiameter> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/parent> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/revision> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/url> ;
-	owl:someValuesFrom xsd:string ;
 	.
 

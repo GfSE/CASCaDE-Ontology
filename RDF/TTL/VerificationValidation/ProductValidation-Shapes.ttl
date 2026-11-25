@@ -3,6 +3,9 @@
 
 @prefix : <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/> .
 @prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
+@prefix cas-arch: <https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/> .
+@prefix cas-ctx: <https://www.omg.org/spec/CASCaRA/ontology/ContextElements/> .
+@prefix cas-org: <https://www.omg.org/spec/CASCaRA/ontology/Organization/> .
 @prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
 @prefix cas-val: <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/> .
 @prefix cmns-abt: <https://www.omg.org/spec/Commons/AboutCommons/> .
@@ -86,7 +89,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-11-03T18:00:52.52Z" ;
+	dcterms:created "2026-11-25T10:11:17.17Z" ;
 	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
 Copyright (c) 2024-2026 :em engineering methods AG
 Copyright (c) 2024-2026 88solutions
@@ -193,6 +196,12 @@ cas-val:ValidationCriterium_specifiedBy_Reference_Shape
 	a sh:NodeShape ;
 	sh:property
 		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Reference ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
 		] ,
 		[
 			a sh:PropertyShape ;
@@ -210,6 +219,12 @@ cas-val:ValidationCriterium_validates_Function_Shape
 	a sh:NodeShape ;
 	sh:property
 		[
+			a sh:PropertyShape ;
+			sh:class cas-arch:Function ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
 		] ,
 		[
 			a sh:PropertyShape ;
@@ -227,6 +242,12 @@ cas-val:ValidationCriterium_validates_Requirement_Shape
 	a sh:NodeShape ;
 	sh:property
 		[
+			a sh:PropertyShape ;
+			sh:class cas-arch:Requirement ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
 		] ,
 		[
 			a sh:PropertyShape ;
@@ -304,6 +325,12 @@ cas-val:ValidationRun_ownedBy_Actor_Shape
 	a sh:NodeShape ;
 	sh:property
 		[
+			a sh:PropertyShape ;
+			sh:class cas-org:Actor ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
 		] ,
 		[
 			a sh:PropertyShape ;

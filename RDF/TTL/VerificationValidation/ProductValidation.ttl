@@ -4,6 +4,9 @@
 
 @prefix : <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/> .
 @prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
+@prefix cas-arch: <https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/> .
+@prefix cas-ctx: <https://www.omg.org/spec/CASCaRA/ontology/ContextElements/> .
+@prefix cas-org: <https://www.omg.org/spec/CASCaRA/ontology/Organization/> .
 @prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
 @prefix cas-val: <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/> .
 @prefix cmns-abt: <https://www.omg.org/spec/Commons/AboutCommons/> .
@@ -86,7 +89,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-11-03T18:00:52.52Z" ;
+	dcterms:created "2026-11-25T10:11:17.17Z" ;
 	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
 Copyright (c) 2024-2026 :em engineering methods AG
 Copyright (c) 2024-2026 88solutions
@@ -161,8 +164,14 @@ cas-val:Displacement
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -175,7 +184,6 @@ cas-val:Displacement
 		"Displaced point coordinates"@en ,
 		"Verformte Punktkoordinaten"@de
 		;
-	cas:color "#80FF00" ;
 	.
 
 cas-val:ValidationBoundaryCondition
@@ -183,14 +191,29 @@ cas-val:ValidationBoundaryCondition
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -203,19 +226,6 @@ cas-val:ValidationBoundaryCondition
 		"Randbedingung für eine Validierung, z. B. Kraft, Druck, Temperatur und Zeit"@de ,
 		"Validation boundary condition, i. e. force, pressure, temperature or time."@en
 		;
-	cas:color "#80FF00" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<polygon points="18,14.62 18,7.38 12,9.1 12,16.6"/>
-		<polygon points="6,14.62 6,7.38 12,9.1 12,16.6"/>
-		<polygon points="6,7.38 12,5.6 18,7.38 12,9.1"/>
-		<line x1="11.44" y1="18.31" x2="5.44" y2="16.33"/>
-		<line x1="12.56" y1="18.31" x2="18.56" y2="16.33"/>
-		<line x1="19.8" y1="14.62" x2="19.8" y2="7.38"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-val:ValidationCriterium
@@ -223,14 +233,29 @@ cas-val:ValidationCriterium
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -244,27 +269,6 @@ cas-val:ValidationCriterium
 		"A specific validation criterium as part of a validation plan."@en ,
 		"Ein spezifisches Validierungskriterium als Teil eines Validierungsplans."@de
 		;
-	cas:color "#80FF00" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<line x1="12.5" y1="7" x2="6.5" y2="7"/>
-		<line x1="5" y1="12" x2="13" y2="12"/>
-		<line x1="12.5" y1="17" x2="6.5" y2="17"/>
-		<polyline points="15.75,7 16.58,7.83 18.25,6.17"/>
-		<polyline points="16.75,12 17.92,13.17 20.25,10.83"/>
-		<path d="M15.75 15.75 l2.5 2.5 m-2.5 0 l2.5 -2.5"/>
-		<polyline points="14.5,16 14.5,19.5 4.5,19.5 4.5,16"/>
-		<polyline points="14.5,16 14.5,19.5 19.5,19.5 19.5,16"/>
-		<polyline points="4.5,8 4.5,4.5 14.5,4.5 14.5,8"/>
-		<polyline points="19.5,8 19.5,4.5 14.5,4.5 14.5,8"/>
-	</g>
-	<g class="outline fill transparent">
-		<rect x="2.5" y="9" width="13" height="6"/>
-		<rect x="15.5" y="9" width="6" height="6"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-val:ValidationCriterium_specifiedBy_Reference
@@ -272,8 +276,16 @@ cas-val:ValidationCriterium_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-val:ValidationCriterium ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -292,8 +304,16 @@ cas-val:ValidationCriterium_validates_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-val:ValidationCriterium ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -312,8 +332,16 @@ cas-val:ValidationCriterium_validates_Requirement
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Requirement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-val:ValidationCriterium ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -332,14 +360,29 @@ cas-val:ValidationPlan
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -353,25 +396,6 @@ cas-val:ValidationPlan
 https://intranet.prostep.org/display/PROJ/Glossary"""@en ,
 		"Ein spezifischer, ausführbarer Test, der alle Aspekte, einschließlich der Eingaben und Ausgaben eines Systems, untersucht und dann eine detaillierte Beschreibung der Schritte, die durchgeführt werden sollten, der Ergebnisse, die erzielt werden sollten, und anderer Elemente, die identifiziert werden sollten, liefert. Die in einem Testfall erläuterten Schritte umfassen alle Details, auch wenn sie als allgemein bekannt vorausgesetzt werden. Testfälle werden als technische Erklärung und Referenz für Systeme verwendet."@de
 		;
-	cas:color "#80FF00" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<rect x="4.5" y="4.5" width="10" height="5"/>
-		<rect x="4.5" y="9.5" width="10" height="5"/>
-		<rect x="4.5" y="14.5" width="10" height="5"/>
-		<rect x="14.5" y="4.5" width="5" height="5"/>
-		<rect x="14.5" y="9.5" width="5" height="5"/>
-		<rect x="14.5" y="14.5" width="5" height="5"/>
-		<line x1="12.5" y1="7" x2="6.5" y2="7"/>
-		<line x1="12.5" y1="12" x2="6.5" y2="12"/>
-		<line x1="12.5" y1="17" x2="6.5" y2="17"/>
-		<polyline points="15.75,7 16.58,7.83 18.25,6.17"/>
-		<path d="M15.75 10.75 l2.5 2.5 m-2.5 0 l2.5 -2.5"/>
-		<polyline points="15.75,17 16.58,17.83 18.25,16.17"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-val:ValidationResult
@@ -379,14 +403,29 @@ cas-val:ValidationResult
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -399,25 +438,6 @@ cas-val:ValidationResult
 		"Ergebnis einer Validierung"@en ,
 		"Result of a validation"@de
 		;
-	cas:color "#80FF00" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<rect x="4.5" y="4.5" width="10" height="5"/>
-		<rect x="4.5" y="9.5" width="10" height="5"/>
-		<rect x="4.5" y="14.5" width="10" height="5"/>
-		<rect x="14.5" y="4.5" width="5" height="5"/>
-		<rect x="14.5" y="9.5" width="5" height="5"/>
-		<rect x="14.5" y="14.5" width="5" height="5"/>
-		<line x1="12.5" y1="7" x2="6.5" y2="7"/>
-		<line x1="12.5" y1="12" x2="6.5" y2="12"/>
-		<line x1="12.5" y1="17" x2="6.5" y2="17"/>
-		<polyline points="15.75,7 16.58,7.83 18.25,6.17"/>
-		<path d="M15.75 10.75 l2.5 2.5 m-2.5 0 l2.5 -2.5"/>
-		<polyline points="15.75,17 16.58,17.83 18.25,16.17"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-val:ValidationRun
@@ -425,16 +445,34 @@ cas-val:ValidationRun
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/dateTime> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -447,27 +485,6 @@ cas-val:ValidationRun
 		"Process of a validation"@de ,
 		"Vorgang einer Validierung"@en
 		;
-	cas:color "#80FF00" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<rect x="14.5" y="4.5" width="5" height="5"/>
-		<rect x="14.5" y="14.5" width="5" height="5"/>
-		<polyline points="15.75,7 16.58,7.83 18.25,6.17"/>
-		<path d="M15.75 10.75 l2.5 2.5 m-2.5 0 l2.5 -2.5"/>
-		<polyline points="15.75,17 16.58,17.83 18.25,16.17"/>
-		<polyline points="5.21,14.5 4.5,14.5 4.5,9.5 5.21,9.5"/>
-		<polyline points="14.5,13.45 14.5,14.5 19.5,14.5 19.5,9.5 14.5,9.5 14.5,10.55"/>
-		<polyline points="12.67,14.5 14.5,14.5 14.5,19.5 4.5,19.5 4.5,14.5 5.21,14.5"/>
-		<polyline points="5.21,9.5 4.5,9.5 4.5,4.5 14.5,4.5 14.5,9.5 12.67,9.5"/>
-		<line x1="12.5" y1="17" x2="8.34" y2="17"/>
-		<line x1="12.5" y1="7" x2="8.34" y2="7"/>
-	</g>
-	<g class="fill">
-		<polygon points="6.21,17 6.21,7 14.87,12"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-val:ValidationRun_executes_ValidationPlan
@@ -475,8 +492,16 @@ cas-val:ValidationRun_executes_ValidationPlan
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-val:ValidationPlan ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-val:ValidationRun ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -495,8 +520,16 @@ cas-val:ValidationRun_ownedBy_Actor
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Actor ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-val:ValidationRun ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label

@@ -4,11 +4,11 @@
 
 @prefix : <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/> .
 @prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
+@prefix cas-ctx: <https://www.omg.org/spec/CASCaRA/ontology/ContextElements/> .
+@prefix cas-man: <https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/> .
 @prefix cas-mech: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/> .
 @prefix cas-org: <https://www.omg.org/spec/CASCaRA/ontology/Organization/> .
-@prefix cas-proc: <https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/> .
 @prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
-@prefix cas-sys: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
 @prefix cas-ver: <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/> .
 @prefix cmns-abt: <https://www.omg.org/spec/Commons/AboutCommons/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
@@ -90,7 +90,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-11-03T18:00:52.52Z" ;
+	dcterms:created "2026-11-25T10:11:17.17Z" ;
 	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
 Copyright (c) 2024-2026 :em engineering methods AG
 Copyright (c) 2024-2026 88solutions
@@ -205,27 +205,6 @@ cas-ver:VerificationCharacteristic
 		"Represents a characteristic that must be inspected to ensure product function."@en ,
 		"Stellt ein Merkmal dar, das geprüft werden muss, um die Funktion des Produkts zu gewährleisten."@de
 		;
-	cas:color "#77BBFF" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<line x1="12.5" y1="7" x2="6.5" y2="7"/>
-		<line x1="5" y1="12" x2="13" y2="12"/>
-		<line x1="12.5" y1="17" x2="6.5" y2="17"/>
-		<polyline points="15.75,7 16.58,7.83 18.25,6.17"/>
-		<polyline points="16.75,12 17.92,13.17 20.25,10.83"/>
-		<path d="M15.75 15.75 l2.5 2.5 m-2.5 0 l2.5 -2.5"/>
-		<polyline points="14.5,16 14.5,19.5 4.5,19.5 4.5,16"/>
-		<polyline points="14.5,16 14.5,19.5 19.5,19.5 19.5,16"/>
-		<polyline points="4.5,8 4.5,4.5 14.5,4.5 14.5,8"/>
-		<polyline points="19.5,8 19.5,4.5 14.5,4.5 14.5,8"/>
-	</g>
-	<g class="outline fill transparent">
-		<rect x="2.5" y="9" width="13" height="6"/>
-		<rect x="15.5" y="9" width="6" height="6"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-ver:VerificationCharacteristic_partOf_VerificationPlan
@@ -233,8 +212,16 @@ cas-ver:VerificationCharacteristic_partOf_VerificationPlan
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ver:VerificationPlan ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -253,8 +240,16 @@ cas-ver:VerificationCharacteristic_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -273,8 +268,16 @@ cas-ver:VerificationCharacteristic_usedIn_VerificationCharacteristic
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -293,8 +296,16 @@ cas-ver:VerificationCharacteristic_uses_VerificationResource
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ver:VerificationResource ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -309,8 +320,16 @@ cas-ver:VerificationCharacteristic_verifies_AngularDimension
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:AngularDimension ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -329,8 +348,16 @@ cas-ver:VerificationCharacteristic_verifies_BendingSpecification
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:BendingSpecification ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -349,8 +376,16 @@ cas-ver:VerificationCharacteristic_verifies_Cleanliness
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Cleanliness ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -369,8 +404,16 @@ cas-ver:VerificationCharacteristic_verifies_Datum
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Datum ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -389,8 +432,16 @@ cas-ver:VerificationCharacteristic_verifies_Gearing
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Gearing ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -409,8 +460,16 @@ cas-ver:VerificationCharacteristic_verifies_GeometricTolerance
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:GeometricTolerance ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -429,8 +488,16 @@ cas-ver:VerificationCharacteristic_verifies_HeatTreatedArea
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:HeatTreatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -449,8 +516,16 @@ cas-ver:VerificationCharacteristic_verifies_Hole
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Hole ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -469,8 +544,16 @@ cas-ver:VerificationCharacteristic_verifies_JoiningElement
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:JoiningElement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -489,8 +572,16 @@ cas-ver:VerificationCharacteristic_verifies_KinematicJoint
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:KinematicJoint ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -509,8 +600,16 @@ cas-ver:VerificationCharacteristic_verifies_KinematicMechanism
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:KinematicMechanism ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -529,8 +628,16 @@ cas-ver:VerificationCharacteristic_verifies_KinematicSensor
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:KinematicSensor ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -549,8 +656,16 @@ cas-ver:VerificationCharacteristic_verifies_LinearDimension
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:LinearDimension ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -569,8 +684,16 @@ cas-ver:VerificationCharacteristic_verifies_LubriatedArea
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:LubriatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -589,8 +712,16 @@ cas-ver:VerificationCharacteristic_verifies_MarkingLabeling
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MarkingLabeling ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -609,8 +740,16 @@ cas-ver:VerificationCharacteristic_verifies_PaintedCoatedArea
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:PaintedCoatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -629,8 +768,16 @@ cas-ver:VerificationCharacteristic_verifies_SurfaceTexture
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:SurfaceTexture ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -649,8 +796,16 @@ cas-ver:VerificationCharacteristic_verifies_Thread
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Thread ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationCharacteristic ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -713,25 +868,6 @@ cas-ver:VerificationPlan
 		"Legt fest, welche Merkmale mit welchen Geräten zu welchem Zweck geprüft werden müssen."@de ,
 		"Specifies what characteristics must be inspected using which equipment for which purpose."@en
 		;
-	cas:color "#77BBFF" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<rect x="4.5" y="4.5" width="10" height="5"/>
-		<rect x="4.5" y="9.5" width="10" height="5"/>
-		<rect x="4.5" y="14.5" width="10" height="5"/>
-		<rect x="14.5" y="4.5" width="5" height="5"/>
-		<rect x="14.5" y="9.5" width="5" height="5"/>
-		<rect x="14.5" y="14.5" width="5" height="5"/>
-		<line x1="12.5" y1="7" x2="6.5" y2="7"/>
-		<line x1="12.5" y1="12" x2="6.5" y2="12"/>
-		<line x1="12.5" y1="17" x2="6.5" y2="17"/>
-		<polyline points="15.75,7 16.58,7.83 18.25,6.17"/>
-		<path d="M15.75 10.75 l2.5 2.5 m-2.5 0 l2.5 -2.5"/>
-		<polyline points="15.75,17 16.58,17.83 18.25,16.17"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-ver:VerificationPlan_partOf_VerificationPlan
@@ -739,8 +875,16 @@ cas-ver:VerificationPlan_partOf_VerificationPlan
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationPlan ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ver:VerificationPlan ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -759,8 +903,16 @@ cas-ver:VerificationPlan_usedIn_ControlPlan
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-man:ControlPlan ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationPlan ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -779,8 +931,16 @@ cas-ver:VerificationPlan_usedIn_VerificationPlan
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationPlan ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ver:VerificationPlan ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -808,15 +968,6 @@ cas-ver:VerificationResource
 		"Represents a mechanical component used as an inspection resource"@en ,
 		"Repräsentiert eine mechanische Komponente, die als Prüfmittel verwendet wird"@de
 		;
-	cas:color "#77BBFF" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<path d="M10 17.25 l0.5 0 c0.51 -0.01 0.96 -0.46 1 -0.91 l0.49 -5.59 l6.02 0 l0 -4 l-8 0 c0 3.5 0 7 0 10.5 z" />
-		<path d="M3 7.25 l6.7 0 l0 3 l-4.7 0 l0 7 l-0.5 0 c-0.51 -0.01 -0.96 -0.46 -1 -0.91 l-0.5 -5.76 c0 -1.11 0 -2.22 0 -3.33 z m15.3 0 l2.7 0 l0 3 l-2.7 0 l0 -3 z" />
-	</g>
-</svg>
-''' ;
 	.
 
 cas-ver:VerificationResource_specifiedBy_Reference
@@ -824,8 +975,16 @@ cas-ver:VerificationResource_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationResource ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -889,25 +1048,6 @@ cas-ver:VerificationResult
 		"Represents an inspection result for an inspection criterium"@en ,
 		"Repräsentiert ein Prüfergebnis für ein Prüfkriterium"@de
 		;
-	cas:color "#77BBFF" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<rect x="4.5" y="4.5" width="10" height="5"/>
-		<rect x="4.5" y="9.5" width="10" height="5"/>
-		<rect x="4.5" y="14.5" width="10" height="5"/>
-		<rect x="14.5" y="4.5" width="5" height="5"/>
-		<rect x="14.5" y="9.5" width="5" height="5"/>
-		<rect x="14.5" y="14.5" width="5" height="5"/>
-		<line x1="12.5" y1="7" x2="6.5" y2="7"/>
-		<line x1="12.5" y1="12" x2="6.5" y2="12"/>
-		<line x1="12.5" y1="17" x2="6.5" y2="17"/>
-		<polyline points="15.75,7 16.58,7.83 18.25,6.17"/>
-		<path d="M15.75 10.75 l2.5 2.5 m-2.5 0 l2.5 -2.5"/>
-		<polyline points="15.75,17 16.58,17.83 18.25,16.17"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-ver:VerificationResult_partOf_VerificationRun
@@ -915,8 +1055,16 @@ cas-ver:VerificationResult_partOf_VerificationRun
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationResult ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ver:VerificationRun ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -975,27 +1123,6 @@ cas-ver:VerificationRun
 		"Represents an inspection run that collects inspection results for each inspection characteristic allocated to an inspection plan."@en ,
 		"Repräsentiert einen Prüflauf, der Prüfergebnisse für jedes einem Prüfplan zugeordnete Prüfmerkmal sammelt."@de
 		;
-	cas:color "#77BBFF" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<rect x="14.5" y="4.5" width="5" height="5"/>
-		<rect x="14.5" y="14.5" width="5" height="5"/>
-		<polyline points="15.75,7 16.58,7.83 18.25,6.17"/>
-		<path d="M15.75 10.75 l2.5 2.5 m-2.5 0 l2.5 -2.5"/>
-		<polyline points="15.75,17 16.58,17.83 18.25,16.17"/>
-		<polyline points="5.21,14.5 4.5,14.5 4.5,9.5 5.21,9.5"/>
-		<polyline points="14.5,13.45 14.5,14.5 19.5,14.5 19.5,9.5 14.5,9.5 14.5,10.55"/>
-		<polyline points="12.67,14.5 14.5,14.5 14.5,19.5 4.5,19.5 4.5,14.5 5.21,14.5"/>
-		<polyline points="5.21,9.5 4.5,9.5 4.5,4.5 14.5,4.5 14.5,9.5 12.67,9.5"/>
-		<line x1="12.5" y1="17" x2="8.34" y2="17"/>
-		<line x1="12.5" y1="7" x2="8.34" y2="7"/>
-	</g>
-	<g class="fill">
-		<polygon points="6.21,17 6.21,7 14.87,12"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-ver:VerificationRun_executes_VerificationPlan
@@ -1003,8 +1130,16 @@ cas-ver:VerificationRun_executes_VerificationPlan
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ver:VerificationPlan ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationRun ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1023,8 +1158,16 @@ cas-ver:VerificationRun_ownedBy_Actor
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Actor ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-ver:VerificationRun ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1051,539 +1194,5 @@ cas-ver:deviation
 		"Abweichung von der Spezifikation"@de ,
 		"Deviation from specification"@en
 		;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksSource ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-mech:MechanicalComponent ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-proc:duration ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-proc:temperature ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:city ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:costCenter ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:country ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:firstname ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:lastname ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:mail ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:phone ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:street ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:title ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-org:zipCode ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:bendingAngle ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:classification ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:density ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:elasticLimit ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:elongationAtBreak ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:flammability ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:handedness ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:hardness ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:lowerTolerance ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:lowerTolerance ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:mass ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:nominalValue ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:nominalValue ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:particleDensity ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:particleSize ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:pitch ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:side ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:spacing ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:tensileStrength ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:thermalExpansion ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:thickness ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:tipAngle ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:toleranceValue ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:upperTolerance ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:upperTolerance ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-mech:volume ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-sys:detection ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-sys:occurrence ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas-sys:severity ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/endDateTime> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/length> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/nominalDiameter> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/parent> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/startDateTime> ;
-	owl:someValuesFrom xsd:string ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/url> ;
-	owl:someValuesFrom xsd:string ;
 	.
 

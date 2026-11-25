@@ -2,10 +2,12 @@
 # imports: https://www.omg.org/spec/CASCaRA/references/
 # imports: https://www.omg.org/spec/Commons/AboutCommons/
 
-@prefix : <https://www.omg.org/spec/CASCaRA/ontology/Operation/> .
+@prefix : <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/> .
 @prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
-@prefix cas-op: <https://www.omg.org/spec/CASCaRA/ontology/Operation/> .
+@prefix cas-fld: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/> .
+@prefix cas-mech: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/> .
 @prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
+@prefix cas-sys: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
 @prefix cmns-abt: <https://www.omg.org/spec/Commons/AboutCommons/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -18,7 +20,7 @@
 @prefix unit: <http://qudt.org/vocab/unit/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.omg.org/spec/CASCaRA/ontology/Operation/>
+<https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/>
 	a owl:Ontology ;
 	rdfs:label "Domain Ontology" ;
 	dcterms:abstract "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice." ;
@@ -86,7 +88,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-11-03T18:00:52.52Z" ;
+	dcterms:created "2026-11-25T10:11:17.17Z" ;
 	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
 Copyright (c) 2024-2026 :em engineering methods AG
 Copyright (c) 2024-2026 88solutions
@@ -153,220 +155,92 @@ https://opensource.org/licenses/MIT""" ;
 		<https://www.omg.org/spec/Commons/AboutCommons/>
 		;
 	owl:version "20261101" ;
-	owl:versionIRI cas-op:20261101 ;
+	owl:versionIRI cas-fld:20261101 ;
 	.
 
-cas-op:OperationIncident
+cas-fld:HydraulicPneumaticConnection
 	a owl:Class ;
-	rdfs:subClassOf
-		cas:Entity ,
-		[
-		] ,
-		[
-		] ,
-		[
-		] ,
-		[
-		] ,
-		[
-		] ,
-		[
-		]
-		;
+	rdfs:subClassOf cas-sys:ComponentConnection ;
 	rdfs:label
-		"Betriebsvorfall"@de ,
-		"Operation Incident"@en
+		"Hydraulic/Pneumatic Connection"@en ,
+		"Hydraulische/Pneumatische Verbindung"@de
 		;
-	dcterms:modified "2025-12-05T17:09:09.09Z"^^xsd:dateTime ;
+	dcterms:modified "2026-08-16T18:39:22.22Z"^^xsd:dateTime ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
-		"Represents an incident during product operation, i. e. failure, maintenance, etc."@en ,
-		"Repräsentiert ein Ereignis während des Produktbetriebs, z. B. einen Ausfall, eine Wartung etc."@de
+		"Represents a hydraulic or pneumatic connection, i. e. a tube or hose"@en ,
+		"Repräsentiert eine hydraulische oder pneumatische Verbindung, z. B. ein Rohr oder einen Schlauch"@de
 		;
 	.
 
-cas-op:OperationIncident_createdBy_Person
+cas-fld:HydraulicPneumaticConnection_connects_MechanicalComponent
 	a owl:Class ;
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-fld:HydraulicPneumaticConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
-		"Betriebsvorfall erstellt von Person"@de ,
-		"Operation Incident created by Person"@en
+		"Hydraulic/Pneumatic Connection connects Mechanical Component"@en ,
+		"Hydraulische/Pneumatische Verbindung verbindet Mechanische Komponente"@de
 		;
-	dcterms:modified "2025-09-26T07:06:38.38Z"^^xsd:dateTime ;
+	dcterms:modified "2026-04-28T03:13:26.26Z"^^xsd:dateTime ;
 	skos:definition
-		"Die Person, die dieses Element erstellt hat"@de ,
-		"The person who created this element"@en
+		"Represents the system components joined by this component connection."@en ,
+		"Systemkomponenten, die durch diese Komponentenverbindung verbunden sind."@de
 		;
 	.
 
-cas-op:OperationIncident_ownedBy_Actor
+cas-fld:HydraulicPneumaticPort
 	a owl:Class ;
-	rdfs:subClassOf
-		cas:Relationship ,
-		[
-		] ,
-		[
-		]
-		;
+	rdfs:subClassOf cas-sys:ComponentInterface ;
 	rdfs:label
-		"Betriebsvorfall gehört Akteur"@de ,
-		"Operation Incident owned by Actor"@en
+		"Hydraulic/Pneumatic Port"@en ,
+		"Hydraulischer/Pneumatischer Anschluss"@de
 		;
-	dcterms:modified "2025-12-28T22:21:40.40Z"^^xsd:dateTime ;
-	skos:definition
-		"Actor owning this element"@en ,
-		"Akteur, dem dieses Element gehört"@de
-		;
-	.
-
-cas-op:PhysicalComponent
-	a owl:Class ;
-	rdfs:subClassOf
-		cas:Entity ,
-		[
-		] ,
-		[
-		] ,
-		[
-		] ,
-		[
-		] ,
-		[
-		] ,
-		[
-		] ,
-		[
-		] ,
-		[
-		]
-		;
-	rdfs:label
-		"Physical Component"@en ,
-		"Reale Komponente"@de
-		;
-	dcterms:modified "2026-08-16T18:40:24.24Z"^^xsd:dateTime ;
+	dcterms:modified "2026-08-16T18:39:23.23Z"^^xsd:dateTime ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
-		"Represents a real physical part or assembly."@en ,
-		"Repräsentiert ein reales Bauteil oder Baugruppe."@de
+		"Represents a hydraulic or pneumatic port on a mechanical component"@en ,
+		"Repräsentiert einen hydraulischen oder pneumatischen Anschluss an einer mechanischen Komponente"@de
 		;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<polygon points="19.5,16.4 19.5,7.34 12,9.5 12,18.88"/>
-		<polygon points="4.5,16.4 4.5,7.34 12,9.5 12,18.88"/>
-		<polygon points="4.5,7.34 12,5.12 19.5,7.34 12,9.5"/>
-		<polygon points="4.5,16.4 12,18.88 19.5,16.4 19.5,7.34 12,5.12 4.5,7.34"/>
-		<polyline points="7.92,17.53 7.92,8.31 15.42,6.12"/>
-		<polyline points="8.58,6.12 16.08,8.31 16.08,17.53"/>
-	</g>
-</svg>
-''' ;
 	.
 
-cas-op:PhysicalComponent_createdBy_Person
+cas-fld:HydraulicPneumaticPort_usedAtLocationIn_MechanicalComponent
 	a owl:Class ;
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-fld:HydraulicPneumaticPort ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MechanicalComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
-		"Physical Component created by Person"@en ,
-		"Reale Komponente erstellt von Person"@de
+		"Hydraulic/Pneumatic Port used at location in Mechanical Component"@en ,
+		"Hydraulischer/Pneumatischer Anschluss verwendet an Position in Mechanische Komponente"@de
 		;
-	dcterms:modified "2025-09-26T07:06:38.38Z"^^xsd:dateTime ;
+	dcterms:modified "2025-11-28T20:54:38.38Z"^^xsd:dateTime ;
 	skos:definition
-		"Die Person, die dieses Element erstellt hat"@de ,
-		"The person who created this element"@en
-		;
-	.
-
-cas-op:PhysicalComponent_ownedBy_Actor
-	a owl:Class ;
-	rdfs:subClassOf
-		cas:Relationship ,
-		[
-		] ,
-		[
-		]
-		;
-	rdfs:label
-		"Physical Component owned by Actor"@en ,
-		"Reale Komponente gehört Akteur"@de
-		;
-	dcterms:modified "2025-12-28T22:21:40.40Z"^^xsd:dateTime ;
-	skos:definition
-		"Actor owning this element"@en ,
-		"Akteur, dem dieses Element gehört"@de
-		;
-	.
-
-cas-op:PhysicalComponent_partOf_PhysicalComponent
-	a owl:Class ;
-	rdfs:subClassOf
-		cas:Relationship ,
-		[
-		] ,
-		[
-		]
-		;
-	rdfs:label
-		"Physical Component part of Physical Component"@en ,
-		"Reale Komponente Bestandteil von Reale Komponente"@de
-		;
-	dcterms:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
-	skos:definition
-		"Parent element"@en ,
-		"Übergeordnetes Element"@de
-		;
-	.
-
-cas-op:PhysicalComponent_specializes_PhysicalComponent
-	a owl:Class ;
-	rdfs:subClassOf
-		cas:Relationship ,
-		[
-		] ,
-		[
-		]
-		;
-	rdfs:label
-		"Physical Component specializes Physical Component"@en ,
-		"Reale Komponente spezialisiert Reale Komponente"@de
-		;
-	dcterms:modified "2025-11-27T18:15:10.10Z"^^xsd:dateTime ;
-	skos:definition
-		"More generic item"@en ,
-		"Verallgemeinertes Element"@de
-		;
-	.
-
-cas-op:PhysicalComponent_usedIn_PhysicalComponent
-	a owl:Class ;
-	rdfs:subClassOf
-		cas:Relationship ,
-		[
-		] ,
-		[
-		]
-		;
-	rdfs:label
-		"Physical Component used in Physical Component"@en ,
-		"Reale Komponente verwendet in Reale Komponente"@de
-		;
-	dcterms:modified "2026-04-01T20:29:12.12Z"^^xsd:dateTime ;
-	skos:definition
-		"Context element of the usage"@en ,
-		"Kontext-Element der Verwendung"@de
+		"Context element of a located usage"@en ,
+		"Kontext-Element einer ortsbezogenen Verwendung"@de
 		;
 	.
 

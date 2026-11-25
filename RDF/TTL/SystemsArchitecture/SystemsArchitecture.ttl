@@ -5,7 +5,10 @@
 @prefix : <https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/> .
 @prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
 @prefix cas-arch: <https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/> .
+@prefix cas-ctx: <https://www.omg.org/spec/CASCaRA/ontology/ContextElements/> .
+@prefix cas-org: <https://www.omg.org/spec/CASCaRA/ontology/Organization/> .
 @prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
+@prefix cas-sys: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
 @prefix cmns-abt: <https://www.omg.org/spec/Commons/AboutCommons/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -86,7 +89,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-11-03T18:00:52.52Z" ;
+	dcterms:created "2026-11-25T10:11:17.17Z" ;
 	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
 Copyright (c) 2024-2026 :em engineering methods AG
 Copyright (c) 2024-2026 88solutions
@@ -169,18 +172,6 @@ cas-arch:EnergyFlow
 		"Represents the transfer of energy between functions."@en ,
 		"Repräsentiert einen Energieaustausch zwischen Funktionen."@de
 		;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="fill">
-		<path d="M 22.499653,10.480467 V 9.01953 c -4.14,0 -7.5,-3.36 -7.5,-7.5 0,-0.0065 -1.7e-5,-0.01301 0,-0.01953 h -0.490234 c 0,0.15 -2.35e-4,0.289687 0.0098,0.429687 -0.32,0.14 -0.709218,0.370625 -0.949219,0.640625 0.04,0.33 0.09992,0.64875 0.169922,0.96875 0.32,0.18 0.759375,0.26125 1.109375,0.28125 0.08,0.28 0.180782,0.548359 0.300782,0.818359 -0.25,0.24 -0.539922,0.591641 -0.669922,0.931641 0.15,0.29 0.310234,0.579609 0.490234,0.849609 0.36,0.06 0.798672,-0.02109 1.138672,-0.121093 0.17,0.23 0.360547,0.450156 0.560547,0.660156 -0.16,0.31 -0.310547,0.739609 -0.310547,1.099609 0.24,0.22 0.49,0.44086 0.75,0.63086 0.36,-0.07 0.75125,-0.29 1.03125,-0.5 0.24,0.16 0.49,0.299687 0.75,0.429687 -0.04,0.35 -0.03992,0.800625 0.08008,1.140625 0.3,0.13 0.609922,0.239844 0.919922,0.339844 0.31,-0.18 0.608828,-0.530313 0.798828,-0.820313 0.28,0.06 0.559611,0.110391 0.849609,0.150391 0.08,0.34 0.240704,0.759062 0.470704,1.039063 0.16,0.01 0.330234,0.01172 0.490234,0.01172 z"/>
-		<path d="m 1.5,13.520003 v 1.460937 c 4.14,0 7.5000001,3.36 7.5000001,7.5 0,0.0065 1.69e-5,0.013 0,0.01953 h 0.4902341 c 0,-0.15 2.35e-4,-0.289687 -0.0098,-0.429687 0.3199998,-0.14 0.7092178,-0.370625 0.9492188,-0.640625 -0.04,-0.33 -0.09992,-0.64875 -0.169922,-0.96875 -0.32,-0.18 -0.7593748,-0.26125 -1.1093749,-0.28125 -0.08,-0.28 -0.1807819,-0.548359 -0.3007821,-0.818359 0.25,-0.24 0.5399221,-0.591641 0.6699221,-0.931641 -0.15,-0.29 -0.3102341,-0.579609 -0.4902341,-0.849609 -0.3600001,-0.06 -0.798672,0.02109 -1.138672,0.121093 -0.17,-0.23 -0.360547,-0.450156 -0.5605469,-0.660156 0.16,-0.31 0.3105469,-0.739609 0.3105469,-1.099609 -0.24,-0.22 -0.49,-0.44086 -0.75,-0.63086 -0.36,0.07 -0.7512499,0.29 -1.03125,0.5 -0.24,-0.16 -0.4899999,-0.299687 -0.7499999,-0.429687 0.04,-0.35 0.03992,-0.800625 -0.08008,-1.140625 -0.3,-0.13 -0.609922,-0.239844 -0.9199219,-0.339844 -0.31,0.18 -0.608828,0.530313 -0.7988282,0.820313 -0.2799999,-0.06 -0.5596109,-0.110391 -0.8496089,-0.150391 -0.08,-0.34 -0.240704,-0.759062 -0.470704,-1.039063 C 1.830234,13.52172 1.66,13.52 1.5,13.52 Z"/>
-	</g>
-	<g class="fill transparent outline">
-		<path d="m 12.3492,8.6099239 h 2.166863 l -1.72582,2.8571911 h 1.668293 l -3.911859,5.465096 1.534063,-4.141968 h -1.495711 z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-arch:Function
@@ -188,16 +179,34 @@ cas-arch:Function
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/revision> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -215,19 +224,6 @@ cas-arch:Function
 		"A system, product or component function describes the way a system works or performs a specific task."@en ,
 		"Eine System-, Produkt- oder Komponentenfunktion beschreibt die Art und Weise, wie ein System arbeitet oder eine bestimmte Aufgabe ausführt."@de
 		;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="fill">
-		<path d="M12 21 c0.17 0 0.33 0 0.49 -0.01 c0.23 -0.28 0.39 -0.7 0.47 -1.04 c0.29 -0.03 0.57 -0.08 0.85 -0.15 c0.19 0.29 0.49 0.64 0.8 0.82 c0.31 -0.1 0.62 -0.21 0.92 -0.34 c0.12 -0.34 0.12 -0.8 0.08 -1.14 c0.26 -0.13 0.51 -0.28 0.75 -0.43 c0.28 0.21 0.67 0.43 1.03 0.5 c0.26 -0.2 0.51 -0.41 0.75 -0.63 c0 -0.36 -0.16 -0.79 -0.31 -1.1 c0.2 -0.21 0.38 -0.43 0.56 -0.66 c0.33 0.1 0.78 0.18 1.14 0.12 c0.18 -0.27 0.34 -0.56 0.49 -0.85 c-0.13 -0.34 -0.42 -0.69 -0.67 -0.93 c0.11 -0.26 0.21 -0.54 0.3 -0.82 c0.35 -0.02 0.8 -0.1 1.11 -0.28 c0.07 -0.32 0.13 -0.64 0.17 -0.97 c-0.24 -0.28 -0.63 -0.5 -0.95 -0.64 c0.01 -0.14 0.01 -0.29 0.01 -0.43 c0 -0.15 0 -0.29 -0.01 -0.43 c0.32 -0.14 0.71 -0.37 0.95 -0.64 c-0.04 -0.33 -0.1 -0.65 -0.17 -0.97 c-0.32 -0.18 -0.76 -0.26 -1.11 -0.28 c-0.08 -0.28 -0.18 -0.55 -0.3 -0.82 c0.25 -0.24 0.54 -0.59 0.67 -0.93 c-0.15 -0.29 -0.31 -0.58 -0.49 -0.85 c-0.36 -0.06 -0.8 0.02 -1.14 0.12 c-0.17 -0.23 -0.36 -0.45 -0.56 -0.66 c0.16 -0.31 0.31 -0.74 0.31 -1.1 c-0.24 -0.22 -0.49 -0.44 -0.75 -0.63 c-0.36 0.07 -0.75 0.29 -1.03 0.5 c-0.24 -0.16 -0.49 -0.3 -0.75 -0.43 c0.04 -0.35 0.04 -0.8 -0.08 -1.14 c-0.3 -0.13 -0.61 -0.24 -0.92 -0.34 c-0.31 0.18 -0.61 0.53 -0.8 0.82 c-0.28 -0.06 -0.56 -0.11 -0.85 -0.15 c-0.08 -0.34 -0.24 -0.76 -0.47 -1.04 c-0.16 -0.01 -0.33 -0.01 -0.49 -0.01 c-0.17 0 -0.33 0 -0.49 0.01 c-0.23 0.28 -0.39 0.7 -0.47 1.04 c-0.29 0.03 -0.57 0.08 -0.85 0.15 c-0.19 -0.29 -0.49 -0.64 -0.8 -0.82 c-0.31 0.1 -0.62 0.21 -0.92 0.34 c-0.12 0.34 -0.12 0.8 -0.08 1.14 c-0.26 0.13 -0.51 0.28 -0.75 0.43 c-0.28 -0.21 -0.67 -0.43 -1.03 -0.5 c-0.26 0.2 -0.51 0.41 -0.75 0.63 c0 0.36 0.16 0.79 0.31 1.1 c-0.2 0.21 -0.38 0.43 -0.56 0.66 c-0.33 -0.1 -0.78 -0.18 -1.14 -0.12 c-0.18 0.27 -0.34 0.56 -0.49 0.85 c0.13 0.34 0.42 0.69 0.67 0.93 c-0.11 0.26 -0.21 0.54 -0.3 0.82 c-0.35 0.02 -0.8 0.1 -1.11 0.28 c-0.07 0.32 -0.13 0.64 -0.17 0.97 c0.24 0.28 0.63 0.5 0.95 0.64 c-0.01 0.14 -0.01 0.29 -0.01 0.43 c0 0.15 0 0.29 0.01 0.43 c-0.32 0.14 -0.71 0.37 -0.95 0.64 c0.04 0.33 0.1 0.65 0.17 0.97 c0.32 0.18 0.76 0.26 1.11 0.28 c0.08 0.28 0.18 0.55 0.3 0.82 c-0.25 0.24 -0.54 0.59 -0.67 0.93 c0.15 0.29 0.31 0.58 0.49 0.85 c0.36 0.06 0.8 -0.02 1.14 -0.12 c0.17 0.23 0.36 0.45 0.56 0.66 c-0.16 0.31 -0.31 0.74 -0.31 1.1 c0.24 0.22 0.49 0.44 0.75 0.63 c0.36 -0.07 0.75 -0.29 1.03 -0.5 c0.24 0.16 0.49 0.3 0.75 0.43 c-0.04 0.35 -0.04 0.8 0.08 1.14 c0.3 0.13 0.61 0.24 0.92 0.34 c0.31 -0.18 0.61 -0.53 0.8 -0.82 c0.28 0.06 0.56 0.11 0.85 0.15 c0.08 0.34 0.24 0.76 0.47 1.04 c0.16 0.01 0.33 0.01 0.49 0.01 z m0 -1.5 c4.14 0 7.5 -3.36 7.5 -7.5 c0 -4.14 -3.36 -7.5 -7.5 -7.5 c-4.14 0 -7.5 3.36 -7.5 7.5 c0 4.14 3.36 7.5 7.5 7.5 z"/>
-	</g>
-	<g class="outline">
-		<polygon points="17,15.02 17,8.98 12,10.42 12,16.67"/>
-		<polygon points="7,15.02 7,8.98 12,10.42 12,16.67"/>
-		<polygon points="7,8.98 12,7.5 17,8.98 12,10.42"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-arch:Function_follows_Function
@@ -235,8 +231,16 @@ cas-arch:Function_follows_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -255,8 +259,16 @@ cas-arch:Function_ownedBy_Role
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Role ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -275,8 +287,16 @@ cas-arch:Function_ownedBy_UseCase
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:UseCase ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -295,8 +315,16 @@ cas-arch:Function_partOf_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -315,8 +343,16 @@ cas-arch:Function_realizes_UseCase
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:UseCase ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -335,6 +371,10 @@ cas-arch:Function_satisfies_Requirement
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
 			a owl:Restriction ;
@@ -359,8 +399,16 @@ cas-arch:Function_specializes_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -379,8 +427,16 @@ cas-arch:Function_usedIn_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -399,8 +455,16 @@ cas-arch:Function_uses_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -419,14 +483,29 @@ cas-arch:FunctionalInterface
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -439,20 +518,6 @@ cas-arch:FunctionalInterface
 		"Represents an interface between functions that interact by exchanging flows of material, energy, or information."@en ,
 		"Repräsentiert eine schnittstelle zwischen Funktionen, die Material-, Energie- oder Informationen austauschen."@de
 		;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="fill">
-		<path d="M 22.499653,10.480467 V 9.01953 c -4.14,0 -7.5,-3.36 -7.5,-7.5 0,-0.0065 -1.7e-5,-0.01301 0,-0.01953 h -0.490234 c 0,0.15 -2.35e-4,0.289687 0.0098,0.429687 -0.32,0.14 -0.709218,0.370625 -0.949219,0.640625 0.04,0.33 0.09992,0.64875 0.169922,0.96875 0.32,0.18 0.759375,0.26125 1.109375,0.28125 0.08,0.28 0.180782,0.548359 0.300782,0.818359 -0.25,0.24 -0.539922,0.591641 -0.669922,0.931641 0.15,0.29 0.310234,0.579609 0.490234,0.849609 0.36,0.06 0.798672,-0.02109 1.138672,-0.121093 0.17,0.23 0.360547,0.450156 0.560547,0.660156 -0.16,0.31 -0.310547,0.739609 -0.310547,1.099609 0.24,0.22 0.49,0.44086 0.75,0.63086 0.36,-0.07 0.75125,-0.29 1.03125,-0.5 0.24,0.16 0.49,0.299687 0.75,0.429687 -0.04,0.35 -0.03992,0.800625 0.08008,1.140625 0.3,0.13 0.609922,0.239844 0.919922,0.339844 0.31,-0.18 0.608828,-0.530313 0.798828,-0.820313 0.28,0.06 0.559611,0.110391 0.849609,0.150391 0.08,0.34 0.240704,0.759062 0.470704,1.039063 0.16,0.01 0.330234,0.01172 0.490234,0.01172 z"/>
-		<path d="m 1.5,13.520003 v 1.460937 c 4.14,0 7.5000001,3.36 7.5000001,7.5 0,0.0065 1.69e-5,0.013 0,0.01953 h 0.4902341 c 0,-0.15 2.35e-4,-0.289687 -0.0098,-0.429687 0.3199998,-0.14 0.7092178,-0.370625 0.9492188,-0.640625 -0.04,-0.33 -0.09992,-0.64875 -0.169922,-0.96875 -0.32,-0.18 -0.7593748,-0.26125 -1.1093749,-0.28125 -0.08,-0.28 -0.1807819,-0.548359 -0.3007821,-0.818359 0.25,-0.24 0.5399221,-0.591641 0.6699221,-0.931641 -0.15,-0.29 -0.3102341,-0.579609 -0.4902341,-0.849609 -0.3600001,-0.06 -0.798672,0.02109 -1.138672,0.121093 -0.17,-0.23 -0.360547,-0.450156 -0.5605469,-0.660156 0.16,-0.31 0.3105469,-0.739609 0.3105469,-1.099609 -0.24,-0.22 -0.49,-0.44086 -0.75,-0.63086 -0.36,0.07 -0.7512499,0.29 -1.03125,0.5 -0.24,-0.16 -0.4899999,-0.299687 -0.7499999,-0.429687 0.04,-0.35 0.03992,-0.800625 -0.08008,-1.140625 -0.3,-0.13 -0.609922,-0.239844 -0.9199219,-0.339844 -0.31,0.18 -0.608828,0.530313 -0.7988282,0.820313 -0.2799999,-0.06 -0.5596109,-0.110391 -0.8496089,-0.150391 -0.08,-0.34 -0.240704,-0.759062 -0.470704,-1.039063 C 1.830234,13.52172 1.66,13.52 1.5,13.52 Z"/>
-	</g>
-	<g class="outline rounded">
-		<path d="m 13.285156,5.3359375 c 1.017767,2.4396603 2.960112,4.3770901 5.402344,5.3886715"/>
-		<path d="M 10.738281,18.673828 C 9.7233391,16.223463 7.7765368,14.276661 5.3261719,13.261719"/>
-		<path d="M 8.5706074,15.429587 15.443134,8.5567941"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-arch:FunctionalInterface_partOf_Function
@@ -460,8 +525,16 @@ cas-arch:FunctionalInterface_partOf_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:FunctionalInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -488,21 +561,6 @@ cas-arch:InformationFlow
 		"Represents the exchange of data or signals between functions."@en ,
 		"Repräsentiert einen Austausch von Daten oder Signalen zwischen Funktionen."@de
 		;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="fill">
-		<path d="M 22.499653,10.480467 V 9.01953 c -4.14,0 -7.5,-3.36 -7.5,-7.5 0,-0.0065 -1.7e-5,-0.01301 0,-0.01953 h -0.490234 c 0,0.15 -2.35e-4,0.289687 0.0098,0.429687 -0.32,0.14 -0.709218,0.370625 -0.949219,0.640625 0.04,0.33 0.09992,0.64875 0.169922,0.96875 0.32,0.18 0.759375,0.26125 1.109375,0.28125 0.08,0.28 0.180782,0.548359 0.300782,0.818359 -0.25,0.24 -0.539922,0.591641 -0.669922,0.931641 0.15,0.29 0.310234,0.579609 0.490234,0.849609 0.36,0.06 0.798672,-0.02109 1.138672,-0.121093 0.17,0.23 0.360547,0.450156 0.560547,0.660156 -0.16,0.31 -0.310547,0.739609 -0.310547,1.099609 0.24,0.22 0.49,0.44086 0.75,0.63086 0.36,-0.07 0.75125,-0.29 1.03125,-0.5 0.24,0.16 0.49,0.299687 0.75,0.429687 -0.04,0.35 -0.03992,0.800625 0.08008,1.140625 0.3,0.13 0.609922,0.239844 0.919922,0.339844 0.31,-0.18 0.608828,-0.530313 0.798828,-0.820313 0.28,0.06 0.559611,0.110391 0.849609,0.150391 0.08,0.34 0.240704,0.759062 0.470704,1.039063 0.16,0.01 0.330234,0.01172 0.490234,0.01172 z"/>
-		<path d="m 1.5,13.520003 v 1.460937 c 4.14,0 7.5000001,3.36 7.5000001,7.5 0,0.0065 1.69e-5,0.013 0,0.01953 h 0.4902341 c 0,-0.15 2.35e-4,-0.289687 -0.0098,-0.429687 0.3199998,-0.14 0.7092178,-0.370625 0.9492188,-0.640625 -0.04,-0.33 -0.09992,-0.64875 -0.169922,-0.96875 -0.32,-0.18 -0.7593748,-0.26125 -1.1093749,-0.28125 -0.08,-0.28 -0.1807819,-0.548359 -0.3007821,-0.818359 0.25,-0.24 0.5399221,-0.591641 0.6699221,-0.931641 -0.15,-0.29 -0.3102341,-0.579609 -0.4902341,-0.849609 -0.3600001,-0.06 -0.798672,0.02109 -1.138672,0.121093 -0.17,-0.23 -0.360547,-0.450156 -0.5605469,-0.660156 0.16,-0.31 0.3105469,-0.739609 0.3105469,-1.099609 -0.24,-0.22 -0.49,-0.44086 -0.75,-0.63086 -0.36,0.07 -0.7512499,0.29 -1.03125,0.5 -0.24,-0.16 -0.4899999,-0.299687 -0.7499999,-0.429687 0.04,-0.35 0.03992,-0.800625 -0.08008,-1.140625 -0.3,-0.13 -0.609922,-0.239844 -0.9199219,-0.339844 -0.31,0.18 -0.608828,0.530313 -0.7988282,0.820313 -0.2799999,-0.06 -0.5596109,-0.110391 -0.8496089,-0.150391 -0.08,-0.34 -0.240704,-0.759062 -0.470704,-1.039063 C 1.830234,13.52172 1.66,13.52 1.5,13.52 Z"/>
-	</g>
-	<g class="fill transparent outline">
-		<path d="m 16,12 a 4,4 0 0 1 -4,4 4,4 0 0 1 -4,-4 4,4 0 0 1 4,-4 4,4 0 0 1 4,4 z"/>
-	</g>
-	<g class="fill">
-		<path d="m 11.63705,10.771241 v -0.677083 h 0.731771 v 0.677083 z m 0,3.140623 v -2.765623 h 0.731771 v 2.765623 z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-arch:ItemFlow
@@ -510,14 +568,29 @@ cas-arch:ItemFlow
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -530,21 +603,6 @@ cas-arch:ItemFlow
 		"Beschreibt, wie eine Funktion Eingaben transformiert und an andere Funktionen oder Systemelemente weitergibt."@de ,
 		"Represents how a function transforms and passes inputs to other functions or system elements."@en
 		;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="fill">
-		<path d="M 22.499653,10.480467 V 9.01953 c -4.14,0 -7.5,-3.36 -7.5,-7.5 0,-0.0065 -1.7e-5,-0.01301 0,-0.01953 h -0.490234 c 0,0.15 -2.35e-4,0.289687 0.0098,0.429687 -0.32,0.14 -0.709218,0.370625 -0.949219,0.640625 0.04,0.33 0.09992,0.64875 0.169922,0.96875 0.32,0.18 0.759375,0.26125 1.109375,0.28125 0.08,0.28 0.180782,0.548359 0.300782,0.818359 -0.25,0.24 -0.539922,0.591641 -0.669922,0.931641 0.15,0.29 0.310234,0.579609 0.490234,0.849609 0.36,0.06 0.798672,-0.02109 1.138672,-0.121093 0.17,0.23 0.360547,0.450156 0.560547,0.660156 -0.16,0.31 -0.310547,0.739609 -0.310547,1.099609 0.24,0.22 0.49,0.44086 0.75,0.63086 0.36,-0.07 0.75125,-0.29 1.03125,-0.5 0.24,0.16 0.49,0.299687 0.75,0.429687 -0.04,0.35 -0.03992,0.800625 0.08008,1.140625 0.3,0.13 0.609922,0.239844 0.919922,0.339844 0.31,-0.18 0.608828,-0.530313 0.798828,-0.820313 0.28,0.06 0.559611,0.110391 0.849609,0.150391 0.08,0.34 0.240704,0.759062 0.470704,1.039063 0.16,0.01 0.330234,0.01172 0.490234,0.01172 z"/>
-		<path d="m 1.5,13.520003 v 1.460937 c 4.14,0 7.5000001,3.36 7.5000001,7.5 0,0.0065 1.69e-5,0.013 0,0.01953 h 0.4902341 c 0,-0.15 2.35e-4,-0.289687 -0.0098,-0.429687 0.3199998,-0.14 0.7092178,-0.370625 0.9492188,-0.640625 -0.04,-0.33 -0.09992,-0.64875 -0.169922,-0.96875 -0.32,-0.18 -0.7593748,-0.26125 -1.1093749,-0.28125 -0.08,-0.28 -0.1807819,-0.548359 -0.3007821,-0.818359 0.25,-0.24 0.5399221,-0.591641 0.6699221,-0.931641 -0.15,-0.29 -0.3102341,-0.579609 -0.4902341,-0.849609 -0.3600001,-0.06 -0.798672,0.02109 -1.138672,0.121093 -0.17,-0.23 -0.360547,-0.450156 -0.5605469,-0.660156 0.16,-0.31 0.3105469,-0.739609 0.3105469,-1.099609 -0.24,-0.22 -0.49,-0.44086 -0.75,-0.63086 -0.36,0.07 -0.7512499,0.29 -1.03125,0.5 -0.24,-0.16 -0.4899999,-0.299687 -0.7499999,-0.429687 0.04,-0.35 0.03992,-0.800625 -0.08008,-1.140625 -0.3,-0.13 -0.609922,-0.239844 -0.9199219,-0.339844 -0.31,0.18 -0.608828,0.530313 -0.7988282,0.820313 -0.2799999,-0.06 -0.5596109,-0.110391 -0.8496089,-0.150391 -0.08,-0.34 -0.240704,-0.759062 -0.470704,-1.039063 C 1.830234,13.52172 1.66,13.52 1.5,13.52 Z"/>
-	</g>
-	<g class="fill">
-		<path d="M 15.443134,8.5567941 13.145037,11.915552 12.084376,10.854891 Z"/>
-	</g>
-	<g class="outline rounded">
-		<path d="M 8.5706074,15.429587 12.614707,11.385222"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-arch:ItemFlow_flowsFrom_FunctionalInterface
@@ -552,6 +610,10 @@ cas-arch:ItemFlow_flowsFrom_FunctionalInterface
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:FunctionalInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
 			a owl:Restriction ;
@@ -576,6 +638,10 @@ cas-arch:ItemFlow_flowsTo_FunctionalInterface
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:FunctionalInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
 			a owl:Restriction ;
@@ -608,20 +674,6 @@ cas-arch:MaterialFlow
 		"Represents the transfer or movement of material between functions."@en ,
 		"Repräsentiert einen Transfer von Material zwischen Funktionen."@de
 		;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg viewBox="0 0 24 24" version="1.1" id="svg4" sodipodi:docname="Deliverable30508_Icon.svg" inkscape:version="1.4 (86a8ad7, 2024-10-11)" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg">
-	<g class="fill">
-		<path d="M 22.499653,10.480467 V 9.01953 c -4.14,0 -7.5,-3.36 -7.5,-7.5 0,-0.0065 -1.7e-5,-0.01301 0,-0.01953 h -0.490234 c 0,0.15 -2.35e-4,0.289687 0.0098,0.429687 -0.32,0.14 -0.709218,0.370625 -0.949219,0.640625 0.04,0.33 0.09992,0.64875 0.169922,0.96875 0.32,0.18 0.759375,0.26125 1.109375,0.28125 0.08,0.28 0.180782,0.548359 0.300782,0.818359 -0.25,0.24 -0.539922,0.591641 -0.669922,0.931641 0.15,0.29 0.310234,0.579609 0.490234,0.849609 0.36,0.06 0.798672,-0.02109 1.138672,-0.121093 0.17,0.23 0.360547,0.450156 0.560547,0.660156 -0.16,0.31 -0.310547,0.739609 -0.310547,1.099609 0.24,0.22 0.49,0.44086 0.75,0.63086 0.36,-0.07 0.75125,-0.29 1.03125,-0.5 0.24,0.16 0.49,0.299687 0.75,0.429687 -0.04,0.35 -0.03992,0.800625 0.08008,1.140625 0.3,0.13 0.609922,0.239844 0.919922,0.339844 0.31,-0.18 0.608828,-0.530313 0.798828,-0.820313 0.28,0.06 0.559611,0.110391 0.849609,0.150391 0.08,0.34 0.240704,0.759062 0.470704,1.039063 0.16,0.01 0.330234,0.01172 0.490234,0.01172 z"/>
-		<path d="m 1.5,13.520003 v 1.460937 c 4.14,0 7.5000001,3.36 7.5000001,7.5 0,0.0065 1.69e-5,0.013 0,0.01953 h 0.4902341 c 0,-0.15 2.35e-4,-0.289687 -0.0098,-0.429687 0.3199998,-0.14 0.7092178,-0.370625 0.9492188,-0.640625 -0.04,-0.33 -0.09992,-0.64875 -0.169922,-0.96875 -0.32,-0.18 -0.7593748,-0.26125 -1.1093749,-0.28125 -0.08,-0.28 -0.1807819,-0.548359 -0.3007821,-0.818359 0.25,-0.24 0.5399221,-0.591641 0.6699221,-0.931641 -0.15,-0.29 -0.3102341,-0.579609 -0.4902341,-0.849609 -0.3600001,-0.06 -0.798672,0.02109 -1.138672,0.121093 -0.17,-0.23 -0.360547,-0.450156 -0.5605469,-0.660156 0.16,-0.31 0.3105469,-0.739609 0.3105469,-1.099609 -0.24,-0.22 -0.49,-0.44086 -0.75,-0.63086 -0.36,0.07 -0.7512499,0.29 -1.03125,0.5 -0.24,-0.16 -0.4899999,-0.299687 -0.7499999,-0.429687 0.04,-0.35 0.03992,-0.800625 -0.08008,-1.140625 -0.3,-0.13 -0.609922,-0.239844 -0.9199219,-0.339844 -0.31,0.18 -0.608828,0.530313 -0.7988282,0.820313 -0.2799999,-0.06 -0.5596109,-0.110391 -0.8496089,-0.150391 -0.08,-0.34 -0.240704,-0.759062 -0.470704,-1.039063 C 1.830234,13.52172 1.66,13.52 1.5,13.52 Z"/>
-	</g>
-	<g class="outline fill transparent" transform="matrix(0.8,0,0,0.8,2.4,2.5)">
-		<polygon points="12,10.42 12,16.67 17,15.02 17,8.98 "/>
-		<polygon points="12,10.42 12,16.67 7,15.02 7,8.98 "/>
-		<polygon points="17,8.98 12,10.42 7,8.98 12,7.5 "/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-arch:Requirement
@@ -629,16 +681,34 @@ cas-arch:Requirement
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/revision> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -666,29 +736,6 @@ B. Eine Bedingung oder Fähigkeit, die ein System oder eine Systemkomponente erf
 C. Eine dokumentierte Darstellung einer Bedingung oder Fähigkeit wie in Definition (A:) oder (B).
 https://intranet.prostep.org/display/PROJ/Glossary'''@de
 		;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<rect x="4.5" y="4.5" width="5" height="5"/>
-		<rect x="4.5" y="9.5" width="5" height="5"/>
-		<rect x="4.5" y="14.5" width="5" height="5"/>
-		<rect x="9.5" y="4.5" width="10" height="5"/>
-		<rect x="9.5" y="9.5" width="10" height="5"/>
-		<rect x="9.5" y="14.5" width="10" height="5"/>
-	</g>
-	<g class="outline strong">
-		<line x1="11.5" y1="7" x2="17.5" y2="7"/>
-		<line x1="11.5" y1="12" x2="17.5" y2="12"/>
-		<line x1="11.5" y1="17" x2="17.5" y2="17"/>
-	</g>
-	<g class="outline">
-		<polyline points="5.75,7 6.58,7.83 8.25,6.17"/>
-		<path d="M5.75 10.75 l2.5 2.5 m-2.5 0 l2.5 -2.5"/>
-		<polyline points="5.75,17 6.58,17.83 8.25,16.17"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-arch:Requirement_createdBy_Person
@@ -696,6 +743,10 @@ cas-arch:Requirement_createdBy_Person
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Person ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
 			a owl:Restriction ;
@@ -748,6 +799,10 @@ cas-arch:Requirement_ownedBy_Role
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Role ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
 			a owl:Restriction ;
@@ -828,6 +883,10 @@ cas-arch:Requirement_relatedTo_SystemComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
 			a owl:Restriction ;
@@ -908,6 +967,10 @@ cas-arch:Requirement_specifiedBy_Reference
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-ctx:Reference ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
 			a owl:Restriction ;
@@ -937,32 +1000,6 @@ cas-arch:StakeholderRequirement
 	dcterms:modified "2026-09-02T07:51:46.46Z"^^xsd:dateTime ;
 	dcterms:source cas-ref:CSA-ISO-IEC-IEEE-15288 ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns:svg="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<rect x="4.5" y="4.5" width="5" height="5"/>
-		<rect x="4.5" y="9.5" width="5" height="5"/>
-		<rect x="4.5" y="14.5" width="5" height="5"/>
-		<rect x="9.5" y="4.5" width="10" height="5"/>
-		<path d="M 12.686441,14.5 H 9.5 v -5 h 10 v 4.025424"/>
-		<path d="M 10.449153,19.5 H 9.5 v -5 h 2.932203"/>
-	</g>
-	<g class="outline strong">
-		<line y2="7" x2="17.5" y1="7" x1="11.5"/>
-		<line y2="12" x2="13.5" y1="12" x1="11.5"/>
-	</g>
-	<g class="outline">
-		<polyline points="5.75,7 6.58,7.83 8.25,6.17"/>
-		<path d="m 5.75,10.75 2.5,2.5 m -2.5,0 2.5,-2.5"/>
-		<polyline points="5.75,17 6.58,17.83 8.25,16.17"/>
-	</g>
-	<g class="fill transparent outline">
-		<circle r="2.2533333" cy="14.686666" cx="16"/>
-		<path d="m 20.5,20.5 c 0,-1.653333 -0.886667,-3.093333 -2.206667,-3.88 C 17.74,17.273333 16.92,17.68 16,17.68 15.08,17.68 14.26,17.266667 13.706667,16.62 12.386667,17.406667 11.5,18.846667 11.5,20.5 Z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-arch:SystemBehavior
@@ -970,12 +1007,24 @@ cas-arch:SystemBehavior
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -988,21 +1037,6 @@ cas-arch:SystemBehavior
 		"Behavior of a system, correlating an output parameter to an input parameter"@en ,
 		"Verhalten eines Systems, bei dem ein Ausgangsparameter mit einem Eingangsparameter in Zusammenhang steht"@de
 		;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<path d="M 20,20 H 4 V 4"/>
-	</g>
-	<g class="outline strong">
-		<path d="M 4,16 8,12 10,12 16,10 20,12"/>
-	</g>
-	<g class="outline">
-		<path d="M 20,14 H 4"/>
-		<path d="M 20,8 H 4"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-arch:SystemBehavior_partOf_SystemBehavior
@@ -1010,8 +1044,16 @@ cas-arch:SystemBehavior_partOf_SystemBehavior
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:SystemBehavior ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:SystemBehavior ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1030,8 +1072,16 @@ cas-arch:SystemBehavior_usedIn_SystemBehavior
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:SystemBehavior ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:SystemBehavior ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1058,33 +1108,6 @@ cas-arch:SystemRequirement
 		cas-ref:ISO-IEC-20246
 		;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<rect x="4.5" y="4.5" width="5" height="5"/>
-		<rect x="4.5" y="9.5" width="5" height="5"/>
-		<rect x="4.5" y="14.5" width="5" height="5"/>
-		<rect x="9.5" y="4.5" width="10" height="5"/>
-		<path d="M 11.701191,14.5 H 9.5 v -5 h 10 v 3.427966"/>
-		<path d="M 11.685239,19.5 H 9.5 v -5 h 2.201191"/>
-	</g>
-	<g class="outline strong">
-		<line y2="7" x2="17.5" y1="7" x1="11.5"/>
-		<line y2="12" x2="17.5" y1="12" x1="11.5"/>
-	</g>
-	<g class="outline">
-		<polyline points="5.75,7 6.58,7.83 8.25,6.17"/>
-		<path d="m 5.75,10.75 2.5,2.5 m -2.5,0 2.5,-2.5"/>
-		<polyline points="5.75,17 6.58,17.83 8.25,16.17"/>
-	</g>
-	<g class="fill transparent outline">
-		<path d="m 17,13.666667 4,1.184 -4,1.146667 -4,-1.152 z"/>
-		<path d="M 17,15.997334 V 21 l -4,-1.322666 v -4.832 z"/>
-		<path d="M 17,15.997334 V 21 l 4,-1.322666 v -4.826667 z"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-arch:UseCase
@@ -1092,14 +1115,29 @@ cas-arch:UseCase
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -1113,24 +1151,6 @@ cas-arch:UseCase
 		"Legt fest, was der Nutzer eines Produkts tut, um ein Ziel zu erreichen"@de ,
 		"Specifies what the user of a product will do in order to achieve a goal"@en
 		;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill">
-		<circle cx="12" cy="11.53" r="3.38"/>
-		<path d="M18.75 20.25 c0 -2.48 -1.33 -4.64 -3.31 -5.82 c-0.83 0.98 -2.06 1.59 -3.44 1.59 c-1.38 0 -2.61 -0.62 -3.44 -1.59 c-1.98 1.18 -3.31 3.34 -3.31 5.82 l13.5 0 z"/>
-	</g>
-	<g class="outline">
-		<polyline points="8.1,9.28 5.25,9.28 5.25,3.28 11.25,3.28 11.25,7.09"/>
-		<polyline points="12.75,7.09 12.75,3.28 18.75,3.28 18.75,9.28 15.9,9.28"/>
-		<polyline points="5.25,16.19 5.25,10.78 7.56,10.78"/>
-		<polyline points="16.44,10.78 18.75,10.78 18.75,16.2"/>
-		<polyline points="7.12,6.28 7.88,7.03 9.38,5.53"/>
-		<line x1="14.62" y1="7.4" x2="16.88" y2="5.15"/>
-		<line x1="14.62" y1="5.15" x2="16.88" y2="7.4"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-arch:UseCase_createdBy_Person
@@ -1138,8 +1158,16 @@ cas-arch:UseCase_createdBy_Person
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Person ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:UseCase ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1158,8 +1186,16 @@ cas-arch:UseCase_derivedFrom_UseCase
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:UseCase ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:UseCase ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1178,8 +1214,16 @@ cas-arch:UseCase_ownedBy_Role
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Role ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:UseCase ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1198,8 +1242,16 @@ cas-arch:UseCase_partOf_UseCase
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:UseCase ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:UseCase ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1218,8 +1270,16 @@ cas-arch:UseCase_requires_UseCase
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:UseCase ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:UseCase ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1234,8 +1294,16 @@ cas-arch:UseCase_specializes_UseCase
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-arch:UseCase ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:UseCase ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1247,40 +1315,5 @@ cas-arch:UseCase_specializes_UseCase
 		"More generic item"@en ,
 		"Verallgemeinertes Element"@de
 		;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-arch:Requirement ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-arch:Requirement ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-arch:Requirement ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-arch:Requirement ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-	.
-
-[]
-	a owl:Restriction ;
-	owl:onProperty cas:linksTarget ;
-	owl:onClass cas-arch:Requirement ;
-	owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 	.
 

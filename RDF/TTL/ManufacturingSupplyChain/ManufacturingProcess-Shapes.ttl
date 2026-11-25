@@ -1,8 +1,13 @@
 # imports: https://www.omg.org/spec/CASCaRA/references/
 # imports: https://www.omg.org/spec/Commons/AboutCommons/
 
-@prefix : <https://www.omg.org/spec/CASCaRA/references/> .
+@prefix : <https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/> .
 @prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
+@prefix cas-ctx: <https://www.omg.org/spec/CASCaRA/ontology/ContextElements/> .
+@prefix cas-man: <https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/> .
+@prefix cas-mech: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/> .
+@prefix cas-org: <https://www.omg.org/spec/CASCaRA/ontology/Organization/> .
+@prefix cas-proc: <https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/> .
 @prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
 @prefix cmns-abt: <https://www.omg.org/spec/Commons/AboutCommons/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
@@ -17,7 +22,7 @@
 @prefix unit: <http://qudt.org/vocab/unit/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.omg.org/spec/CASCaRA/references/>
+<https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/>
 	a owl:Ontology ;
 	rdfs:label "Domain Ontology Shapes Graph" ;
 	dcterms:abstract "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice." ;
@@ -85,7 +90,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-11-03T18:00:52.52Z" ;
+	dcterms:created "2026-11-25T10:11:17.17Z" ;
 	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
 Copyright (c) 2024-2026 :em engineering methods AG
 Copyright (c) 2024-2026 88solutions
@@ -151,7 +156,303 @@ https://opensource.org/licenses/MIT""" ;
 		<https://www.omg.org/spec/Commons/AboutCommons/>
 		;
 	owl:version "20261101" ;
-	owl:versionIRI cas-ref:20261101 ;
+	owl:versionIRI cas-proc:20261101 ;
 	owl:imports <https://www.omg.org/spec/CASCaRA/metamodel/> ;
+	.
+
+cas-proc:AssemblyOperation_Shape
+	a sh:NodeShape ;
+	sh:targetClass cas-proc:AssemblyOperation ;
+	.
+
+cas-proc:AssemblyOperation_adds_MechanicalComponent_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:AssemblyOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:MechanicalComponent ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-proc:AssemblyOperation_adds_MechanicalComponent ;
+	.
+
+cas-proc:HeatTreatment_Shape
+	a sh:NodeShape ;
+	sh:property
+		cas-proc:duration_Shape ,
+		cas-proc:temperature_Shape
+		;
+	sh:targetClass cas-proc:HeatTreatment ;
+	.
+
+cas-proc:JoiningProcess_Shape
+	a sh:NodeShape ;
+	sh:targetClass cas-proc:JoiningProcess ;
+	.
+
+cas-proc:ManufacturingOperation_Shape
+	a sh:NodeShape ;
+	sh:property
+		<https://www.omg.org/spec/CASCaRA/ontology/description_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/number_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/title_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/type_Shape>
+		;
+	sh:targetClass cas-proc:ManufacturingOperation ;
+	.
+
+cas-proc:ManufacturingOperation_appliesTo_MechanicalComponent_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:MechanicalComponent ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-proc:ManufacturingOperation_appliesTo_MechanicalComponent ;
+	.
+
+cas-proc:ManufacturingOperation_createdBy_Person_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-org:Person ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-proc:ManufacturingOperation_createdBy_Person ;
+	.
+
+cas-proc:ManufacturingOperation_follows_ManufacturingOperation_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-proc:ManufacturingOperation_follows_ManufacturingOperation ;
+	.
+
+cas-proc:ManufacturingOperation_ownedBy_Plant_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-org:Plant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-proc:ManufacturingOperation_ownedBy_Plant ;
+	.
+
+cas-proc:ManufacturingOperation_ownedBy_Role_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-org:Role ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-proc:ManufacturingOperation_ownedBy_Role ;
+	.
+
+cas-proc:ManufacturingOperation_partOf_ManufacturingOperation_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-proc:ManufacturingOperation_partOf_ManufacturingOperation ;
+	.
+
+cas-proc:ManufacturingOperation_specializes_ManufacturingOperation_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-proc:ManufacturingOperation_specializes_ManufacturingOperation ;
+	.
+
+cas-proc:ManufacturingOperation_specifiedBy_Reference_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Reference ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-proc:ManufacturingOperation_specifiedBy_Reference ;
+	.
+
+cas-proc:ManufacturingOperation_usedIn_ManufacturingOperation_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-proc:ManufacturingOperation_usedIn_ManufacturingOperation ;
+	.
+
+cas-proc:ManufacturingOperation_uses_ManufacturingEquipmentComponent_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-man:ManufacturingEquipmentComponent ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-proc:ManufacturingOperation_uses_ManufacturingEquipmentComponent ;
+	.
+
+cas-proc:duration_Shape
+	a sh:PropertyShape ;
+	sh:datatype xsd:string ;
+	sh:path cas-proc:duration ;
+	.
+
+cas-proc:temperature_Shape
+	a sh:PropertyShape ;
+	sh:datatype xsd:string ;
+	sh:path cas-proc:temperature ;
 	.
 

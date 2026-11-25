@@ -4,6 +4,9 @@
 
 @prefix : <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
 @prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
+@prefix cas-arch: <https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/> .
+@prefix cas-mech: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/> .
+@prefix cas-org: <https://www.omg.org/spec/CASCaRA/ontology/Organization/> .
 @prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
 @prefix cas-sys: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
 @prefix cmns-abt: <https://www.omg.org/spec/Commons/AboutCommons/> .
@@ -86,7 +89,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-11-03T18:00:52.52Z" ;
+	dcterms:created "2026-11-25T10:11:17.17Z" ;
 	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
 Copyright (c) 2024-2026 :em engineering methods AG
 Copyright (c) 2024-2026 88solutions
@@ -161,16 +164,34 @@ cas-sys:ComponentConnection
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/dateTime> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -184,24 +205,6 @@ cas-sys:ComponentConnection
 		"Represents a connection between two components through interfaces"@en ,
 		"Repräsentiert eine Verbindung zwischen zwei Komponenten über Schnittstellen"@de
 		;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g>
-		<g class="outline">
-			<polyline points="6,2 6,10 2,10"/>
-			<polyline points="18,22 18,14 22,14"/>
-		</g>
-		<g class="outline strong">
-			<polyline points="8.25,5 12,5 12,19 15.75,19"/>
-		</g>
-		<g class="fill transparent outline">
-			<path d="M6 3 l0 0 l0 4 l0 0 c1.1 0 2 -0.9 2 -2 c0 -1.1 -0.9 -2 -2 -2 z"/>
-			<path d="M18 21 l0 0 l0 -4 l0 0 c-1.1 0 -2 0.9 -2 2 c0 1.1 0.9 2 2 2 z"/>
-		</g>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-sys:ComponentConnection_connects_ComponentInterface
@@ -209,8 +212,16 @@ cas-sys:ComponentConnection_connects_ComponentInterface
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -229,8 +240,16 @@ cas-sys:ComponentConnection_connects_SystemComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -249,8 +268,16 @@ cas-sys:ComponentConnection_partOf_SystemComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -269,8 +296,16 @@ cas-sys:ComponentConnection_provides_ComponentInterface
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -285,8 +320,16 @@ cas-sys:ComponentConnection_specializes_ComponentConnection
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -305,8 +348,16 @@ cas-sys:ComponentConnection_usedIn_SystemComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -325,18 +376,39 @@ cas-sys:ComponentInterface
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/dateTime> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/parent> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -350,19 +422,6 @@ cas-sys:ComponentInterface
 		"Represents a generic interface of a system component"@en ,
 		"Repräsentiert eine generische Schnittstelle einer Systemkomponente"@de
 		;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline strong">
-		<line x1="2.5" y1="12" x2="7.25" y2="12"/>
-		<line x1="15.25" y1="12" x2="21.5" y2="12"/>
-	</g>
-	<g class="outline">
-		<path d="M12 7.5 c-2.48 0 -4.5 2.02 -4.5 4.5 c0 2.48 2.02 4.5 4.5 4.5"/>
-		<circle cx="12" cy="12" r="3"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-sys:ComponentInterface_operatedBy_Role
@@ -370,8 +429,16 @@ cas-sys:ComponentInterface_operatedBy_Role
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Role ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -390,8 +457,16 @@ cas-sys:ComponentInterface_partOf_ComponentInterface
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -410,8 +485,16 @@ cas-sys:ComponentInterface_partOf_SystemComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -430,8 +513,16 @@ cas-sys:ComponentInterface_specializes_ComponentInterface
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -450,8 +541,16 @@ cas-sys:ComponentInterface_typeOf_ComponentConnection
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -466,8 +565,16 @@ cas-sys:ComponentInterface_usedIn_SystemComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -486,16 +593,34 @@ cas-sys:ComponentState
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/dateTime> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -509,28 +634,6 @@ cas-sys:ComponentState
 		"Represents the condition of a system component. Can be it a value, a condition, an information storage or a physical shape."@en ,
 		"Stellt den Zustand einer Systemkomponente dar. Es kann sich um einen Wert, eine Bedingung, eine Information oder eine physische Gestalt handeln."@de
 		;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="outline">
-		<line x1="4" y1="6.5" x2="8" y2="6.5"/>
-		<line x1="12" y1="9.5" x2="16" y2="9.5"/>
-		<line x1="20" y1="13.5" x2="16" y2="13.5"/>
-		<line x1="4" y1="17.5" x2="16" y2="17.5"/>
-	</g>
-	<g class="outline strong">
-		<line x1="4" y1="4.5" x2="4" y2="19.5"/>
-		<line x1="12" y1="4.5" x2="12" y2="15.5"/>
-		<line x1="20" y1="7.5" x2="20" y2="19.5"/>
-	</g>
-	<g class="fill">
-		<polygon points="12,6.5 8,5.5 8,7.5"/>
-		<polygon points="20,9.5 16,8.5 16,10.5"/>
-		<polygon points="12,13.5 16,14.5 16,12.5"/>
-		<polygon points="20,17.5 16,16.5 16,18.5"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-sys:ComponentState_changesTo_ComponentState
@@ -538,8 +641,16 @@ cas-sys:ComponentState_changesTo_ComponentState
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentState ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentState ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -558,8 +669,16 @@ cas-sys:ComponentState_partOf_ComponentState
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentState ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentState ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -578,8 +697,16 @@ cas-sys:ComponentState_partOf_SystemComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentState ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -598,8 +725,16 @@ cas-sys:ComponentState_usedIn_SystemComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentState ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -618,22 +753,49 @@ cas-sys:Deviation
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas-sys:detection ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas-sys:occurrence ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas-sys:severity ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/revision> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -654,26 +816,6 @@ cas-sys:Deviation
 		"Represents a system, product or component deviation. A deviation affects a function. Deviations are typically managed in an FMEA."@en ,
 		"Repräsentiert eine Abweichung eines Systems, Produkts oder einer Komponente. Eine Abweichung beeinträchtigt eine Funktion. Abweichungen werden typischerweise in einer FMEA verwaltet."@de
 		;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-	<g class="fill">
-		<path d="M20.06 11.82 c0.2 -0.1 0.38 -0.22 0.53 -0.36 c-0.01 -0.33 -0.04 -0.66 -0.08 -0.98 c-0.3 -0.21 -0.74 -0.33 -1.08 -0.38 c-0.06 -0.28 -0.13 -0.56 -0.22 -0.84 c0.27 -0.22 0.59 -0.54 0.75 -0.87 c-0.12 -0.31 -0.26 -0.6 -0.42 -0.89 c-0.35 -0.09 -0.8 -0.05 -1.14 0.02 c-0.15 -0.25 -0.32 -0.48 -0.5 -0.71 c0.18 -0.3 0.37 -0.71 0.41 -1.07 c-0.22 -0.24 -0.45 -0.48 -0.7 -0.7 c-0.36 0.03 -0.77 0.22 -1.07 0.41 c-0.23 -0.18 -0.46 -0.34 -0.71 -0.5 c0.07 -0.34 0.11 -0.79 0.02 -1.15 c-0.29 -0.15 -0.58 -0.29 -0.89 -0.41 c-0.33 0.16 -0.65 0.47 -0.87 0.75 c-0.27 -0.09 -0.55 -0.16 -0.84 -0.22 c-0.05 -0.35 -0.17 -0.78 -0.38 -1.08 c-0.16 -0.02 -0.32 -0.04 -0.49 -0.06 c-0.16 -0.01 -0.33 -0.02 -0.49 -0.03 c-0.25 0.26 -0.45 0.67 -0.56 1 c-0.23 0.01 -0.46 0.02 -0.69 0.05 l0.1 0.49 c0.49 -0.06 0.99 -0.06 1.5 -0.02 c3.79 0.33 6.68 3.43 6.84 7.13 l0.98 0.41 z"/>
-		<path d="M11.65 20.72 c0.16 0.01 0.33 0.02 0.49 0.03 c0.25 -0.26 0.45 -0.67 0.56 -1 c0.29 -0.01 0.58 -0.03 0.86 -0.07 c0.17 0.31 0.43 0.68 0.72 0.89 c0.32 -0.07 0.64 -0.15 0.95 -0.25 c0.15 -0.33 0.19 -0.78 0.18 -1.13 c0.27 -0.11 0.53 -0.23 0.79 -0.37 c0.26 0.23 0.63 0.49 0.98 0.59 c0.28 -0.17 0.55 -0.36 0.81 -0.57 c0.03 -0.36 -0.09 -0.8 -0.22 -1.12 c0.21 -0.19 0.42 -0.4 0.61 -0.61 c0.32 0.13 0.76 0.24 1.12 0.22 c0.2 -0.26 0.39 -0.53 0.56 -0.8 c-0.1 -0.35 -0.35 -0.72 -0.59 -0.98 c0.14 -0.25 0.26 -0.52 0.37 -0.79 c0.35 0.01 0.8 -0.03 1.13 -0.18 c0.07 -0.22 0.14 -0.45 0.19 -0.68 l-1.37 -0.78 c-0.68 3.77 -4.14 6.47 -8.03 6.13 c-0.99 -0.09 -1.91 -0.36 -2.74 -0.78 l-0.2 1.57 c0.08 0.03 0.16 0.07 0.24 0.1 c0.33 -0.16 0.65 -0.47 0.87 -0.75 c0.27 0.09 0.55 0.16 0.84 0.22 c0.05 0.35 0.17 0.78 0.38 1.08 c0.16 0.02 0.32 0.04 0.49 0.06 z"/>
-		<path d="M6.85 18.06 c-1.26 -1.18 -2.11 -2.8 -2.32 -4.58 l-1.51 0.01 c0.01 0.12 0.03 0.25 0.04 0.37 c0.3 0.21 0.74 0.33 1.08 0.38 c0.06 0.28 0.13 0.56 0.22 0.84 c-0.27 0.22 -0.59 0.54 -0.75 0.87 c0.12 0.31 0.26 0.6 0.42 0.89 c0.35 0.09 0.8 0.05 1.14 -0.02 c0.15 0.25 0.32 0.48 0.5 0.71 c-0.18 0.3 -0.37 0.71 -0.41 1.07 c0.12 0.14 0.25 0.27 0.39 0.41 l1.19 -0.94 z"/>
-	</g>
-	<g class="outline">
-		<polyline points="12,13.09 12,16.67 17,15.02 17,8.98 13.43,10.01"/>
-		<polyline points="12,13.09 12,16.67 7,15.02 7,13.09"/>
-		<polyline points="12,7.5 17,8.98 13.43,10.01"/>
-	</g>
-	<g class="outline strong">
-		<path d="M2.5 11.53 c-0.22 0.39 0.02 0.87 0.5 0.87 l10 -0.05 c0.48 0 0.73 -0.47 0.5 -0.86 l-5 -8.61 c-0.21 -0.37 -0.79 -0.36 -1 0 l-5 8.66 z"/>
-		<line x1="8" y1="4.89" x2="8" y2="8.89"/>
-		<line x1="8" y1="10.09" x2="8" y2="10.59"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-sys:Deviation_affects_Function
@@ -681,8 +823,16 @@ cas-sys:Deviation_affects_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -701,8 +851,16 @@ cas-sys:Deviation_appliesTo_BendingSpecification
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:BendingSpecification ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -717,8 +875,16 @@ cas-sys:Deviation_appliesTo_Cleanliness
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Cleanliness ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -733,8 +899,16 @@ cas-sys:Deviation_appliesTo_Gearing
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Gearing ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -749,8 +923,16 @@ cas-sys:Deviation_appliesTo_HeatTreatedArea
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:HeatTreatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -765,8 +947,16 @@ cas-sys:Deviation_appliesTo_Hole
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Hole ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -781,8 +971,16 @@ cas-sys:Deviation_appliesTo_JoiningElement
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:JoiningElement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -797,8 +995,16 @@ cas-sys:Deviation_appliesTo_KinematicJoint
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:KinematicJoint ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -813,8 +1019,16 @@ cas-sys:Deviation_appliesTo_LubriatedArea
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:LubriatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -829,8 +1043,16 @@ cas-sys:Deviation_appliesTo_MarkingLabeling
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MarkingLabeling ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -845,8 +1067,16 @@ cas-sys:Deviation_appliesTo_ModelAnnotation
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:ModelAnnotation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -861,8 +1091,16 @@ cas-sys:Deviation_appliesTo_PaintedCoatedArea
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:PaintedCoatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -877,8 +1115,16 @@ cas-sys:Deviation_appliesTo_SystemComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -893,8 +1139,16 @@ cas-sys:Deviation_appliesTo_Thread
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Thread ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -909,8 +1163,16 @@ cas-sys:Deviation_causedBy_Event
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Event ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -929,8 +1191,16 @@ cas-sys:Deviation_causes_Deviation
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -949,8 +1219,16 @@ cas-sys:Deviation_detectedBy_Task
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Task ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -969,8 +1247,16 @@ cas-sys:Deviation_partOf_Deviation
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -989,8 +1275,16 @@ cas-sys:Deviation_preventedBy_Task
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Task ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1009,8 +1303,16 @@ cas-sys:Deviation_specializes_Deviation
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1029,8 +1331,16 @@ cas-sys:Deviation_usedIn_Deviation
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1049,18 +1359,39 @@ cas-sys:SystemComponent
 	rdfs:subClassOf
 		cas:Entity ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/dateTime> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/revision> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:someValuesFrom xsd:string ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:someValuesFrom xsd:string ;
 		]
 		;
 	rdfs:label
@@ -1078,24 +1409,6 @@ cas-sys:SystemComponent
 		"Represents a generic component of a system"@en ,
 		"Repräsentiert eine generische Systemkomponente"@de
 		;
-	cas:color "#56D8DE" ;
-	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
-	<g class="outline">
-		<rect x="3" y="3" width="8" height="3"/>
-		<rect x="10" y="18" width="8" height="3"/>
-		<line x1="11.5" y1="9.5" x2="19.5" y2="9.5"/>
-		<line x1="11.5" y1="12.5" x2="19.5" y2="12.5"/>
-		<line x1="11.5" y1="14.5" x2="19.5" y2="14.5"/>
-		<polyline points="10,12 7,12 7,6"/>
-		<polyline points="10,19.5 7,19.5 7,12"/>
-	</g>
-	<g class="fill transparent outline">
-		<rect x="10" y="8" width="11" height="3"/>
-		<rect x="10" y="11" width="11" height="5"/>
-	</g>
-</svg>
-''' ;
 	.
 
 cas-sys:SystemComponent_fulfils_Requirement
@@ -1103,8 +1416,16 @@ cas-sys:SystemComponent_fulfils_Requirement
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Requirement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1123,8 +1444,16 @@ cas-sys:SystemComponent_implements_Function
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1143,8 +1472,16 @@ cas-sys:SystemComponent_ownedBy_Actor
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Actor ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1163,8 +1500,16 @@ cas-sys:SystemComponent_partOf_SystemComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1183,8 +1528,16 @@ cas-sys:SystemComponent_provides_ComponentInterface
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1199,8 +1552,16 @@ cas-sys:SystemComponent_specializes_SystemComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label
@@ -1219,8 +1580,16 @@ cas-sys:SystemComponent_usedIn_SystemComponent
 	rdfs:subClassOf
 		cas:Relationship ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		] ,
 		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 		]
 		;
 	rdfs:label

@@ -1,10 +1,12 @@
+# imports: https://www.omg.org/spec/CASCaRA/metamodel/
 # imports: https://www.omg.org/spec/CASCaRA/references/
 # imports: https://www.omg.org/spec/Commons/AboutCommons/
 
-@prefix : <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/> .
+@prefix : <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/> .
 @prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
 @prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
-@prefix cas-vv: <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/> .
+@prefix cas-sw: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/> .
+@prefix cas-sys: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
 @prefix cmns-abt: <https://www.omg.org/spec/Commons/AboutCommons/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -13,14 +15,13 @@
 @prefix qudt: <http://qudt.org/schema/qudt/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix unit: <http://qudt.org/vocab/unit/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/>
+<https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/>
 	a owl:Ontology ;
-	rdfs:label "Domain Ontology Shapes Graph" ;
+	rdfs:label "Domain Ontology" ;
 	dcterms:abstract "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice." ;
 	dcterms:contributor
 		"Alvarez Rodriguez, José Maria, UC3 Madrid" ,
@@ -86,7 +87,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-11-03T18:00:52.52Z" ;
+	dcterms:created "2026-11-25T10:11:17.17Z" ;
 	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
 Copyright (c) 2024-2026 :em engineering methods AG
 Copyright (c) 2024-2026 88solutions
@@ -146,28 +147,100 @@ Copyright (c) 2019-2026 ZF Friedrichshafen
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT""" ;
-	dcterms:title "CASCaRA Domain Ontology Shapes Graph" ;
+	dcterms:title "CASCaRA Domain Ontology" ;
 	owl:imports
+		<https://www.omg.org/spec/CASCaRA/metamodel/> ,
 		<https://www.omg.org/spec/CASCaRA/references/> ,
 		<https://www.omg.org/spec/Commons/AboutCommons/>
 		;
 	owl:version "20261101" ;
-	owl:versionIRI cas-vv:20261101 ;
-	owl:imports <https://www.omg.org/spec/CASCaRA/metamodel/> ;
+	owl:versionIRI cas-sw:20261101 ;
 	.
 
-cas-vv:ProductValidation_Shape
-	a sh:NodeShape ;
-	sh:targetClass cas-vv:ProductValidation ;
+cas-sw:SoftwareClass
+	a owl:Class ;
+	rdfs:subClassOf cas-sys:SystemComponent ;
+	rdfs:label
+		"Software Class"@en ,
+		"Software-Klasse"@de
+		;
+	dcterms:modified "2026-08-16T18:39:19.19Z"^^xsd:dateTime ;
+	dcterms:source
+		cas-ref:ISO-IEC-19513 ,
+		cas-ref:ISO-IEC-20246
+		;
+	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
+	skos:definition
+		"A class in source code that represents a logical collection data and functions"@en ,
+		"Eine Klasse im Quellcode, die eine logische Sammlung von Daten und Funktionen darstellt"@de
+		;
 	.
 
-cas-vv:ProductVerification_Shape
-	a sh:NodeShape ;
-	sh:targetClass cas-vv:ProductVerification ;
+cas-sw:SoftwareComponent
+	a owl:Class ;
+	rdfs:subClassOf cas-sys:SystemComponent ;
+	rdfs:label
+		"Software Component"@en ,
+		"Softwarekomponente"@de
+		;
+	dcterms:modified "2026-08-16T18:39:20.20Z"^^xsd:dateTime ;
+	dcterms:source
+		cas-ref:DO-297 ,
+		cas-ref:ISO-IEC-20246 ,
+		cas-ref:ISO-IEC-IEEE-29119-1
+		;
+	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
+	skos:definition
+		"A compiled component of software to be used in a product, i. e. executable or library"@en ,
+		"Eine kompilierte Softwarekomponente, die in einem Produkt verwendet werden soll, d. h. eine ausführbare Datei oder Bibliothek"@de
+		;
 	.
 
-cas-vv:Simulation_Shape
-	a sh:NodeShape ;
-	sh:targetClass cas-vv:Simulation ;
+cas-sw:SoftwareInterface
+	a owl:Class ;
+	rdfs:subClassOf cas-sys:ComponentInterface ;
+	rdfs:label
+		"Software Interface"@en ,
+		"Software-Schnittstelle"@de
+		;
+	dcterms:modified "2026-08-16T18:39:19.19Z"^^xsd:dateTime ;
+	dcterms:source
+		cas-ref:DO-297 ,
+		cas-ref:ISO-IEC-20246 ,
+		cas-ref:ISO-IEC-IEEE-29119-1
+		;
+	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
+	skos:definition
+		"An interface in source code that allows a class to interact with other components of a software"@en ,
+		"Eine Schnittstelle im Quellcode, die es einer Klasse ermöglicht, mit anderen Komponenten einer Software zu interagieren"@de
+		;
+	.
+
+cas-sw:SoftwareInterface_partOf_SoftwareComponent
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sw:SoftwareComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sw:SoftwareInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Software Interface part of Software Component"@en ,
+		"Software-Schnittstelle Bestandteil von Softwarekomponente"@de
+		;
+	dcterms:modified "2024-08-06T00:00:00.00Z"^^xsd:dateTime ;
+	skos:definition
+		"Parent software component"@en ,
+		"Übergeordnete Softwarekomponente"@de
+		;
 	.
 

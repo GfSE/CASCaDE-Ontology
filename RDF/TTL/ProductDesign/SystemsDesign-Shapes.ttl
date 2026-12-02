@@ -89,7 +89,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-11-25T10:11:17.17Z" ;
+	dcterms:created "2026-11-26T19:50:58.58Z" ;
 	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
 Copyright (c) 2024-2026 :em engineering methods AG
 Copyright (c) 2024-2026 88solutions
@@ -1244,18 +1244,21 @@ cas-sys:SystemComponent_usedIn_SystemComponent_Shape
 cas-sys:detection_Shape
 	a sh:PropertyShape ;
 	sh:datatype xsd:double ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-sys:detection ;
 	.
 
 cas-sys:occurrence_Shape
 	a sh:PropertyShape ;
 	sh:datatype xsd:double ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-sys:occurrence ;
 	.
 
 cas-sys:severity_Shape
 	a sh:PropertyShape ;
 	sh:datatype xsd:double ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-sys:severity ;
 	.
 

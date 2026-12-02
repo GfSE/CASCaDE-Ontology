@@ -89,7 +89,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-11-25T10:11:17.17Z" ;
+	dcterms:created "2026-11-26T19:50:58.58Z" ;
 	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
 Copyright (c) 2024-2026 :em engineering methods AG
 Copyright (c) 2024-2026 88solutions
@@ -2716,7 +2716,8 @@ cas-mech:Thread_specifiedBy_Reference_Shape
 
 cas-mech:bendingAngle_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:bendingAngle ;
 	.
 
@@ -2728,19 +2729,22 @@ cas-mech:classification_Shape
 
 cas-mech:density_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:density ;
 	.
 
 cas-mech:elasticLimit_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:elasticLimit ;
 	.
 
 cas-mech:elongationAtBreak_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:elongationAtBreak ;
 	.
 
@@ -2764,37 +2768,43 @@ cas-mech:hardness_Shape
 
 cas-mech:lowerTolerance_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:lowerTolerance ;
 	.
 
 cas-mech:mass_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:mass ;
 	.
 
 cas-mech:nominalValue_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:nominalValue ;
 	.
 
 cas-mech:particleDensity_Shape
 	a sh:PropertyShape ;
 	sh:datatype xsd:integer ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:particleDensity ;
 	.
 
 cas-mech:particleSize_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:particleSize ;
 	.
 
 cas-mech:pitch_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:pitch ;
 	.
 
@@ -2807,30 +2817,35 @@ cas-mech:side_Shape
 cas-mech:spacing_Shape
 	a sh:PropertyShape ;
 	sh:datatype xsd:integer ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:spacing ;
 	.
 
 cas-mech:tensileStrength_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:tensileStrength ;
 	.
 
 cas-mech:thermalExpansion_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:thermalExpansion ;
 	.
 
 cas-mech:thickness_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:thickness ;
 	.
 
 cas-mech:tipAngle_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:tipAngle ;
 	.
 
@@ -2842,13 +2857,15 @@ cas-mech:toleranceValue_Shape
 
 cas-mech:upperTolerance_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:upperTolerance ;
 	.
 
 cas-mech:volume_Shape
 	a sh:PropertyShape ;
-	sh:datatype qudt:QuantityValue ;
+	sh:class qudt:QuantityValue ;
+	sh:maxCount "1"^^xsd:integer ;
 	sh:path cas-mech:volume ;
 	.
 

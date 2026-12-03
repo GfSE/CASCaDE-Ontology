@@ -36,6 +36,8 @@
 	a owl:Ontology ;
 	rdfs:label "Process Ontology" ;
 	dcterms:abstract "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice." ;
+	dcterms:created "2026-12-03T16:03:40.40Z" ;
+	dcterms:title "CASCaRA Process Ontology" ;
 	dcterms:contributor
 		"Alvarez Rodriguez, José Maria, UC3 Madrid" ,
 		"Arslan, Serkan, INOMIC Solutions GmbH" ,
@@ -100,7 +102,6 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-11-26T19:50:58.58Z" ;
 	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
 Copyright (c) 2024-2026 :em engineering methods AG
 Copyright (c) 2024-2026 88solutions
@@ -160,14 +161,13 @@ Copyright (c) 2019-2026 ZF Friedrichshafen
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT""" ;
-	dcterms:title "CASCaRA Process Ontology" ;
 	owl:imports
 		<https://www.omg.org/spec/CASCaRA/metamodel/> ,
 		<https://www.omg.org/spec/CASCaRA/ontology/> ,
 		<https://www.omg.org/spec/Commons/AboutCommons/>
 		;
-	owl:version "20261101" ;
-	owl:versionIRI cas-act:20261101 ;
+	owl:version "20261201" ;
+	owl:versionIRI cas-act:20261201 ;
 	.
 
 cas-act:AnalyzeDesignFailureModesAndEffectsDFmea
@@ -349,7 +349,7 @@ cas-act:LongTermArchiving
 
 cas-act:LongTermArchivingLongTermArchiving
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Langzeitarchivierung"@de ,
 		"Long-Term Archiving"@en
 		;
@@ -424,7 +424,7 @@ cas-act:ManufacturingSupplyChain
 
 <https://www.omg.org/spec/CASCaRA/activities/ManufacturingSupplyChain/PackagingLogisticsPackagingLogistics>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Packaging & Logistics"@en ,
 		"Verpackung & Logistik"@de
 		;
@@ -451,7 +451,7 @@ cas-act:ManufacturingSupplyChain
 
 <https://www.omg.org/spec/CASCaRA/activities/ManufacturingSupplyChain/PartsManufacturingPartsManufacturing>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Parts Manufacturing"@en ,
 		"Teilefertigung"@de
 		;
@@ -482,7 +482,7 @@ cas-act:ManufacturingSupplyChain
 
 <https://www.omg.org/spec/CASCaRA/activities/ManufacturingSupplyChain/ProductAssemblyProductAssembly>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Montage"@de ,
 		"Product Assembly"@en
 		;
@@ -510,7 +510,7 @@ cas-act:ManufacturingSupplyChain
 
 <https://www.omg.org/spec/CASCaRA/activities/ManufacturingSupplyChain/QualityInspectionQualityInspection>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Quality Inspection"@en ,
 		"Qualitätskontrolle"@de
 		;
@@ -664,7 +664,7 @@ cas-act:Procurement
 
 cas-act:ProcurementProcurement
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Beschaffung"@de ,
 		"Procurement"@en
 		;
@@ -735,7 +735,7 @@ Description based on: https://cio-wiki.org/wiki/Product_Development"""@en ;
 
 cas-con:AnalyzeDesignFailureModesAndEffectsDFmeaAnalyzeDesignFailureModesAndEffectsDFmea
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Analyze design failure modes and effects (D-FMEA)"@en ,
 		"Fehlermöglichkeiten und -einfluss analysieren (D-FMEA)"@de
 		;
@@ -752,7 +752,7 @@ cas-con:AnalyzeDesignFailureModesAndEffectsDFmeaAnalyzeDesignFailureModesAndEffe
 
 cas-con:AssessFunctionalSafetyAssessFunctionalSafety
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Assess functional safety"@en ,
 		"Funktionale Sicherheit bewerten"@de
 		;
@@ -779,7 +779,7 @@ cas-con:AssessFunctionalSafetyAssessFunctionalSafety
 
 cas-con:BusinessOrMissionAnalysisBusinessOrMissionAnalysis
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Business or Mission Analysis"@en ,
 		"Geschäfts- oder Einsatzanalyse"@de
 		;
@@ -791,7 +791,7 @@ cas-con:BusinessOrMissionAnalysisBusinessOrMissionAnalysis
 
 cas-con:DefineSystemsArchitectureDefineSystemsArchitecture
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Define systems Architecture"@en ,
 		"Systemarchitektur definieren"@de
 		;
@@ -812,7 +812,7 @@ cas-con:DefineSystemsArchitectureDefineSystemsArchitecture
 
 cas-con:RequirementsEngineeringRequirementsEngineering
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Anforderungsmanagement"@de ,
 		"Requirements Engineering"@en
 		;
@@ -825,7 +825,7 @@ cas-con:RequirementsEngineeringRequirementsEngineering
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ProductDesign/ElectricalElectronicalDesignElectricalElectronicalDesign>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Electrical/Electronical Design"@en ,
 		"Elektrik-/Elektronikentwicklung"@de
 		;
@@ -854,7 +854,7 @@ cas-con:RequirementsEngineeringRequirementsEngineering
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ProductDesign/ElectricalMechanicalDesignCollaborationElectricalMechanicalDesignCollaboration>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Electrical/Mechanical Design Collaboration"@en ,
 		"Zusammenarbeit Elektrik/Mechanik-Konstruktion"@de
 		;
@@ -869,7 +869,7 @@ cas-con:RequirementsEngineeringRequirementsEngineering
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ProductDesign/MechanicalDesignMechanicalDesign>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Mechanical Design"@en ,
 		"Mechanische Konstruktion"@de
 		;
@@ -909,7 +909,7 @@ cas-con:RequirementsEngineeringRequirementsEngineering
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ProductDesign/SoftwareEngineeringSoftwareEngineering>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Software Engineering"@en ,
 		"Softwareentwicklung"@de
 		;
@@ -941,7 +941,7 @@ cas-con:RequirementsEngineeringRequirementsEngineering
 
 cas-ver:PerformAndDocumentSimulationPerformAndDocumentSimulation
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Perform and document Simulation"@en ,
 		"Simulation durchführen und dokumentieren"@de
 		;
@@ -964,7 +964,7 @@ cas-ver:PerformAndDocumentSimulationPerformAndDocumentSimulation
 
 cas-ver:PlanAndPrepareSimulationPlanAndPrepareSimulation
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Plan and prepare Simulation"@en ,
 		"Simulation planen und vorbereiten"@de
 		;
@@ -1018,7 +1018,7 @@ cas-ver:PlanAndPrepareSimulationPlanAndPrepareSimulation
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/VerificationValidationUsingTest/PerformAndDocumentTestingPerformAndDocumentTesting>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Perform and document Testing"@en ,
 		"Versuch durchführen und dokumentieren"@de
 		;
@@ -1040,7 +1040,7 @@ cas-ver:PlanAndPrepareSimulationPlanAndPrepareSimulation
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/VerificationValidationUsingTest/PrepareTestingPrepareTesting>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Prepare Testing"@en ,
 		"Versuch vorbereiten"@de
 		;
@@ -1105,7 +1105,7 @@ cas-act:ProductLineEngineering
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductLineEngineering/DefineProductAssetInstanceConfigurabilitySpaceDefineProductAssetInstanceConfigurabilitySpace>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Define product asset instance configurability space"@en ,
 		"Konfigurationsraum der Produktinstanz definieren"@de
 		;
@@ -1119,7 +1119,7 @@ cas-act:ProductLineEngineering
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductLineEngineering/DefineProductAssetInstanceDefineProductAssetInstance>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Define product asset instance"@en ,
 		"Produktausprägung definieren"@de
 		;
@@ -1133,7 +1133,7 @@ cas-act:ProductLineEngineering
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductLineEngineering/DefineProductLineDefineProductLine>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Define product line"@en ,
 		"Produktlinie definieren"@de
 		;
@@ -1162,7 +1162,7 @@ cas-act:ProductOperation
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductOperation/DisassemblyRecyclingDisassemblyRecycling>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Disassembly & Recycling"@en ,
 		"Zerlegung & Recycling"@de
 		;
@@ -1188,7 +1188,7 @@ cas-act:ProductOperation
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductOperation/MaintenanceServiceMaintenanceService>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Maintenance & Service"@en ,
 		"Wartung & Instandhaltung"@de
 		;
@@ -1215,7 +1215,7 @@ cas-act:ProductOperation
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductOperation/ProductUsageProductUsage>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Product Usage"@en ,
 		"Produktnutzung"@de
 		;
@@ -1264,7 +1264,7 @@ Source: https://en.wikipedia.org/wiki/Manufacturing_engineering"""@en ;
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductionDevelopment/CostCalculationCostCalculation>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Cost Calculation"@en ,
 		"Kostenkalkulation"@de
 		;
@@ -1303,7 +1303,7 @@ Source: https://en.wikipedia.org/wiki/Manufacturing_engineering"""@en ;
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductionDevelopment/InspectionPlanningInspectionPlanning>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Inspection Planning"@en ,
 		"Prüfplanung"@de
 		;
@@ -1342,7 +1342,7 @@ Source: https://en.wikipedia.org/wiki/Manufacturing_engineering"""@en ;
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductionDevelopment/PerformProductionFailureModesAndEffectsPFmeaPerformProductionFailureModesAndEffectsPFmea>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Perform production failure modes and effects (P-FMEA)"@en ,
 		"Produktions-Fehlermöglichkeits- und Einflussanalyse durchführen (P-FMEA)"@de
 		;
@@ -1354,7 +1354,7 @@ Source: https://en.wikipedia.org/wiki/Manufacturing_engineering"""@en ;
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductionDevelopment/PlantLayoutPlantLayout>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Fabriklayout"@de ,
 		"Plant Layout"@en
 		;
@@ -1380,7 +1380,7 @@ Source: https://en.wikipedia.org/wiki/Manufacturing_engineering"""@en ;
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductionDevelopment/ProcessPlanningProcessPlanning>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Process Planning"@en ,
 		"Prozessplanung"@de
 		;
@@ -1416,7 +1416,7 @@ Source: https://en.wikipedia.org/wiki/Manufacturing_engineering"""@en ;
 
 <https://www.omg.org/spec/CASCaRA/activities/ProductionDevelopment/ToolsEquipmentDesignToolsEquipmentDesign>
 	a cas:Activity ;
-	dc:title
+	dcterms:title
 		"Tools & Equipment Design"@en ,
 		"Werkzeug- & Vorrichtungsbau"@de
 		;

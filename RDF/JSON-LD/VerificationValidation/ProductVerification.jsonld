@@ -1,0 +1,2608 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "cas": "https://www.omg.org/spec/CASCaRA/metamodel/",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "qudt": "http://qudt.org/schema/qudt/",
+    "unit": "http://qudt.org/vocab/unit/",
+    "quantitykind": "http://qudt.org/vocab/quantitykind/",
+    "": "https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/",
+    "cmns-abt": "https://www.omg.org/spec/Commons/AboutCommons/",
+    "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
+    "cas-ver": "https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/",
+    "cas-mech": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/",
+    "cas-ctx": "https://www.omg.org/spec/CASCaRA/ontology/ContextElements/",
+    "cas-man": "https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/",
+    "cas-org": "https://www.omg.org/spec/CASCaRA/ontology/Organization/"
+  },
+  "@graph": [
+    {
+      "@id": "",
+      "@type": "owl:Ontology",
+      "owl:imports": [
+        {
+          "@id": "cas:"
+        },
+        {
+          "@id": "cmns-abt:"
+        },
+        {
+          "@id": "cas-ref:"
+        }
+      ],
+      "rdfs:label": {
+        "@value": "Domain Ontology"
+      },
+      "dcterms:title": {
+        "@value": "CASCaRA Domain Ontology"
+      },
+      "dcterms:abstract": {
+        "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
+      },
+      "dcterms:created": {
+        "@value": "2026-12-03T16:07:03.03Z"
+      },
+      "owl:versionIRI": {
+        "@id": "20261201"
+      },
+      "owl:version": {
+        "@value": "20261201"
+      },
+      "dcterms:license": {
+        "@value": "CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA\nCopyright (c) 2024-2026 :em engineering methods AG\nCopyright (c) 2024-2026 88solutions\nCopyright (c) 2024-2026 Aerospace Corp.\nCopyright (c) 2024-2026 Airbus Operations GmbH\nCopyright (c) 2024-2026 ATLAS Elektronik\nCopyright (c) 2024-2026 The Boeing Company\nCopyright (c) 2024-2026 enso managers GmbH\nCopyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering\nCopyright (c) 2024-2026 INCOSE\nCopyright (c) 2024-2026 INOMIC Solutions GmbH\nCopyright (c) 2024-2026 Intuitive AI\nCopyright (c) 2024-2026 Manfred Harms Consulting\nCopyright (c) 2024-2026 ModelAlchemy Consulting\nCopyright (c) 2024-2026 Modern Technology Solutions, Inc.\nCopyright (c) 2024-2026 oose eG\nCopyright (c) 2024-2025 PDES, Inc.\nCopyright (c) 2024-2026 PROSTEP AG\nCopyright (c) 2024-2026 prostep ivip Association\nCopyright (c) 2024-2026 PSG Prime Solutions Group\nCopyright (c) 2024-2026 Division of Design of Cyber-Physical Systems\nCopyright (c) 2024-2026 Collins Aerospace\nCopyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG\nCopyright (c) 2024-2026 Thematix Partners\nCopyright (c) 2024-2026 TU Hamburg-Harburg\nCopyright (c) 2024-2026 Product and Systems Engineering Group\nCopyright (c) 2024-2026 UC3 Madrid\nCopyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie\n\nDigital Data Package Working Group: Defines use-cases and domain ontology as a foundation for CASCaRA\nCopyright (c) 2019-2026 :em engineering methods AG\nCopyright (c) 2019-2020 Airbus Operations GmbH\nCopyright (c) 2019-2026 Anark Corporation Inc.\nCopyright (c) 2026-2026 Aumovio SE\nCopyright (c) 2019-2026 AVL List\nCopyright (c) 2022-2026 The Boeing Company\nCopyright (c) 2022-2026 Robert Bosch GmbH\nCopyright (c) 2019-2022 CONWEAVER GmbH\nCopyright (c) 2019-2026 ELYSIUM Inc.\nCopyright (c) 2019-2021 Fraunhofer IESE\nCopyright (c) 2026-2026 Infineon Technologies AG\nCopyright (c) 2025-2026 INOMIC Solutions GmbH\nCopyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency\nCopyright (c) 2021-2024 John Deere GmbH & Co KG\nCopyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG\nCopyright (c) 2019-2026 Mercedes-Benz AG\nCopyright (c) 2024-2026 MTU Aero Engines AG\nCopyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG\nCopyright (c) 2019-2026 PROSTEP AG\nCopyright (c) 2025-2026 Collins Aerospace\nCopyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG\nCopyright (c) 2025-2026 Sodius Willert\nCopyright (c) 2019-2020 SSC Services GmbH\nCopyright (c) 2026-2026 T-Systems International GmbH\nCopyright (c) 2022-2026 Volkswagen AG\nCopyright (c) 2019-2026 ZF Friedrichshafen\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.\nhttps://opensource.org/licenses/MIT"
+      },
+      "dcterms:contributor": [
+        {
+          "@value": "Alvarez Rodriguez, José Maria, UC3 Madrid"
+        },
+        {
+          "@value": "Arslan, Serkan, INOMIC Solutions GmbH"
+        },
+        {
+          "@value": "Balandi, Oguzhan, T-Systems International GmbH"
+        },
+        {
+          "@value": "Baleani, Massimo, RTX Technologies, Collins Aerospace"
+        },
+        {
+          "@value": "Bassam, Hamza, oose eG"
+        },
+        {
+          "@value": "Beavin, William, The Boeing Company"
+        },
+        {
+          "@value": "Bielert, René, Dr.-Ing. h.c. F. Porsche AG"
+        },
+        {
+          "@value": "Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE"
+        },
+        {
+          "@value": "Bosse, Rolf, Mercedes-Benz AG"
+        },
+        {
+          "@value": "Burkhart, Roger, Thematix Partners"
+        },
+        {
+          "@value": "Delpeuch, Ghislain, SSC Services GmbH"
+        },
+        {
+          "@value": "Dörr, Sebastian, CONWEAVER GmbH"
+        },
+        {
+          "@value": "Engelhardt, Joachim, Sodius Willert"
+        },
+        {
+          "@value": "Esquerra, Fredwilliam, The Boeing Company"
+        },
+        {
+          "@value": "Giese, Sarah, PROSTEP Group, PROSTEP AG"
+        },
+        {
+          "@value": "Gliniorz, Stefan, Robert Bosch GmbH"
+        },
+        {
+          "@value": "Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems"
+        },
+        {
+          "@value": "Grünwald, Dr. Christian, Volkswagen AG"
+        },
+        {
+          "@value": "Haarer, Alexander, TKMS Group, ATLAS Elektronik"
+        },
+        {
+          "@value": "Hahn, Hank, The Boeing Company"
+        },
+        {
+          "@value": "Hall, Kyle, Airbus Operations GmbH"
+        },
+        {
+          "@value": "Harms, Manfred, Manfred Harms Consulting"
+        },
+        {
+          "@value": "Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency"
+        },
+        {
+          "@value": "Kaufmann, Uwe, ModelAlchemy Consulting"
+        },
+        {
+          "@value": "Kendall, Elisa, Thematix Partners"
+        },
+        {
+          "@value": "Kiehlmann, Karsten, Aumovio SE"
+        },
+        {
+          "@value": "Kirsch, Michael, :em engineering methods AG"
+        },
+        {
+          "@value": "Kirsch, Michael, PROSTEP Group, PROSTEP AG"
+        },
+        {
+          "@value": "Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen"
+        },
+        {
+          "@value": "Kleiner, Dr.-Ing. Sven, :em engineering methods AG"
+        },
+        {
+          "@value": "Klöppner, Robert, MTU Aero Engines AG"
+        },
+        {
+          "@value": "Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering"
+        },
+        {
+          "@value": "Koethe, Manfred, 88solutions"
+        },
+        {
+          "@value": "Krems, Daniel, AVL List"
+        },
+        {
+          "@value": "Lehnen, Johannes, :em engineering methods AG"
+        },
+        {
+          "@value": "Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group"
+        },
+        {
+          "@value": "Martin, James, Anark Corporation Inc."
+        },
+        {
+          "@value": "Marvin, Joe, PSG Prime Solutions Group"
+        },
+        {
+          "@value": "Mendo, Juan Carlos, The Boeing Company"
+        },
+        {
+          "@value": "Meyer, Nico, Volkswagen AG"
+        },
+        {
+          "@value": "Mogo Nem, Dr. Fabrice, :em engineering methods AG"
+        },
+        {
+          "@value": "Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Moreland, Clarence Moe, Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Mueller, Andreas, Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Nielsen, Johan, ELYSIUM Inc."
+        },
+        {
+          "@value": "Noguchi, Ryan, Aerospace Corp."
+        },
+        {
+          "@value": "Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE"
+        },
+        {
+          "@value": "Rieger, Dr. Viola, Infineon Technologies AG"
+        },
+        {
+          "@value": "Rivett, Pete, Intuitive AI"
+        },
+        {
+          "@value": "Sauvage, Michel, Airbus Operations GmbH"
+        },
+        {
+          "@value": "Schmied, Torsten, PROSTEP Group, PROSTEP AG"
+        },
+        {
+          "@value": "Schopper, Dominik, Mercedes-Benz AG"
+        },
+        {
+          "@value": "Spreier, Phil, ELYSIUM Inc."
+        },
+        {
+          "@value": "Stoib, Martin, Kromberg & Schubert Automotive GmbH & Co. KG"
+        },
+        {
+          "@value": "Stürken, Dr. Momme, Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Tazir, Nora, prostep ivip Association"
+        },
+        {
+          "@value": "Tonelli, Cecilia, RTX Technologies, Collins Aerospace"
+        },
+        {
+          "@value": "von Dungern, Dr. Oskar, enso managers GmbH"
+        },
+        {
+          "@value": "von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
+        },
+        {
+          "@value": "Weilkiens, Tim, oose eG"
+        },
+        {
+          "@value": "Weimer, Henrik, Airbus Operations GmbH"
+        },
+        {
+          "@value": "Williams, Mark, INCOSE"
+        }
+      ]
+    },
+    {
+      "@id": "VerificationCharacteristic",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos5254"
+        },
+        {
+          "@id": "_:autos5255"
+        },
+        {
+          "@id": "_:autos5256"
+        },
+        {
+          "@id": "_:autos5257"
+        },
+        {
+          "@id": "_:autos5314"
+        },
+        {
+          "@id": "cas:Entity"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Represents a characteristic that must be inspected to ensure product function."
+        },
+        {
+          "@language": "de",
+          "@value": "Stellt ein Merkmal dar, das geprüft werden muss, um die Funktion des Produkts zu gewährleisten."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-23T08:01:31.31Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      },
+      "dcterms:source": [
+        {
+          "@id": "cas-ref:ISO-7533"
+        },
+        {
+          "@id": "cas-ref:VDA-231-300"
+        },
+        {
+          "@id": "cas-ref:DIN-23601"
+        }
+      ]
+    },
+    {
+      "@id": "_:autos5254",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "_:autos5255",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/number"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "_:autos5256",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/title"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "_:autos5257",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/description"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "_:autos5314",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/type"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "VerificationPlan",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos5254"
+        },
+        {
+          "@id": "_:autos5255"
+        },
+        {
+          "@id": "_:autos5256"
+        },
+        {
+          "@id": "_:autos5257"
+        },
+        {
+          "@id": "_:autos5314"
+        },
+        {
+          "@id": "_:autos5339"
+        },
+        {
+          "@id": "cas:Entity"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Plan"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsplan"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Specifies what characteristics must be inspected using which equipment for which purpose."
+        },
+        {
+          "@language": "de",
+          "@value": "Legt fest, welche Merkmale mit welchen Geräten zu welchem Zweck geprüft werden müssen."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-05-16T06:34:40.4Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      },
+      "dcterms:source": [
+        {
+          "@id": "cas-ref:DIN-23601"
+        },
+        {
+          "@id": "cas-ref:ISO-22514-7"
+        }
+      ]
+    },
+    {
+      "@id": "_:autos5339",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/revision"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "VerificationResource",
+      "@type": "owl:Class",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Resource"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmittel"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Represents a mechanical component used as an inspection resource"
+        },
+        {
+          "@language": "de",
+          "@value": "Repräsentiert eine mechanische Komponente, die als Prüfmittel verwendet wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-23T22:35:17.17Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:subClassOf": {
+        "@id": "cas-mech:MechanicalComponent"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      },
+      "dcterms:source": {
+        "@id": "cas-ref:DIN-23601"
+      }
+    },
+    {
+      "@id": "VerificationRun",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos5254"
+        },
+        {
+          "@id": "_:autos5255"
+        },
+        {
+          "@id": "_:autos5256"
+        },
+        {
+          "@id": "_:autos5257"
+        },
+        {
+          "@id": "_:autos5314"
+        },
+        {
+          "@id": "_:autos5733"
+        },
+        {
+          "@id": "cas:Entity"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Run"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationslauf"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Represents an inspection run that collects inspection results for each inspection characteristic allocated to an inspection plan."
+        },
+        {
+          "@language": "de",
+          "@value": "Repräsentiert einen Prüflauf, der Prüfergebnisse für jedes einem Prüfplan zugeordnete Prüfmerkmal sammelt."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-12-25T07:19:58.58Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      }
+    },
+    {
+      "@id": "_:autos5733",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/dateTime"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "VerificationResult",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos5254"
+        },
+        {
+          "@id": "_:autos5255"
+        },
+        {
+          "@id": "_:autos5256"
+        },
+        {
+          "@id": "_:autos5257"
+        },
+        {
+          "@id": "_:autos5314"
+        },
+        {
+          "@id": "_:autos6528"
+        },
+        {
+          "@id": "cas:Entity"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Result"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsergebnis"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Represents an inspection result for an inspection criterium"
+        },
+        {
+          "@language": "de",
+          "@value": "Repräsentiert ein Prüfergebnis für ein Prüfkriterium"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-05-16T06:34:03.03Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      },
+      "dcterms:source": [
+        {
+          "@id": "cas-ref:ISO-20170"
+        },
+        {
+          "@id": "cas-ref:ISO-22514-2"
+        },
+        {
+          "@id": "cas-ref:ISO-22514-6"
+        }
+      ]
+    },
+    {
+      "@id": "_:autos6528",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "deviation"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "deviation",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Deviation"
+        },
+        {
+          "@language": "de",
+          "@value": "Abweichung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Deviation from specification"
+        },
+        {
+          "@language": "de",
+          "@value": "Abweichung von der Spezifikation"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2023-04-18T06:49:29.29Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:subPropertyOf": {
+        "@id": "cas:Property"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_partOf_VerificationPlan",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6416"
+        },
+        {
+          "@id": "_:autos6418"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic part of Verification Plan"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal Bestandteil von Verifikationsplan"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Parent verification plan this characteristic is allocated to"
+        },
+        {
+          "@language": "de",
+          "@value": "Übergeordneter Verifikationsplan"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-11-01T20:54:56.56Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6416",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6418",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationPlan"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_usedIn_VerificationCharacteristic",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6420"
+        },
+        {
+          "@id": "_:autos6422"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic used in Verification Characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verwendet in Verifikationsmerkmal"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Context element of the usage"
+        },
+        {
+          "@language": "de",
+          "@value": "Kontext-Element der Verwendung"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-04-01T20:29:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6420",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6422",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_specifiedBy_Reference",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6424"
+        },
+        {
+          "@id": "_:autos6426"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic specified by Reference"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal spezifiziert durch Referenz"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Reference specifying this element"
+        },
+        {
+          "@language": "de",
+          "@value": "Referenz die dieses Element spezifiziert"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-08-13T14:26:51.51Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6424",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6426",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-ctx:Reference"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_Datum",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6428"
+        },
+        {
+          "@id": "_:autos6430"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Datum"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Bezug"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6428",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6430",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Datum"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_GeometricTolerance",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6432"
+        },
+        {
+          "@id": "_:autos6434"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Geometric Tolerance"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Geometrische Toleranz"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6432",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6434",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:GeometricTolerance"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_LinearDimension",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6436"
+        },
+        {
+          "@id": "_:autos6438"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Linear Dimension"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Lineares Größenmaß"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6436",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6438",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:LinearDimension"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_AngularDimension",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6440"
+        },
+        {
+          "@id": "_:autos6442"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Angular Dimension"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Winkelgrößenmaß"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6440",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6442",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:AngularDimension"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_SurfaceTexture",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6444"
+        },
+        {
+          "@id": "_:autos6446"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Surface Texture"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Oberflächenbeschaffenheit"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6444",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6446",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:SurfaceTexture"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_Hole",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6448"
+        },
+        {
+          "@id": "_:autos6450"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Hole"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Bohrung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6448",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6450",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Hole"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_Thread",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6452"
+        },
+        {
+          "@id": "_:autos6454"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Thread"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Gewinde"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6452",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6454",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Thread"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_Gearing",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6456"
+        },
+        {
+          "@id": "_:autos6458"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Gearing"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Verzahnung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6456",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6458",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Gearing"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_KinematicMechanism",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6460"
+        },
+        {
+          "@id": "_:autos6462"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Kinematic Mechanism"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Kinematischer Mechanismus"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6460",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6462",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:KinematicMechanism"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_KinematicJoint",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6464"
+        },
+        {
+          "@id": "_:autos6466"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Kinematic Joint"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Kinematisches Gelenk"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6464",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6466",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:KinematicJoint"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_KinematicSensor",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6468"
+        },
+        {
+          "@id": "_:autos6470"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Kinematic Sensor"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Kinematischer Sensor"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6468",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6470",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:KinematicSensor"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_JoiningElement",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6472"
+        },
+        {
+          "@id": "_:autos6474"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Joining Element"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Fügeverbindung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6472",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6474",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:JoiningElement"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_PaintedCoatedArea",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6476"
+        },
+        {
+          "@id": "_:autos6478"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Painted & Coated Area"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Lackierter & Beschichteter Bereich"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6476",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6478",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:PaintedCoatedArea"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_MarkingLabeling",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6480"
+        },
+        {
+          "@id": "_:autos6482"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Marking & Labeling"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Markierung & Beschriftung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6480",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6482",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:MarkingLabeling"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_HeatTreatedArea",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6484"
+        },
+        {
+          "@id": "_:autos6486"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Heat-treated Area"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Wärmebehandelter Bereich"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6484",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6486",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:HeatTreatedArea"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_BendingSpecification",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6488"
+        },
+        {
+          "@id": "_:autos6490"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Bending Specification"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Biegespezifikation"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6488",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6490",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:BendingSpecification"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_Cleanliness",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6492"
+        },
+        {
+          "@id": "_:autos6494"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Cleanliness"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Sauberkeit"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6492",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6494",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Cleanliness"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_verifies_LubriatedArea",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6496"
+        },
+        {
+          "@id": "_:autos6498"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic verifies Lubriated Area"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verifiziert Schmierbereich"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function verified by this verification characteristic"
+        },
+        {
+          "@language": "de",
+          "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6496",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6498",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:LubriatedArea"
+      }
+    },
+    {
+      "@id": "VerificationCharacteristic_uses_VerificationResource",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6500"
+        },
+        {
+          "@id": "_:autos6502"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Characteristic uses Verification Resource"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmerkmal verwendet Verifikationsmittel"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2024-08-05T21:48:00Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6500",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationCharacteristic"
+      }
+    },
+    {
+      "@id": "_:autos6502",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationResource"
+      }
+    },
+    {
+      "@id": "VerificationPlan_partOf_VerificationPlan",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6504"
+        },
+        {
+          "@id": "_:autos6506"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Plan part of Verification Plan"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsplan Bestandteil von Verifikationsplan"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Parent element"
+        },
+        {
+          "@language": "de",
+          "@value": "Übergeordnetes Element"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-04-01T20:29:10.1Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6504",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationPlan"
+      }
+    },
+    {
+      "@id": "_:autos6506",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationPlan"
+      }
+    },
+    {
+      "@id": "VerificationPlan_usedIn_VerificationPlan",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6508"
+        },
+        {
+          "@id": "_:autos6510"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Plan used in Verification Plan"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsplan verwendet in Verifikationsplan"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Context element of the usage"
+        },
+        {
+          "@language": "de",
+          "@value": "Kontext-Element der Verwendung"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-04-01T20:29:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6508",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationPlan"
+      }
+    },
+    {
+      "@id": "_:autos6510",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationPlan"
+      }
+    },
+    {
+      "@id": "VerificationPlan_usedIn_ControlPlan",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6512"
+        },
+        {
+          "@id": "_:autos6514"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Plan used in Control Plan"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsplan verwendet in Kontrollplan"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Used in a control plan"
+        },
+        {
+          "@language": "de",
+          "@value": "Verwende in Kontrollplan"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2024-11-14T19:09:44.44Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6512",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationPlan"
+      }
+    },
+    {
+      "@id": "_:autos6514",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-man:ControlPlan"
+      }
+    },
+    {
+      "@id": "VerificationResource_specifiedBy_Reference",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6516"
+        },
+        {
+          "@id": "_:autos6518"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Resource specified by Reference"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsmittel spezifiziert durch Referenz"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Reference specifying this element"
+        },
+        {
+          "@language": "de",
+          "@value": "Referenz die dieses Element spezifiziert"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-08-13T14:26:51.51Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6516",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationResource"
+      }
+    },
+    {
+      "@id": "_:autos6518",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-ctx:Reference"
+      }
+    },
+    {
+      "@id": "VerificationRun_ownedBy_Actor",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6520"
+        },
+        {
+          "@id": "_:autos6522"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Run owned by Actor"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationslauf gehört Akteur"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Actor owning this element"
+        },
+        {
+          "@language": "de",
+          "@value": "Akteur, dem dieses Element gehört"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-12-28T22:21:40.4Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6520",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationRun"
+      }
+    },
+    {
+      "@id": "_:autos6522",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-org:Actor"
+      }
+    },
+    {
+      "@id": "VerificationRun_executes_VerificationPlan",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6524"
+        },
+        {
+          "@id": "_:autos6526"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Run executes Verification Plan"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationslauf führt aus Verifikationsplan"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Verification plan executed by the verification run"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsplan, den der Verifikationslauf ausführt"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2024-08-05T22:12:49.49Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6524",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationRun"
+      }
+    },
+    {
+      "@id": "_:autos6526",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationPlan"
+      }
+    },
+    {
+      "@id": "VerificationResult_partOf_VerificationRun",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6529"
+        },
+        {
+          "@id": "_:autos6531"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Verification Result part of Verification Run"
+        },
+        {
+          "@language": "de",
+          "@value": "Verifikationsergebnis Bestandteil von Verifikationslauf"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Parent verification run"
+        },
+        {
+          "@language": "de",
+          "@value": "Übergeordneter Verifikationslauf"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2024-08-05T22:14:31.31Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6529",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationResult"
+      }
+    },
+    {
+      "@id": "_:autos6531",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "VerificationRun"
+      }
+    }
+  ]
+}

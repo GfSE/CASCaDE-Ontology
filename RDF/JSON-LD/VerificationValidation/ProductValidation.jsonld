@@ -1,0 +1,970 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "cas": "https://www.omg.org/spec/CASCaRA/metamodel/",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "qudt": "http://qudt.org/schema/qudt/",
+    "unit": "http://qudt.org/vocab/unit/",
+    "quantitykind": "http://qudt.org/vocab/quantitykind/",
+    "": "https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/",
+    "cmns-abt": "https://www.omg.org/spec/Commons/AboutCommons/",
+    "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
+    "cas-val": "https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/",
+    "cas-ctx": "https://www.omg.org/spec/CASCaRA/ontology/ContextElements/",
+    "cas-arch": "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/",
+    "cas-org": "https://www.omg.org/spec/CASCaRA/ontology/Organization/"
+  },
+  "@graph": [
+    {
+      "@id": "",
+      "@type": "owl:Ontology",
+      "owl:imports": [
+        {
+          "@id": "cas:"
+        },
+        {
+          "@id": "cmns-abt:"
+        },
+        {
+          "@id": "cas-ref:"
+        }
+      ],
+      "rdfs:label": {
+        "@value": "Domain Ontology"
+      },
+      "dcterms:title": {
+        "@value": "CASCaRA Domain Ontology"
+      },
+      "dcterms:abstract": {
+        "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
+      },
+      "dcterms:created": {
+        "@value": "2026-12-03T16:07:03.03Z"
+      },
+      "owl:versionIRI": {
+        "@id": "20261201"
+      },
+      "owl:version": {
+        "@value": "20261201"
+      },
+      "dcterms:license": {
+        "@value": "CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA\nCopyright (c) 2024-2026 :em engineering methods AG\nCopyright (c) 2024-2026 88solutions\nCopyright (c) 2024-2026 Aerospace Corp.\nCopyright (c) 2024-2026 Airbus Operations GmbH\nCopyright (c) 2024-2026 ATLAS Elektronik\nCopyright (c) 2024-2026 The Boeing Company\nCopyright (c) 2024-2026 enso managers GmbH\nCopyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering\nCopyright (c) 2024-2026 INCOSE\nCopyright (c) 2024-2026 INOMIC Solutions GmbH\nCopyright (c) 2024-2026 Intuitive AI\nCopyright (c) 2024-2026 Manfred Harms Consulting\nCopyright (c) 2024-2026 ModelAlchemy Consulting\nCopyright (c) 2024-2026 Modern Technology Solutions, Inc.\nCopyright (c) 2024-2026 oose eG\nCopyright (c) 2024-2025 PDES, Inc.\nCopyright (c) 2024-2026 PROSTEP AG\nCopyright (c) 2024-2026 prostep ivip Association\nCopyright (c) 2024-2026 PSG Prime Solutions Group\nCopyright (c) 2024-2026 Division of Design of Cyber-Physical Systems\nCopyright (c) 2024-2026 Collins Aerospace\nCopyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG\nCopyright (c) 2024-2026 Thematix Partners\nCopyright (c) 2024-2026 TU Hamburg-Harburg\nCopyright (c) 2024-2026 Product and Systems Engineering Group\nCopyright (c) 2024-2026 UC3 Madrid\nCopyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie\n\nDigital Data Package Working Group: Defines use-cases and domain ontology as a foundation for CASCaRA\nCopyright (c) 2019-2026 :em engineering methods AG\nCopyright (c) 2019-2020 Airbus Operations GmbH\nCopyright (c) 2019-2026 Anark Corporation Inc.\nCopyright (c) 2026-2026 Aumovio SE\nCopyright (c) 2019-2026 AVL List\nCopyright (c) 2022-2026 The Boeing Company\nCopyright (c) 2022-2026 Robert Bosch GmbH\nCopyright (c) 2019-2022 CONWEAVER GmbH\nCopyright (c) 2019-2026 ELYSIUM Inc.\nCopyright (c) 2019-2021 Fraunhofer IESE\nCopyright (c) 2026-2026 Infineon Technologies AG\nCopyright (c) 2025-2026 INOMIC Solutions GmbH\nCopyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency\nCopyright (c) 2021-2024 John Deere GmbH & Co KG\nCopyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG\nCopyright (c) 2019-2026 Mercedes-Benz AG\nCopyright (c) 2024-2026 MTU Aero Engines AG\nCopyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG\nCopyright (c) 2019-2026 PROSTEP AG\nCopyright (c) 2025-2026 Collins Aerospace\nCopyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG\nCopyright (c) 2025-2026 Sodius Willert\nCopyright (c) 2019-2020 SSC Services GmbH\nCopyright (c) 2026-2026 T-Systems International GmbH\nCopyright (c) 2022-2026 Volkswagen AG\nCopyright (c) 2019-2026 ZF Friedrichshafen\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.\nhttps://opensource.org/licenses/MIT"
+      },
+      "dcterms:contributor": [
+        {
+          "@value": "Alvarez Rodriguez, José Maria, UC3 Madrid"
+        },
+        {
+          "@value": "Arslan, Serkan, INOMIC Solutions GmbH"
+        },
+        {
+          "@value": "Balandi, Oguzhan, T-Systems International GmbH"
+        },
+        {
+          "@value": "Baleani, Massimo, RTX Technologies, Collins Aerospace"
+        },
+        {
+          "@value": "Bassam, Hamza, oose eG"
+        },
+        {
+          "@value": "Beavin, William, The Boeing Company"
+        },
+        {
+          "@value": "Bielert, René, Dr.-Ing. h.c. F. Porsche AG"
+        },
+        {
+          "@value": "Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE"
+        },
+        {
+          "@value": "Bosse, Rolf, Mercedes-Benz AG"
+        },
+        {
+          "@value": "Burkhart, Roger, Thematix Partners"
+        },
+        {
+          "@value": "Delpeuch, Ghislain, SSC Services GmbH"
+        },
+        {
+          "@value": "Dörr, Sebastian, CONWEAVER GmbH"
+        },
+        {
+          "@value": "Engelhardt, Joachim, Sodius Willert"
+        },
+        {
+          "@value": "Esquerra, Fredwilliam, The Boeing Company"
+        },
+        {
+          "@value": "Giese, Sarah, PROSTEP Group, PROSTEP AG"
+        },
+        {
+          "@value": "Gliniorz, Stefan, Robert Bosch GmbH"
+        },
+        {
+          "@value": "Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems"
+        },
+        {
+          "@value": "Grünwald, Dr. Christian, Volkswagen AG"
+        },
+        {
+          "@value": "Haarer, Alexander, TKMS Group, ATLAS Elektronik"
+        },
+        {
+          "@value": "Hahn, Hank, The Boeing Company"
+        },
+        {
+          "@value": "Hall, Kyle, Airbus Operations GmbH"
+        },
+        {
+          "@value": "Harms, Manfred, Manfred Harms Consulting"
+        },
+        {
+          "@value": "Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency"
+        },
+        {
+          "@value": "Kaufmann, Uwe, ModelAlchemy Consulting"
+        },
+        {
+          "@value": "Kendall, Elisa, Thematix Partners"
+        },
+        {
+          "@value": "Kiehlmann, Karsten, Aumovio SE"
+        },
+        {
+          "@value": "Kirsch, Michael, :em engineering methods AG"
+        },
+        {
+          "@value": "Kirsch, Michael, PROSTEP Group, PROSTEP AG"
+        },
+        {
+          "@value": "Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen"
+        },
+        {
+          "@value": "Kleiner, Dr.-Ing. Sven, :em engineering methods AG"
+        },
+        {
+          "@value": "Klöppner, Robert, MTU Aero Engines AG"
+        },
+        {
+          "@value": "Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering"
+        },
+        {
+          "@value": "Koethe, Manfred, 88solutions"
+        },
+        {
+          "@value": "Krems, Daniel, AVL List"
+        },
+        {
+          "@value": "Lehnen, Johannes, :em engineering methods AG"
+        },
+        {
+          "@value": "Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group"
+        },
+        {
+          "@value": "Martin, James, Anark Corporation Inc."
+        },
+        {
+          "@value": "Marvin, Joe, PSG Prime Solutions Group"
+        },
+        {
+          "@value": "Mendo, Juan Carlos, The Boeing Company"
+        },
+        {
+          "@value": "Meyer, Nico, Volkswagen AG"
+        },
+        {
+          "@value": "Mogo Nem, Dr. Fabrice, :em engineering methods AG"
+        },
+        {
+          "@value": "Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Moreland, Clarence Moe, Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Mueller, Andreas, Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Nielsen, Johan, ELYSIUM Inc."
+        },
+        {
+          "@value": "Noguchi, Ryan, Aerospace Corp."
+        },
+        {
+          "@value": "Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE"
+        },
+        {
+          "@value": "Rieger, Dr. Viola, Infineon Technologies AG"
+        },
+        {
+          "@value": "Rivett, Pete, Intuitive AI"
+        },
+        {
+          "@value": "Sauvage, Michel, Airbus Operations GmbH"
+        },
+        {
+          "@value": "Schmied, Torsten, PROSTEP Group, PROSTEP AG"
+        },
+        {
+          "@value": "Schopper, Dominik, Mercedes-Benz AG"
+        },
+        {
+          "@value": "Spreier, Phil, ELYSIUM Inc."
+        },
+        {
+          "@value": "Stoib, Martin, Kromberg & Schubert Automotive GmbH & Co. KG"
+        },
+        {
+          "@value": "Stürken, Dr. Momme, Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Tazir, Nora, prostep ivip Association"
+        },
+        {
+          "@value": "Tonelli, Cecilia, RTX Technologies, Collins Aerospace"
+        },
+        {
+          "@value": "von Dungern, Dr. Oskar, enso managers GmbH"
+        },
+        {
+          "@value": "von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
+        },
+        {
+          "@value": "Weilkiens, Tim, oose eG"
+        },
+        {
+          "@value": "Weimer, Henrik, Airbus Operations GmbH"
+        },
+        {
+          "@value": "Williams, Mark, INCOSE"
+        }
+      ]
+    },
+    {
+      "@id": "ValidationCriterium",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos5254"
+        },
+        {
+          "@id": "_:autos5255"
+        },
+        {
+          "@id": "_:autos5256"
+        },
+        {
+          "@id": "_:autos5257"
+        },
+        {
+          "@id": "_:autos5314"
+        },
+        {
+          "@id": "cas:Entity"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Validation Criterium"
+        },
+        {
+          "@language": "de",
+          "@value": "Validierungskriterium"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A specific validation criterium as part of a validation plan."
+        },
+        {
+          "@language": "de",
+          "@value": "Ein spezifisches Validierungskriterium als Teil eines Validierungsplans."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-12-01T01:51:03.03Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      },
+      "dcterms:source": {
+        "@id": "cas-ref:ISO-IEC-IEEE-29119-1"
+      }
+    },
+    {
+      "@id": "_:autos5254",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "_:autos5255",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/number"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "_:autos5256",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/title"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "_:autos5257",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/description"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "_:autos5314",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/type"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "ValidationPlan",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos5254"
+        },
+        {
+          "@id": "_:autos5255"
+        },
+        {
+          "@id": "_:autos5256"
+        },
+        {
+          "@id": "_:autos5257"
+        },
+        {
+          "@id": "_:autos5314"
+        },
+        {
+          "@id": "cas:Entity"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Validation Plan"
+        },
+        {
+          "@language": "de",
+          "@value": "Validierungsplan"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A specific executable test that examines all aspects including inputs and outputs of a system and then provides a detailed description of the steps that should be taken, the results that should be achieved, and other elements that should be identified. Steps explained in a test case include all details even if they are assumed to be common knowledge. Test cases are used as a technical explanation and reference guide for systems.\nhttps://intranet.prostep.org/display/PROJ/Glossary"
+        },
+        {
+          "@language": "de",
+          "@value": "Ein spezifischer, ausführbarer Test, der alle Aspekte, einschließlich der Eingaben und Ausgaben eines Systems, untersucht und dann eine detaillierte Beschreibung der Schritte, die durchgeführt werden sollten, der Ergebnisse, die erzielt werden sollten, und anderer Elemente, die identifiziert werden sollten, liefert. Die in einem Testfall erläuterten Schritte umfassen alle Details, auch wenn sie als allgemein bekannt vorausgesetzt werden. Testfälle werden als technische Erklärung und Referenz für Systeme verwendet."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2024-08-02T14:08:33.33Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      }
+    },
+    {
+      "@id": "ValidationBoundaryCondition",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos5254"
+        },
+        {
+          "@id": "_:autos5255"
+        },
+        {
+          "@id": "_:autos5256"
+        },
+        {
+          "@id": "_:autos5257"
+        },
+        {
+          "@id": "_:autos5314"
+        },
+        {
+          "@id": "cas:Entity"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Validation Boundary Condition"
+        },
+        {
+          "@language": "de",
+          "@value": "Validierungs-Randbedingung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Validation boundary condition, i. e. force, pressure, temperature or time."
+        },
+        {
+          "@language": "de",
+          "@value": "Randbedingung für eine Validierung, z. B. Kraft, Druck, Temperatur und Zeit"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2024-12-06T09:23:47.47Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      }
+    },
+    {
+      "@id": "ValidationRun",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos5254"
+        },
+        {
+          "@id": "_:autos5255"
+        },
+        {
+          "@id": "_:autos5256"
+        },
+        {
+          "@id": "_:autos5257"
+        },
+        {
+          "@id": "_:autos5314"
+        },
+        {
+          "@id": "_:autos5733"
+        },
+        {
+          "@id": "cas:Entity"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Validation Run"
+        },
+        {
+          "@language": "de",
+          "@value": "Validierungslauf"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Vorgang einer Validierung"
+        },
+        {
+          "@language": "de",
+          "@value": "Process of a validation"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-07-28T22:06:21.21Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      }
+    },
+    {
+      "@id": "_:autos5733",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/dateTime"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "ValidationResult",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos5254"
+        },
+        {
+          "@id": "_:autos5255"
+        },
+        {
+          "@id": "_:autos5256"
+        },
+        {
+          "@id": "_:autos5257"
+        },
+        {
+          "@id": "_:autos5314"
+        },
+        {
+          "@id": "cas:Entity"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Validation Result"
+        },
+        {
+          "@language": "de",
+          "@value": "Validierungsergebnis"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Ergebnis einer Validierung"
+        },
+        {
+          "@language": "de",
+          "@value": "Result of a validation"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-07-28T22:06:22.22Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      }
+    },
+    {
+      "@id": "Displacement",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos5254"
+        },
+        {
+          "@id": "_:autos5255"
+        },
+        {
+          "@id": "cas:Entity"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Displacement"
+        },
+        {
+          "@language": "de",
+          "@value": "Verformung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Displaced point coordinates"
+        },
+        {
+          "@language": "de",
+          "@value": "Verformte Punktkoordinaten"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-07-28T22:06:24.24Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      }
+    },
+    {
+      "@id": "ValidationCriterium_specifiedBy_Reference",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6533"
+        },
+        {
+          "@id": "_:autos6535"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Validation Criterium specified by Reference"
+        },
+        {
+          "@language": "de",
+          "@value": "Validierungskriterium spezifiziert durch Referenz"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Reference specifying this element"
+        },
+        {
+          "@language": "de",
+          "@value": "Referenz die dieses Element spezifiziert"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-08-13T14:26:51.51Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6533",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "ValidationCriterium"
+      }
+    },
+    {
+      "@id": "_:autos6535",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-ctx:Reference"
+      }
+    },
+    {
+      "@id": "ValidationCriterium_validates_Requirement",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6537"
+        },
+        {
+          "@id": "_:autos6539"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Validation Criterium validates Requirement"
+        },
+        {
+          "@language": "de",
+          "@value": "Validierungskriterium validiert Anforderung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Requirement validated by this validation criterium"
+        },
+        {
+          "@language": "de",
+          "@value": "Anforderung, die durch dieses Validierungskriterium validiert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6537",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "ValidationCriterium"
+      }
+    },
+    {
+      "@id": "_:autos6539",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-arch:Requirement"
+      }
+    },
+    {
+      "@id": "ValidationCriterium_validates_Function",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6541"
+        },
+        {
+          "@id": "_:autos6543"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Validation Criterium validates Function"
+        },
+        {
+          "@language": "de",
+          "@value": "Validierungskriterium validiert Funktion"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Requirement validated by this validation criterium"
+        },
+        {
+          "@language": "de",
+          "@value": "Anforderung, die durch dieses Validierungskriterium validiert wird"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-10-30T14:07:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6541",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "ValidationCriterium"
+      }
+    },
+    {
+      "@id": "_:autos6543",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-arch:Function"
+      }
+    },
+    {
+      "@id": "ValidationRun_ownedBy_Actor",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6545"
+        },
+        {
+          "@id": "_:autos6547"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Validation Run owned by Actor"
+        },
+        {
+          "@language": "de",
+          "@value": "Validierungslauf gehört Akteur"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Actor owning this element"
+        },
+        {
+          "@language": "de",
+          "@value": "Akteur, dem dieses Element gehört"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-12-28T22:21:40.4Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6545",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "ValidationRun"
+      }
+    },
+    {
+      "@id": "_:autos6547",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-org:Actor"
+      }
+    },
+    {
+      "@id": "ValidationRun_executes_ValidationPlan",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos6549"
+        },
+        {
+          "@id": "_:autos6551"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Validation Run executes Validation Plan"
+        },
+        {
+          "@language": "de",
+          "@value": "Validierungslauf führt aus Validierungsplan"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Validation plan executed by the validation run"
+        },
+        {
+          "@language": "de",
+          "@value": "Validierungsplan, den der Validierungslauf ausführt"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-11-26T02:51:07.07Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos6549",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "ValidationRun"
+      }
+    },
+    {
+      "@id": "_:autos6551",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "ValidationPlan"
+      }
+    }
+  ]
+}

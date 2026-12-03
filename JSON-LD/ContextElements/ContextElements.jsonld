@@ -1,0 +1,5813 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "cas": "https://www.omg.org/spec/CASCaRA/metamodel/",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "qudt": "http://qudt.org/schema/qudt/",
+    "unit": "http://qudt.org/vocab/unit/",
+    "quantitykind": "http://qudt.org/vocab/quantitykind/",
+    "": "https://www.omg.org/spec/CASCaRA/ontology/ContextElements/",
+    "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
+    "cas-ctx": "https://www.omg.org/spec/CASCaRA/ontology/ContextElements/",
+    "cas-arch": "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/",
+    "cas-sys": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/",
+    "cas-mech": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/",
+    "cas-proc": "https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/",
+    "cas-op": "https://www.omg.org/spec/CASCaRA/ontology/Operation/",
+    "cas-org": "https://www.omg.org/spec/CASCaRA/ontology/Organization/"
+  },
+  "@graph": [
+    {
+      "@id": "",
+      "@type": "owl:Ontology",
+      "owl:imports": [
+        {
+          "@id": "cas:"
+        },
+        {
+          "@id": "cmns-av:"
+        },
+        {
+          "@id": "cmns-id:"
+        },
+        {
+          "@id": "cmns-dsg:"
+        },
+        {
+          "@id": "cmns-cls:"
+        },
+        {
+          "@id": "cmns-loc:"
+        },
+        {
+          "@id": "cas-ref:"
+        }
+      ],
+      "rdfs:label": {
+        "@value": "Domain Ontology"
+      },
+      "dcterms:title": {
+        "@value": "CASCaRA Domain Ontology"
+      },
+      "dcterms:abstract": {
+        "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
+      },
+      "dcterms:created": {
+        "@value": "2026-12-03T19:46:17.17Z"
+      },
+      "owl:versionIRI": {
+        "@id": "20261201"
+      },
+      "owl:versionInfo": {
+        "@value": "20261201"
+      },
+      "cmns-av:copyright": [
+        {
+          "@value": "Copyright (c) 2024-2026 :em engineering methods AG"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 88solutions"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Aerospace Corp."
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Airbus Operations GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 ATLAS Elektronik"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 The Boeing Company"
+        },
+        {
+          "@value": "Copyright (c) 2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 enso managers GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 INCOSE"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 INOMIC Solutions GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Intuitive Technology Partners, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Manfred Harms Consulting"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 ModelAlchemy Consulting"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 oose eG"
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 PDES, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 PROSTEP AG"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 prostep ivip Association"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 PSG Prime Solutions Group"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Collins Aerospace"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Thematix Partners, LLC"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 TU Hamburg-Harburg"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Product and Systems Engineering Group"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 UC3 Madrid"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie"
+        },
+        {
+          "@value": "Copyright (c) 2019-2026 :em engineering methods AG"
+        },
+        {
+          "@value": "Copyright (c) 2019-2020 Airbus Operations GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2019-2026 Anark Corporation Inc."
+        },
+        {
+          "@value": "Copyright (c) 2026-2026 Aumovio SE"
+        },
+        {
+          "@value": "Copyright (c) 2019-2026 AVL List"
+        },
+        {
+          "@value": "Copyright (c) 2022-2026 The Boeing Company"
+        },
+        {
+          "@value": "Copyright (c) 2022-2026 Robert Bosch GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2019-2022 CONWEAVER GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2019-2026 ELYSIUM Inc."
+        },
+        {
+          "@value": "Copyright (c) 2019-2021 Fraunhofer IESE"
+        },
+        {
+          "@value": "Copyright (c) 2026-2026 Infineon Technologies AG"
+        },
+        {
+          "@value": "Copyright (c) 2025-2026 INOMIC Solutions GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency"
+        },
+        {
+          "@value": "Copyright (c) 2021-2024 John Deere GmbH & Co KG"
+        },
+        {
+          "@value": "Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG"
+        },
+        {
+          "@value": "Copyright (c) 2019-2026 Mercedes-Benz AG"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 MTU Aero Engines AG"
+        },
+        {
+          "@value": "Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG"
+        },
+        {
+          "@value": "Copyright (c) 2019-2026 PROSTEP AG"
+        },
+        {
+          "@value": "Copyright (c) 2025-2026 Collins Aerospace"
+        },
+        {
+          "@value": "Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Copyright (c) 2025-2026 Sodius Willert"
+        },
+        {
+          "@value": "Copyright (c) 2019-2020 SSC Services GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2026-2026 T-Systems International GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2022-2026 Volkswagen AG"
+        },
+        {
+          "@value": "Copyright (c) 2019-2026 ZF Friedrichshafen"
+        }
+      ],
+      "dcterms:license": {
+        "@value": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.\nhttps://opensource.org/licenses/MIT"
+      },
+      "dcterms:contributor": [
+        {
+          "@value": "Alvarez Rodriguez, José Maria, UC3 Madrid"
+        },
+        {
+          "@value": "Arslan, Serkan, INOMIC Solutions GmbH"
+        },
+        {
+          "@value": "Balandi, Oguzhan, T-Systems International GmbH"
+        },
+        {
+          "@value": "Baleani, Massimo, RTX Technologies, Collins Aerospace"
+        },
+        {
+          "@value": "Bassam, Hamza, oose eG"
+        },
+        {
+          "@value": "Beavin, William, The Boeing Company"
+        },
+        {
+          "@value": "Bielert, René, Dr.-Ing. h.c. F. Porsche AG"
+        },
+        {
+          "@value": "Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE"
+        },
+        {
+          "@value": "Bosse, Rolf, Mercedes-Benz AG"
+        },
+        {
+          "@value": "Burkhart, Roger, Thematix Partners, LLC"
+        },
+        {
+          "@value": "Delpeuch, Ghislain, SSC Services GmbH"
+        },
+        {
+          "@value": "Dörr, Sebastian, CONWEAVER GmbH"
+        },
+        {
+          "@value": "Engelhardt, Joachim, Sodius Willert"
+        },
+        {
+          "@value": "Esquerra, Fredwilliam, The Boeing Company"
+        },
+        {
+          "@value": "Giese, Sarah, PROSTEP Group, PROSTEP AG"
+        },
+        {
+          "@value": "Gliniorz, Stefan, Robert Bosch GmbH"
+        },
+        {
+          "@value": "Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems"
+        },
+        {
+          "@value": "Grünwald, Dr. Christian, Volkswagen AG"
+        },
+        {
+          "@value": "Haarer, Alexander, TKMS Group, ATLAS Elektronik"
+        },
+        {
+          "@value": "Hahn, Hank, The Boeing Company"
+        },
+        {
+          "@value": "Hall, Kyle, Airbus Operations GmbH"
+        },
+        {
+          "@value": "Harms, Manfred, Manfred Harms Consulting"
+        },
+        {
+          "@value": "Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency"
+        },
+        {
+          "@value": "Kaufmann, Uwe, ModelAlchemy Consulting"
+        },
+        {
+          "@value": "Kendall, Elisa, Thematix Partners, LLC"
+        },
+        {
+          "@value": "Kiehlmann, Karsten, Aumovio SE"
+        },
+        {
+          "@value": "Kirsch, Michael, :em engineering methods AG"
+        },
+        {
+          "@value": "Kirsch, Michael, PROSTEP Group, PROSTEP AG"
+        },
+        {
+          "@value": "Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen"
+        },
+        {
+          "@value": "Kleiner, Dr.-Ing. Sven, :em engineering methods AG"
+        },
+        {
+          "@value": "Klöppner, Robert, MTU Aero Engines AG"
+        },
+        {
+          "@value": "Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering"
+        },
+        {
+          "@value": "Koethe, Manfred, 88solutions"
+        },
+        {
+          "@value": "Krems, Daniel, AVL List"
+        },
+        {
+          "@value": "Lehnen, Johannes, :em engineering methods AG"
+        },
+        {
+          "@value": "Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group"
+        },
+        {
+          "@value": "Martin, James, Anark Corporation Inc."
+        },
+        {
+          "@value": "Marvin, Joe, PSG Prime Solutions Group"
+        },
+        {
+          "@value": "Mendo, Juan Carlos, The Boeing Company"
+        },
+        {
+          "@value": "Meyer, Nico, Volkswagen AG"
+        },
+        {
+          "@value": "Mogo Nem, Dr. Fabrice, :em engineering methods AG"
+        },
+        {
+          "@value": "Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Moreland, Clarence Moe, Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Mueller, Andreas, Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Nielsen, Johan, ELYSIUM Inc."
+        },
+        {
+          "@value": "Noguchi, Ryan, Aerospace Corp."
+        },
+        {
+          "@value": "Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE"
+        },
+        {
+          "@value": "Rieger, Dr. Viola, Infineon Technologies AG"
+        },
+        {
+          "@value": "Rivett, Pete, Intuitive Technology Partners, Inc."
+        },
+        {
+          "@value": "Sauvage, Michel, Airbus Operations GmbH"
+        },
+        {
+          "@value": "Schmied, Torsten, PROSTEP Group, PROSTEP AG"
+        },
+        {
+          "@value": "Schopper, Dominik, Mercedes-Benz AG"
+        },
+        {
+          "@value": "Spreier, Phil, ELYSIUM Inc."
+        },
+        {
+          "@value": "Stoib, Martin, Kromberg & Schubert Automotive GmbH & Co. KG"
+        },
+        {
+          "@value": "Stürken, Dr. Momme, Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Tazir, Nora, prostep ivip Association"
+        },
+        {
+          "@value": "Tonelli, Cecilia, RTX Technologies, Collins Aerospace"
+        },
+        {
+          "@value": "von Dungern, Dr. Oskar, enso managers GmbH"
+        },
+        {
+          "@value": "von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
+        },
+        {
+          "@value": "Weilkiens, Tim, oose eG"
+        },
+        {
+          "@value": "Weimer, Henrik, Airbus Operations GmbH"
+        },
+        {
+          "@value": "Williams, Mark, INCOSE"
+        }
+      ]
+    },
+    {
+      "@id": "Configuration",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos3982"
+        },
+        {
+          "@id": "_:autos3983"
+        },
+        {
+          "@id": "_:autos3984"
+        },
+        {
+          "@id": "_:autos3985"
+        },
+        {
+          "@id": "_:autos4042"
+        },
+        {
+          "@id": "_:autos4015"
+        },
+        {
+          "@id": "_:autos4016"
+        },
+        {
+          "@id": "cas:Entity"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Represents a configuration as a context for other elements to be valid. The datamodel allows selected elements to be related to a revision, i. e. mechanical components"
+        },
+        {
+          "@language": "de",
+          "@value": "Repräsentiert eine Konfiguration als Kontext, in dem verknüpfte Elemente gültig sein sollen. Das Datenmodell sieht vor, ausgewählte Elemente mit einer Konfiguration zu verknüpfen, z. B. mechanische Komponenten."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-11-30T21:02:09.09Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      },
+      "dcterms:source": {
+        "@id": "cas-ref:ISO-26580"
+      }
+    },
+    {
+      "@id": "_:autos3982",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "_:autos3983",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/number"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "_:autos3984",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/title"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "_:autos3985",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/description"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "_:autos4042",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/type"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "_:autos4015",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/startDateTime"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4016",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/endDateTime"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "Variant",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos3982"
+        },
+        {
+          "@id": "_:autos3983"
+        },
+        {
+          "@id": "_:autos3984"
+        },
+        {
+          "@id": "_:autos3985"
+        },
+        {
+          "@id": "_:autos4042"
+        },
+        {
+          "@id": "cas:Entity"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Represents a variant as a context for other elements to be valid. The datamodel allows selected elements to be related to a variant, i. e. mechanical components"
+        },
+        {
+          "@language": "de",
+          "@value": "Repräsentiert eine Variante als Kontext, in dem verknüpfte Elemente gültig sein sollen. Das Datenmodell sieht vor, ausgewählte Elemente mit einer Variante zu verknüpfen, z. B. mechanische Komponenten."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-11-30T20:52:38.38Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      },
+      "dcterms:source": {
+        "@id": "cas-ref:ISO-26580"
+      }
+    },
+    {
+      "@id": "Reference",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos3982"
+        },
+        {
+          "@id": "_:autos3983"
+        },
+        {
+          "@id": "_:autos3984"
+        },
+        {
+          "@id": "_:autos3985"
+        },
+        {
+          "@id": "_:autos4042"
+        },
+        {
+          "@id": "_:autos4067"
+        },
+        {
+          "@id": "_:autos4352"
+        },
+        {
+          "@id": "cas:Entity"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Reference"
+        },
+        {
+          "@language": "de",
+          "@value": "Referenz"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Related resource"
+        },
+        {
+          "@language": "de",
+          "@value": "Verknüpfte Ressource"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-23T22:35:47.47Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      }
+    },
+    {
+      "@id": "_:autos4067",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/revision"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "2147483647",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "_:autos4352",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/url"
+      },
+      "owl:maxQualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onDataRange": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "Change",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos3982"
+        },
+        {
+          "@id": "_:autos3983"
+        },
+        {
+          "@id": "_:autos3984"
+        },
+        {
+          "@id": "_:autos3985"
+        },
+        {
+          "@id": "_:autos4042"
+        },
+        {
+          "@id": "_:autos4015"
+        },
+        {
+          "@id": "_:autos4016"
+        },
+        {
+          "@id": "cas:Entity"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A change in requirements, engineering, planning or production"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung in Anforderungen, Entwicklung, Planung oder Produktion"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-09-28T17:35:57.57Z",
+        "@type": "xsd:dateTime"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.omg.org/spec/CASCaRA/ontology/"
+      }
+    },
+    {
+      "@id": "Configuration_partOf_Configuration",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4160"
+        },
+        {
+          "@id": "_:autos4162"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration part of Configuration"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration Bestandteil von Konfiguration"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Parent element"
+        },
+        {
+          "@language": "de",
+          "@value": "Übergeordnetes Element"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-04-01T20:29:10.1Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4160",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4162",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "Configuration_specializes_Configuration",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4164"
+        },
+        {
+          "@id": "_:autos4166"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration specializes Configuration"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration spezialisiert Konfiguration"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "More generic item"
+        },
+        {
+          "@language": "de",
+          "@value": "Verallgemeinertes Element"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-11-27T18:15:10.1Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4164",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4166",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "Configuration_includes_UseCase",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4168"
+        },
+        {
+          "@id": "_:autos4170"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Use Case"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Anwendungsfall"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4168",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4170",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-arch:UseCase"
+      }
+    },
+    {
+      "@id": "Configuration_includes_Requirement",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4172"
+        },
+        {
+          "@id": "_:autos4174"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Requirement"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Anforderung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4172",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4174",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-arch:Requirement"
+      }
+    },
+    {
+      "@id": "Configuration_includes_Function",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4176"
+        },
+        {
+          "@id": "_:autos4178"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Function"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Funktion"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4176",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4178",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-arch:Function"
+      }
+    },
+    {
+      "@id": "Configuration_includes_Deviation",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4180"
+        },
+        {
+          "@id": "_:autos4182"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Deviation"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Abweichung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4180",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4182",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-sys:Deviation"
+      }
+    },
+    {
+      "@id": "Configuration_includes_SystemComponent",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4184"
+        },
+        {
+          "@id": "_:autos4186"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes System Component"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Systemkomponente"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4184",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4186",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-sys:SystemComponent"
+      }
+    },
+    {
+      "@id": "Configuration_includes_ComponentConnection",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4188"
+        },
+        {
+          "@id": "_:autos4190"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Component Connection"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Komponenten-Verbindung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4188",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4190",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-sys:ComponentConnection"
+      }
+    },
+    {
+      "@id": "Configuration_includes_Body",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4192"
+        },
+        {
+          "@id": "_:autos4194"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Body"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Körper"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4192",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4194",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Body"
+      }
+    },
+    {
+      "@id": "Configuration_includes_Material",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4196"
+        },
+        {
+          "@id": "_:autos4198"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Material"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Werkstoff"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4196",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4198",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Material"
+      }
+    },
+    {
+      "@id": "Configuration_includes_ModelView",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4200"
+        },
+        {
+          "@id": "_:autos4202"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Model View"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Modellansicht"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4200",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4202",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:ModelView"
+      }
+    },
+    {
+      "@id": "Configuration_includes_ModelAnnotation",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4204"
+        },
+        {
+          "@id": "_:autos4206"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Model Annotation"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Modell-Annotation"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4204",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4206",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:ModelAnnotation"
+      }
+    },
+    {
+      "@id": "Configuration_includes_Hole",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4208"
+        },
+        {
+          "@id": "_:autos4210"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Hole"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Bohrung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4208",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4210",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Hole"
+      }
+    },
+    {
+      "@id": "Configuration_includes_Gearing",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4212"
+        },
+        {
+          "@id": "_:autos4214"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Gearing"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Verzahnung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4212",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4214",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Gearing"
+      }
+    },
+    {
+      "@id": "Configuration_includes_KinematicJoint",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4216"
+        },
+        {
+          "@id": "_:autos4218"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Kinematic Joint"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Kinematisches Gelenk"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4216",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4218",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:KinematicJoint"
+      }
+    },
+    {
+      "@id": "Configuration_includes_JoiningElement",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4220"
+        },
+        {
+          "@id": "_:autos4222"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Joining Element"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Fügeverbindung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4220",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4222",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:JoiningElement"
+      }
+    },
+    {
+      "@id": "Configuration_includes_PaintedCoatedArea",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4224"
+        },
+        {
+          "@id": "_:autos4226"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Painted & Coated Area"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Lackierter & Beschichteter Bereich"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4224",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4226",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:PaintedCoatedArea"
+      }
+    },
+    {
+      "@id": "Configuration_includes_MarkingLabeling",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4228"
+        },
+        {
+          "@id": "_:autos4230"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Marking & Labeling"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Markierung & Beschriftung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4228",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4230",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:MarkingLabeling"
+      }
+    },
+    {
+      "@id": "Configuration_includes_HeatTreatedArea",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4232"
+        },
+        {
+          "@id": "_:autos4234"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Heat-treated Area"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Wärmebehandelter Bereich"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4232",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4234",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:HeatTreatedArea"
+      }
+    },
+    {
+      "@id": "Configuration_includes_Cleanliness",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4236"
+        },
+        {
+          "@id": "_:autos4238"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Cleanliness"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Sauberkeit"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4236",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4238",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Cleanliness"
+      }
+    },
+    {
+      "@id": "Configuration_includes_BendingSpecification",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4240"
+        },
+        {
+          "@id": "_:autos4242"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Bending Specification"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Biegespezifikation"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4240",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4242",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:BendingSpecification"
+      }
+    },
+    {
+      "@id": "Configuration_includes_ManufacturingOperation",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4244"
+        },
+        {
+          "@id": "_:autos4246"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Manufacturing Operation"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Fertigungsvorgang"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4244",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4246",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-proc:ManufacturingOperation"
+      }
+    },
+    {
+      "@id": "Configuration_includes_PhysicalComponent",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4248"
+        },
+        {
+          "@id": "_:autos4250"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Physical Component"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Reale Komponente"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4248",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4250",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-op:PhysicalComponent"
+      }
+    },
+    {
+      "@id": "Configuration_includes_LubriatedArea",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4252"
+        },
+        {
+          "@id": "_:autos4254"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Configuration includes Lubriated Area"
+        },
+        {
+          "@language": "de",
+          "@value": "Konfiguration umfasst Schmierbereich"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this configuration."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Konfiguration gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:12.12Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4252",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Configuration"
+      }
+    },
+    {
+      "@id": "_:autos4254",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:LubriatedArea"
+      }
+    },
+    {
+      "@id": "Variant_partOf_Variant",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4256"
+        },
+        {
+          "@id": "_:autos4258"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant part of Variant"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante Bestandteil von Variante"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Parent element"
+        },
+        {
+          "@language": "de",
+          "@value": "Übergeordnetes Element"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-04-01T20:29:10.1Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4256",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4258",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "Variant_specializes_Variant",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4260"
+        },
+        {
+          "@id": "_:autos4262"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant specializes Variant"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante spezialisiert Variante"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "More generic item"
+        },
+        {
+          "@language": "de",
+          "@value": "Verallgemeinertes Element"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-11-27T18:15:10.1Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4260",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4262",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "Variant_includes_UseCase",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4264"
+        },
+        {
+          "@id": "_:autos4266"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Use Case"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Anwendungsfall"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4264",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4266",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-arch:UseCase"
+      }
+    },
+    {
+      "@id": "Variant_includes_Requirement",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4268"
+        },
+        {
+          "@id": "_:autos4270"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Requirement"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Anforderung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4268",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4270",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-arch:Requirement"
+      }
+    },
+    {
+      "@id": "Variant_includes_Function",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4272"
+        },
+        {
+          "@id": "_:autos4274"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Function"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Funktion"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4272",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4274",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-arch:Function"
+      }
+    },
+    {
+      "@id": "Variant_includes_Deviation",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4276"
+        },
+        {
+          "@id": "_:autos4278"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Deviation"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Abweichung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4276",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4278",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-sys:Deviation"
+      }
+    },
+    {
+      "@id": "Variant_includes_SystemComponent",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4280"
+        },
+        {
+          "@id": "_:autos4282"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes System Component"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Systemkomponente"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4280",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4282",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-sys:SystemComponent"
+      }
+    },
+    {
+      "@id": "Variant_includes_ComponentConnection",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4284"
+        },
+        {
+          "@id": "_:autos4286"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Component Connection"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Komponenten-Verbindung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4284",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4286",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-sys:ComponentConnection"
+      }
+    },
+    {
+      "@id": "Variant_includes_Body",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4288"
+        },
+        {
+          "@id": "_:autos4290"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Body"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Körper"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4288",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4290",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Body"
+      }
+    },
+    {
+      "@id": "Variant_includes_Material",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4292"
+        },
+        {
+          "@id": "_:autos4294"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Material"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Werkstoff"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4292",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4294",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Material"
+      }
+    },
+    {
+      "@id": "Variant_includes_ModelView",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4296"
+        },
+        {
+          "@id": "_:autos4298"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Model View"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Modellansicht"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4296",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4298",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:ModelView"
+      }
+    },
+    {
+      "@id": "Variant_includes_ModelAnnotation",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4300"
+        },
+        {
+          "@id": "_:autos4302"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Model Annotation"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Modell-Annotation"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4300",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4302",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:ModelAnnotation"
+      }
+    },
+    {
+      "@id": "Variant_includes_Hole",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4304"
+        },
+        {
+          "@id": "_:autos4306"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Hole"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Bohrung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4304",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4306",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Hole"
+      }
+    },
+    {
+      "@id": "Variant_includes_Gearing",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4308"
+        },
+        {
+          "@id": "_:autos4310"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Gearing"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Verzahnung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4308",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4310",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Gearing"
+      }
+    },
+    {
+      "@id": "Variant_includes_KinematicJoint",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4312"
+        },
+        {
+          "@id": "_:autos4314"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Kinematic Joint"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Kinematisches Gelenk"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4312",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4314",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:KinematicJoint"
+      }
+    },
+    {
+      "@id": "Variant_includes_JoiningElement",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4316"
+        },
+        {
+          "@id": "_:autos4318"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Joining Element"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Fügeverbindung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4316",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4318",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:JoiningElement"
+      }
+    },
+    {
+      "@id": "Variant_includes_PaintedCoatedArea",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4320"
+        },
+        {
+          "@id": "_:autos4322"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Painted & Coated Area"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Lackierter & Beschichteter Bereich"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4320",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4322",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:PaintedCoatedArea"
+      }
+    },
+    {
+      "@id": "Variant_includes_MarkingLabeling",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4324"
+        },
+        {
+          "@id": "_:autos4326"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Marking & Labeling"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Markierung & Beschriftung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4324",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4326",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:MarkingLabeling"
+      }
+    },
+    {
+      "@id": "Variant_includes_HeatTreatedArea",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4328"
+        },
+        {
+          "@id": "_:autos4330"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Heat-treated Area"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Wärmebehandelter Bereich"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4328",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4330",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:HeatTreatedArea"
+      }
+    },
+    {
+      "@id": "Variant_includes_Cleanliness",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4332"
+        },
+        {
+          "@id": "_:autos4334"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Cleanliness"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Sauberkeit"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4332",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4334",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Cleanliness"
+      }
+    },
+    {
+      "@id": "Variant_includes_BendingSpecification",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4336"
+        },
+        {
+          "@id": "_:autos4338"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Bending Specification"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Biegespezifikation"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4336",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4338",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:BendingSpecification"
+      }
+    },
+    {
+      "@id": "Variant_includes_ManufacturingOperation",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4340"
+        },
+        {
+          "@id": "_:autos4342"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Manufacturing Operation"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Fertigungsvorgang"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4340",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4342",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-proc:ManufacturingOperation"
+      }
+    },
+    {
+      "@id": "Variant_includes_PhysicalComponent",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4344"
+        },
+        {
+          "@id": "_:autos4346"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Physical Component"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Reale Komponente"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4344",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4346",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-op:PhysicalComponent"
+      }
+    },
+    {
+      "@id": "Variant_includes_LubriatedArea",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4348"
+        },
+        {
+          "@id": "_:autos4350"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Variant includes Lubriated Area"
+        },
+        {
+          "@language": "de",
+          "@value": "Variante umfasst Schmierbereich"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities included in this variant."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die zu dieser Variante gehören."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:23:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4348",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Variant"
+      }
+    },
+    {
+      "@id": "_:autos4350",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:LubriatedArea"
+      }
+    },
+    {
+      "@id": "Reference_partOf_Reference",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4353"
+        },
+        {
+          "@id": "_:autos4355"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Reference part of Reference"
+        },
+        {
+          "@language": "de",
+          "@value": "Referenz Bestandteil von Referenz"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Parent element"
+        },
+        {
+          "@language": "de",
+          "@value": "Übergeordnetes Element"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-04-01T20:29:10.1Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4353",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Reference"
+      }
+    },
+    {
+      "@id": "_:autos4355",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Reference"
+      }
+    },
+    {
+      "@id": "Reference_specializes_Reference",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4357"
+        },
+        {
+          "@id": "_:autos4359"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Reference specializes Reference"
+        },
+        {
+          "@language": "de",
+          "@value": "Referenz spezialisiert Referenz"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "More generic item"
+        },
+        {
+          "@language": "de",
+          "@value": "Verallgemeinertes Element"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-11-27T18:15:10.1Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4357",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Reference"
+      }
+    },
+    {
+      "@id": "_:autos4359",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Reference"
+      }
+    },
+    {
+      "@id": "Change_partOf_Change",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4361"
+        },
+        {
+          "@id": "_:autos4363"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change part of Change"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung Bestandteil von Änderung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Parent element"
+        },
+        {
+          "@language": "de",
+          "@value": "Übergeordnetes Element"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-04-01T20:29:10.1Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4361",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4363",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "Change_createdBy_Person",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4365"
+        },
+        {
+          "@id": "_:autos4367"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change created by Person"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung erstellt von Person"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The person who created this element"
+        },
+        {
+          "@language": "de",
+          "@value": "Die Person, die dieses Element erstellt hat"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-09-26T07:06:38.38Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4365",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4367",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-org:Person"
+      }
+    },
+    {
+      "@id": "Change_ownedBy_Role",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4369"
+        },
+        {
+          "@id": "_:autos4371"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change owned by Role"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung gehört Rolle"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Role owning this element"
+        },
+        {
+          "@language": "de",
+          "@value": "Rolle, der dieses Element gehört"
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2025-09-26T07:06:52.52Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4369",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4371",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-org:Role"
+      }
+    },
+    {
+      "@id": "Change_affects_UseCase",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4373"
+        },
+        {
+          "@id": "_:autos4375"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Use Case"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Anwendungsfall"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4373",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4375",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-arch:UseCase"
+      }
+    },
+    {
+      "@id": "Change_affects_Requirement",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4377"
+        },
+        {
+          "@id": "_:autos4379"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Requirement"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Anforderung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4377",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4379",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-arch:Requirement"
+      }
+    },
+    {
+      "@id": "Change_affects_Function",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4381"
+        },
+        {
+          "@id": "_:autos4383"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Function"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Funktion"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4381",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4383",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-arch:Function"
+      }
+    },
+    {
+      "@id": "Change_affects_Deviation",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4385"
+        },
+        {
+          "@id": "_:autos4387"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Deviation"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Abweichung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4385",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4387",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-sys:Deviation"
+      }
+    },
+    {
+      "@id": "Change_affects_SystemComponent",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4389"
+        },
+        {
+          "@id": "_:autos4391"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects System Component"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Systemkomponente"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4389",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4391",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-sys:SystemComponent"
+      }
+    },
+    {
+      "@id": "Change_affects_ComponentConnection",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4393"
+        },
+        {
+          "@id": "_:autos4395"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Component Connection"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Komponenten-Verbindung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4393",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4395",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-sys:ComponentConnection"
+      }
+    },
+    {
+      "@id": "Change_affects_Body",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4397"
+        },
+        {
+          "@id": "_:autos4399"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Body"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Körper"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4397",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4399",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Body"
+      }
+    },
+    {
+      "@id": "Change_affects_Material",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4401"
+        },
+        {
+          "@id": "_:autos4403"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Material"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Werkstoff"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4401",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4403",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Material"
+      }
+    },
+    {
+      "@id": "Change_affects_ModelView",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4405"
+        },
+        {
+          "@id": "_:autos4407"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Model View"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Modellansicht"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4405",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4407",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:ModelView"
+      }
+    },
+    {
+      "@id": "Change_affects_ModelAnnotation",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4409"
+        },
+        {
+          "@id": "_:autos4411"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Model Annotation"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Modell-Annotation"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4409",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4411",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:ModelAnnotation"
+      }
+    },
+    {
+      "@id": "Change_affects_Hole",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4413"
+        },
+        {
+          "@id": "_:autos4415"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Hole"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Bohrung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4413",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4415",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Hole"
+      }
+    },
+    {
+      "@id": "Change_affects_Gearing",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4417"
+        },
+        {
+          "@id": "_:autos4419"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Gearing"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Verzahnung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4417",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4419",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Gearing"
+      }
+    },
+    {
+      "@id": "Change_affects_KinematicJoint",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4421"
+        },
+        {
+          "@id": "_:autos4423"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Kinematic Joint"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Kinematisches Gelenk"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4421",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4423",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:KinematicJoint"
+      }
+    },
+    {
+      "@id": "Change_affects_JoiningElement",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4425"
+        },
+        {
+          "@id": "_:autos4427"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Joining Element"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Fügeverbindung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4425",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4427",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:JoiningElement"
+      }
+    },
+    {
+      "@id": "Change_affects_PaintedCoatedArea",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4429"
+        },
+        {
+          "@id": "_:autos4431"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Painted & Coated Area"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Lackierter & Beschichteter Bereich"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4429",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4431",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:PaintedCoatedArea"
+      }
+    },
+    {
+      "@id": "Change_affects_MarkingLabeling",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4433"
+        },
+        {
+          "@id": "_:autos4435"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Marking & Labeling"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Markierung & Beschriftung"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4433",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4435",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:MarkingLabeling"
+      }
+    },
+    {
+      "@id": "Change_affects_HeatTreatedArea",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4437"
+        },
+        {
+          "@id": "_:autos4439"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Heat-treated Area"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Wärmebehandelter Bereich"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4437",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4439",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:HeatTreatedArea"
+      }
+    },
+    {
+      "@id": "Change_affects_Cleanliness",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4441"
+        },
+        {
+          "@id": "_:autos4443"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Cleanliness"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Sauberkeit"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4441",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4443",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:Cleanliness"
+      }
+    },
+    {
+      "@id": "Change_affects_BendingSpecification",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4445"
+        },
+        {
+          "@id": "_:autos4447"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Bending Specification"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Biegespezifikation"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4445",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4447",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:BendingSpecification"
+      }
+    },
+    {
+      "@id": "Change_affects_ManufacturingOperation",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4449"
+        },
+        {
+          "@id": "_:autos4451"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Manufacturing Operation"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Fertigungsvorgang"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4449",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4451",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-proc:ManufacturingOperation"
+      }
+    },
+    {
+      "@id": "Change_affects_PhysicalComponent",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4453"
+        },
+        {
+          "@id": "_:autos4455"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Physical Component"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Reale Komponente"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4453",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4455",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-op:PhysicalComponent"
+      }
+    },
+    {
+      "@id": "Change_affects_LubriatedArea",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": [
+        {
+          "@id": "_:autos4457"
+        },
+        {
+          "@id": "_:autos4459"
+        },
+        {
+          "@id": "cas:Relationship"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Change affects Lubriated Area"
+        },
+        {
+          "@language": "de",
+          "@value": "Änderung betrifft Schmierbereich"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Entities affected by this change."
+        },
+        {
+          "@language": "de",
+          "@value": "Elemente, die von dieser Änderung betroffen sind."
+        }
+      ],
+      "dcterms:modified": {
+        "@value": "2026-07-22T22:24:24.24Z",
+        "@type": "xsd:dateTime"
+      }
+    },
+    {
+      "@id": "_:autos4457",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksSource"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "Change"
+      }
+    },
+    {
+      "@id": "_:autos4459",
+      "@type": "owl:Restriction",
+      "owl:onProperty": {
+        "@id": "cas:linksTarget"
+      },
+      "owl:qualifiedCardinality": {
+        "@value": "1",
+        "@type": "xsd:nonNegativeInteger"
+      },
+      "owl:onClass": {
+        "@id": "cas-mech:LubriatedArea"
+      }
+    }
+  ]
+}

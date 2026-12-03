@@ -1,0 +1,1948 @@
+@prefix : <https://www.omg.org/spec/CASCaRA/ontology/ContextElements/> .
+@prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
+@prefix cas-arch: <https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/> .
+@prefix cas-ctx: <https://www.omg.org/spec/CASCaRA/ontology/ContextElements/> .
+@prefix cas-mech: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/> .
+@prefix cas-op: <https://www.omg.org/spec/CASCaRA/ontology/Operation/> .
+@prefix cas-org: <https://www.omg.org/spec/CASCaRA/ontology/Organization/> .
+@prefix cas-proc: <https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/> .
+@prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
+@prefix cas-sys: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix cmns-cls: <https://www.omg.org/spec/Commons/Classifiers> .
+@prefix cmns-dsg: <https://www.omg.org/spec/Commons/Designators> .
+@prefix cmns-id: <https://www.omg.org/spec/Commons/Identifiers> .
+@prefix cmns-loc: <https://www.omg.org/spec/Commons/Locations> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix quantitykind: <http://qudt.org/vocab/quantitykind/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://www.omg.org/spec/CASCaRA/ontology/ContextElements/>
+	a owl:Ontology ;
+	rdfs:label "Domain Ontology" ;
+	dcterms:abstract "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice." ;
+	dcterms:created "2026-12-03T19:46:28.28Z" ;
+	dcterms:title "CASCaRA Domain Ontology" ;
+	dcterms:contributor
+		"Alvarez Rodriguez, José Maria, UC3 Madrid" ,
+		"Arslan, Serkan, INOMIC Solutions GmbH" ,
+		"Balandi, Oguzhan, T-Systems International GmbH" ,
+		"Baleani, Massimo, RTX Technologies, Collins Aerospace" ,
+		"Bassam, Hamza, oose eG" ,
+		"Beavin, William, The Boeing Company" ,
+		"Bielert, René, Dr.-Ing. h.c. F. Porsche AG" ,
+		"Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE" ,
+		"Bosse, Rolf, Mercedes-Benz AG" ,
+		"Burkhart, Roger, Thematix Partners, LLC" ,
+		"Delpeuch, Ghislain, SSC Services GmbH" ,
+		"Dörr, Sebastian, CONWEAVER GmbH" ,
+		"Engelhardt, Joachim, Sodius Willert" ,
+		"Esquerra, Fredwilliam, The Boeing Company" ,
+		"Giese, Sarah, PROSTEP Group, PROSTEP AG" ,
+		"Gliniorz, Stefan, Robert Bosch GmbH" ,
+		"Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems" ,
+		"Grünwald, Dr. Christian, Volkswagen AG" ,
+		"Haarer, Alexander, TKMS Group, ATLAS Elektronik" ,
+		"Hahn, Hank, The Boeing Company" ,
+		"Hall, Kyle, Airbus Operations GmbH" ,
+		"Harms, Manfred, Manfred Harms Consulting" ,
+		"Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency" ,
+		"Kaufmann, Uwe, ModelAlchemy Consulting" ,
+		"Kendall, Elisa, Thematix Partners, LLC" ,
+		"Kiehlmann, Karsten, Aumovio SE" ,
+		"Kirsch, Michael, :em engineering methods AG" ,
+		"Kirsch, Michael, PROSTEP Group, PROSTEP AG" ,
+		"Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen" ,
+		"Kleiner, Dr.-Ing. Sven, :em engineering methods AG" ,
+		"Klöppner, Robert, MTU Aero Engines AG" ,
+		"Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering" ,
+		"Koethe, Manfred, 88solutions" ,
+		"Krems, Daniel, AVL List" ,
+		"Lehnen, Johannes, :em engineering methods AG" ,
+		"Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group" ,
+		"Martin, James, Anark Corporation Inc." ,
+		"Marvin, Joe, PSG Prime Solutions Group" ,
+		"Mendo, Juan Carlos, The Boeing Company" ,
+		"Meyer, Nico, Volkswagen AG" ,
+		"Mogo Nem, Dr. Fabrice, :em engineering methods AG" ,
+		"Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG & Co. KG" ,
+		"Moreland, Clarence Moe, Modern Technology Solutions, Inc." ,
+		"Mueller, Andreas, Schaeffler Technologies AG & Co. KG" ,
+		"Nielsen, Johan, ELYSIUM Inc." ,
+		"Noguchi, Ryan, Aerospace Corp." ,
+		"Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE" ,
+		"Rieger, Dr. Viola, Infineon Technologies AG" ,
+		"Rivett, Pete, Intuitive Technology Partners, Inc." ,
+		"Sauvage, Michel, Airbus Operations GmbH" ,
+		"Schmied, Torsten, PROSTEP Group, PROSTEP AG" ,
+		"Schopper, Dominik, Mercedes-Benz AG" ,
+		"Spreier, Phil, ELYSIUM Inc." ,
+		"Stoib, Martin, Kromberg & Schubert Automotive GmbH & Co. KG" ,
+		"Stürken, Dr. Momme, Schaeffler Technologies AG & Co. KG" ,
+		"Tazir, Nora, prostep ivip Association" ,
+		"Tonelli, Cecilia, RTX Technologies, Collins Aerospace" ,
+		"Weilkiens, Tim, oose eG" ,
+		"Weimer, Henrik, Airbus Operations GmbH" ,
+		"Williams, Mark, INCOSE" ,
+		"von Dungern, Dr. Oskar, enso managers GmbH" ,
+		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
+		;
+	dcterms:license """Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
+https://opensource.org/licenses/MIT""" ;
+	cmns-av:copyright
+		"Copyright (c) 2019-2020 Airbus Operations GmbH" ,
+		"Copyright (c) 2019-2020 SSC Services GmbH" ,
+		"Copyright (c) 2019-2021 Fraunhofer IESE" ,
+		"Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG" ,
+		"Copyright (c) 2019-2022 CONWEAVER GmbH" ,
+		"Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG" ,
+		"Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG" ,
+		"Copyright (c) 2019-2026 :em engineering methods AG" ,
+		"Copyright (c) 2019-2026 AVL List" ,
+		"Copyright (c) 2019-2026 Anark Corporation Inc." ,
+		"Copyright (c) 2019-2026 ELYSIUM Inc." ,
+		"Copyright (c) 2019-2026 Mercedes-Benz AG" ,
+		"Copyright (c) 2019-2026 PROSTEP AG" ,
+		"Copyright (c) 2019-2026 ZF Friedrichshafen" ,
+		"Copyright (c) 2021-2024 John Deere GmbH & Co KG" ,
+		"Copyright (c) 2022-2026 Robert Bosch GmbH" ,
+		"Copyright (c) 2022-2026 The Boeing Company" ,
+		"Copyright (c) 2022-2026 Volkswagen AG" ,
+		"Copyright (c) 2024-2025 Object Management Group, Inc." ,
+		"Copyright (c) 2024-2025 PDES, Inc." ,
+		"Copyright (c) 2024-2026 88solutions" ,
+		"Copyright (c) 2024-2026 :em engineering methods AG" ,
+		"Copyright (c) 2024-2026 ATLAS Elektronik" ,
+		"Copyright (c) 2024-2026 Aerospace Corp." ,
+		"Copyright (c) 2024-2026 Airbus Operations GmbH" ,
+		"Copyright (c) 2024-2026 Collins Aerospace" ,
+		"Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems" ,
+		"Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering" ,
+		"Copyright (c) 2024-2026 INCOSE" ,
+		"Copyright (c) 2024-2026 INOMIC Solutions GmbH" ,
+		"Copyright (c) 2024-2026 Intuitive Technology Partners, Inc." ,
+		"Copyright (c) 2024-2026 MTU Aero Engines AG" ,
+		"Copyright (c) 2024-2026 Manfred Harms Consulting" ,
+		"Copyright (c) 2024-2026 ModelAlchemy Consulting" ,
+		"Copyright (c) 2024-2026 Modern Technology Solutions, Inc." ,
+		"Copyright (c) 2024-2026 PROSTEP AG" ,
+		"Copyright (c) 2024-2026 PSG Prime Solutions Group" ,
+		"Copyright (c) 2024-2026 Product and Systems Engineering Group" ,
+		"Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG" ,
+		"Copyright (c) 2024-2026 TU Hamburg-Harburg" ,
+		"Copyright (c) 2024-2026 The Boeing Company" ,
+		"Copyright (c) 2024-2026 Thematix Partners, LLC" ,
+		"Copyright (c) 2024-2026 UC3 Madrid" ,
+		"Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie" ,
+		"Copyright (c) 2024-2026 enso managers GmbH" ,
+		"Copyright (c) 2024-2026 oose eG" ,
+		"Copyright (c) 2024-2026 prostep ivip Association" ,
+		"Copyright (c) 2025-2026 Collins Aerospace" ,
+		"Copyright (c) 2025-2026 INOMIC Solutions GmbH" ,
+		"Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency" ,
+		"Copyright (c) 2025-2026 Sodius Willert" ,
+		"Copyright (c) 2026 EDM Council, Inc. dba EDM Association" ,
+		"Copyright (c) 2026-2026 Aumovio SE" ,
+		"Copyright (c) 2026-2026 Infineon Technologies AG" ,
+		"Copyright (c) 2026-2026 T-Systems International GmbH"
+		;
+	owl:imports
+		<https://www.omg.org/spec/CASCaRA/metamodel/> ,
+		<https://www.omg.org/spec/CASCaRA/references/> ,
+		<https://www.omg.org/spec/Commons/AnnotationVocabulary/> ,
+		<https://www.omg.org/spec/Commons/Classifiers> ,
+		<https://www.omg.org/spec/Commons/Designators> ,
+		<https://www.omg.org/spec/Commons/Identifiers> ,
+		<https://www.omg.org/spec/Commons/Locations>
+		;
+	owl:versionIRI cas-ctx:20261201 ;
+	owl:versionInfo "20261201" ;
+	.
+
+cas-ctx:Change_Shape
+	a sh:NodeShape ;
+	sh:property
+		<https://www.omg.org/spec/CASCaRA/ontology/description_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/endDateTime_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/number_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/startDateTime_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/title_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/type_Shape>
+		;
+	sh:targetClass cas-ctx:Change ;
+	.
+
+cas-ctx:Change_affects_BendingSpecification_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:BendingSpecification ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_BendingSpecification ;
+	.
+
+cas-ctx:Change_affects_Body_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Body ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_Body ;
+	.
+
+cas-ctx:Change_affects_Cleanliness_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Cleanliness ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_Cleanliness ;
+	.
+
+cas-ctx:Change_affects_ComponentConnection_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-sys:ComponentConnection ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_ComponentConnection ;
+	.
+
+cas-ctx:Change_affects_Deviation_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-sys:Deviation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_Deviation ;
+	.
+
+cas-ctx:Change_affects_Function_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-arch:Function ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_Function ;
+	.
+
+cas-ctx:Change_affects_Gearing_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Gearing ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_Gearing ;
+	.
+
+cas-ctx:Change_affects_HeatTreatedArea_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:HeatTreatedArea ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_HeatTreatedArea ;
+	.
+
+cas-ctx:Change_affects_Hole_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Hole ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_Hole ;
+	.
+
+cas-ctx:Change_affects_JoiningElement_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:JoiningElement ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_JoiningElement ;
+	.
+
+cas-ctx:Change_affects_KinematicJoint_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:KinematicJoint ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_KinematicJoint ;
+	.
+
+cas-ctx:Change_affects_LubriatedArea_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:LubriatedArea ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_LubriatedArea ;
+	.
+
+cas-ctx:Change_affects_ManufacturingOperation_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_ManufacturingOperation ;
+	.
+
+cas-ctx:Change_affects_MarkingLabeling_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:MarkingLabeling ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_MarkingLabeling ;
+	.
+
+cas-ctx:Change_affects_Material_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Material ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_Material ;
+	.
+
+cas-ctx:Change_affects_ModelAnnotation_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:ModelAnnotation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_ModelAnnotation ;
+	.
+
+cas-ctx:Change_affects_ModelView_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:ModelView ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_ModelView ;
+	.
+
+cas-ctx:Change_affects_PaintedCoatedArea_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:PaintedCoatedArea ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_PaintedCoatedArea ;
+	.
+
+cas-ctx:Change_affects_PhysicalComponent_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-op:PhysicalComponent ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_PhysicalComponent ;
+	.
+
+cas-ctx:Change_affects_Requirement_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-arch:Requirement ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_Requirement ;
+	.
+
+cas-ctx:Change_affects_SystemComponent_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-sys:SystemComponent ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_SystemComponent ;
+	.
+
+cas-ctx:Change_affects_UseCase_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-arch:UseCase ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_affects_UseCase ;
+	.
+
+cas-ctx:Change_createdBy_Person_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-org:Person ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_createdBy_Person ;
+	.
+
+cas-ctx:Change_ownedBy_Role_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-org:Role ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_ownedBy_Role ;
+	.
+
+cas-ctx:Change_partOf_Change_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Change ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Change_partOf_Change ;
+	.
+
+cas-ctx:Configuration_Shape
+	a sh:NodeShape ;
+	sh:property
+		<https://www.omg.org/spec/CASCaRA/ontology/description_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/endDateTime_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/number_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/startDateTime_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/title_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/type_Shape>
+		;
+	sh:targetClass cas-ctx:Configuration ;
+	.
+
+cas-ctx:Configuration_includes_BendingSpecification_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:BendingSpecification ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_BendingSpecification ;
+	.
+
+cas-ctx:Configuration_includes_Body_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Body ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_Body ;
+	.
+
+cas-ctx:Configuration_includes_Cleanliness_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Cleanliness ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_Cleanliness ;
+	.
+
+cas-ctx:Configuration_includes_ComponentConnection_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-sys:ComponentConnection ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_ComponentConnection ;
+	.
+
+cas-ctx:Configuration_includes_Deviation_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-sys:Deviation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_Deviation ;
+	.
+
+cas-ctx:Configuration_includes_Function_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-arch:Function ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_Function ;
+	.
+
+cas-ctx:Configuration_includes_Gearing_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Gearing ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_Gearing ;
+	.
+
+cas-ctx:Configuration_includes_HeatTreatedArea_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:HeatTreatedArea ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_HeatTreatedArea ;
+	.
+
+cas-ctx:Configuration_includes_Hole_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Hole ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_Hole ;
+	.
+
+cas-ctx:Configuration_includes_JoiningElement_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:JoiningElement ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_JoiningElement ;
+	.
+
+cas-ctx:Configuration_includes_KinematicJoint_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:KinematicJoint ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_KinematicJoint ;
+	.
+
+cas-ctx:Configuration_includes_LubriatedArea_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:LubriatedArea ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_LubriatedArea ;
+	.
+
+cas-ctx:Configuration_includes_ManufacturingOperation_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_ManufacturingOperation ;
+	.
+
+cas-ctx:Configuration_includes_MarkingLabeling_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:MarkingLabeling ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_MarkingLabeling ;
+	.
+
+cas-ctx:Configuration_includes_Material_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Material ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_Material ;
+	.
+
+cas-ctx:Configuration_includes_ModelAnnotation_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:ModelAnnotation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_ModelAnnotation ;
+	.
+
+cas-ctx:Configuration_includes_ModelView_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:ModelView ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_ModelView ;
+	.
+
+cas-ctx:Configuration_includes_PaintedCoatedArea_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:PaintedCoatedArea ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_PaintedCoatedArea ;
+	.
+
+cas-ctx:Configuration_includes_PhysicalComponent_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-op:PhysicalComponent ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_PhysicalComponent ;
+	.
+
+cas-ctx:Configuration_includes_Requirement_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-arch:Requirement ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_Requirement ;
+	.
+
+cas-ctx:Configuration_includes_SystemComponent_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-sys:SystemComponent ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_SystemComponent ;
+	.
+
+cas-ctx:Configuration_includes_UseCase_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-arch:UseCase ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_includes_UseCase ;
+	.
+
+cas-ctx:Configuration_partOf_Configuration_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_partOf_Configuration ;
+	.
+
+cas-ctx:Configuration_specializes_Configuration_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Configuration ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Configuration_specializes_Configuration ;
+	.
+
+cas-ctx:Reference_Shape
+	a sh:NodeShape ;
+	sh:property
+		<https://www.omg.org/spec/CASCaRA/ontology/description_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/number_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/revision_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/title_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/type_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/url_Shape>
+		;
+	sh:targetClass cas-ctx:Reference ;
+	.
+
+cas-ctx:Reference_partOf_Reference_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Reference ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Reference ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Reference_partOf_Reference ;
+	.
+
+cas-ctx:Reference_specializes_Reference_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Reference ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Reference ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Reference_specializes_Reference ;
+	.
+
+cas-ctx:Variant_Shape
+	a sh:NodeShape ;
+	sh:property
+		<https://www.omg.org/spec/CASCaRA/ontology/description_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/number_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/title_Shape> ,
+		<https://www.omg.org/spec/CASCaRA/ontology/type_Shape>
+		;
+	sh:targetClass cas-ctx:Variant ;
+	.
+
+cas-ctx:Variant_includes_BendingSpecification_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:BendingSpecification ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_BendingSpecification ;
+	.
+
+cas-ctx:Variant_includes_Body_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Body ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_Body ;
+	.
+
+cas-ctx:Variant_includes_Cleanliness_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Cleanliness ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_Cleanliness ;
+	.
+
+cas-ctx:Variant_includes_ComponentConnection_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-sys:ComponentConnection ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_ComponentConnection ;
+	.
+
+cas-ctx:Variant_includes_Deviation_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-sys:Deviation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_Deviation ;
+	.
+
+cas-ctx:Variant_includes_Function_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-arch:Function ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_Function ;
+	.
+
+cas-ctx:Variant_includes_Gearing_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Gearing ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_Gearing ;
+	.
+
+cas-ctx:Variant_includes_HeatTreatedArea_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:HeatTreatedArea ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_HeatTreatedArea ;
+	.
+
+cas-ctx:Variant_includes_Hole_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Hole ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_Hole ;
+	.
+
+cas-ctx:Variant_includes_JoiningElement_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:JoiningElement ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_JoiningElement ;
+	.
+
+cas-ctx:Variant_includes_KinematicJoint_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:KinematicJoint ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_KinematicJoint ;
+	.
+
+cas-ctx:Variant_includes_LubriatedArea_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:LubriatedArea ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_LubriatedArea ;
+	.
+
+cas-ctx:Variant_includes_ManufacturingOperation_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-proc:ManufacturingOperation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_ManufacturingOperation ;
+	.
+
+cas-ctx:Variant_includes_MarkingLabeling_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:MarkingLabeling ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_MarkingLabeling ;
+	.
+
+cas-ctx:Variant_includes_Material_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:Material ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_Material ;
+	.
+
+cas-ctx:Variant_includes_ModelAnnotation_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:ModelAnnotation ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_ModelAnnotation ;
+	.
+
+cas-ctx:Variant_includes_ModelView_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:ModelView ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_ModelView ;
+	.
+
+cas-ctx:Variant_includes_PaintedCoatedArea_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-mech:PaintedCoatedArea ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_PaintedCoatedArea ;
+	.
+
+cas-ctx:Variant_includes_PhysicalComponent_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-op:PhysicalComponent ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_PhysicalComponent ;
+	.
+
+cas-ctx:Variant_includes_Requirement_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-arch:Requirement ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_Requirement ;
+	.
+
+cas-ctx:Variant_includes_SystemComponent_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-sys:SystemComponent ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_SystemComponent ;
+	.
+
+cas-ctx:Variant_includes_UseCase_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-arch:UseCase ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_includes_UseCase ;
+	.
+
+cas-ctx:Variant_partOf_Variant_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_partOf_Variant ;
+	.
+
+cas-ctx:Variant_specializes_Variant_Shape
+	a sh:NodeShape ;
+	sh:property
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		] ,
+		[
+			a sh:PropertyShape ;
+			sh:class cas-ctx:Variant ;
+			sh:maxCount "1"^^xsd:integer ;
+			sh:minCount "1"^^xsd:integer ;
+			sh:path [
+			] ;
+		]
+		;
+	sh:targetClass cas-ctx:Variant_specializes_Variant ;
+	.
+

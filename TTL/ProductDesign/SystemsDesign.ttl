@@ -1,0 +1,1697 @@
+# imports: https://www.omg.org/spec/CASCaRA/metamodel/
+# imports: https://www.omg.org/spec/CASCaRA/references/
+# imports: https://www.omg.org/spec/Commons/AnnotationVocabulary/
+# imports: https://www.omg.org/spec/Commons/Classifiers
+# imports: https://www.omg.org/spec/Commons/Designators
+# imports: https://www.omg.org/spec/Commons/Identifiers
+# imports: https://www.omg.org/spec/Commons/Locations
+
+@prefix : <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
+@prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
+@prefix cas-arch: <https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/> .
+@prefix cas-mech: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/> .
+@prefix cas-org: <https://www.omg.org/spec/CASCaRA/ontology/Organization/> .
+@prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
+@prefix cas-sys: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix cmns-cls: <https://www.omg.org/spec/Commons/Classifiers> .
+@prefix cmns-dsg: <https://www.omg.org/spec/Commons/Designators> .
+@prefix cmns-id: <https://www.omg.org/spec/Commons/Identifiers> .
+@prefix cmns-loc: <https://www.omg.org/spec/Commons/Locations> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix quantitykind: <http://qudt.org/vocab/quantitykind/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/>
+	a owl:Ontology ;
+	rdfs:label "Domain Ontology" ;
+	dcterms:abstract "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice." ;
+	dcterms:created "2026-12-03T19:46:28.28Z" ;
+	dcterms:title "CASCaRA Domain Ontology" ;
+	dcterms:contributor
+		"Alvarez Rodriguez, José Maria, UC3 Madrid" ,
+		"Arslan, Serkan, INOMIC Solutions GmbH" ,
+		"Balandi, Oguzhan, T-Systems International GmbH" ,
+		"Baleani, Massimo, RTX Technologies, Collins Aerospace" ,
+		"Bassam, Hamza, oose eG" ,
+		"Beavin, William, The Boeing Company" ,
+		"Bielert, René, Dr.-Ing. h.c. F. Porsche AG" ,
+		"Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE" ,
+		"Bosse, Rolf, Mercedes-Benz AG" ,
+		"Burkhart, Roger, Thematix Partners, LLC" ,
+		"Delpeuch, Ghislain, SSC Services GmbH" ,
+		"Dörr, Sebastian, CONWEAVER GmbH" ,
+		"Engelhardt, Joachim, Sodius Willert" ,
+		"Esquerra, Fredwilliam, The Boeing Company" ,
+		"Giese, Sarah, PROSTEP Group, PROSTEP AG" ,
+		"Gliniorz, Stefan, Robert Bosch GmbH" ,
+		"Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems" ,
+		"Grünwald, Dr. Christian, Volkswagen AG" ,
+		"Haarer, Alexander, TKMS Group, ATLAS Elektronik" ,
+		"Hahn, Hank, The Boeing Company" ,
+		"Hall, Kyle, Airbus Operations GmbH" ,
+		"Harms, Manfred, Manfred Harms Consulting" ,
+		"Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency" ,
+		"Kaufmann, Uwe, ModelAlchemy Consulting" ,
+		"Kendall, Elisa, Thematix Partners, LLC" ,
+		"Kiehlmann, Karsten, Aumovio SE" ,
+		"Kirsch, Michael, :em engineering methods AG" ,
+		"Kirsch, Michael, PROSTEP Group, PROSTEP AG" ,
+		"Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen" ,
+		"Kleiner, Dr.-Ing. Sven, :em engineering methods AG" ,
+		"Klöppner, Robert, MTU Aero Engines AG" ,
+		"Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering" ,
+		"Koethe, Manfred, 88solutions" ,
+		"Krems, Daniel, AVL List" ,
+		"Lehnen, Johannes, :em engineering methods AG" ,
+		"Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group" ,
+		"Martin, James, Anark Corporation Inc." ,
+		"Marvin, Joe, PSG Prime Solutions Group" ,
+		"Mendo, Juan Carlos, The Boeing Company" ,
+		"Meyer, Nico, Volkswagen AG" ,
+		"Mogo Nem, Dr. Fabrice, :em engineering methods AG" ,
+		"Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG & Co. KG" ,
+		"Moreland, Clarence Moe, Modern Technology Solutions, Inc." ,
+		"Mueller, Andreas, Schaeffler Technologies AG & Co. KG" ,
+		"Nielsen, Johan, ELYSIUM Inc." ,
+		"Noguchi, Ryan, Aerospace Corp." ,
+		"Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE" ,
+		"Rieger, Dr. Viola, Infineon Technologies AG" ,
+		"Rivett, Pete, Intuitive Technology Partners, Inc." ,
+		"Sauvage, Michel, Airbus Operations GmbH" ,
+		"Schmied, Torsten, PROSTEP Group, PROSTEP AG" ,
+		"Schopper, Dominik, Mercedes-Benz AG" ,
+		"Spreier, Phil, ELYSIUM Inc." ,
+		"Stoib, Martin, Kromberg & Schubert Automotive GmbH & Co. KG" ,
+		"Stürken, Dr. Momme, Schaeffler Technologies AG & Co. KG" ,
+		"Tazir, Nora, prostep ivip Association" ,
+		"Tonelli, Cecilia, RTX Technologies, Collins Aerospace" ,
+		"Weilkiens, Tim, oose eG" ,
+		"Weimer, Henrik, Airbus Operations GmbH" ,
+		"Williams, Mark, INCOSE" ,
+		"von Dungern, Dr. Oskar, enso managers GmbH" ,
+		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
+		;
+	dcterms:license """Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
+https://opensource.org/licenses/MIT""" ;
+	owl:imports
+		<https://www.omg.org/spec/CASCaRA/metamodel/> ,
+		<https://www.omg.org/spec/CASCaRA/references/> ,
+		<https://www.omg.org/spec/Commons/AnnotationVocabulary/> ,
+		<https://www.omg.org/spec/Commons/Classifiers> ,
+		<https://www.omg.org/spec/Commons/Designators> ,
+		<https://www.omg.org/spec/Commons/Identifiers> ,
+		<https://www.omg.org/spec/Commons/Locations>
+		;
+	owl:versionIRI cas-sys:20261201 ;
+	owl:versionInfo "20261201" ;
+	cmns-av:copyright
+		"Copyright (c) 2019-2020 Airbus Operations GmbH" ,
+		"Copyright (c) 2019-2020 SSC Services GmbH" ,
+		"Copyright (c) 2019-2021 Fraunhofer IESE" ,
+		"Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG" ,
+		"Copyright (c) 2019-2022 CONWEAVER GmbH" ,
+		"Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG" ,
+		"Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG" ,
+		"Copyright (c) 2019-2026 :em engineering methods AG" ,
+		"Copyright (c) 2019-2026 AVL List" ,
+		"Copyright (c) 2019-2026 Anark Corporation Inc." ,
+		"Copyright (c) 2019-2026 ELYSIUM Inc." ,
+		"Copyright (c) 2019-2026 Mercedes-Benz AG" ,
+		"Copyright (c) 2019-2026 PROSTEP AG" ,
+		"Copyright (c) 2019-2026 ZF Friedrichshafen" ,
+		"Copyright (c) 2021-2024 John Deere GmbH & Co KG" ,
+		"Copyright (c) 2022-2026 Robert Bosch GmbH" ,
+		"Copyright (c) 2022-2026 The Boeing Company" ,
+		"Copyright (c) 2022-2026 Volkswagen AG" ,
+		"Copyright (c) 2024-2025 Object Management Group, Inc." ,
+		"Copyright (c) 2024-2025 PDES, Inc." ,
+		"Copyright (c) 2024-2026 88solutions" ,
+		"Copyright (c) 2024-2026 :em engineering methods AG" ,
+		"Copyright (c) 2024-2026 ATLAS Elektronik" ,
+		"Copyright (c) 2024-2026 Aerospace Corp." ,
+		"Copyright (c) 2024-2026 Airbus Operations GmbH" ,
+		"Copyright (c) 2024-2026 Collins Aerospace" ,
+		"Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems" ,
+		"Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering" ,
+		"Copyright (c) 2024-2026 INCOSE" ,
+		"Copyright (c) 2024-2026 INOMIC Solutions GmbH" ,
+		"Copyright (c) 2024-2026 Intuitive Technology Partners, Inc." ,
+		"Copyright (c) 2024-2026 MTU Aero Engines AG" ,
+		"Copyright (c) 2024-2026 Manfred Harms Consulting" ,
+		"Copyright (c) 2024-2026 ModelAlchemy Consulting" ,
+		"Copyright (c) 2024-2026 Modern Technology Solutions, Inc." ,
+		"Copyright (c) 2024-2026 PROSTEP AG" ,
+		"Copyright (c) 2024-2026 PSG Prime Solutions Group" ,
+		"Copyright (c) 2024-2026 Product and Systems Engineering Group" ,
+		"Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG" ,
+		"Copyright (c) 2024-2026 TU Hamburg-Harburg" ,
+		"Copyright (c) 2024-2026 The Boeing Company" ,
+		"Copyright (c) 2024-2026 Thematix Partners, LLC" ,
+		"Copyright (c) 2024-2026 UC3 Madrid" ,
+		"Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie" ,
+		"Copyright (c) 2024-2026 enso managers GmbH" ,
+		"Copyright (c) 2024-2026 oose eG" ,
+		"Copyright (c) 2024-2026 prostep ivip Association" ,
+		"Copyright (c) 2025-2026 Collins Aerospace" ,
+		"Copyright (c) 2025-2026 INOMIC Solutions GmbH" ,
+		"Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency" ,
+		"Copyright (c) 2025-2026 Sodius Willert" ,
+		"Copyright (c) 2026 EDM Council, Inc. dba EDM Association" ,
+		"Copyright (c) 2026-2026 Aumovio SE" ,
+		"Copyright (c) 2026-2026 Infineon Technologies AG" ,
+		"Copyright (c) 2026-2026 T-Systems International GmbH"
+		;
+	.
+
+cas-sys:ComponentConnection
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Entity ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/dateTime> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:dateTime ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		]
+		;
+	rdfs:label
+		"Component Connection"@en ,
+		"Komponenten-Verbindung"@de
+		;
+	dcterms:modified "2026-08-16T18:34:54.54Z"^^xsd:dateTime ;
+	dcterms:source cas-ref:ISO-IEC-20246 ;
+	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
+	skos:definition
+		"Represents a connection between two components through interfaces"@en ,
+		"Repräsentiert eine Verbindung zwischen zwei Komponenten über Schnittstellen"@de
+		;
+	.
+
+cas-sys:ComponentConnection_connects_ComponentInterface
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component Connection connects Component Interface"@en ,
+		"Komponenten-Verbindung verbindet Komponenten-Schnittstelle"@de
+		;
+	dcterms:modified "2026-04-28T03:17:06.06Z"^^xsd:dateTime ;
+	skos:definition
+		"Represents the system components joined by this component connection."@en ,
+		"Systemkomponenten, die durch diese Komponentenverbindung verbunden sind."@de
+		;
+	.
+
+cas-sys:ComponentConnection_connects_SystemComponent
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component Connection connects System Component"@en ,
+		"Komponenten-Verbindung verbindet Systemkomponente"@de
+		;
+	dcterms:modified "2026-04-28T03:17:06.06Z"^^xsd:dateTime ;
+	skos:definition
+		"Represents the system components joined by this component connection."@en ,
+		"Systemkomponenten, die durch diese Komponentenverbindung verbunden sind."@de
+		;
+	.
+
+cas-sys:ComponentConnection_partOf_SystemComponent
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component Connection part of System Component"@en ,
+		"Komponenten-Verbindung Bestandteil von Systemkomponente"@de
+		;
+	dcterms:modified "2026-06-30T00:25:44.44Z"^^xsd:dateTime ;
+	skos:definition
+		"Parent system component"@en ,
+		"Übergeordnete Systemkomponente"@de
+		;
+	.
+
+cas-sys:ComponentConnection_provides_ComponentInterface
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component Connection provides Component Interface"@en ,
+		"Komponenten-Verbindung stellt bereit Komponenten-Schnittstelle"@de
+		;
+	dcterms:modified "2026-04-03T21:41:48.48Z"^^xsd:dateTime ;
+	.
+
+cas-sys:ComponentConnection_specializes_ComponentConnection
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component Connection specializes Component Connection"@en ,
+		"Komponenten-Verbindung spezialisiert Komponenten-Verbindung"@de
+		;
+	dcterms:modified "2025-11-27T18:15:10.10Z"^^xsd:dateTime ;
+	skos:definition
+		"More generic item"@en ,
+		"Verallgemeinertes Element"@de
+		;
+	.
+
+cas-sys:ComponentConnection_usedIn_SystemComponent
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component Connection used in System Component"@en ,
+		"Komponenten-Verbindung verwendet in Systemkomponente"@de
+		;
+	dcterms:modified "2025-09-28T14:05:03.03Z"^^xsd:dateTime ;
+	skos:definition
+		"Context system component of the usage"@en ,
+		"Kontext-Systemkomponente der Verwendung"@de
+		;
+	.
+
+cas-sys:ComponentInterface
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Entity ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/dateTime> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:dateTime ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/parent> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		]
+		;
+	rdfs:label
+		"Component Interface"@en ,
+		"Komponenten-Schnittstelle"@de
+		;
+	dcterms:modified "2026-08-16T18:34:50.50Z"^^xsd:dateTime ;
+	dcterms:source cas-ref:ISO-IEC-20246 ;
+	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
+	skos:definition
+		"Represents a generic interface of a system component"@en ,
+		"Repräsentiert eine generische Schnittstelle einer Systemkomponente"@de
+		;
+	.
+
+cas-sys:ComponentInterface_operatedBy_Role
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Role ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component Interface operated by Role"@en ,
+		"Komponenten-Schnittstelle bedient durch Rolle"@de
+		;
+	dcterms:modified "2024-08-03T08:41:32.32Z"^^xsd:dateTime ;
+	skos:definition
+		"Interacting role"@en ,
+		"Interagierende Rolle"@de
+		;
+	.
+
+cas-sys:ComponentInterface_partOf_ComponentInterface
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component Interface part of Component Interface"@en ,
+		"Komponenten-Schnittstelle Bestandteil von Komponenten-Schnittstelle"@de
+		;
+	dcterms:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
+	skos:definition
+		"Parent element"@en ,
+		"Übergeordnetes Element"@de
+		;
+	.
+
+cas-sys:ComponentInterface_partOf_SystemComponent
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component Interface part of System Component"@en ,
+		"Komponenten-Schnittstelle Bestandteil von Systemkomponente"@de
+		;
+	dcterms:modified "2026-06-30T00:25:44.44Z"^^xsd:dateTime ;
+	skos:definition
+		"Parent system component"@en ,
+		"Übergeordnete Systemkomponente"@de
+		;
+	.
+
+cas-sys:ComponentInterface_specializes_ComponentInterface
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component Interface specializes Component Interface"@en ,
+		"Komponenten-Schnittstelle spezialisiert Komponenten-Schnittstelle"@de
+		;
+	dcterms:modified "2025-11-27T18:15:10.10Z"^^xsd:dateTime ;
+	skos:definition
+		"More generic item"@en ,
+		"Verallgemeinertes Element"@de
+		;
+	.
+
+cas-sys:ComponentInterface_typeOf_ComponentConnection
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentConnection ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component Interface type of Component Connection"@en ,
+		"Komponenten-Schnittstelle ist Typ Komponenten-Verbindung"@de
+		;
+	dcterms:modified "2024-10-06T07:08:41.41Z"^^xsd:dateTime ;
+	.
+
+cas-sys:ComponentInterface_usedIn_SystemComponent
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component Interface used in System Component"@en ,
+		"Komponenten-Schnittstelle verwendet in Systemkomponente"@de
+		;
+	dcterms:modified "2025-09-28T14:05:03.03Z"^^xsd:dateTime ;
+	skos:definition
+		"Context system component of the usage"@en ,
+		"Kontext-Systemkomponente der Verwendung"@de
+		;
+	.
+
+cas-sys:ComponentState
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Entity ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/dateTime> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:dateTime ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		]
+		;
+	rdfs:label
+		"Component State"@en ,
+		"Komponenten-Zustand"@de
+		;
+	dcterms:modified "2026-08-16T18:34:57.57Z"^^xsd:dateTime ;
+	dcterms:source cas-ref:ISO-IEC-20246 ;
+	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
+	skos:definition
+		"Represents the condition of a system component. Can be it a value, a condition, an information storage or a physical shape."@en ,
+		"Stellt den Zustand einer Systemkomponente dar. Es kann sich um einen Wert, eine Bedingung, eine Information oder eine physische Gestalt handeln."@de
+		;
+	.
+
+cas-sys:ComponentState_changesTo_ComponentState
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentState ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentState ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component State changes to Component State"@en ,
+		"Komponenten-Zustand ändert sich in Komponenten-Zustand"@de
+		;
+	dcterms:modified "2022-02-10T09:28:31.31Z"^^xsd:dateTime ;
+	skos:definition
+		"Target state that is reached starting from an initial state"@en ,
+		"Zielzustand, der ausgehend von einem Ausgangszustand erreicht wird"@de
+		;
+	.
+
+cas-sys:ComponentState_partOf_ComponentState
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentState ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentState ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component State part of Component State"@en ,
+		"Komponenten-Zustand Bestandteil von Komponenten-Zustand"@de
+		;
+	dcterms:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
+	skos:definition
+		"Parent element"@en ,
+		"Übergeordnetes Element"@de
+		;
+	.
+
+cas-sys:ComponentState_partOf_SystemComponent
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentState ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component State part of System Component"@en ,
+		"Komponenten-Zustand Bestandteil von Systemkomponente"@de
+		;
+	dcterms:modified "2026-06-30T00:25:44.44Z"^^xsd:dateTime ;
+	skos:definition
+		"Parent system component"@en ,
+		"Übergeordnete Systemkomponente"@de
+		;
+	.
+
+cas-sys:ComponentState_usedIn_SystemComponent
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:ComponentState ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Component State used in System Component"@en ,
+		"Komponenten-Zustand verwendet in Systemkomponente"@de
+		;
+	dcterms:modified "2025-09-28T14:05:03.03Z"^^xsd:dateTime ;
+	skos:definition
+		"Context system component of the usage"@en ,
+		"Kontext-Systemkomponente der Verwendung"@de
+		;
+	.
+
+cas-sys:Deviation
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Entity ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas-sys:detection ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:double ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas-sys:occurrence ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:double ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas-sys:severity ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:double ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/revision> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		]
+		;
+	rdfs:label
+		"Abweichung"@de ,
+		"Deviation"@en
+		;
+	dcterms:modified "2026-07-16T23:18:42.42Z"^^xsd:dateTime ;
+	dcterms:source
+		cas-ref:ARP4754B ,
+		cas-ref:ARP4761A ,
+		cas-ref:DIN-EN-61508-1 ,
+		cas-ref:ISO-21448 ,
+		cas-ref:ISO-26262-1 ,
+		cas-ref:ISO-IEC-20246
+		;
+	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
+	skos:definition
+		"Represents a system, product or component deviation. A deviation affects a function. Deviations are typically managed in an FMEA."@en ,
+		"Repräsentiert eine Abweichung eines Systems, Produkts oder einer Komponente. Eine Abweichung beeinträchtigt eine Funktion. Abweichungen werden typischerweise in einer FMEA verwaltet."@de
+		;
+	.
+
+cas-sys:Deviation_affects_Function
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung beeinträchtigt Funktion"@de ,
+		"Deviation affects Function"@en
+		;
+	dcterms:modified "2024-08-03T20:32:23.23Z"^^xsd:dateTime ;
+	skos:definition
+		"Product function affected by this product function failure"@en ,
+		"Produktfunktion, die von dieser Produkt-Fehlfunktion beeinträchtigt wird"@de
+		;
+	.
+
+cas-sys:Deviation_appliesTo_BendingSpecification
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:BendingSpecification ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung betrifft Biegespezifikation"@de ,
+		"Deviation applies to Bending Specification"@en
+		;
+	dcterms:modified "2026-07-22T22:22:35.35Z"^^xsd:dateTime ;
+	.
+
+cas-sys:Deviation_appliesTo_Cleanliness
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Cleanliness ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung betrifft Sauberkeit"@de ,
+		"Deviation applies to Cleanliness"@en
+		;
+	dcterms:modified "2026-07-22T22:22:35.35Z"^^xsd:dateTime ;
+	.
+
+cas-sys:Deviation_appliesTo_Gearing
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Gearing ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung betrifft Verzahnung"@de ,
+		"Deviation applies to Gearing"@en
+		;
+	dcterms:modified "2026-07-22T22:22:35.35Z"^^xsd:dateTime ;
+	.
+
+cas-sys:Deviation_appliesTo_HeatTreatedArea
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:HeatTreatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung betrifft Wärmebehandelter Bereich"@de ,
+		"Deviation applies to Heat-treated Area"@en
+		;
+	dcterms:modified "2026-07-22T22:22:35.35Z"^^xsd:dateTime ;
+	.
+
+cas-sys:Deviation_appliesTo_Hole
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Hole ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung betrifft Bohrung"@de ,
+		"Deviation applies to Hole"@en
+		;
+	dcterms:modified "2026-07-22T22:22:35.35Z"^^xsd:dateTime ;
+	.
+
+cas-sys:Deviation_appliesTo_JoiningElement
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:JoiningElement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung betrifft Fügeverbindung"@de ,
+		"Deviation applies to Joining Element"@en
+		;
+	dcterms:modified "2026-07-22T22:22:35.35Z"^^xsd:dateTime ;
+	.
+
+cas-sys:Deviation_appliesTo_KinematicJoint
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:KinematicJoint ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung betrifft Kinematisches Gelenk"@de ,
+		"Deviation applies to Kinematic Joint"@en
+		;
+	dcterms:modified "2026-07-22T22:22:35.35Z"^^xsd:dateTime ;
+	.
+
+cas-sys:Deviation_appliesTo_LubriatedArea
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:LubriatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung betrifft Schmierbereich"@de ,
+		"Deviation applies to Lubriated Area"@en
+		;
+	dcterms:modified "2026-07-22T22:22:35.35Z"^^xsd:dateTime ;
+	.
+
+cas-sys:Deviation_appliesTo_MarkingLabeling
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:MarkingLabeling ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung betrifft Markierung & Beschriftung"@de ,
+		"Deviation applies to Marking & Labeling"@en
+		;
+	dcterms:modified "2026-07-22T22:22:35.35Z"^^xsd:dateTime ;
+	.
+
+cas-sys:Deviation_appliesTo_ModelAnnotation
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:ModelAnnotation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung betrifft Modell-Annotation"@de ,
+		"Deviation applies to Model Annotation"@en
+		;
+	dcterms:modified "2026-07-22T22:22:35.35Z"^^xsd:dateTime ;
+	.
+
+cas-sys:Deviation_appliesTo_PaintedCoatedArea
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:PaintedCoatedArea ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung betrifft Lackierter & Beschichteter Bereich"@de ,
+		"Deviation applies to Painted & Coated Area"@en
+		;
+	dcterms:modified "2026-07-22T22:22:35.35Z"^^xsd:dateTime ;
+	.
+
+cas-sys:Deviation_appliesTo_SystemComponent
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung betrifft Systemkomponente"@de ,
+		"Deviation applies to System Component"@en
+		;
+	dcterms:modified "2026-07-22T22:22:35.35Z"^^xsd:dateTime ;
+	.
+
+cas-sys:Deviation_appliesTo_Thread
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-mech:Thread ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung betrifft Gewinde"@de ,
+		"Deviation applies to Thread"@en
+		;
+	dcterms:modified "2026-07-22T22:22:35.35Z"^^xsd:dateTime ;
+	.
+
+cas-sys:Deviation_causedBy_Event
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Event ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung hervorgerufen von Ereignis"@de ,
+		"Deviation caused by Event"@en
+		;
+	dcterms:modified "2026-04-02T18:00:47.47Z"^^xsd:dateTime ;
+	skos:definition
+		"Ereignis, das diese Fehlfunktion hervorruft"@de ,
+		"Event causing this function failure"@en
+		;
+	.
+
+cas-sys:Deviation_causes_Deviation
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung ruft hervor Abweichung"@de ,
+		"Deviation causes Deviation"@en
+		;
+	dcterms:modified "2024-08-03T20:32:45.45Z"^^xsd:dateTime ;
+	skos:definition
+		"Product function failure caused by this product function failure"@en ,
+		"Produkt-Fehlfunktion, die von dieser Fehlfunktion hervorgerufen wird"@de
+		;
+	.
+
+cas-sys:Deviation_detectedBy_Task
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Task ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung erkannt durch Aufgabe"@de ,
+		"Deviation detected by Task"@en
+		;
+	dcterms:modified "2026-04-02T18:00:00.00Z"^^xsd:dateTime ;
+	skos:definition
+		"Aufgabe zur Erkennung einer Fehlfunktion"@de ,
+		"Detection task for the function failure"@en
+		;
+	.
+
+cas-sys:Deviation_partOf_Deviation
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung Bestandteil von Abweichung"@de ,
+		"Deviation part of Deviation"@en
+		;
+	dcterms:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
+	skos:definition
+		"Parent element"@en ,
+		"Übergeordnetes Element"@de
+		;
+	.
+
+cas-sys:Deviation_preventedBy_Task
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Task ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung vermieden durch Aufgabe"@de ,
+		"Deviation prevented by Task"@en
+		;
+	dcterms:modified "2026-04-02T18:02:15.15Z"^^xsd:dateTime ;
+	skos:definition
+		"Aufgabe zur Erkennung einer Fehlfunktion"@de ,
+		"Detection task for the function failure"@en
+		;
+	.
+
+cas-sys:Deviation_specializes_Deviation
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung spezialisiert Abweichung"@de ,
+		"Deviation specializes Deviation"@en
+		;
+	dcterms:modified "2025-11-27T18:15:10.10Z"^^xsd:dateTime ;
+	skos:definition
+		"More generic item"@en ,
+		"Verallgemeinertes Element"@de
+		;
+	.
+
+cas-sys:Deviation_usedIn_Deviation
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:Deviation ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"Abweichung verwendet in Abweichung"@de ,
+		"Deviation used in Deviation"@en
+		;
+	dcterms:modified "2026-04-01T20:29:12.12Z"^^xsd:dateTime ;
+	skos:definition
+		"Context element of the usage"@en ,
+		"Kontext-Element der Verwendung"@de
+		;
+	.
+
+cas-sys:SystemComponent
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Entity ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/dateTime> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:dateTime ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/revision> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		]
+		;
+	rdfs:label
+		"System Component"@en ,
+		"Systemkomponente"@de
+		;
+	dcterms:modified "2026-08-16T18:34:48.48Z"^^xsd:dateTime ;
+	dcterms:source
+		cas-ref:CSA-ISO-IEC-IEEE-15288 ,
+		cas-ref:ISO-IEC-20246 ,
+		cas-ref:ISO-IEC-IEEE-42010
+		;
+	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
+	skos:definition
+		"Represents a generic component of a system"@en ,
+		"Repräsentiert eine generische Systemkomponente"@de
+		;
+	.
+
+cas-sys:SystemComponent_fulfils_Requirement
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Requirement ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"System Component fulfils Requirement"@en ,
+		"Systemkomponente erfüllt Anforderung"@de
+		;
+	dcterms:modified "2026-03-03T09:00:35.35Z"^^xsd:dateTime ;
+	skos:definition
+		"Anforderung, die durch die Komponente erfüllt wird. Gemäß Systems-Engineering-Best-Practice sollte eine Anforderung zunächst durch eine Funktion beantwortet werden, und die Funktion wird durch eine Komponente implementiert. Dieser direkte Bezug sollte daher nur verwendet werden, wenn keine Funktionen definiert wurden."@de ,
+		"Requirement implemented by the component. According to systems engineering best-practice, a requirement should first be answered by a function, and the function will be implemented by a component. This direct relation should therefore only be used if no functions have been defined."@en
+		;
+	.
+
+cas-sys:SystemComponent_implements_Function
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-arch:Function ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"System Component implements Function"@en ,
+		"Systemkomponente implementiert Funktion"@de
+		;
+	dcterms:modified "2026-04-03T21:42:12.12Z"^^xsd:dateTime ;
+	skos:definition
+		"Product function implemented by the component"@en ,
+		"Produktfunktion, die durch diese Komponente erfüllt wird"@de
+		;
+	.
+
+cas-sys:SystemComponent_ownedBy_Actor
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-org:Actor ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"System Component owned by Actor"@en ,
+		"Systemkomponente gehört Akteur"@de
+		;
+	dcterms:modified "2025-12-28T22:21:40.40Z"^^xsd:dateTime ;
+	skos:definition
+		"Actor owning this element"@en ,
+		"Akteur, dem dieses Element gehört"@de
+		;
+	.
+
+cas-sys:SystemComponent_partOf_SystemComponent
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"System Component part of System Component"@en ,
+		"Systemkomponente Bestandteil von Systemkomponente"@de
+		;
+	dcterms:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
+	skos:definition
+		"Parent element"@en ,
+		"Übergeordnetes Element"@de
+		;
+	.
+
+cas-sys:SystemComponent_provides_ComponentInterface
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:ComponentInterface ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"System Component provides Component Interface"@en ,
+		"Systemkomponente stellt bereit Komponenten-Schnittstelle"@de
+		;
+	dcterms:modified "2026-04-03T21:41:48.48Z"^^xsd:dateTime ;
+	.
+
+cas-sys:SystemComponent_specializes_SystemComponent
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"System Component specializes System Component"@en ,
+		"Systemkomponente spezialisiert Systemkomponente"@de
+		;
+	dcterms:modified "2025-11-27T18:15:10.10Z"^^xsd:dateTime ;
+	skos:definition
+		"More generic item"@en ,
+		"Verallgemeinertes Element"@de
+		;
+	.
+
+cas-sys:SystemComponent_usedIn_SystemComponent
+	a owl:Class ;
+	rdfs:subClassOf
+		cas:Relationship ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksSource ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty cas:linksTarget ;
+			owl:onClass cas-sys:SystemComponent ;
+			owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+		]
+		;
+	rdfs:label
+		"System Component used in System Component"@en ,
+		"Systemkomponente verwendet in Systemkomponente"@de
+		;
+	dcterms:modified "2026-04-01T20:29:12.12Z"^^xsd:dateTime ;
+	skos:definition
+		"Context element of the usage"@en ,
+		"Kontext-Element der Verwendung"@de
+		;
+	.
+
+cas-sys:detection
+	a owl:DatatypeProperty ;
+	rdfs:subPropertyOf cas:Property ;
+	rdfs:label
+		"Detection"@en ,
+		"Entdeckung"@de
+		;
+	dcterms:modified "2026-04-02T13:28:52.52Z"^^xsd:dateTime ;
+	rdfs:range xsd:double ;
+	skos:definition
+		"Probability of a function failure to be detected"@en ,
+		"Wahrscheinlichkeit, dass das Auftreten einer Fehlfunktion erkannt wird"@de
+		;
+	.
+
+cas-sys:occurrence
+	a owl:DatatypeProperty ;
+	rdfs:subPropertyOf cas:Property ;
+	rdfs:label
+		"Auftreten"@de ,
+		"Occurrence"@en
+		;
+	dcterms:modified "2026-04-02T13:28:08.08Z"^^xsd:dateTime ;
+	rdfs:range xsd:double ;
+	skos:definition
+		"Risiko für das Auftreten einer Fehlfunktion."@de ,
+		"Risk of a function failure to occur."@en
+		;
+	.
+
+cas-sys:severity
+	a owl:DatatypeProperty ;
+	rdfs:subPropertyOf cas:Property ;
+	rdfs:label
+		"Schwere"@de ,
+		"Severity"@en
+		;
+	dcterms:modified "2026-04-02T13:27:33.33Z"^^xsd:dateTime ;
+	rdfs:range xsd:double ;
+	skos:definition
+		"Schwere einer Fehlfunktion für den Fall, dass sie eintritt."@de ,
+		"Severity of a function failure when it occurs."@en
+		;
+	.
+

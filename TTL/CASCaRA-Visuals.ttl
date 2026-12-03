@@ -1,0 +1,1905 @@
+# imports: https://www.omg.org/spec/CASCaRA/metamodel/
+# imports: https://www.omg.org/spec/CASCaRA/references/
+# imports: https://www.omg.org/spec/Commons/AnnotationVocabulary/
+# imports: https://www.omg.org/spec/Commons/Classifiers
+# imports: https://www.omg.org/spec/Commons/Designators
+# imports: https://www.omg.org/spec/Commons/Identifiers
+# imports: https://www.omg.org/spec/Commons/Locations
+
+@prefix : <https://www.omg.org/spec/CASCaRA/ontology/> .
+@prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
+@prefix cas-arch: <https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/> .
+@prefix cas-ctx: <https://www.omg.org/spec/CASCaRA/ontology/ContextElements/> .
+@prefix cas-ee: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/> .
+@prefix cas-fld: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/> .
+@prefix cas-man: <https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/> .
+@prefix cas-mech: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/> .
+@prefix cas-op: <https://www.omg.org/spec/CASCaRA/ontology/Operation/> .
+@prefix cas-org: <https://www.omg.org/spec/CASCaRA/ontology/Organization/> .
+@prefix cas-proc: <https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/> .
+@prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
+@prefix cas-sim: <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/Simulation/> .
+@prefix cas-sw: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/> .
+@prefix cas-sys: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
+@prefix cas-val: <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/> .
+@prefix cas-ver: <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix cmns-cls: <https://www.omg.org/spec/Commons/Classifiers> .
+@prefix cmns-dsg: <https://www.omg.org/spec/Commons/Designators> .
+@prefix cmns-id: <https://www.omg.org/spec/Commons/Identifiers> .
+@prefix cmns-loc: <https://www.omg.org/spec/Commons/Locations> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix quantitykind: <http://qudt.org/vocab/quantitykind/> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://www.omg.org/spec/CASCaRA/ontology/>
+	a owl:Ontology ;
+	rdfs:label "Domain Ontology Visuals" ;
+	dcterms:abstract "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice. colors and icons" ;
+	dcterms:created "2026-12-03T19:46:28.28Z" ;
+	dcterms:title "CASCaRA Domain Ontology Visuals" ;
+	dcterms:contributor
+		"Alvarez Rodriguez, José Maria, UC3 Madrid" ,
+		"Arslan, Serkan, INOMIC Solutions GmbH" ,
+		"Balandi, Oguzhan, T-Systems International GmbH" ,
+		"Baleani, Massimo, RTX Technologies, Collins Aerospace" ,
+		"Bassam, Hamza, oose eG" ,
+		"Beavin, William, The Boeing Company" ,
+		"Bielert, René, Dr.-Ing. h.c. F. Porsche AG" ,
+		"Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE" ,
+		"Bosse, Rolf, Mercedes-Benz AG" ,
+		"Burkhart, Roger, Thematix Partners, LLC" ,
+		"Delpeuch, Ghislain, SSC Services GmbH" ,
+		"Dörr, Sebastian, CONWEAVER GmbH" ,
+		"Engelhardt, Joachim, Sodius Willert" ,
+		"Esquerra, Fredwilliam, The Boeing Company" ,
+		"Giese, Sarah, PROSTEP Group, PROSTEP AG" ,
+		"Gliniorz, Stefan, Robert Bosch GmbH" ,
+		"Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems" ,
+		"Grünwald, Dr. Christian, Volkswagen AG" ,
+		"Haarer, Alexander, TKMS Group, ATLAS Elektronik" ,
+		"Hahn, Hank, The Boeing Company" ,
+		"Hall, Kyle, Airbus Operations GmbH" ,
+		"Harms, Manfred, Manfred Harms Consulting" ,
+		"Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency" ,
+		"Kaufmann, Uwe, ModelAlchemy Consulting" ,
+		"Kendall, Elisa, Thematix Partners, LLC" ,
+		"Kiehlmann, Karsten, Aumovio SE" ,
+		"Kirsch, Michael, :em engineering methods AG" ,
+		"Kirsch, Michael, PROSTEP Group, PROSTEP AG" ,
+		"Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen" ,
+		"Kleiner, Dr.-Ing. Sven, :em engineering methods AG" ,
+		"Klöppner, Robert, MTU Aero Engines AG" ,
+		"Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering" ,
+		"Koethe, Manfred, 88solutions" ,
+		"Krems, Daniel, AVL List" ,
+		"Lehnen, Johannes, :em engineering methods AG" ,
+		"Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group" ,
+		"Martin, James, Anark Corporation Inc." ,
+		"Marvin, Joe, PSG Prime Solutions Group" ,
+		"Mendo, Juan Carlos, The Boeing Company" ,
+		"Meyer, Nico, Volkswagen AG" ,
+		"Mogo Nem, Dr. Fabrice, :em engineering methods AG" ,
+		"Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG & Co. KG" ,
+		"Moreland, Clarence Moe, Modern Technology Solutions, Inc." ,
+		"Mueller, Andreas, Schaeffler Technologies AG & Co. KG" ,
+		"Nielsen, Johan, ELYSIUM Inc." ,
+		"Noguchi, Ryan, Aerospace Corp." ,
+		"Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE" ,
+		"Rieger, Dr. Viola, Infineon Technologies AG" ,
+		"Rivett, Pete, Intuitive Technology Partners, Inc." ,
+		"Sauvage, Michel, Airbus Operations GmbH" ,
+		"Schmied, Torsten, PROSTEP Group, PROSTEP AG" ,
+		"Schopper, Dominik, Mercedes-Benz AG" ,
+		"Spreier, Phil, ELYSIUM Inc." ,
+		"Stoib, Martin, Kromberg & Schubert Automotive GmbH & Co. KG" ,
+		"Stürken, Dr. Momme, Schaeffler Technologies AG & Co. KG" ,
+		"Tazir, Nora, prostep ivip Association" ,
+		"Tonelli, Cecilia, RTX Technologies, Collins Aerospace" ,
+		"Weilkiens, Tim, oose eG" ,
+		"Weimer, Henrik, Airbus Operations GmbH" ,
+		"Williams, Mark, INCOSE" ,
+		"von Dungern, Dr. Oskar, enso managers GmbH" ,
+		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
+		;
+	dcterms:license """Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
+https://opensource.org/licenses/MIT""" ;
+	owl:imports
+		<https://www.omg.org/spec/CASCaRA/metamodel/> ,
+		<https://www.omg.org/spec/CASCaRA/references/> ,
+		<https://www.omg.org/spec/Commons/AnnotationVocabulary/> ,
+		<https://www.omg.org/spec/Commons/Classifiers> ,
+		<https://www.omg.org/spec/Commons/Designators> ,
+		<https://www.omg.org/spec/Commons/Identifiers> ,
+		<https://www.omg.org/spec/Commons/Locations>
+		;
+	owl:versionIRI :20261201 ;
+	owl:versionInfo "20261201" ;
+	cmns-av:copyright
+		"Copyright (c) 2019-2020 Airbus Operations GmbH" ,
+		"Copyright (c) 2019-2020 SSC Services GmbH" ,
+		"Copyright (c) 2019-2021 Fraunhofer IESE" ,
+		"Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG" ,
+		"Copyright (c) 2019-2022 CONWEAVER GmbH" ,
+		"Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG" ,
+		"Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG" ,
+		"Copyright (c) 2019-2026 :em engineering methods AG" ,
+		"Copyright (c) 2019-2026 AVL List" ,
+		"Copyright (c) 2019-2026 Anark Corporation Inc." ,
+		"Copyright (c) 2019-2026 ELYSIUM Inc." ,
+		"Copyright (c) 2019-2026 Mercedes-Benz AG" ,
+		"Copyright (c) 2019-2026 PROSTEP AG" ,
+		"Copyright (c) 2019-2026 ZF Friedrichshafen" ,
+		"Copyright (c) 2021-2024 John Deere GmbH & Co KG" ,
+		"Copyright (c) 2022-2026 Robert Bosch GmbH" ,
+		"Copyright (c) 2022-2026 The Boeing Company" ,
+		"Copyright (c) 2022-2026 Volkswagen AG" ,
+		"Copyright (c) 2024-2025 Object Management Group, Inc." ,
+		"Copyright (c) 2024-2025 PDES, Inc." ,
+		"Copyright (c) 2024-2026 88solutions" ,
+		"Copyright (c) 2024-2026 :em engineering methods AG" ,
+		"Copyright (c) 2024-2026 ATLAS Elektronik" ,
+		"Copyright (c) 2024-2026 Aerospace Corp." ,
+		"Copyright (c) 2024-2026 Airbus Operations GmbH" ,
+		"Copyright (c) 2024-2026 Collins Aerospace" ,
+		"Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems" ,
+		"Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering" ,
+		"Copyright (c) 2024-2026 INCOSE" ,
+		"Copyright (c) 2024-2026 INOMIC Solutions GmbH" ,
+		"Copyright (c) 2024-2026 Intuitive Technology Partners, Inc." ,
+		"Copyright (c) 2024-2026 MTU Aero Engines AG" ,
+		"Copyright (c) 2024-2026 Manfred Harms Consulting" ,
+		"Copyright (c) 2024-2026 ModelAlchemy Consulting" ,
+		"Copyright (c) 2024-2026 Modern Technology Solutions, Inc." ,
+		"Copyright (c) 2024-2026 PROSTEP AG" ,
+		"Copyright (c) 2024-2026 PSG Prime Solutions Group" ,
+		"Copyright (c) 2024-2026 Product and Systems Engineering Group" ,
+		"Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG" ,
+		"Copyright (c) 2024-2026 TU Hamburg-Harburg" ,
+		"Copyright (c) 2024-2026 The Boeing Company" ,
+		"Copyright (c) 2024-2026 Thematix Partners, LLC" ,
+		"Copyright (c) 2024-2026 UC3 Madrid" ,
+		"Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie" ,
+		"Copyright (c) 2024-2026 enso managers GmbH" ,
+		"Copyright (c) 2024-2026 oose eG" ,
+		"Copyright (c) 2024-2026 prostep ivip Association" ,
+		"Copyright (c) 2025-2026 Collins Aerospace" ,
+		"Copyright (c) 2025-2026 INOMIC Solutions GmbH" ,
+		"Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency" ,
+		"Copyright (c) 2025-2026 Sodius Willert" ,
+		"Copyright (c) 2026 EDM Council, Inc. dba EDM Association" ,
+		"Copyright (c) 2026-2026 Aumovio SE" ,
+		"Copyright (c) 2026-2026 Infineon Technologies AG" ,
+		"Copyright (c) 2026-2026 T-Systems International GmbH"
+		;
+	.
+
+cas-ctx:Change
+	cas:color "#C0C0C0" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<polygon points="20.5,18.79 20.5,11.54 15.98,12.84 15.98,20.34"/>
+		<polygon points="8.5,18.79 8.5,11.54 13.02,12.84 13.02,20.34"/>
+		<polygon points="15.5,10.06 15.5,4.54 9.5,6.27 9.5,11.24 14.5,9.77"/>
+		<polygon points="3.5,11.79 3.5,4.54 9.5,6.27 9.5,11.24 8.5,11.54 8.5,13.44"/>
+		<polygon points="3.5,4.54 9.5,2.77 15.5,4.54 9.5,6.27"/>
+		<polygon points="8.5,11.54 14.5,9.77 20.5,11.54 15.98,12.84 13.02,12.84"/>
+	</g>
+	<g class="fill transparent outline">
+		<polygon points="13.02,12.84 15.98,12.84 15.98,20.34 13.02,20.34"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-ctx:Configuration
+	cas:color "#C0C0C0" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="fill">
+		<rect x="3" y="3" width="5" height="2"/>
+		<rect x="7" y="6.5" width="5" height="2"/>
+		<rect x="7" y="15.5" width="5" height="2"/>
+		<rect x="7" y="18.5" width="5" height="2"/>
+		<rect x="12" y="3" width="5" height="2"/>
+		<rect x="16" y="9.5" width="5" height="2"/>
+		<rect x="16" y="12.5" width="5" height="2"/>
+		<rect x="16" y="18.5" width="5" height="2"/>
+	</g>
+	<g class="outline">
+		<rect x="7" y="9.5" width="5" height="2"/>
+		<rect x="7" y="12.5" width="5" height="2"/>
+		<rect x="16" y="6.5" width="5" height="2"/>
+		<rect x="16" y="15.5" width="5" height="2"/>
+		<polyline points="7,7.5 5.5,7.5 5.5,5"/>
+		<polyline points="7,10.5 5.5,10.5 5.5,7.5"/>
+		<polyline points="7,13.5 5.5,13.5 5.5,10.5"/>
+		<polyline points="7,16.5 5.5,16.5 5.5,13.5"/>
+		<polyline points="7,19.5 5.5,19.5 5.5,16.5"/>
+		<polyline points="16,7.5 14.5,7.5 14.5,5"/>
+		<polyline points="16,10.5 14.5,10.5 14.5,7.5"/>
+		<polyline points="16,13.5 14.5,13.5 14.5,10.5"/>
+		<polyline points="16,16.5 14.5,16.5 14.5,13.5"/>
+		<polyline points="16,19.5 14.5,19.5 14.5,16.5"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-ctx:Reference
+	cas:color "#C0C0C0" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent outline">
+		<polygon points="4,6 6,4 13,4 13,16 4,16"/>
+	</g>
+	<g class="outline">
+		<polygon points="4,6 6,6 6,4"/>
+		<polyline points="13.5,6 16.5,6 16.5,18 7.5,18 7.5,16.5"/>
+		<polyline points="17,8 20,8 20,20 11,20 11,18.5"/>
+	</g>
+	<g class="outline">
+		<line x1="5.5" y1="14.5" x2="11.5" y2="14.5"/>
+		<line x1="5.5" y1="13" x2="11.5" y2="13"/>
+		<line x1="5.5" y1="11.5" x2="11.5" y2="11.5"/>
+		<line x1="5.5" y1="10" x2="11.5" y2="10"/>
+		<line x1="5.5" y1="8.5" x2="11.5" y2="8.5"/>
+		<line x1="5.5" y1="7" x2="11.5" y2="7"/>
+		<line x1="7" y1="5.5" x2="11.5" y2="5.5"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-ctx:Variant
+	cas:color "#C0C0C0" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<polygon points="20.5,18.79 20.5,11.54 15.98,12.84 15.98,20.34"/>
+		<polygon points="8.5,18.79 8.5,11.54 13.02,12.84 13.02,20.34"/>
+		<polygon points="15.5,10.06 15.5,4.54 9.5,6.27 9.5,11.24 14.5,9.77"/>
+		<polygon points="3.5,11.79 3.5,4.54 9.5,6.27 9.5,11.24 8.5,11.54 8.5,13.44"/>
+		<polygon points="3.5,4.54 9.5,2.77 15.5,4.54 9.5,6.27"/>
+		<polygon points="8.5,11.54 14.5,9.77 20.5,11.54 15.98,12.84 13.02,12.84"/>
+	</g>
+	<g class="fill transparent outline">
+		<polygon points="13.02,12.84 15.98,12.84 15.98,20.34 13.02,20.34"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-man:ControlPlan
+	cas:color "#F2E753" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<path d="M 20,20 H 4 V 4"/>
+	</g>
+	<g class="outline strong">
+		<path d="M 4,14 8,11 12,17 16,11 20,12"/>
+	</g>
+	<g class="outline">
+		<path d="M 20,14 H 4"/>
+		<path d="M 20,8 H 4"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-man:ManufacturingEquipmentComponent
+	cas:color "#F2E753" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<line x1="4.68" y1="5.77" x2="11.68" y2="5.77"/>
+		<line x1="5" y1="19.77" x2="19" y2="19.77"/>
+		<line x1="13.59" y1="18.59" x2="18.05" y2="14.14"/>
+		<line x1="14.86" y1="19.23" x2="18.68" y2="17.32"/>
+	</g>
+	<g class="outline strong">
+		<polyline points="4.68,4.77 4.68,5.77 6.59,7.77 16.77,7.77 18.68,5.77 18.68,4.77"/>
+		<polygon points="16,7.77 8,7.77 8,10.77 9.85,13.77 14.15,13.77 16,10.77"/>
+		<rect x="11" y="13.77" width="2" height="6"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-proc:AssemblyOperation
+	cas:color "#F2E753" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline strong">
+		<path d="M 10.445696,5.5800739 4.5,7.34 v 9.06 l 7.5,2.48 7.5,-2.48 v -4.53 l -3.214588,-0.923423"/>
+		<path d="m 14.998352,10.443525 7.5,-2.32 v -4.53 l -3.75,-1.11 -7.5,2.19 v 4.6100002 z"/>
+	</g>
+	<g class="outline">
+		<path d="m 11.248352,9.283525 3.75,1.16 v -4.69 l -3.75,-1.08 z"/>
+		<path d="m 14.998352,10.443525 7.5,-2.32 v -4.53 l -7.5,2.16 z"/>
+		<path d="m 14.998352,5.753525 7.5,-2.16 -3.75,-1.11 -7.5,2.19 z"/>
+	</g>
+	<g class="outline">
+		<path d="M 8.25,13.03 15.75,10.792775 19.5,11.87 12,14.19 Z"/>
+		<path d="M 15.75,10.792775 8.25,13.03 V 8.42 l 2.443278,-0.7118083"/>
+		<path d="M 10.693278,7.7081917 8.25,8.42 4.5,7.34 10.693278,5.5067898"/>
+		<path d="m 12,14.19 7.5,-2.32 V 16.4 L 12,18.88 Z"/>
+		<path d="M 4.5,16.4 12,18.88 V 14.19 L 8.25,13.03 V 8.42 L 4.5,7.34 Z"/>
+	</g>
+	<g class="fill transparent">
+		<path d="m 12,18.88 7.5,-2.48 v -4.53 l -3.75,-1.077225 v -0.58176 l 6.748352,-2.08749 v -4.53 l -3.75,-1.11 -7.5,2.19 V 5.3424878 L 4.5,7.34 v 9.06 z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-proc:HeatTreatment
+	cas:color "#F2E753" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<polygon points="4.5,16.4 4.5,7.34 12,9.5 12,18.88"/>
+		<path d="M 17.636399,7.8767172 12,9.5 4.5,7.34 12,5.13 17.985497,6.8937264"/>
+	</g>
+	<g class="fill transparent">
+		<path d="M 17.576172 7.8945312 L 12 9.5 L 12 18.880859 L 16.796875 17.294922 A 3 3 0 0 1 16.5 16 A 3 3 0 0 1 17.572266 13.705078 L 17.572266 7.9746094 A 1.9288408 1.9288408 0 0 1 17.576172 7.8945312 z "/>
+	</g>
+	<g class="outline strong">
+		<path d="M 16.775124,17.301026 12,18.88 V 9.5000004 l 5.629094,-1.6211792"/>
+	</g>
+	<g class="fill transparent">
+		<path d="m 18.5,13 v 1.271484 A 2,2 0 0 0 17.5,16 a 2,2 0 0 0 2,2 2,2 0 0 0 2,-2 2,2 0 0 0 -1,-1.730469 V 13 Z"/>
+	</g>
+	<g class="outline">
+		<path d="m 19.5,7 a 1,1 0 0 0 -1,1 v 6.271484 A 2,2 0 0 0 17.5,16 a 2,2 0 0 0 2,2 2,2 0 0 0 2,-2 2,2 0 0 0 -1,-1.730469 V 8 a 1,1 0 0 0 -1,-1 z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-proc:JoiningProcess
+	cas:color "#F2E753" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent outline">
+		<path d="M15 9.5 c-0.77 -0.76 -1.83 -1.23 -3 -1.23 c-1.17 0 -2.23 0.47 -3 1.23 l1 1 l0 5.5 l4 0 l0 -5.5 l1 -1 z"/>
+		<path d="M7 20.5 l10 0 l0 -4 l-2 0 c-0.77 0.76 -1.83 1.23 -3 1.23 c-1.17 0 -2.23 -0.47 -3 -1.23 l-2 0 l0 4 z"/>
+		<path d="M7 3.5 l10 0 l0 4 l-2 0 c-0.77 -0.76 -1.83 -1.23 -3 -1.23 c-1.17 0 -2.23 0.47 -3 1.23 l-2 0 l0 -4 z"/>
+	</g>
+	<g class="fill transparent">
+		<path d="M3 12 l7 0 l0 1.5 l-1 1 l-6 0 l0 -2.5 z m11 0 l7 0 l0 2.5 l-6 0 l-1 -1 l0 -1.5 z"/>
+		<path d="M3 9.5 l6 0 l1 1 l0 1.5 l-7 0 l0 -2.5 z m18 0 l0 2.5 l-7 0 l0 -1.5 l1 -1 l6 0 z"/>
+	</g>
+	<g class="outline">
+		<line x1="3" y1="9.5" x2="21" y2="9.5"/>
+		<line x1="3" y1="12" x2="21" y2="12"/>
+		<line x1="3" y1="14.5" x2="21" y2="14.5"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-proc:ManufacturingOperation
+	cas:color "#F2E753" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent outline">
+		<rect x="3" y="3" width="8" height="3"/>
+		<rect x="13" y="18" width="8" height="3"/>
+		<rect x="8" y="10.5" width="8" height="3"/>
+	</g>
+	<g class="outline">
+		<polyline points="11,4.5 14,4.5 14,8.5 3,8.5 3,12 5,12"/>
+		<polyline points="16,12 19,12 19,16 8,16 8,19.5 10,19.5"/>
+	</g>
+	<g class="fill">
+		<polygon points="8,12 5,12.5 5,11.5"/>
+		<polygon points="13,19.5 10,20 10,19"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-op:OperationIncident
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill">
+		<path d="M20.06 11.82 c0.2 -0.1 0.38 -0.22 0.53 -0.36 c-0.01 -0.33 -0.04 -0.66 -0.08 -0.98 c-0.3 -0.21 -0.74 -0.33 -1.08 -0.38 c-0.06 -0.28 -0.13 -0.56 -0.22 -0.84 c0.27 -0.22 0.59 -0.54 0.75 -0.87 c-0.12 -0.31 -0.26 -0.6 -0.42 -0.89 c-0.35 -0.09 -0.8 -0.05 -1.14 0.02 c-0.15 -0.25 -0.32 -0.48 -0.5 -0.71 c0.18 -0.3 0.37 -0.71 0.41 -1.07 c-0.22 -0.24 -0.45 -0.48 -0.7 -0.7 c-0.36 0.03 -0.77 0.22 -1.07 0.41 c-0.23 -0.18 -0.46 -0.34 -0.71 -0.5 c0.07 -0.34 0.11 -0.79 0.02 -1.15 c-0.29 -0.15 -0.58 -0.29 -0.89 -0.41 c-0.33 0.16 -0.65 0.47 -0.87 0.75 c-0.27 -0.09 -0.55 -0.16 -0.84 -0.22 c-0.05 -0.35 -0.17 -0.78 -0.38 -1.08 c-0.16 -0.02 -0.32 -0.04 -0.49 -0.06 c-0.16 -0.01 -0.33 -0.02 -0.49 -0.03 c-0.25 0.26 -0.45 0.67 -0.56 1 c-0.23 0.01 -0.46 0.02 -0.69 0.05 l0.1 0.49 c0.49 -0.06 0.99 -0.06 1.5 -0.02 c3.79 0.33 6.68 3.43 6.84 7.13 l0.98 0.41 z"/>
+		<path d="M11.65 20.72 c0.16 0.01 0.33 0.02 0.49 0.03 c0.25 -0.26 0.45 -0.67 0.56 -1 c0.29 -0.01 0.58 -0.03 0.86 -0.07 c0.17 0.31 0.43 0.68 0.72 0.89 c0.32 -0.07 0.64 -0.15 0.95 -0.25 c0.15 -0.33 0.19 -0.78 0.18 -1.13 c0.27 -0.11 0.53 -0.23 0.79 -0.37 c0.26 0.23 0.63 0.49 0.98 0.59 c0.28 -0.17 0.55 -0.36 0.81 -0.57 c0.03 -0.36 -0.09 -0.8 -0.22 -1.12 c0.21 -0.19 0.42 -0.4 0.61 -0.61 c0.32 0.13 0.76 0.24 1.12 0.22 c0.2 -0.26 0.39 -0.53 0.56 -0.8 c-0.1 -0.35 -0.35 -0.72 -0.59 -0.98 c0.14 -0.25 0.26 -0.52 0.37 -0.79 c0.35 0.01 0.8 -0.03 1.13 -0.18 c0.07 -0.22 0.14 -0.45 0.19 -0.68 l-1.37 -0.78 c-0.68 3.77 -4.14 6.47 -8.03 6.13 c-0.99 -0.09 -1.91 -0.36 -2.74 -0.78 l-0.2 1.57 c0.08 0.03 0.16 0.07 0.24 0.1 c0.33 -0.16 0.65 -0.47 0.87 -0.75 c0.27 0.09 0.55 0.16 0.84 0.22 c0.05 0.35 0.17 0.78 0.38 1.08 c0.16 0.02 0.32 0.04 0.49 0.06 z"/>
+		<path d="M6.85 18.06 c-1.26 -1.18 -2.11 -2.8 -2.32 -4.58 l-1.51 0.01 c0.01 0.12 0.03 0.25 0.04 0.37 c0.3 0.21 0.74 0.33 1.08 0.38 c0.06 0.28 0.13 0.56 0.22 0.84 c-0.27 0.22 -0.59 0.54 -0.75 0.87 c0.12 0.31 0.26 0.6 0.42 0.89 c0.35 0.09 0.8 0.05 1.14 -0.02 c0.15 0.25 0.32 0.48 0.5 0.71 c-0.18 0.3 -0.37 0.71 -0.41 1.07 c0.12 0.14 0.25 0.27 0.39 0.41 l1.19 -0.94 z"/>
+	</g>
+	<g class="outline">
+		<polyline points="12,13.09 12,16.67 17,15.02 17,8.98 13.43,10.01"/>
+		<polyline points="12,13.09 12,16.67 7,15.02 7,13.09"/>
+		<polyline points="12,7.5 17,8.98 13.43,10.01"/>
+		<path d="M 14.5,15.845 V 9.7012885"/>
+		<path d="M 9.5,15.845 V 13.071186"/>
+		<path d="M 14.5,9.7012885 12.915528,9.1699115"/>
+		<path d="m 17,12 -5,1.538837"/>
+		<path d="M 12,13.538837 10.496116,13.12567"/>
+	</g>
+	<g class="outline strong">
+		<path d="M2.5 11.53 c-0.22 0.39 0.02 0.87 0.5 0.87 l10 -0.05 c0.48 0 0.73 -0.47 0.5 -0.86 l-5 -8.61 c-0.21 -0.37 -0.79 -0.36 -1 0 l-5 8.66 z"/>
+		<line x1="8" y1="4.89" x2="8" y2="8.89"/>
+		<line x1="8" y1="10.09" x2="8" y2="10.59"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-op:PhysicalComponent
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<polygon points="19.5,16.4 19.5,7.34 12,9.5 12,18.88"/>
+		<polygon points="4.5,16.4 4.5,7.34 12,9.5 12,18.88"/>
+		<polygon points="4.5,7.34 12,5.12 19.5,7.34 12,9.5"/>
+		<polygon points="4.5,16.4 12,18.88 19.5,16.4 19.5,7.34 12,5.12 4.5,7.34"/>
+		<polyline points="7.92,17.53 7.92,8.31 15.42,6.12"/>
+		<polyline points="8.58,6.12 16.08,8.31 16.08,17.53"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-org:Actor
+	cas:color "#C0C0C0" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent outline">
+		<circle cx="12" cy="8.25" r="4.5"/>
+	</g>
+	<g class="fill transparent">
+		<path d="M21 20.25 c0 -3.53 -2.03 -6.58 -4.99 -8.06 c-1.02 1.04 -2.44 1.68 -4.01 1.68 c-1.57 0 -2.99 -0.64 -4.01 -1.68 c-2.96 1.48 -4.99 4.53 -4.99 8.06 l18 0 z"/>
+	</g>
+	<g class="outline">
+		<path d="m 21,20.25 c 0,-3.53 -2.03,-6.58 -4.99,-8.06 -1.02,1.04 -2.44,1.68 -4.01,1.68 -1.57,0 -2.99,-0.64 -4.01,-1.68 C 5.03,13.67 3,16.72 3,20.25"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-org:Event
+	cas:color "#C0C0C0" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<rect x="6" y="4" width="12" height="4"/>
+	</g>
+	<g class="outline fill transparent">
+		<rect x="6" y="9" width="12" height="10"/>
+	</g>
+	<g class="fill">
+		<rect x="8" y="2" width="1" height="4" rx="0.5"/>
+		<rect x="15" y="2" width="1" height="4" rx="0.5"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-org:OrganizationUnit
+	cas:color "#C0C0C0" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill">
+		<circle cx="12" cy="7.67" r="2.95"/>
+		<circle cx="5.44" cy="10.29" r="2.95"/>
+		<circle cx="18.56" cy="10.29" r="2.95"/>
+		<path d="M1.5 13.52 c0.29 -0.26 0.6 -0.49 0.93 -0.68 c0.72 0.85 1.8 1.39 3 1.39 c1.2 0 2.28 -0.54 3 -1.39 c1.74 1.03 2.9 2.92 2.9 5.09 l0 0 l0 0 l0 1.64 l-9.84 0 l0 -6.04 z"/>
+		<path d="M12.66 17.92 c0 -2.16 1.17 -4.06 2.9 -5.09 c0.72 0.85 1.8 1.39 3 1.39 c1.2 0 2.28 -0.54 3 -1.39 c0.33 0.2 0.65 0.43 0.93 0.68 l0 6.04 l-9.84 0 l0 -1.64 l0 0 l0 0 z"/>
+		<path d="M9.36 10.58 c-0.04 0.51 -0.17 0.99 -0.38 1.43 c1.42 0.85 2.51 2.2 3.02 3.81 c0.51 -1.6 1.6 -2.95 3.02 -3.81 c-0.21 -0.43 -0.34 -0.91 -0.38 -1.41 c-0.7 0.63 -1.62 1.01 -2.63 1.01 c-1.02 0 -1.95 -0.39 -2.64 -1.02 z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-org:Person
+	cas:color "#C0C0C0" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill">
+		<circle cx="12" cy="8.25" r="4.5"/>
+		<path d="M21 20.25 c0 -3.53 -2.03 -6.58 -4.99 -8.06 c-1.02 1.04 -2.44 1.68 -4.01 1.68 c-1.57 0 -2.99 -0.64 -4.01 -1.68 c-2.96 1.48 -4.99 4.53 -4.99 8.06 l18 0 z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-org:Place
+	cas:color "#C0C0C0" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent outline">
+		<path d="M12 2 C8.69 2 6 4.69 6 8 C6 12.5 12 22 12 22 C12 22 18 12.5 18 8 C18 4.69 15.31 2 12 2 Z M12 10.5 A2.5 2.5 0 1 1 12 5.5 A2.5 2.5 0 0 1 12 10.5 Z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-org:Plant
+	cas:color "#C0C0C0" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent outline">
+		<path d="m15.87 17.39 h4.16 v2.74 h-4.16 z m-5.8 0 h4.16 v2.74 h-4.16 z m-6.14 0 h4.16 v2.74 H3.93 Z M2 22 H22 V10.04 l-8.01 4.05 v-3.93 L5.98 14.15 L5.35 2 H2.68 L2 14.4 Z"/>
+	</g>
+</svg>''' ;
+	.
+
+cas-org:Project
+	cas:color "#C0C0C0" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill">
+		<polygon points="3.5,5 15.5,5 16.5,6.5 15.5,8 3.5,8"/>
+		<polygon points="7.5,10 19.5,10 20.5,11.5 19.5,13 7.5,13"/>
+		<polygon points="11.5,15 19.5,15 20.5,16.5 19.5,18 11.5,18"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-org:Role
+	cas:color "#C0C0C0" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill">
+		<circle cx="12" cy="10.29" r="2.95"/>
+		<path d="M9.01 12.84 c0.72 0.86 1.8 1.39 3 1.39 c1.2 0 2.28 -0.54 3 -1.39 c1.74 1.03 2.9 2.92 2.9 5.09 l0 0 l0 0 l0 1.64 l-11.81 0 l0 -1.64 l0 0 l0 0 c0 -2.17 1.16 -4.06 2.9 -5.09 z"/>
+	</g>
+	<g class="fill transparent outline">
+		<circle cx="5.44" cy="7.66" r="2.95"/>
+		<circle cx="18.56" cy="7.66" r="2.95"/>
+	</g>
+	<g class="outline">
+		<path d="M8.07 10.58 c-0.7 0.64 -1.63 1.02 -2.65 1.02 c-1.2 0 -2.28 -0.54 -3 -1.39 c-0.34 0.19 -0.64 0.43 -0.92 0.68"/>
+		<path d="M15.93 10.58 c0.7 0.64 1.63 1.02 2.65 1.02 c1.2 0 2.28 -0.54 3 -1.39 c0.34 0.19 0.64 0.43 0.92 0.68"/>
+	</g>
+</svg>''' ;
+	.
+
+cas-org:Task
+	cas:color "#C0C0C0" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill">
+		<path d="M10 5.75 c0.41 0 0.75 -0.34 0.75 -0.75 c0 -0.41 -0.34 -0.75 -0.75 -0.75 c-0.41 0 -0.75 0.34 -0.75 0.75 c0 0.41 0.34 0.75 0.75 0.75 z m-3 1.75 l6 0 l0 -4 l-6 0 l0 4 z"/>
+		<polygon points="10.03,16.05 12.54,15.08 20.16,6.69 18.39,5.07 10.75,13.46"/>
+	</g>
+	<g class="outline">
+		<path d="M12.99 5 l3.01 0 l0 1.85 m-9.02 -1.85 l-2.98 0 l0 15 l12 0 l0 0 l0 -8.03"/>
+		<line x1="6" y1="15" x2="9.52" y2="15"/>
+		<line x1="6" y1="12.5" x2="10.37" y2="12.5"/>
+		<line x1="6" y1="10" x2="12.61" y2="10"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-ee:ElectricElectronicComponent
+	cas:color "#D25A0B" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill">
+		<path d="M7 7 l10 0 l0 10 l-10 0 l0 -10 z m2 2 l5 0 l1 1 l0 5 l-6 0 l0 -6 z"/>
+	</g>
+	<g class="outline">
+		<line x1="8" y1="6" x2="8" y2="3"/>
+		<line x1="10" y1="6" x2="10" y2="3"/>
+		<line x1="12" y1="6" x2="12" y2="3"/>
+		<line x1="14" y1="6" x2="14" y2="3"/>
+		<line x1="16" y1="6" x2="16" y2="3"/>
+		<line x1="18" y1="8" x2="21" y2="8"/>
+		<line x1="18" y1="10" x2="21" y2="10"/>
+		<line x1="18" y1="12" x2="21" y2="12"/>
+		<line x1="18" y1="14" x2="21" y2="14"/>
+		<line x1="18" y1="16" x2="21" y2="16"/>
+		<line x1="3" y1="8" x2="6" y2="8"/>
+		<line x1="3" y1="10" x2="6" y2="10"/>
+		<line x1="3" y1="12" x2="6" y2="12"/>
+		<line x1="3" y1="14" x2="6" y2="14"/>
+		<line x1="3" y1="16" x2="6" y2="16"/>
+		<line x1="8" y1="20" x2="8" y2="18"/>
+		<line x1="10" y1="20" x2="10" y2="18"/>
+		<line x1="12" y1="20" x2="12" y2="18"/>
+		<line x1="14" y1="20" x2="14" y2="18"/>
+		<line x1="16" y1="20" x2="16" y2="18"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-ee:ElectricElectronicConnection
+	cas:color "#D25A0B" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g>
+		<g class="outline">
+			<polyline points="6,2 6,10 2,10"/>
+			<polyline points="18,22 18,14 22,14"/>
+		</g>
+		<g class="outline strong">
+			<polyline points="8.25,5 12,5 12,19 15.75,19"/>
+		</g>
+		<g class="fill transparent outline">
+			<path d="M6 3 l0 0 l0 4 l0 0 c1.1 0 2 -0.9 2 -2 c0 -1.1 -0.9 -2 -2 -2 z"/>
+			<path d="M18 21 l0 0 l0 -4 l0 0 c-1.1 0 -2 0.9 -2 2 c0 1.1 0.9 2 2 2 z"/>
+		</g>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-ee:ElectricElectronicPort
+	cas:color "#D25A0B" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<polyline points="6,2 6,10 2,10"/>
+		<polyline points="18,22 18,14 22,14"/>
+	</g>
+	<g class="outline strong">
+		<polyline points="6.25,5 12,5 12,11.25"/>
+		<polyline points="12,12.75 12,19 17.75,19"/>
+	</g>
+	<g class="outline">
+		<line x1="9" y1="11.5" x2="15" y2="11.5"/>
+		<line x1="9" y1="12.5" x2="15" y2="12.5"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-fld:HydraulicPneumaticConnection
+	cas:color "#920A0A" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g>
+		<g class="outline">
+			<polyline points="6,2 6,10 2,10"/>
+			<polyline points="18,22 18,14 22,14"/>
+		</g>
+		<g class="outline strong">
+			<polyline points="8.25,5 12,5 12,19 15.75,19"/>
+		</g>
+		<g class="fill transparent outline">
+			<path d="M6 3 l0 0 l0 4 l0 0 c1.1 0 2 -0.9 2 -2 c0 -1.1 -0.9 -2 -2 -2 z"/>
+			<path d="M18 21 l0 0 l0 -4 l0 0 c-1.1 0 -2 0.9 -2 2 c0 1.1 0.9 2 2 2 z"/>
+		</g>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-fld:HydraulicPneumaticPort
+	cas:color "#920A0A" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<polyline points="6,2 6,10 2,10"/>
+		<polyline points="18,22 18,14 22,14"/>
+	</g>
+	<g class="outline strong">
+		<polyline points="6.25,5 12,5 12,11.25"/>
+		<polyline points="12,12.75 12,19 17.75,19"/>
+	</g>
+	<g class="outline">
+		<line x1="9" y1="11.5" x2="15" y2="11.5"/>
+		<line x1="9" y1="12.5" x2="15" y2="12.5"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:AngularDimension
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent">
+		<path d="M7 15 L17 15 L17 20 L3.36 20 Z"/>
+	</g>
+	<g class="outline">
+		<path d="M3 20.5 L7 15 L17 15 L17 20.5"/>
+		<path d="M16.98 12.37 C14.54 12.37 12.29 11.58 10.46 10.25"/>
+		<path d="M11.22 9.2 L7.76 13.96"/>
+		<path d="M16.98 11.12 L16.98 14"/>
+	</g>
+	<g class="fill">
+		<path d="M8.48 7.88 L7.6 9.1 L10.47 10.26 Z"/>
+		<path d="M19.98 13.12 L19.98 11.62 L16.98 12.37 Z"/>
+	</g>
+	<g class="fill">
+		<path d="M12.19 9.62 L12.63 9.57 C12.64 9.67 12.68 9.75 12.74 9.81 C12.8 9.87 12.87 9.9 12.95 9.9 C13.04 9.9 13.12 9.86 13.18 9.79 C13.25 9.72 13.28 9.6 13.28 9.45 C13.28 9.31 13.25 9.2 13.18 9.13 C13.12 9.06 13.04 9.02 12.93 9.02 C12.8 9.02 12.69 9.08 12.59 9.19 L12.23 9.14 L12.45 7.95 L13.61 7.95 L13.61 8.36 L12.78 8.36 L12.71 8.75 C12.81 8.7 12.91 8.68 13.01 8.68 C13.2 8.68 13.37 8.75 13.51 8.89 C13.64 9.03 13.71 9.21 13.71 9.44 C13.71 9.63 13.66 9.79 13.55 9.94 C13.4 10.14 13.2 10.24 12.93 10.24 C12.72 10.24 12.54 10.18 12.41 10.07 C12.28 9.96 12.2 9.8 12.17 9.61 Z M15.39 9.65 L15.39 9.06 L14.79 9.06 L14.79 8.65 L15.39 8.65 L15.39 8.05 L15.79 8.05 L15.79 8.65 L16.39 8.65 L16.39 9.06 L15.79 9.06 L15.79 9.66 Z M14.79 10.21 L14.79 9.8 L16.39 9.8 L16.39 10.21 Z M17.35 7.91 C17.57 7.91 17.74 7.99 17.87 8.15 C18.02 8.34 18.09 8.65 18.09 9.08 C18.09 9.51 18.02 9.82 17.87 10.01 C17.74 10.16 17.57 10.24 17.35 10.24 C17.13 10.24 16.95 10.15 16.81 9.98 C16.68 9.81 16.61 9.5 16.61 9.06 C16.61 8.63 16.68 8.32 16.83 8.13 C16.96 7.98 17.13 7.9 17.35 7.9 Z M17.35 8.27 C17.3 8.27 17.25 8.29 17.21 8.32 C17.17 8.35 17.14 8.41 17.11 8.5 C17.08 8.61 17.06 8.8 17.06 9.07 C17.06 9.34 17.07 9.52 17.1 9.62 C17.13 9.72 17.16 9.79 17.2 9.82 C17.24 9.85 17.29 9.87 17.34 9.87 C17.39 9.87 17.44 9.85 17.48 9.82 C17.52 9.79 17.55 9.73 17.58 9.64 C17.61 9.53 17.63 9.34 17.63 9.07 C17.63 8.8 17.62 8.62 17.59 8.52 C17.56 8.42 17.53 8.35 17.49 8.32 C17.45 8.29 17.4 8.27 17.35 8.27 Z M18.48 10.21 L18.48 9.77 L18.92 9.77 L18.92 10.21 Z M20.76 9.8 L20.76 10.21 L19.22 10.21 C19.24 10.06 19.29 9.91 19.37 9.77 C19.45 9.63 19.61 9.45 19.86 9.22 C20.06 9.03 20.18 8.91 20.22 8.84 C20.28 8.75 20.31 8.66 20.31 8.57 C20.31 8.47 20.28 8.4 20.23 8.35 C20.18 8.3 20.1 8.27 20.01 8.27 C19.92 8.27 19.84 8.3 19.79 8.35 C19.74 8.4 19.71 8.5 19.7 8.63 L19.26 8.59 C19.29 8.35 19.37 8.18 19.51 8.07 C19.65 7.96 19.82 7.91 20.03 7.91 C20.26 7.91 20.43 7.97 20.56 8.09 C20.69 8.21 20.75 8.36 20.75 8.54 C20.75 8.64 20.73 8.74 20.69 8.84 C20.66 8.93 20.6 9.03 20.52 9.13 C20.47 9.2 20.37 9.29 20.23 9.42 C20.09 9.55 20 9.63 19.97 9.67 C19.94 9.71 19.91 9.75 19.88 9.79 Z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:BendingSpecification
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent outline">
+		<path d="M 6.4245493 14.625588 A 1.886614 2.4633343 0 0 0 5.9358003 14.542146 L 0.13488939 14.504196 A 1.886614 2.4633343 0 0 1 2.0215002 16.967114 A 1.886614 2.4633343 0 0 1 0.23688812 19.427731 L 5.8636213 19.463628 A 1.886614 2.4633343 0 0 0 5.9358974 19.469013 A 1.886614 2.4633343 0 0 0 7.8224111 17.005064 A 1.886614 2.4633343 0 0 0 6.4245493 14.625588 z " transform="rotate(-18.29735)"/>
+		<path d="M 17.036964 9.9999466 A 2.4113973 1.0649394 0.34025889 0 1 17.043585 10.042987 C 17.043658 10.029929 17.045019 10.016911 17.045023 10.003844 C 17.04237 10.002451 17.03962 10.00133 17.036964 9.9999466 z M 12.227949 10.086335 C 12.260609 10.504195 12.013908 11.578842 10.954497 11.944256 A 2.5193616 1.8480979 65.404798 0 1 11.439978 11.868874 A 2.5193616 1.8480979 65.404798 0 1 13.628945 13.688236 A 2.5193616 1.8480979 65.404798 0 1 12.885807 16.584225 C 15.347097 15.528387 16.995403 12.939572 17.043033 10.12714 A 2.4113973 1.0649394 0.34025889 0 1 14.676353 11.12626 A 2.4113973 1.0649394 0.34025889 0 1 12.227949 10.086335 z " transform="matrix(0.99999782,0.00208875,-0.06306807,0.99800923,0,0)"/>
+		<path d="M -5.7085307 11.745642 L -5.7300219 11.74617 A 2.4114254 1.0632826 90 0 1 -5.7085332 11.749549 L -5.7085307 11.745642 z M -5.7300219 11.74617 L -10.0224 11.851568 A 2.4114254 1.0632826 90 0 0 -10.102495 11.839863 A 2.4114254 1.0632826 90 0 0 -11.16492 14.250716 A 2.4114254 1.0632826 90 0 0 -10.101704 16.66211 A 2.4114254 1.0632826 90 0 0 -10.033318 16.652618 L -10.033334 16.676056 L -5.7116494 16.569939 L -5.7116469 16.566032 A 2.4114254 1.0632826 90 0 1 -5.7292318 16.568417 A 2.4114254 1.0632826 90 0 1 -6.7924471 14.157024 A 2.4114254 1.0632826 90 0 1 -5.7300219 11.74617 z " transform="matrix(0.02455465,-0.99969849,0.99999979,-6.46262e-4,0,0)"/>
+		<ellipse cx="-5.7297206" cy="14.157617" rx="1.0632826" ry="2.4114254" transform="matrix(0.02455465,-0.99969849,0.99999979,-6.46262e-4,0,0)"/>
+		<ellipse cx="0.13421729" cy="16.968302" rx="1.886614" ry="2.4633343" transform="rotate(-18.29735)"/>
+	</g>
+	<g class="fill transparent outline">
+		<path d="M 13.291508 14.66839 C 13.141827 14.61671 12.987842 14.589278 12.833028 14.586728 L 12.833641 14.584873 L 12.802759 14.584948 L 5.9358003 14.542146 A 1.886614 2.4633343 0 0 1 6.4245493 14.625588 A 1.886614 2.4633343 0 0 1 7.8224111 17.005064 A 1.886614 2.4633343 0 0 1 5.9488632 19.467129 L 12.802857 19.511815 C 13.84495 19.511742 14.68963 18.408516 14.68937 17.047865 C 14.689452 15.933089 14.116143 14.957187 13.291508 14.66839 z " transform="rotate(-18.29735)"/>
+	</g>
+	<g class="outline strong">
+		<path transform="matrix(0.99999782,0.00208871,-0.06306922,0.99800915,0,0)" d="m 3.7527445,17.01367 8.1092315,-2.722694 c 1.707421,-0.61973 2.848656,-2.374766 2.848944,-4.285896 L 14.331799,3.9939038"/>
+	</g>
+	<g class="outline">
+		<path d="m 11.511327,14.048076 9.047004,-2.964784"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:Body
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<polygon points="19.5,16.4 19.5,7.34 12,9.5 12,18.88"/>
+		<polygon points="4.5,16.4 4.5,7.34 12,9.5 12,18.88"/>
+		<polygon points="4.5,7.34 12,5.13 19.5,7.34 12,9.5"/>
+	</g>
+	<g class="fill transparent outline strong">
+		<polygon points="4.5,16.4 12,18.88 19.5,16.4 19.5,7.34 12,5.12 4.5,7.34"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:Cleanliness
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<path d="M4.5 16.4 L4.5 7.34 L12 9.5 L12 18.88 Z"/>
+		<path d="M4.5 7.34 L12 5.13 L19.5 7.34 L12 9.5 Z"/>
+	</g>
+	<g class="fill transparent outline strong">
+		<path d="M12 18.88 L12 9.5 L19.5 7.34 L19.5 16.4 Z"/>
+	</g>
+	<g class="fill">
+		<path d="M15.2 11.8 L16 12.4 L15.5 13 L14.8 12.5 Z"/>
+		<path d="M17.6 10.1 L17.3 10.7 L16.8 10.4 Z"/>
+		<path d="M13.3 15.2 L13.9 15.5 L13.6 16.1 L13.3 15.7 Z"/>
+	</g>
+</svg>''' ;
+	.
+
+cas-mech:Datum
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<rect x="9" y="5" width="6" height="4.5"/>
+		<line x1="12" y1="9.5" x2="8.75" y2="15.13"/>
+	</g>
+	<g class="fill">
+		<polygon points="6.75,18.59 9.62,15.63 7.88,14.63"/>
+		<path d="M 12.99,8.23 H 12.56 L 12.39,7.78 H 11.6 l -0.16,0.45 h -0.42 l 0.77,-1.97 h 0.42 L 13,8.23 Z M 12.26,7.45 11.99,6.72 11.72,7.45 Z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:Edge
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent">
+		<path d="M 16.759766,7.0175781 6,4.5 v 11.777344 l 10.759766,2.888672 z"/>
+	</g>
+	<g class="outline">
+		<path d="M 16.759766,7.0175781 6,4.5 v 11.777344 l 10.759766,2.888672"/>
+	</g>
+	<g class="outline strong">
+		<path d="M 18,19.5 18,7.3076255"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:Face
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent outline strong">
+		<polygon points="6,16.27643 18,19.5 18,7.3076255 6,4.5"/>
+	</g>
+</svg>''' ;
+	.
+
+cas-mech:Gearing
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent">
+		<path d="M16 3 C15.75 3.01 15.49 3.03 15.24 3.05 C14.8 4.03 14.51 5.07 14.4 6.14 A10 10 -90 0 0 12.46 6.68 C11.83 5.8 11.06 5.04 10.18 4.41 C9.95 4.51 9.72 4.62 9.5 4.74 C9.28 4.88 9.07 5.02 8.87 5.17 C8.97 6.24 9.25 7.29 9.69 8.27 A10 10 -90 0 0 8.27 9.69 C7.29 9.25 6.24 8.98 5.17 8.87 C5.02 9.08 4.88 9.29 4.74 9.5 C4.62 9.72 4.51 9.95 4.41 10.18 C5.04 11.06 5.8 11.83 6.67 12.46 A10 10 -90 0 0 6.14 14.4 C5.07 14.51 4.03 14.8 3.05 15.24 C3.03 15.49 3.01 15.75 3 16 C3.01 16.25 3.03 16.51 3.05 16.76 C4.03 17.2 5.07 17.49 6.14 17.6 A10 10 -90 0 0 6.67 19.53 C5.8 20.17 5.04 20.94 4.41 21.82 C4.43 21.88 4.47 21.94 4.49 22 L22 22 L22 4.5 C21.94 4.47 21.88 4.44 21.82 4.41 C20.95 5.04 20.18 5.79 19.56 6.66 A10 10 -90 0 0 17.6 6.13 C17.48 5.07 17.2 4.03 16.76 3.05 C16.51 3.03 16.25 3.01 16 3 z M16 12 A4 4 -90 0 1 20 16 A4 4 -90 0 1 16 20 A4 4 -90 0 1 12 16 A4 4 -90 0 1 16 12 z"/>
+	</g>
+	<g class="outline">
+		<path d="M23.13 5.17 C22.93 5.02 22.72 4.88 22.5 4.75 C22.28 4.63 22.05 4.52 21.82 4.41 C20.95 5.04 20.18 5.79 19.56 6.66 C18.92 6.42 18.27 6.24 17.6 6.13 C17.48 5.07 17.2 4.03 16.76 3.05 C16.51 3.03 16.25 3.01 16 3 C15.75 3.01 15.49 3.03 15.24 3.05 C14.8 4.03 14.51 5.07 14.4 6.14 C13.74 6.25 13.09 6.43 12.46 6.68 C11.83 5.8 11.06 5.04 10.18 4.41 C9.95 4.51 9.72 4.62 9.5 4.74 c-0.21 0.14 -0.42 0.28 -0.63 0.43 c0.1 1.07 0.38 2.12 0.82 3.1 c-0.52 0.42 -1 0.9 -1.42 1.42 c-0.98 -0.44 -2.03 -0.71 -3.1 -0.82 c-0.15 0.21 -0.29 0.42 -0.43 0.63 c-0.12 0.22 -0.23 0.45 -0.33 0.68 c0.63 0.88 1.39 1.65 2.26 2.28 c-0.24 0.63 -0.42 1.28 -0.54 1.94 c-1.06 0.11 -2.11 0.4 -3.08 0.84 c-0.03 0.25 -0.04 0.5 -0.05 0.76 c0.01 0.25 0.03 0.51 0.05 0.76 c0.98 0.44 2.02 0.73 3.08 0.84 c0.11 0.66 0.29 1.31 0.53 1.93 c-0.87 0.63 -1.64 1.4 -2.27 2.28 c0.1 0.23 0.21 0.46 0.33 0.68 c0.14 0.21 0.28 0.42 0.43 0.63"/>
+		<line x1="10" y1="16" x2="22" y2="16"/>
+		<line x1="16" y1="10" x2="16" y2="22"/>
+	</g>
+</svg>''' ;
+	.
+
+cas-mech:GeometricInterference
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent outline">
+		<polygon points="10.46,13.98 15.5,12.49 15.5,10.78 13.04,10.05 8,11.54 8,13.14"/>
+	</g>
+	<g class="outline">
+		<path d="M15.85 10.31 l4.15 1.22 l-6 1.73 m-0.6 -3.32 l0.6 -0.18 l1.2 0.35"/>
+		<path d="M13.04 11.65 l-2.31 0.68 m-0.54 0.16 l-0.45 0.13 m-0.5 0.15 l-0.76 0.22 m4.56 -1.76 l0 -1.19 m2.46 2.44 l-2.46 -0.84"/>
+		<path d="M10.46 13.98 l0 -1.74 l5.04 -1.47 m-7.5 0.76 l1.24 0.36 m0.48 0.14 l0.74 0.21"/>
+		<polygon points="20,18.79 20,11.54 14,13.27 14,20.85"/>
+		<polyline points="11.08,12.43 14,13.27 14,20.85 8,18.79 8,14.13"/>
+		<polygon points="3.5,12.29 3.5,5.04 9.5,6.77 9.5,14.27"/>
+		<polyline points="15.5,10.49 15.5,5.04 9.5,6.77 9.5,14.27"/>
+		<polygon points="3.5,5.04 9.5,3.27 15.5,5.04 9.5,6.77"/>
+		<polyline points="9.27,10.48 3.5,12.29 9.5,14.27 9.95,14.12"/>
+		<line x1="10.17" y1="10.64" x2="9.74" y2="10.49"/>
+		<line x1="12.43" y1="11.42" x2="11.06" y2="10.95"/>
+		<polygon points="14,20.85 8,18.79 14,16.73 20,18.79"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:GeometricTolerance
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<rect x="3" y="5" width="6" height="4.5"/>
+		<rect x="9" y="5" width="6" height="4.5"/>
+		<rect x="15" y="5" width="6" height="4.5"/>
+		<line x1="4.5" y1="8.5" x2="6" y2="6"/>
+		<line x1="6" y1="8.5" x2="7.5" y2="6"/>
+	</g>
+	<g class="outline">
+		<line x1="12" y1="9.5" x2="8.75" y2="15.13"/>
+	</g>
+	<g class="fill">
+		<polygon points="6.75,18.59 9.62,15.63 7.88,14.63"/>
+		<path d="M10.85 6.25 c0.19 0 0.34 0.07 0.45 0.2 c0.13 0.16 0.19 0.43 0.19 0.8 c0 0.37 -0.06 0.64 -0.19 0.8 c-0.11 0.13 -0.25 0.2 -0.45 0.2 c-0.19 0 -0.35 -0.07 -0.46 -0.22 c-0.12 -0.15 -0.18 -0.41 -0.18 -0.79 c0 -0.37 0.06 -0.64 0.19 -0.8 c0.11 -0.13 0.25 -0.2 0.45 -0.2 z m0 0.31 c-0.05 0 -0.09 0.01 -0.12 0.04 c-0.04 0.03 -0.06 0.08 -0.08 0.16 c-0.03 0.1 -0.04 0.26 -0.04 0.49 c0 0.23 0.01 0.39 0.03 0.48 c0.02 0.09 0.05 0.14 0.09 0.17 c0.04 0.03 0.08 0.04 0.12 0.04 c0.05 0 0.09 -0.01 0.12 -0.04 c0.04 -0.03 0.06 -0.08 0.08 -0.16 c0.03 -0.1 0.04 -0.26 0.04 -0.49 c0 -0.23 -0.01 -0.39 -0.03 -0.48 c-0.02 -0.09 -0.05 -0.14 -0.09 -0.17 c-0.04 -0.03 -0.08 -0.04 -0.12 -0.04 z m0.97 1.66 l0 -0.38 l0.38 0 l0 0.38 l-0.38 0 z m1.96 -0.35 l0 0.35 l-1.32 0 c0.01 -0.13 0.06 -0.26 0.13 -0.38 c0.07 -0.12 0.21 -0.28 0.42 -0.47 c0.17 -0.16 0.27 -0.27 0.31 -0.32 c0.05 -0.08 0.08 -0.15 0.08 -0.23 c0 -0.08 -0.02 -0.15 -0.07 -0.19 c-0.05 -0.05 -0.11 -0.07 -0.19 -0.07 c-0.08 0 -0.14 0.02 -0.19 0.07 c-0.05 0.05 -0.07 0.13 -0.08 0.24 l-0.38 -0.04 c0.02 -0.21 0.09 -0.36 0.21 -0.45 c0.12 -0.09 0.27 -0.14 0.44 -0.14 c0.19 0 0.35 0.05 0.46 0.16 c0.11 0.1 0.17 0.24 0.17 0.39 c0 0.09 -0.02 0.17 -0.05 0.25 c-0.03 0.08 -0.08 0.16 -0.15 0.25 c-0.05 0.06 -0.13 0.14 -0.25 0.25 c-0.12 0.11 -0.19 0.18 -0.23 0.22 c-0.03 0.04 -0.06 0.07 -0.08 0.1 l0.75 0 z"/>
+		<path d="M18.99 8.23 l-0.43 0 l-0.17 -0.45 l-0.79 0 l-0.16 0.45 l-0.42 0 l0.77 -1.97 l0.42 0 l0.79 1.97 z m-0.73 -0.78 l-0.27 -0.73 l-0.27 0.73 l0.54 0 z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:HeatTreatedArea
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<polygon points="4.5,16.4 4.5,7.34 12,9.5 12,18.88"/>
+		<path d="M 17.636399,7.8767172 12,9.5 4.5,7.34 12,5.13 17.985497,6.8937264"/>
+	</g>
+	<g class="fill transparent">
+		<path d="M 17.576172 7.8945312 L 12 9.5 L 12 18.880859 L 16.796875 17.294922 A 3 3 0 0 1 16.5 16 A 3 3 0 0 1 17.572266 13.705078 L 17.572266 7.9746094 A 1.9288408 1.9288408 0 0 1 17.576172 7.8945312 z "/>
+	</g>
+	<g class="outline strong">
+		<path d="M 16.775124,17.301026 12,18.88 V 9.5000004 l 5.629094,-1.6211792"/>
+	</g>
+	<g class="fill transparent">
+		<path d="m 18.5,13 v 1.271484 A 2,2 0 0 0 17.5,16 a 2,2 0 0 0 2,2 2,2 0 0 0 2,-2 2,2 0 0 0 -1,-1.730469 V 13 Z"/>
+	</g>
+	<g class="outline">
+		<path d="m 19.5,7 a 1,1 0 0 0 -1,1 v 6.271484 A 2,2 0 0 0 17.5,16 a 2,2 0 0 0 2,2 2,2 0 0 0 2,-2 2,2 0 0 0 -1,-1.730469 V 8 a 1,1 0 0 0 -1,-1 z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:Hole
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent outline">
+		<path d="M 3 9.5 L 3 17.5 L 10 17.5 L 12 17.5 L 21 17.5 L 21 9.5 L 15 9.5 L 14 10.5 L 14 13.5 L 12 14.5 L 10 13.5 L 10 10.5 L 9 9.5 L 3 9.5 z "/>
+	</g>
+	<g class="outline">
+		<line x1="12" y1="6" x2="12" y2="18"/>
+		<path d="m 9,9.5 h 6"/>
+	<path d="m 10,10.5 h 4"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:JoiningElement
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent outline">
+		<path d="M15 9.5 c-0.77 -0.76 -1.83 -1.23 -3 -1.23 c-1.17 0 -2.23 0.47 -3 1.23 l1 1 l0 3 l-1 1 c0.77 0.76 1.83 1.23 3 1.23 c1.17 0 2.23 -0.47 3 -1.23 l-1 -1 l0 -3 l1 -1 z"/>
+	</g>
+	<g class="fill transparent">
+		<path d="M3 12 l7 0 l0 1.5 l-1 1 l-6 0 l0 -2.5 z m11 0 l7 0 l0 2.5 l-6 0 l-1 -1 l0 -1.5 z"/>
+		<path d="M3 9.5 l6 0 l1 1 l0 1.5 l-7 0 l0 -2.5 z m18 0 l0 2.5 l-7 0 l0 -1.5 l1 -1 l6 0 z"/>
+	</g>
+	<g class="outline">
+		<line x1="3" y1="9.5" x2="21" y2="9.5"/>
+		<line x1="3" y1="12" x2="21" y2="12"/>
+		<line x1="3" y1="14.5" x2="21" y2="14.5"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:KinematicJoint
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<line x1="12.25" y1="12.83" x2="17" y2="4.61"/>
+	</g>
+	<g class="fill transparent outline">
+		<circle cx="11" cy="15" r="2.5"/>
+	</g>
+	<g class="outline">
+		<path d="M7 19 l8 0 l-2.23 -2.23 c-0.45 0.45 -1.08 0.73 -1.77 0.73 c-0.69 0 -1.32 -0.28 -1.77 -0.73 l-2.23 2.23 z"/>
+		<line x1="5" y1="19" x2="17" y2="19"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:KinematicMechanism
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<circle cx="7" cy="16" r="1.5"/>
+		<circle cx="4.93" cy="8.27" r="1.5"/>
+		<circle cx="16" cy="16" r="1.5"/>
+		<circle cx="18.85" cy="5.37" r="1.5"/>
+		<line x1="16.39" y1="14.55" x2="18.46" y2="6.82"/>
+		<line x1="6.61" y1="14.55" x2="5.32" y2="9.72"/>
+		<line x1="6.4" y1="7.97" x2="17.38" y2="5.68"/>
+		<line x1="13" y1="18.5" x2="19" y2="18.5"/>
+		<line x1="4" y1="18.5" x2="10" y2="18.5"/>
+	</g>
+	<g class="fill transparent outline">
+		<path d="M13.5 18.5 l5 0 l-1.44 -1.44 l0 0 c-0.27 0.27 -0.65 0.44 -1.06 0.44 c-0.41 0 -0.79 -0.17 -1.06 -0.44 l0 0 l-1.44 1.44 z"/>
+		<path d="M4.5 18.5 l5 0 l-1.44 -1.44 l0 0 c-0.27 0.27 -0.65 0.44 -1.06 0.44 c-0.41 0 -0.79 -0.17 -1.06 -0.44 l0 0 l-1.44 1.44 z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:KinematicMotion
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="fill">
+		<polygon points="9.11,17 9.11,7 17.77,12"/>
+		<polygon points="16.5,3 12,4.5 12,1.5"/>
+	</g>
+	<g class="outline">
+		<path d="M21 12 c0 4.97 -4.03 9 -9 9 c-4.97 0 -9 -4.03 -9 -9 c0 -4.97 4.03 -9 9 -9"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:KinematicSensor
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<line x1="12.25" y1="12.83" x2="17" y2="4.61"/>
+	</g>
+	<g class="fill transparent outline">
+		<circle cx="11" cy="15" r="2.5"/>
+	</g>
+	<g class="outline">
+		<line x1="11" y1="11.5" x2="11" y2="9.5"/>
+		<line x1="11.91" y1="11.62" x2="12.42" y2="9.69"/>
+		<line x1="10.09" y1="11.62" x2="9.58" y2="9.69"/>
+		<line x1="9.25" y1="11.97" x2="8.25" y2="10.24"/>
+		<line x1="8.52" y1="12.53" x2="7.11" y2="11.11"/>
+		<line x1="7.97" y1="13.25" x2="6.24" y2="12.25"/>
+	</g>
+	<g class="outline">
+		<path d="M7 19 l8 0 l-2.23 -2.23 c-0.45 0.45 -1.08 0.73 -1.77 0.73 c-0.69 0 -1.32 -0.28 -1.77 -0.73 l-2.23 2.23 z"/>
+		<line x1="5" y1="19" x2="17" y2="19"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:LinearDimension
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent">
+		<path d="M5 15 L19 15 L19 20 L5 20 Z"/>
+	</g>
+	<g class="outline">
+		<path d="M5 20.5 L5 15 L19 15 L19 20.5"/>
+		<path d="M8 9 L16 9"/>
+		<path d="M5 14 L5 8"/>
+		<path d="M19 14 L19 8"/>
+	</g>
+	<g class="fill">
+		<path d="M8 9.75 L8 8.25 L5 9 Z"/>
+		<path d="M16 9.75 L16 8.25 L19 9 Z"/>
+	</g>
+	<g class="fill">
+		<path d="M8.09 7.7 L7.65 7.7 L7.65 6.05 C7.49 6.2 7.3 6.31 7.09 6.38 L7.09 5.98 C7.2 5.94 7.33 5.87 7.46 5.77 C7.59 5.66 7.69 5.54 7.74 5.4 L8.09 5.4 Z M9.48 5.4 C9.7 5.4 9.87 5.48 10 5.64 C10.15 5.83 10.22 6.14 10.22 6.57 C10.22 7 10.14 7.31 10 7.5 C9.88 7.66 9.7 7.73 9.48 7.73 C9.26 7.73 9.08 7.64 8.94 7.48 C8.8 7.31 8.74 7 8.74 6.56 C8.74 6.13 8.82 5.82 8.96 5.63 C9.08 5.47 9.26 5.4 9.48 5.4 Z M9.48 5.76 C9.43 5.76 9.38 5.78 9.34 5.81 C9.3 5.84 9.27 5.9 9.24 5.99 C9.21 6.1 9.19 6.29 9.19 6.56 C9.19 6.83 9.2 7.01 9.23 7.11 C9.26 7.21 9.29 7.28 9.33 7.31 C9.37 7.34 9.42 7.36 9.47 7.36 C9.52 7.36 9.57 7.34 9.61 7.31 C9.65 7.28 9.68 7.21 9.71 7.13 C9.74 7.02 9.76 6.83 9.76 6.56 C9.76 6.29 9.75 6.11 9.72 6.01 C9.69 5.91 9.66 5.84 9.62 5.81 C9.58 5.78 9.53 5.76 9.48 5.76 Z M11.94 7.14 L11.94 6.55 L11.34 6.55 L11.34 6.14 L11.94 6.14 L11.94 5.54 L12.34 5.54 L12.34 6.13 L12.94 6.13 L12.94 6.54 L12.34 6.54 L12.34 7.13 Z M11.34 7.7 L11.34 7.29 L12.94 7.29 L12.94 7.7 Z M13.89 5.41 C14.11 5.41 14.28 5.49 14.41 5.65 C14.56 5.84 14.63 6.15 14.63 6.58 C14.63 7.01 14.55 7.32 14.41 7.51 C14.29 7.67 14.11 7.74 13.89 7.74 C13.67 7.74 13.49 7.65 13.35 7.49 C13.21 7.32 13.15 7.01 13.15 6.57 C13.15 6.14 13.23 5.83 13.37 5.64 C13.49 5.48 13.67 5.41 13.89 5.41 Z M13.89 5.77 C13.84 5.77 13.79 5.79 13.75 5.82 C13.71 5.85 13.68 5.91 13.65 6 C13.62 6.11 13.6 6.3 13.6 6.57 C13.6 6.84 13.61 7.02 13.64 7.12 C13.67 7.22 13.7 7.29 13.74 7.32 C13.78 7.35 13.83 7.37 13.88 7.37 C13.93 7.37 13.98 7.35 14.02 7.32 C14.06 7.29 14.09 7.22 14.12 7.14 C14.15 7.03 14.17 6.84 14.17 6.57 C14.17 6.3 14.16 6.12 14.13 6.02 C14.1 5.92 14.07 5.85 14.03 5.82 C13.99 5.79 13.94 5.77 13.89 5.77 Z M15.02 7.7 L15.02 7.26 L15.46 7.26 L15.46 7.7 Z M16.93 7.7 L16.49 7.7 L16.49 6.05 C16.33 6.2 16.14 6.31 15.92 6.38 L15.92 5.98 C16.03 5.94 16.16 5.87 16.29 5.77 C16.42 5.66 16.52 5.54 16.57 5.4 L16.92 5.4 Z"/>
+	</g>
+</svg>''' ;
+	.
+
+cas-mech:LubriatedArea
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<path d="M4.5 16.4 L4.5 7.34 L12 9.5 L12 18.88 Z"/>
+		<path d="M4.5 7.34 L12 5.13 L19.5 7.34 L12 9.5 Z"/>
+	</g>
+	<g class="fill transparent">
+		<path d="M19.5 7.34 L12 9.5 L12 18.88 L16.69 17.33 C16.5 16.91 16.39 16.43 16.39 15.94 C16.39 13.64 19.5 8.87 19.5 8.87 Z"/>
+	</g>
+	<g class="outline strong">
+		<path d="M19.5 8.87 L19.5 7.34 L12 9.5 L12 18.88 L16.69 17.33"/>
+	</g>
+	<g class="fill transparent outline strong">
+		<path d="M19.5 18.34 C18.18 18.34 17.1 17.26 17.1 15.94 C17.1 14.14 19.5 10.34 19.5 10.34 C19.5 10.34 21.9 14.14 21.9 15.94 C21.9 17.26 20.82 18.34 19.5 18.34 Z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:MarkingLabeling
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<polygon points="19.5,16.4 19.5,7.34 12,9.5 12,18.88"/>
+		<polygon points="4.5,16.4 4.5,7.34 12,9.5 12,18.88"/>
+		<polygon points="4.5,7.34 12,5.13 19.5,7.34 12,9.5"/>
+	</g>
+	<g class="fill transparent outline strong">
+		<path d="M 12,18.88 V 9.5 l 7.5,-2.16 v 9.06 z" />
+	</g>
+	<g class="fill">
+		<path d="m 18.508098,15.004758 -0.838632,0.286223 -0.580285,-1.451393 -2.559617,0.87359 -0.580286,1.847493 -0.798886,0.272658 2.154211,-6.653347 1.049284,-0.3581175 z m -1.661366,-1.758098 -1.03736,-2.551355 -1.041334,3.260808 z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:Material
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<line x1="6.73" y1="12.6" x2="4.65" y2="11.4"/>
+		<line x1="10.88" y1="11.4" x2="8.8" y2="12.6"/>
+		<line x1="7.77" y1="14.4" x2="7.77" y2="16.8"/>
+		<line x1="8.8" y1="18.6" x2="10.88" y2="19.8"/>
+		<line x1="12.96" y1="19.8" x2="15.04" y2="18.6"/>
+		<line x1="16.08" y1="16.8" x2="16.08" y2="14.4"/>
+		<line x1="15.04" y1="12.6" x2="12.96" y2="11.4"/>
+		<line x1="17.12" y1="12.6" x2="19.2" y2="11.4"/>
+		<line x1="20.24" y1="9.6" x2="20.24" y2="7.2"/>
+		<line x1="19.2" y1="5.4" x2="17.12" y2="4.2"/>
+		<line x1="15.04" y1="4.2" x2="12.96" y2="5.4"/>
+		<line x1="11.92" y1="7.2" x2="11.92" y2="9.6"/>
+	</g>
+	<g class="fill">
+		<circle cx="16.08" cy="3.6" r="0.9"/>
+		<circle cx="11.92" cy="6" r="0.9001"/>
+		<circle cx="20.24" cy="6" r="0.9001"/>
+		<circle cx="20.24" cy="10.8" r="0.9001"/>
+		<circle cx="16.08" cy="13.2" r="0.9"/>
+		<circle cx="11.92" cy="10.8" r="0.9002"/>
+		<circle cx="3.61" cy="10.8" r="0.9001"/>
+		<circle cx="7.76" cy="13.2" r="0.9001"/>
+		<circle cx="7.76" cy="18" r="0.9"/>
+		<circle cx="11.92" cy="20.4" r="0.9"/>
+		<circle cx="16.08" cy="18" r="0.9002"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:MechanicalComponent
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<polygon points="19.5,16.4 19.5,7.34 12,9.5 12,18.88"/>
+		<polygon points="4.5,16.4 4.5,7.34 12,9.5 12,18.88"/>
+		<polygon points="4.5,7.34 12,5.13 19.5,7.34 12,9.5"/>
+	</g>
+	<g class="fill transparent outline strong">
+		<polygon points="4.5,16.4 12,18.88 19.5,16.4 19.5,7.34 12,5.12 4.5,7.34"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:ModelAnnotation
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<rect x="8" y="5" width="8" height="4.5"/>
+		<line x1="12" y1="9.5" x2="8.75" y2="15.13"/>
+	</g>
+	<g class="fill">
+		<polygon points="6.75,18.59 9.62,15.63 7.88,14.63"/>
+		<path d="m6.75 18.59 2.87-2.96-1.74-1zM9.198 8.122v-1.91h.375l.781 1.276V6.213h.358v1.909h-.386l-.77-1.245v1.245zm1.835-.711q0-.182.09-.353.09-.17.253-.26.166-.09.369-.09.314 0 .514.204.2.203.2.514 0 .314-.202.521-.202.206-.51.206-.19 0-.363-.086-.172-.086-.262-.251-.09-.167-.09-.405zm.375.02q0 .205.097.314.098.11.241.11t.24-.11q.097-.109.097-.317 0-.203-.097-.313-.097-.11-.24-.11t-.24.11q-.098.11-.098.315zm1.972-.692v.292h-.25v.557q0 .17.007.198.008.027.032.045.026.019.063.019.05 0 .147-.036l.031.284q-.127.055-.289.055-.099 0-.178-.033-.08-.033-.117-.086-.037-.053-.051-.143-.012-.064-.012-.258v-.602h-.168v-.292h.168v-.275l.367-.213v.488zm1.055.943.364.06q-.07.201-.222.307-.151.104-.38.104-.36 0-.533-.236-.137-.188-.137-.476 0-.344.18-.538.18-.195.454-.195.31 0 .487.204.179.203.171.624h-.917q.004.163.089.254.085.09.21.09.087 0 .145-.047.059-.047.089-.151zm.02-.37q-.003-.159-.081-.241-.078-.083-.19-.083-.12 0-.198.087-.078.087-.077.237z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:ModelView
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<polygon points="20.86,15.65 20.86,7.08 13.77,9.13 13.77,17.99"/>
+		<polygon points="6.68,15.65 6.68,7.08 13.77,9.13 13.77,17.99"/>
+		<polygon points="6.68,7.08 13.77,4.99 20.86,7.08 13.77,9.13"/>
+	</g>
+	<g class="fill transparent outline strong">
+		<polygon points="3.14,16.67 10.23,19.01 10.23,10.15 3.14,8.11"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:PaintedCoatedArea
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<polygon points="19.5,16.4 19.5,7.34 12,9.5 12,18.88"/>
+		<polygon points="4.5,16.4 4.5,7.34 12,9.5 12,18.88"/>
+		<polygon points="4.5,7.34 12,5.13 19.5,7.34 12,9.5"/>
+	</g>
+	<g class="fill transparent outline strong">
+		<path d="M 12,18.88 V 9.5 l 7.5,-2.16 v 9.06 z" />
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:Substance
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<line x1="10.73" y1="12.6" x2="8.65" y2="11.4"/>
+		<line x1="14.88" y1="11.4" x2="12.8" y2="12.6"/>
+		<line x1="11.77" y1="14.4" x2="11.77" y2="16.8"/>
+		<line x1="15.92" y1="7.2" x2="15.92" y2="9.6"/>
+	</g>
+	<g class="fill">
+		<circle cx="15.92" cy="6" r="0.9001"/>
+		<circle cx="15.92" cy="10.8" r="0.9002"/>
+		<circle cx="7.61" cy="10.8" r="0.9001"/>
+		<circle cx="11.76" cy="13.2" r="0.9001"/>
+		<circle cx="11.76" cy="18" r="0.9"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:SurfaceTexture
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<path d="M20 9.25H9.714l-4 7-1.714-3h3.429"/>
+		<line x1="4.5" x2="7" y1="12" y2="12"/>
+	</g>
+	<g class="fill">
+		<path d="M10.486 12.818V10.53h.972q.367 0 .533.062.167.06.267.219.1.157.1.36 0 .258-.152.426-.151.167-.453.211.15.087.247.192.098.105.264.372l.28.446h-.553l-.334-.498q-.178-.267-.244-.336-.066-.07-.139-.095-.073-.026-.232-.026h-.094v.955zm.462-1.32h.342q.332 0 .415-.029.083-.028.13-.097.046-.068.046-.171 0-.116-.062-.186-.061-.072-.173-.09-.057-.008-.338-.008h-.36zm2.17.168-.398-.072q.067-.24.23-.356.165-.115.488-.115.293 0 .437.07.143.069.201.176.06.106.06.392l-.005.512q0 .219.02.323.022.103.08.222h-.434q-.017-.044-.042-.13-.011-.039-.016-.051-.112.11-.24.164-.128.054-.274.054-.256 0-.404-.138-.147-.14-.147-.352 0-.14.067-.25.068-.11.188-.168.122-.06.35-.103.307-.058.426-.108v-.044q0-.126-.063-.179-.062-.055-.236-.055-.117 0-.182.047-.066.045-.106.16zm.587.356q-.085.028-.267.067-.183.039-.24.076-.085.061-.085.155 0 .092.069.16.068.066.175.066.118 0 .226-.078.08-.059.104-.145.018-.056.018-.214zm2.399-1.502q.332 0 .52.237.223.281.223.932 0 .65-.225.934-.186.234-.518.234-.334 0-.539-.256-.204-.258-.204-.916 0-.647.225-.93.185-.235.518-.235zm0 .364q-.08 0-.142.051-.063.05-.097.181-.045.17-.045.573 0 .403.04.555.041.15.102.2.062.05.142.05.08 0 .142-.05.062-.052.097-.183.045-.169.045-.572 0-.402-.04-.552-.041-.152-.104-.202-.06-.051-.14-.051zm1.13 1.934v-.439h.439v.439zm1.917 0h-.439v-1.653q-.24.225-.566.332V11.1q.171-.056.373-.212.201-.158.276-.367h.356z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-mech:Thread
+	cas:color "#FF8000" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill transparent outline">
+		<path xmlns="http://www.w3.org/2000/svg" d="M 8 6 L 9 6.9 L 8 8 L 9 8.9 L 8 10 L 9 10.9 L 8 12 L 9 12.9 L 8 14 L 9 14.9 L 8 16 L 9.1 17 L 16 17 L 15.1 16 L 16 15 L 15 13.9 L 16 13 L 15 11.9 L 16 11 L 15 9.9 L 16 9 L 15 7.9 L 16 7 L 14.9 6"/>
+	</g>
+	<g class="outline">
+		<line x1="12" y1="6" x2="12" y2="18"/>
+		<line x1="9" y1="6.9" x2="14.9" y2="6"/>
+		<line x1="8" y1="8" x2="16" y2="7"/>
+		<line x1="9" y1="8.9" x2="15" y2="7.9"/>
+		<line x1="8" y1="10" x2="16" y2="9"/>
+		<line x1="9" y1="10.9" x2="15" y2="9.9"/>
+		<line x1="8" y1="12" x2="16" y2="11"/>
+		<line x1="9" y1="12.9" x2="15" y2="11.9"/>
+		<line x1="8" y1="14" x2="16" y2="13"/>
+		<line x1="9" y1="14.9" x2="15" y2="13.9"/>
+		<line x1="8" y1="16" x2="16" y2="15"/>
+		<line x1="9.1" y1="17" x2="15" y2="15.9"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-sw:SoftwareClass
+	cas:color "#C80D0D" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<polyline points="14,14.5 16,12.5 14,10.5"/>
+		<polyline points="10,10.5 8,12.5 10,14.5"/>
+		<line x1="11" y1="14.5" x2="13" y2="10.5"/>
+	</g>
+	<g class="fill">
+		<path d="M5 6 l14 0 l0 12 l-14 0 l0 -12 z m1 2 l12 0 l0 9 l-12 0 l0 -9 z m11.5 -0.5 c0.28 0 0.5 -0.22 0.5 -0.5 c0 -0.28 -0.22 -0.5 -0.5 -0.5 c-0.28 0 -0.5 0.22 -0.5 0.5 c0 0.28 0.22 0.5 0.5 0.5 z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-sw:SoftwareComponent
+	cas:color "#C80D0D" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill">
+		<path d="M5 6 l14 0 l0 12 l-14 0 l0 -12 z m1 2 l12 0 l0 9 l-12 0 l0 -9 z m11.5 -0.5 c0.28 0 0.5 -0.22 0.5 -0.5 c0 -0.28 -0.22 -0.5 -0.5 -0.5 c-0.28 0 -0.5 0.22 -0.5 0.5 c0 0.28 0.22 0.5 0.5 0.5 z"/>
+		<path d="M8.13 9.89 c0.2 0 0.35 0.07 0.46 0.21 c0.13 0.17 0.2 0.44 0.2 0.82 c0 0.38 -0.07 0.66 -0.2 0.82 c-0.11 0.14 -0.26 0.21 -0.46 0.21 c-0.2 0 -0.35 -0.08 -0.47 -0.23 c-0.12 -0.15 -0.18 -0.42 -0.18 -0.81 c0 -0.38 0.07 -0.65 0.2 -0.82 c0.11 -0.14 0.26 -0.21 0.46 -0.21 z m0 0.32 c-0.05 0 -0.09 0.01 -0.13 0.04 c-0.04 0.03 -0.07 0.08 -0.09 0.16 c-0.03 0.1 -0.04 0.27 -0.04 0.51 c0 0.24 0.01 0.4 0.04 0.49 c0.02 0.09 0.05 0.15 0.09 0.18 c0.04 0.03 0.08 0.04 0.12 0.04 c0.05 0 0.09 -0.01 0.13 -0.05 c0.04 -0.03 0.07 -0.08 0.09 -0.16 c0.03 -0.1 0.04 -0.27 0.04 -0.5 c0 -0.24 -0.01 -0.4 -0.04 -0.49 c-0.02 -0.09 -0.05 -0.15 -0.09 -0.18 c-0.04 -0.03 -0.08 -0.04 -0.13 -0.04 z m1.57 -0.32 c0.2 0 0.35 0.07 0.46 0.21 c0.13 0.17 0.2 0.44 0.2 0.82 c0 0.38 -0.07 0.66 -0.2 0.82 c-0.11 0.14 -0.26 0.21 -0.46 0.21 c-0.2 0 -0.35 -0.08 -0.47 -0.23 c-0.12 -0.15 -0.18 -0.42 -0.18 -0.81 c0 -0.38 0.07 -0.65 0.2 -0.82 c0.11 -0.14 0.26 -0.21 0.46 -0.21 z m0 0.32 c-0.05 0 -0.09 0.01 -0.13 0.04 c-0.04 0.03 -0.07 0.08 -0.09 0.16 c-0.03 0.1 -0.04 0.27 -0.04 0.51 c0 0.24 0.01 0.4 0.04 0.49 c0.02 0.09 0.05 0.15 0.09 0.18 c0.04 0.03 0.08 0.04 0.12 0.04 c0.05 0 0.09 -0.01 0.13 -0.05 c0.04 -0.03 0.07 -0.08 0.09 -0.16 c0.03 -0.1 0.04 -0.27 0.04 -0.5 c0 -0.24 -0.01 -0.4 -0.04 -0.49 c-0.02 -0.09 -0.05 -0.15 -0.09 -0.18 c-0.04 -0.03 -0.08 -0.04 -0.13 -0.04 z m1.91 1.71 l-0.39 0 l0 -1.46 c-0.14 0.13 -0.31 0.23 -0.5 0.29 l0 -0.35 c0.1 -0.03 0.21 -0.1 0.33 -0.19 c0.12 -0.09 0.2 -0.2 0.24 -0.32 l0.31 0 l0 2.03 z m1.41 0 l-0.39 0 l0 -1.46 c-0.14 0.13 -0.31 0.23 -0.5 0.29 l0 -0.35 c0.1 -0.03 0.21 -0.1 0.33 -0.19 c0.12 -0.09 0.2 -0.2 0.24 -0.32 l0.31 0 l0 2.03 z m1.23 -2.03 c0.2 0 0.35 0.07 0.46 0.21 c0.13 0.17 0.2 0.44 0.2 0.82 c0 0.38 -0.07 0.66 -0.2 0.82 c-0.11 0.14 -0.26 0.21 -0.46 0.21 c-0.2 0 -0.35 -0.08 -0.47 -0.23 c-0.12 -0.15 -0.18 -0.42 -0.18 -0.81 c0 -0.38 0.07 -0.65 0.2 -0.82 c0.11 -0.14 0.26 -0.21 0.46 -0.21 z m0 0.32 c-0.05 0 -0.09 0.01 -0.13 0.04 c-0.04 0.03 -0.07 0.08 -0.09 0.16 c-0.03 0.1 -0.04 0.27 -0.04 0.51 c0 0.24 0.01 0.4 0.04 0.49 c0.02 0.09 0.05 0.15 0.09 0.18 c0.04 0.03 0.08 0.04 0.12 0.04 c0.05 0 0.09 -0.01 0.13 -0.05 c0.04 -0.03 0.07 -0.08 0.09 -0.16 c0.03 -0.1 0.04 -0.27 0.04 -0.5 c0 -0.24 -0.01 -0.4 -0.04 -0.49 c-0.02 -0.09 -0.05 -0.15 -0.09 -0.18 c-0.04 -0.03 -0.08 -0.04 -0.13 -0.04 z m1.91 1.71 l-0.39 0 l0 -1.46 c-0.14 0.13 -0.31 0.23 -0.5 0.29 l0 -0.35 c0.1 -0.03 0.21 -0.1 0.33 -0.19 c0.12 -0.09 0.2 -0.2 0.24 -0.32 l0.31 0 l0 2.03 z m-7.69 3.15 l-0.39 0 l0 -1.46 c-0.14 0.13 -0.31 0.23 -0.5 0.29 l0 -0.35 c0.1 -0.03 0.21 -0.1 0.33 -0.19 c0.12 -0.09 0.2 -0.2 0.24 -0.32 l0.31 0 l0 2.03 z m1.23 -2.03 c0.2 0 0.35 0.07 0.46 0.21 c0.13 0.17 0.2 0.44 0.2 0.82 c0 0.38 -0.07 0.66 -0.2 0.82 c-0.11 0.14 -0.26 0.21 -0.46 0.21 c-0.2 0 -0.35 -0.08 -0.47 -0.23 c-0.12 -0.15 -0.18 -0.42 -0.18 -0.81 c0 -0.38 0.07 -0.65 0.2 -0.82 c0.11 -0.14 0.26 -0.21 0.46 -0.21 z m0 0.32 c-0.05 0 -0.09 0.01 -0.13 0.04 c-0.04 0.03 -0.07 0.08 -0.09 0.16 c-0.03 0.1 -0.04 0.27 -0.04 0.51 c0 0.24 0.01 0.4 0.04 0.49 c0.02 0.09 0.05 0.15 0.09 0.18 c0.04 0.03 0.08 0.04 0.12 0.04 c0.05 0 0.09 -0.01 0.13 -0.05 c0.04 -0.03 0.07 -0.08 0.09 -0.16 c0.03 -0.1 0.04 -0.27 0.04 -0.5 c0 -0.24 -0.01 -0.4 -0.04 -0.49 c-0.02 -0.09 -0.05 -0.15 -0.09 -0.18 c-0.04 -0.03 -0.08 -0.04 -0.13 -0.04 z m1.57 -0.32 c0.2 0 0.35 0.07 0.46 0.21 c0.13 0.17 0.2 0.44 0.2 0.82 c0 0.38 -0.07 0.66 -0.2 0.82 c-0.11 0.14 -0.26 0.21 -0.46 0.21 c-0.2 0 -0.35 -0.08 -0.47 -0.23 c-0.12 -0.15 -0.18 -0.42 -0.18 -0.81 c0 -0.38 0.07 -0.65 0.2 -0.82 c0.11 -0.14 0.26 -0.21 0.46 -0.21 z m0 0.32 c-0.05 0 -0.09 0.01 -0.13 0.04 c-0.04 0.03 -0.07 0.08 -0.09 0.16 c-0.03 0.1 -0.04 0.27 -0.04 0.51 c0 0.24 0.01 0.4 0.04 0.49 c0.02 0.09 0.05 0.15 0.09 0.18 c0.04 0.03 0.08 0.04 0.12 0.04 c0.05 0 0.09 -0.01 0.13 -0.05 c0.04 -0.03 0.07 -0.08 0.09 -0.16 c0.03 -0.1 0.04 -0.27 0.04 -0.5 c0 -0.24 -0.01 -0.4 -0.04 -0.49 c-0.02 -0.09 -0.05 -0.15 -0.09 -0.18 c-0.04 -0.03 -0.08 -0.04 -0.13 -0.04 z m1.91 1.71 l-0.39 0 l0 -1.46 c-0.14 0.13 -0.31 0.23 -0.5 0.29 l0 -0.35 c0.1 -0.03 0.21 -0.1 0.33 -0.19 c0.12 -0.09 0.2 -0.2 0.24 -0.32 l0.31 0 l0 2.03 z m1.23 -2.03 c0.2 0 0.35 0.07 0.46 0.21 c0.13 0.17 0.2 0.44 0.2 0.82 c0 0.38 -0.07 0.66 -0.2 0.82 c-0.11 0.14 -0.26 0.21 -0.46 0.21 c-0.2 0 -0.35 -0.08 -0.47 -0.23 c-0.12 -0.15 -0.18 -0.42 -0.18 -0.81 c0 -0.38 0.07 -0.65 0.2 -0.82 c0.11 -0.14 0.26 -0.21 0.46 -0.21 z m0 0.32 c-0.05 0 -0.09 0.01 -0.13 0.04 c-0.04 0.03 -0.07 0.08 -0.09 0.16 c-0.03 0.1 -0.04 0.27 -0.04 0.51 c0 0.24 0.01 0.4 0.04 0.49 c0.02 0.09 0.05 0.15 0.09 0.18 c0.04 0.03 0.08 0.04 0.12 0.04 c0.05 0 0.09 -0.01 0.13 -0.05 c0.04 -0.03 0.07 -0.08 0.09 -0.16 c0.03 -0.1 0.04 -0.27 0.04 -0.5 c0 -0.24 -0.01 -0.4 -0.04 -0.49 c-0.02 -0.09 -0.05 -0.15 -0.09 -0.18 c-0.04 -0.03 -0.08 -0.04 -0.13 -0.04 z m1.57 -0.32 c0.2 0 0.35 0.07 0.46 0.21 c0.13 0.17 0.2 0.44 0.2 0.82 c0 0.38 -0.07 0.66 -0.2 0.82 c-0.11 0.14 -0.26 0.21 -0.46 0.21 c-0.2 0 -0.35 -0.08 -0.47 -0.23 c-0.12 -0.15 -0.18 -0.42 -0.18 -0.81 c0 -0.38 0.07 -0.65 0.2 -0.82 c0.11 -0.14 0.26 -0.21 0.46 -0.21 z m0 0.32 c-0.05 0 -0.09 0.01 -0.13 0.04 c-0.04 0.03 -0.07 0.08 -0.09 0.16 c-0.03 0.1 -0.04 0.27 -0.04 0.51 c0 0.24 0.01 0.4 0.04 0.49 c0.02 0.09 0.05 0.15 0.09 0.18 c0.04 0.03 0.08 0.04 0.12 0.04 c0.05 0 0.09 -0.01 0.13 -0.05 c0.04 -0.03 0.07 -0.08 0.09 -0.16 c0.03 -0.1 0.04 -0.27 0.04 -0.5 c0 -0.24 -0.01 -0.4 -0.04 -0.49 c-0.02 -0.09 -0.05 -0.15 -0.09 -0.18 c-0.04 -0.03 -0.08 -0.04 -0.13 -0.04 z" fill-rule="nonzero"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-sw:SoftwareInterface
+	cas:color "#C80D0D" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<polyline points="6,2 6,10 2,10"/>
+		<polyline points="18,22 18,14 22,14"/>
+	</g>
+	<g class="outline strong">
+		<polyline points="6.25,5 12,5 12,11.25"/>
+		<polyline points="12,12.75 12,19 17.75,19"/>
+	</g>
+	<g class="outline">
+		<line x1="9" y1="11.5" x2="15" y2="11.5"/>
+		<line x1="9" y1="12.5" x2="15" y2="12.5"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-sys:ComponentConnection
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g>
+		<g class="outline">
+			<polyline points="6,2 6,10 2,10"/>
+			<polyline points="18,22 18,14 22,14"/>
+		</g>
+		<g class="outline strong">
+			<polyline points="8.25,5 12,5 12,19 15.75,19"/>
+		</g>
+		<g class="fill transparent outline">
+			<path d="M6 3 l0 0 l0 4 l0 0 c1.1 0 2 -0.9 2 -2 c0 -1.1 -0.9 -2 -2 -2 z"/>
+			<path d="M18 21 l0 0 l0 -4 l0 0 c-1.1 0 -2 0.9 -2 2 c0 1.1 0.9 2 2 2 z"/>
+		</g>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-sys:ComponentInterface
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline strong">
+		<line x1="2.5" y1="12" x2="7.25" y2="12"/>
+		<line x1="15.25" y1="12" x2="21.5" y2="12"/>
+	</g>
+	<g class="outline">
+		<path d="M12 7.5 c-2.48 0 -4.5 2.02 -4.5 4.5 c0 2.48 2.02 4.5 4.5 4.5"/>
+		<circle cx="12" cy="12" r="3"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-sys:ComponentState
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<line x1="4" y1="6.5" x2="8" y2="6.5"/>
+		<line x1="12" y1="9.5" x2="16" y2="9.5"/>
+		<line x1="20" y1="13.5" x2="16" y2="13.5"/>
+		<line x1="4" y1="17.5" x2="16" y2="17.5"/>
+	</g>
+	<g class="outline strong">
+		<line x1="4" y1="4.5" x2="4" y2="19.5"/>
+		<line x1="12" y1="4.5" x2="12" y2="15.5"/>
+		<line x1="20" y1="7.5" x2="20" y2="19.5"/>
+	</g>
+	<g class="fill">
+		<polygon points="12,6.5 8,5.5 8,7.5"/>
+		<polygon points="20,9.5 16,8.5 16,10.5"/>
+		<polygon points="12,13.5 16,14.5 16,12.5"/>
+		<polygon points="20,17.5 16,16.5 16,18.5"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-sys:Deviation
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill">
+		<path d="M20.06 11.82 c0.2 -0.1 0.38 -0.22 0.53 -0.36 c-0.01 -0.33 -0.04 -0.66 -0.08 -0.98 c-0.3 -0.21 -0.74 -0.33 -1.08 -0.38 c-0.06 -0.28 -0.13 -0.56 -0.22 -0.84 c0.27 -0.22 0.59 -0.54 0.75 -0.87 c-0.12 -0.31 -0.26 -0.6 -0.42 -0.89 c-0.35 -0.09 -0.8 -0.05 -1.14 0.02 c-0.15 -0.25 -0.32 -0.48 -0.5 -0.71 c0.18 -0.3 0.37 -0.71 0.41 -1.07 c-0.22 -0.24 -0.45 -0.48 -0.7 -0.7 c-0.36 0.03 -0.77 0.22 -1.07 0.41 c-0.23 -0.18 -0.46 -0.34 -0.71 -0.5 c0.07 -0.34 0.11 -0.79 0.02 -1.15 c-0.29 -0.15 -0.58 -0.29 -0.89 -0.41 c-0.33 0.16 -0.65 0.47 -0.87 0.75 c-0.27 -0.09 -0.55 -0.16 -0.84 -0.22 c-0.05 -0.35 -0.17 -0.78 -0.38 -1.08 c-0.16 -0.02 -0.32 -0.04 -0.49 -0.06 c-0.16 -0.01 -0.33 -0.02 -0.49 -0.03 c-0.25 0.26 -0.45 0.67 -0.56 1 c-0.23 0.01 -0.46 0.02 -0.69 0.05 l0.1 0.49 c0.49 -0.06 0.99 -0.06 1.5 -0.02 c3.79 0.33 6.68 3.43 6.84 7.13 l0.98 0.41 z"/>
+		<path d="M11.65 20.72 c0.16 0.01 0.33 0.02 0.49 0.03 c0.25 -0.26 0.45 -0.67 0.56 -1 c0.29 -0.01 0.58 -0.03 0.86 -0.07 c0.17 0.31 0.43 0.68 0.72 0.89 c0.32 -0.07 0.64 -0.15 0.95 -0.25 c0.15 -0.33 0.19 -0.78 0.18 -1.13 c0.27 -0.11 0.53 -0.23 0.79 -0.37 c0.26 0.23 0.63 0.49 0.98 0.59 c0.28 -0.17 0.55 -0.36 0.81 -0.57 c0.03 -0.36 -0.09 -0.8 -0.22 -1.12 c0.21 -0.19 0.42 -0.4 0.61 -0.61 c0.32 0.13 0.76 0.24 1.12 0.22 c0.2 -0.26 0.39 -0.53 0.56 -0.8 c-0.1 -0.35 -0.35 -0.72 -0.59 -0.98 c0.14 -0.25 0.26 -0.52 0.37 -0.79 c0.35 0.01 0.8 -0.03 1.13 -0.18 c0.07 -0.22 0.14 -0.45 0.19 -0.68 l-1.37 -0.78 c-0.68 3.77 -4.14 6.47 -8.03 6.13 c-0.99 -0.09 -1.91 -0.36 -2.74 -0.78 l-0.2 1.57 c0.08 0.03 0.16 0.07 0.24 0.1 c0.33 -0.16 0.65 -0.47 0.87 -0.75 c0.27 0.09 0.55 0.16 0.84 0.22 c0.05 0.35 0.17 0.78 0.38 1.08 c0.16 0.02 0.32 0.04 0.49 0.06 z"/>
+		<path d="M6.85 18.06 c-1.26 -1.18 -2.11 -2.8 -2.32 -4.58 l-1.51 0.01 c0.01 0.12 0.03 0.25 0.04 0.37 c0.3 0.21 0.74 0.33 1.08 0.38 c0.06 0.28 0.13 0.56 0.22 0.84 c-0.27 0.22 -0.59 0.54 -0.75 0.87 c0.12 0.31 0.26 0.6 0.42 0.89 c0.35 0.09 0.8 0.05 1.14 -0.02 c0.15 0.25 0.32 0.48 0.5 0.71 c-0.18 0.3 -0.37 0.71 -0.41 1.07 c0.12 0.14 0.25 0.27 0.39 0.41 l1.19 -0.94 z"/>
+	</g>
+	<g class="outline">
+		<polyline points="12,13.09 12,16.67 17,15.02 17,8.98 13.43,10.01"/>
+		<polyline points="12,13.09 12,16.67 7,15.02 7,13.09"/>
+		<polyline points="12,7.5 17,8.98 13.43,10.01"/>
+	</g>
+	<g class="outline strong">
+		<path d="M2.5 11.53 c-0.22 0.39 0.02 0.87 0.5 0.87 l10 -0.05 c0.48 0 0.73 -0.47 0.5 -0.86 l-5 -8.61 c-0.21 -0.37 -0.79 -0.36 -1 0 l-5 8.66 z"/>
+		<line x1="8" y1="4.89" x2="8" y2="8.89"/>
+		<line x1="8" y1="10.09" x2="8" y2="10.59"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-sys:SystemComponent
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<rect x="3" y="3" width="8" height="3"/>
+		<rect x="10" y="18" width="8" height="3"/>
+		<line x1="11.5" y1="9.5" x2="19.5" y2="9.5"/>
+		<line x1="11.5" y1="12.5" x2="19.5" y2="12.5"/>
+		<line x1="11.5" y1="14.5" x2="19.5" y2="14.5"/>
+		<polyline points="10,12 7,12 7,6"/>
+		<polyline points="10,19.5 7,19.5 7,12"/>
+	</g>
+	<g class="fill transparent outline">
+		<rect x="10" y="8" width="11" height="3"/>
+		<rect x="10" y="11" width="11" height="5"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-arch:EnergyFlow
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="fill">
+		<path d="M 22.499653,10.480467 V 9.01953 c -4.14,0 -7.5,-3.36 -7.5,-7.5 0,-0.0065 -1.7e-5,-0.01301 0,-0.01953 h -0.490234 c 0,0.15 -2.35e-4,0.289687 0.0098,0.429687 -0.32,0.14 -0.709218,0.370625 -0.949219,0.640625 0.04,0.33 0.09992,0.64875 0.169922,0.96875 0.32,0.18 0.759375,0.26125 1.109375,0.28125 0.08,0.28 0.180782,0.548359 0.300782,0.818359 -0.25,0.24 -0.539922,0.591641 -0.669922,0.931641 0.15,0.29 0.310234,0.579609 0.490234,0.849609 0.36,0.06 0.798672,-0.02109 1.138672,-0.121093 0.17,0.23 0.360547,0.450156 0.560547,0.660156 -0.16,0.31 -0.310547,0.739609 -0.310547,1.099609 0.24,0.22 0.49,0.44086 0.75,0.63086 0.36,-0.07 0.75125,-0.29 1.03125,-0.5 0.24,0.16 0.49,0.299687 0.75,0.429687 -0.04,0.35 -0.03992,0.800625 0.08008,1.140625 0.3,0.13 0.609922,0.239844 0.919922,0.339844 0.31,-0.18 0.608828,-0.530313 0.798828,-0.820313 0.28,0.06 0.559611,0.110391 0.849609,0.150391 0.08,0.34 0.240704,0.759062 0.470704,1.039063 0.16,0.01 0.330234,0.01172 0.490234,0.01172 z"/>
+		<path d="m 1.5,13.520003 v 1.460937 c 4.14,0 7.5000001,3.36 7.5000001,7.5 0,0.0065 1.69e-5,0.013 0,0.01953 h 0.4902341 c 0,-0.15 2.35e-4,-0.289687 -0.0098,-0.429687 0.3199998,-0.14 0.7092178,-0.370625 0.9492188,-0.640625 -0.04,-0.33 -0.09992,-0.64875 -0.169922,-0.96875 -0.32,-0.18 -0.7593748,-0.26125 -1.1093749,-0.28125 -0.08,-0.28 -0.1807819,-0.548359 -0.3007821,-0.818359 0.25,-0.24 0.5399221,-0.591641 0.6699221,-0.931641 -0.15,-0.29 -0.3102341,-0.579609 -0.4902341,-0.849609 -0.3600001,-0.06 -0.798672,0.02109 -1.138672,0.121093 -0.17,-0.23 -0.360547,-0.450156 -0.5605469,-0.660156 0.16,-0.31 0.3105469,-0.739609 0.3105469,-1.099609 -0.24,-0.22 -0.49,-0.44086 -0.75,-0.63086 -0.36,0.07 -0.7512499,0.29 -1.03125,0.5 -0.24,-0.16 -0.4899999,-0.299687 -0.7499999,-0.429687 0.04,-0.35 0.03992,-0.800625 -0.08008,-1.140625 -0.3,-0.13 -0.609922,-0.239844 -0.9199219,-0.339844 -0.31,0.18 -0.608828,0.530313 -0.7988282,0.820313 -0.2799999,-0.06 -0.5596109,-0.110391 -0.8496089,-0.150391 -0.08,-0.34 -0.240704,-0.759062 -0.470704,-1.039063 C 1.830234,13.52172 1.66,13.52 1.5,13.52 Z"/>
+	</g>
+	<g class="fill transparent outline">
+		<path d="m 12.3492,8.6099239 h 2.166863 l -1.72582,2.8571911 h 1.668293 l -3.911859,5.465096 1.534063,-4.141968 h -1.495711 z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-arch:Function
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="fill">
+		<path d="M12 21 c0.17 0 0.33 0 0.49 -0.01 c0.23 -0.28 0.39 -0.7 0.47 -1.04 c0.29 -0.03 0.57 -0.08 0.85 -0.15 c0.19 0.29 0.49 0.64 0.8 0.82 c0.31 -0.1 0.62 -0.21 0.92 -0.34 c0.12 -0.34 0.12 -0.8 0.08 -1.14 c0.26 -0.13 0.51 -0.28 0.75 -0.43 c0.28 0.21 0.67 0.43 1.03 0.5 c0.26 -0.2 0.51 -0.41 0.75 -0.63 c0 -0.36 -0.16 -0.79 -0.31 -1.1 c0.2 -0.21 0.38 -0.43 0.56 -0.66 c0.33 0.1 0.78 0.18 1.14 0.12 c0.18 -0.27 0.34 -0.56 0.49 -0.85 c-0.13 -0.34 -0.42 -0.69 -0.67 -0.93 c0.11 -0.26 0.21 -0.54 0.3 -0.82 c0.35 -0.02 0.8 -0.1 1.11 -0.28 c0.07 -0.32 0.13 -0.64 0.17 -0.97 c-0.24 -0.28 -0.63 -0.5 -0.95 -0.64 c0.01 -0.14 0.01 -0.29 0.01 -0.43 c0 -0.15 0 -0.29 -0.01 -0.43 c0.32 -0.14 0.71 -0.37 0.95 -0.64 c-0.04 -0.33 -0.1 -0.65 -0.17 -0.97 c-0.32 -0.18 -0.76 -0.26 -1.11 -0.28 c-0.08 -0.28 -0.18 -0.55 -0.3 -0.82 c0.25 -0.24 0.54 -0.59 0.67 -0.93 c-0.15 -0.29 -0.31 -0.58 -0.49 -0.85 c-0.36 -0.06 -0.8 0.02 -1.14 0.12 c-0.17 -0.23 -0.36 -0.45 -0.56 -0.66 c0.16 -0.31 0.31 -0.74 0.31 -1.1 c-0.24 -0.22 -0.49 -0.44 -0.75 -0.63 c-0.36 0.07 -0.75 0.29 -1.03 0.5 c-0.24 -0.16 -0.49 -0.3 -0.75 -0.43 c0.04 -0.35 0.04 -0.8 -0.08 -1.14 c-0.3 -0.13 -0.61 -0.24 -0.92 -0.34 c-0.31 0.18 -0.61 0.53 -0.8 0.82 c-0.28 -0.06 -0.56 -0.11 -0.85 -0.15 c-0.08 -0.34 -0.24 -0.76 -0.47 -1.04 c-0.16 -0.01 -0.33 -0.01 -0.49 -0.01 c-0.17 0 -0.33 0 -0.49 0.01 c-0.23 0.28 -0.39 0.7 -0.47 1.04 c-0.29 0.03 -0.57 0.08 -0.85 0.15 c-0.19 -0.29 -0.49 -0.64 -0.8 -0.82 c-0.31 0.1 -0.62 0.21 -0.92 0.34 c-0.12 0.34 -0.12 0.8 -0.08 1.14 c-0.26 0.13 -0.51 0.28 -0.75 0.43 c-0.28 -0.21 -0.67 -0.43 -1.03 -0.5 c-0.26 0.2 -0.51 0.41 -0.75 0.63 c0 0.36 0.16 0.79 0.31 1.1 c-0.2 0.21 -0.38 0.43 -0.56 0.66 c-0.33 -0.1 -0.78 -0.18 -1.14 -0.12 c-0.18 0.27 -0.34 0.56 -0.49 0.85 c0.13 0.34 0.42 0.69 0.67 0.93 c-0.11 0.26 -0.21 0.54 -0.3 0.82 c-0.35 0.02 -0.8 0.1 -1.11 0.28 c-0.07 0.32 -0.13 0.64 -0.17 0.97 c0.24 0.28 0.63 0.5 0.95 0.64 c-0.01 0.14 -0.01 0.29 -0.01 0.43 c0 0.15 0 0.29 0.01 0.43 c-0.32 0.14 -0.71 0.37 -0.95 0.64 c0.04 0.33 0.1 0.65 0.17 0.97 c0.32 0.18 0.76 0.26 1.11 0.28 c0.08 0.28 0.18 0.55 0.3 0.82 c-0.25 0.24 -0.54 0.59 -0.67 0.93 c0.15 0.29 0.31 0.58 0.49 0.85 c0.36 0.06 0.8 -0.02 1.14 -0.12 c0.17 0.23 0.36 0.45 0.56 0.66 c-0.16 0.31 -0.31 0.74 -0.31 1.1 c0.24 0.22 0.49 0.44 0.75 0.63 c0.36 -0.07 0.75 -0.29 1.03 -0.5 c0.24 0.16 0.49 0.3 0.75 0.43 c-0.04 0.35 -0.04 0.8 0.08 1.14 c0.3 0.13 0.61 0.24 0.92 0.34 c0.31 -0.18 0.61 -0.53 0.8 -0.82 c0.28 0.06 0.56 0.11 0.85 0.15 c0.08 0.34 0.24 0.76 0.47 1.04 c0.16 0.01 0.33 0.01 0.49 0.01 z m0 -1.5 c4.14 0 7.5 -3.36 7.5 -7.5 c0 -4.14 -3.36 -7.5 -7.5 -7.5 c-4.14 0 -7.5 3.36 -7.5 7.5 c0 4.14 3.36 7.5 7.5 7.5 z"/>
+	</g>
+	<g class="outline">
+		<polygon points="17,15.02 17,8.98 12,10.42 12,16.67"/>
+		<polygon points="7,15.02 7,8.98 12,10.42 12,16.67"/>
+		<polygon points="7,8.98 12,7.5 17,8.98 12,10.42"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-arch:FunctionalInterface
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="fill">
+		<path d="M 22.499653,10.480467 V 9.01953 c -4.14,0 -7.5,-3.36 -7.5,-7.5 0,-0.0065 -1.7e-5,-0.01301 0,-0.01953 h -0.490234 c 0,0.15 -2.35e-4,0.289687 0.0098,0.429687 -0.32,0.14 -0.709218,0.370625 -0.949219,0.640625 0.04,0.33 0.09992,0.64875 0.169922,0.96875 0.32,0.18 0.759375,0.26125 1.109375,0.28125 0.08,0.28 0.180782,0.548359 0.300782,0.818359 -0.25,0.24 -0.539922,0.591641 -0.669922,0.931641 0.15,0.29 0.310234,0.579609 0.490234,0.849609 0.36,0.06 0.798672,-0.02109 1.138672,-0.121093 0.17,0.23 0.360547,0.450156 0.560547,0.660156 -0.16,0.31 -0.310547,0.739609 -0.310547,1.099609 0.24,0.22 0.49,0.44086 0.75,0.63086 0.36,-0.07 0.75125,-0.29 1.03125,-0.5 0.24,0.16 0.49,0.299687 0.75,0.429687 -0.04,0.35 -0.03992,0.800625 0.08008,1.140625 0.3,0.13 0.609922,0.239844 0.919922,0.339844 0.31,-0.18 0.608828,-0.530313 0.798828,-0.820313 0.28,0.06 0.559611,0.110391 0.849609,0.150391 0.08,0.34 0.240704,0.759062 0.470704,1.039063 0.16,0.01 0.330234,0.01172 0.490234,0.01172 z"/>
+		<path d="m 1.5,13.520003 v 1.460937 c 4.14,0 7.5000001,3.36 7.5000001,7.5 0,0.0065 1.69e-5,0.013 0,0.01953 h 0.4902341 c 0,-0.15 2.35e-4,-0.289687 -0.0098,-0.429687 0.3199998,-0.14 0.7092178,-0.370625 0.9492188,-0.640625 -0.04,-0.33 -0.09992,-0.64875 -0.169922,-0.96875 -0.32,-0.18 -0.7593748,-0.26125 -1.1093749,-0.28125 -0.08,-0.28 -0.1807819,-0.548359 -0.3007821,-0.818359 0.25,-0.24 0.5399221,-0.591641 0.6699221,-0.931641 -0.15,-0.29 -0.3102341,-0.579609 -0.4902341,-0.849609 -0.3600001,-0.06 -0.798672,0.02109 -1.138672,0.121093 -0.17,-0.23 -0.360547,-0.450156 -0.5605469,-0.660156 0.16,-0.31 0.3105469,-0.739609 0.3105469,-1.099609 -0.24,-0.22 -0.49,-0.44086 -0.75,-0.63086 -0.36,0.07 -0.7512499,0.29 -1.03125,0.5 -0.24,-0.16 -0.4899999,-0.299687 -0.7499999,-0.429687 0.04,-0.35 0.03992,-0.800625 -0.08008,-1.140625 -0.3,-0.13 -0.609922,-0.239844 -0.9199219,-0.339844 -0.31,0.18 -0.608828,0.530313 -0.7988282,0.820313 -0.2799999,-0.06 -0.5596109,-0.110391 -0.8496089,-0.150391 -0.08,-0.34 -0.240704,-0.759062 -0.470704,-1.039063 C 1.830234,13.52172 1.66,13.52 1.5,13.52 Z"/>
+	</g>
+	<g class="outline rounded">
+		<path d="m 13.285156,5.3359375 c 1.017767,2.4396603 2.960112,4.3770901 5.402344,5.3886715"/>
+		<path d="M 10.738281,18.673828 C 9.7233391,16.223463 7.7765368,14.276661 5.3261719,13.261719"/>
+		<path d="M 8.5706074,15.429587 15.443134,8.5567941"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-arch:InformationFlow
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="fill">
+		<path d="M 22.499653,10.480467 V 9.01953 c -4.14,0 -7.5,-3.36 -7.5,-7.5 0,-0.0065 -1.7e-5,-0.01301 0,-0.01953 h -0.490234 c 0,0.15 -2.35e-4,0.289687 0.0098,0.429687 -0.32,0.14 -0.709218,0.370625 -0.949219,0.640625 0.04,0.33 0.09992,0.64875 0.169922,0.96875 0.32,0.18 0.759375,0.26125 1.109375,0.28125 0.08,0.28 0.180782,0.548359 0.300782,0.818359 -0.25,0.24 -0.539922,0.591641 -0.669922,0.931641 0.15,0.29 0.310234,0.579609 0.490234,0.849609 0.36,0.06 0.798672,-0.02109 1.138672,-0.121093 0.17,0.23 0.360547,0.450156 0.560547,0.660156 -0.16,0.31 -0.310547,0.739609 -0.310547,1.099609 0.24,0.22 0.49,0.44086 0.75,0.63086 0.36,-0.07 0.75125,-0.29 1.03125,-0.5 0.24,0.16 0.49,0.299687 0.75,0.429687 -0.04,0.35 -0.03992,0.800625 0.08008,1.140625 0.3,0.13 0.609922,0.239844 0.919922,0.339844 0.31,-0.18 0.608828,-0.530313 0.798828,-0.820313 0.28,0.06 0.559611,0.110391 0.849609,0.150391 0.08,0.34 0.240704,0.759062 0.470704,1.039063 0.16,0.01 0.330234,0.01172 0.490234,0.01172 z"/>
+		<path d="m 1.5,13.520003 v 1.460937 c 4.14,0 7.5000001,3.36 7.5000001,7.5 0,0.0065 1.69e-5,0.013 0,0.01953 h 0.4902341 c 0,-0.15 2.35e-4,-0.289687 -0.0098,-0.429687 0.3199998,-0.14 0.7092178,-0.370625 0.9492188,-0.640625 -0.04,-0.33 -0.09992,-0.64875 -0.169922,-0.96875 -0.32,-0.18 -0.7593748,-0.26125 -1.1093749,-0.28125 -0.08,-0.28 -0.1807819,-0.548359 -0.3007821,-0.818359 0.25,-0.24 0.5399221,-0.591641 0.6699221,-0.931641 -0.15,-0.29 -0.3102341,-0.579609 -0.4902341,-0.849609 -0.3600001,-0.06 -0.798672,0.02109 -1.138672,0.121093 -0.17,-0.23 -0.360547,-0.450156 -0.5605469,-0.660156 0.16,-0.31 0.3105469,-0.739609 0.3105469,-1.099609 -0.24,-0.22 -0.49,-0.44086 -0.75,-0.63086 -0.36,0.07 -0.7512499,0.29 -1.03125,0.5 -0.24,-0.16 -0.4899999,-0.299687 -0.7499999,-0.429687 0.04,-0.35 0.03992,-0.800625 -0.08008,-1.140625 -0.3,-0.13 -0.609922,-0.239844 -0.9199219,-0.339844 -0.31,0.18 -0.608828,0.530313 -0.7988282,0.820313 -0.2799999,-0.06 -0.5596109,-0.110391 -0.8496089,-0.150391 -0.08,-0.34 -0.240704,-0.759062 -0.470704,-1.039063 C 1.830234,13.52172 1.66,13.52 1.5,13.52 Z"/>
+	</g>
+	<g class="fill transparent outline">
+		<path d="m 16,12 a 4,4 0 0 1 -4,4 4,4 0 0 1 -4,-4 4,4 0 0 1 4,-4 4,4 0 0 1 4,4 z"/>
+	</g>
+	<g class="fill">
+		<path d="m 11.63705,10.771241 v -0.677083 h 0.731771 v 0.677083 z m 0,3.140623 v -2.765623 h 0.731771 v 2.765623 z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-arch:ItemFlow
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="fill">
+		<path d="M 22.499653,10.480467 V 9.01953 c -4.14,0 -7.5,-3.36 -7.5,-7.5 0,-0.0065 -1.7e-5,-0.01301 0,-0.01953 h -0.490234 c 0,0.15 -2.35e-4,0.289687 0.0098,0.429687 -0.32,0.14 -0.709218,0.370625 -0.949219,0.640625 0.04,0.33 0.09992,0.64875 0.169922,0.96875 0.32,0.18 0.759375,0.26125 1.109375,0.28125 0.08,0.28 0.180782,0.548359 0.300782,0.818359 -0.25,0.24 -0.539922,0.591641 -0.669922,0.931641 0.15,0.29 0.310234,0.579609 0.490234,0.849609 0.36,0.06 0.798672,-0.02109 1.138672,-0.121093 0.17,0.23 0.360547,0.450156 0.560547,0.660156 -0.16,0.31 -0.310547,0.739609 -0.310547,1.099609 0.24,0.22 0.49,0.44086 0.75,0.63086 0.36,-0.07 0.75125,-0.29 1.03125,-0.5 0.24,0.16 0.49,0.299687 0.75,0.429687 -0.04,0.35 -0.03992,0.800625 0.08008,1.140625 0.3,0.13 0.609922,0.239844 0.919922,0.339844 0.31,-0.18 0.608828,-0.530313 0.798828,-0.820313 0.28,0.06 0.559611,0.110391 0.849609,0.150391 0.08,0.34 0.240704,0.759062 0.470704,1.039063 0.16,0.01 0.330234,0.01172 0.490234,0.01172 z"/>
+		<path d="m 1.5,13.520003 v 1.460937 c 4.14,0 7.5000001,3.36 7.5000001,7.5 0,0.0065 1.69e-5,0.013 0,0.01953 h 0.4902341 c 0,-0.15 2.35e-4,-0.289687 -0.0098,-0.429687 0.3199998,-0.14 0.7092178,-0.370625 0.9492188,-0.640625 -0.04,-0.33 -0.09992,-0.64875 -0.169922,-0.96875 -0.32,-0.18 -0.7593748,-0.26125 -1.1093749,-0.28125 -0.08,-0.28 -0.1807819,-0.548359 -0.3007821,-0.818359 0.25,-0.24 0.5399221,-0.591641 0.6699221,-0.931641 -0.15,-0.29 -0.3102341,-0.579609 -0.4902341,-0.849609 -0.3600001,-0.06 -0.798672,0.02109 -1.138672,0.121093 -0.17,-0.23 -0.360547,-0.450156 -0.5605469,-0.660156 0.16,-0.31 0.3105469,-0.739609 0.3105469,-1.099609 -0.24,-0.22 -0.49,-0.44086 -0.75,-0.63086 -0.36,0.07 -0.7512499,0.29 -1.03125,0.5 -0.24,-0.16 -0.4899999,-0.299687 -0.7499999,-0.429687 0.04,-0.35 0.03992,-0.800625 -0.08008,-1.140625 -0.3,-0.13 -0.609922,-0.239844 -0.9199219,-0.339844 -0.31,0.18 -0.608828,0.530313 -0.7988282,0.820313 -0.2799999,-0.06 -0.5596109,-0.110391 -0.8496089,-0.150391 -0.08,-0.34 -0.240704,-0.759062 -0.470704,-1.039063 C 1.830234,13.52172 1.66,13.52 1.5,13.52 Z"/>
+	</g>
+	<g class="fill">
+		<path d="M 15.443134,8.5567941 13.145037,11.915552 12.084376,10.854891 Z"/>
+	</g>
+	<g class="outline rounded">
+		<path d="M 8.5706074,15.429587 12.614707,11.385222"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-arch:MaterialFlow
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="0 0 24 24" version="1.1" id="svg4" sodipodi:docname="Deliverable30508_Icon.svg" inkscape:version="1.4 (86a8ad7, 2024-10-11)" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg">
+	<g class="fill">
+		<path d="M 22.499653,10.480467 V 9.01953 c -4.14,0 -7.5,-3.36 -7.5,-7.5 0,-0.0065 -1.7e-5,-0.01301 0,-0.01953 h -0.490234 c 0,0.15 -2.35e-4,0.289687 0.0098,0.429687 -0.32,0.14 -0.709218,0.370625 -0.949219,0.640625 0.04,0.33 0.09992,0.64875 0.169922,0.96875 0.32,0.18 0.759375,0.26125 1.109375,0.28125 0.08,0.28 0.180782,0.548359 0.300782,0.818359 -0.25,0.24 -0.539922,0.591641 -0.669922,0.931641 0.15,0.29 0.310234,0.579609 0.490234,0.849609 0.36,0.06 0.798672,-0.02109 1.138672,-0.121093 0.17,0.23 0.360547,0.450156 0.560547,0.660156 -0.16,0.31 -0.310547,0.739609 -0.310547,1.099609 0.24,0.22 0.49,0.44086 0.75,0.63086 0.36,-0.07 0.75125,-0.29 1.03125,-0.5 0.24,0.16 0.49,0.299687 0.75,0.429687 -0.04,0.35 -0.03992,0.800625 0.08008,1.140625 0.3,0.13 0.609922,0.239844 0.919922,0.339844 0.31,-0.18 0.608828,-0.530313 0.798828,-0.820313 0.28,0.06 0.559611,0.110391 0.849609,0.150391 0.08,0.34 0.240704,0.759062 0.470704,1.039063 0.16,0.01 0.330234,0.01172 0.490234,0.01172 z"/>
+		<path d="m 1.5,13.520003 v 1.460937 c 4.14,0 7.5000001,3.36 7.5000001,7.5 0,0.0065 1.69e-5,0.013 0,0.01953 h 0.4902341 c 0,-0.15 2.35e-4,-0.289687 -0.0098,-0.429687 0.3199998,-0.14 0.7092178,-0.370625 0.9492188,-0.640625 -0.04,-0.33 -0.09992,-0.64875 -0.169922,-0.96875 -0.32,-0.18 -0.7593748,-0.26125 -1.1093749,-0.28125 -0.08,-0.28 -0.1807819,-0.548359 -0.3007821,-0.818359 0.25,-0.24 0.5399221,-0.591641 0.6699221,-0.931641 -0.15,-0.29 -0.3102341,-0.579609 -0.4902341,-0.849609 -0.3600001,-0.06 -0.798672,0.02109 -1.138672,0.121093 -0.17,-0.23 -0.360547,-0.450156 -0.5605469,-0.660156 0.16,-0.31 0.3105469,-0.739609 0.3105469,-1.099609 -0.24,-0.22 -0.49,-0.44086 -0.75,-0.63086 -0.36,0.07 -0.7512499,0.29 -1.03125,0.5 -0.24,-0.16 -0.4899999,-0.299687 -0.7499999,-0.429687 0.04,-0.35 0.03992,-0.800625 -0.08008,-1.140625 -0.3,-0.13 -0.609922,-0.239844 -0.9199219,-0.339844 -0.31,0.18 -0.608828,0.530313 -0.7988282,0.820313 -0.2799999,-0.06 -0.5596109,-0.110391 -0.8496089,-0.150391 -0.08,-0.34 -0.240704,-0.759062 -0.470704,-1.039063 C 1.830234,13.52172 1.66,13.52 1.5,13.52 Z"/>
+	</g>
+	<g class="outline fill transparent" transform="matrix(0.8,0,0,0.8,2.4,2.5)">
+		<polygon points="12,10.42 12,16.67 17,15.02 17,8.98 "/>
+		<polygon points="12,10.42 12,16.67 7,15.02 7,8.98 "/>
+		<polygon points="17,8.98 12,10.42 7,8.98 12,7.5 "/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-arch:Requirement
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<rect x="4.5" y="4.5" width="5" height="5"/>
+		<rect x="4.5" y="9.5" width="5" height="5"/>
+		<rect x="4.5" y="14.5" width="5" height="5"/>
+		<rect x="9.5" y="4.5" width="10" height="5"/>
+		<rect x="9.5" y="9.5" width="10" height="5"/>
+		<rect x="9.5" y="14.5" width="10" height="5"/>
+	</g>
+	<g class="outline strong">
+		<line x1="11.5" y1="7" x2="17.5" y2="7"/>
+		<line x1="11.5" y1="12" x2="17.5" y2="12"/>
+		<line x1="11.5" y1="17" x2="17.5" y2="17"/>
+	</g>
+	<g class="outline">
+		<polyline points="5.75,7 6.58,7.83 8.25,6.17"/>
+		<path d="M5.75 10.75 l2.5 2.5 m-2.5 0 l2.5 -2.5"/>
+		<polyline points="5.75,17 6.58,17.83 8.25,16.17"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-arch:StakeholderRequirement
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<rect x="4.5" y="4.5" width="5" height="5"/>
+		<rect x="4.5" y="9.5" width="5" height="5"/>
+		<rect x="4.5" y="14.5" width="5" height="5"/>
+		<rect x="9.5" y="4.5" width="10" height="5"/>
+		<path d="M 12.686441,14.5 H 9.5 v -5 h 10 v 4.025424"/>
+		<path d="M 10.449153,19.5 H 9.5 v -5 h 2.932203"/>
+	</g>
+	<g class="outline strong">
+		<line y2="7" x2="17.5" y1="7" x1="11.5"/>
+		<line y2="12" x2="13.5" y1="12" x1="11.5"/>
+	</g>
+	<g class="outline">
+		<polyline points="5.75,7 6.58,7.83 8.25,6.17"/>
+		<path d="m 5.75,10.75 2.5,2.5 m -2.5,0 2.5,-2.5"/>
+		<polyline points="5.75,17 6.58,17.83 8.25,16.17"/>
+	</g>
+	<g class="fill transparent outline">
+		<circle r="2.2533333" cy="14.686666" cx="16"/>
+		<path d="m 20.5,20.5 c 0,-1.653333 -0.886667,-3.093333 -2.206667,-3.88 C 17.74,17.273333 16.92,17.68 16,17.68 15.08,17.68 14.26,17.266667 13.706667,16.62 12.386667,17.406667 11.5,18.846667 11.5,20.5 Z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-arch:SystemBehavior
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<path d="M 20,20 H 4 V 4"/>
+	</g>
+	<g class="outline strong">
+		<path d="M 4,16 8,12 10,12 16,10 20,12"/>
+	</g>
+	<g class="outline">
+		<path d="M 20,14 H 4"/>
+		<path d="M 20,8 H 4"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-arch:SystemRequirement
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<rect x="4.5" y="4.5" width="5" height="5"/>
+		<rect x="4.5" y="9.5" width="5" height="5"/>
+		<rect x="4.5" y="14.5" width="5" height="5"/>
+		<rect x="9.5" y="4.5" width="10" height="5"/>
+		<path d="M 11.701191,14.5 H 9.5 v -5 h 10 v 3.427966"/>
+		<path d="M 11.685239,19.5 H 9.5 v -5 h 2.201191"/>
+	</g>
+	<g class="outline strong">
+		<line y2="7" x2="17.5" y1="7" x1="11.5"/>
+		<line y2="12" x2="17.5" y1="12" x1="11.5"/>
+	</g>
+	<g class="outline">
+		<polyline points="5.75,7 6.58,7.83 8.25,6.17"/>
+		<path d="m 5.75,10.75 2.5,2.5 m -2.5,0 2.5,-2.5"/>
+		<polyline points="5.75,17 6.58,17.83 8.25,16.17"/>
+	</g>
+	<g class="fill transparent outline">
+		<path d="m 17,13.666667 4,1.184 -4,1.146667 -4,-1.152 z"/>
+		<path d="M 17,15.997334 V 21 l -4,-1.322666 v -4.832 z"/>
+		<path d="M 17,15.997334 V 21 l 4,-1.322666 v -4.826667 z"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-arch:UseCase
+	cas:color "#56D8DE" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="fill">
+		<circle cx="12" cy="11.53" r="3.38"/>
+		<path d="M18.75 20.25 c0 -2.48 -1.33 -4.64 -3.31 -5.82 c-0.83 0.98 -2.06 1.59 -3.44 1.59 c-1.38 0 -2.61 -0.62 -3.44 -1.59 c-1.98 1.18 -3.31 3.34 -3.31 5.82 l13.5 0 z"/>
+	</g>
+	<g class="outline">
+		<polyline points="8.1,9.28 5.25,9.28 5.25,3.28 11.25,3.28 11.25,7.09"/>
+		<polyline points="12.75,7.09 12.75,3.28 18.75,3.28 18.75,9.28 15.9,9.28"/>
+		<polyline points="5.25,16.19 5.25,10.78 7.56,10.78"/>
+		<polyline points="16.44,10.78 18.75,10.78 18.75,16.2"/>
+		<polyline points="7.12,6.28 7.88,7.03 9.38,5.53"/>
+		<line x1="14.62" y1="7.4" x2="16.88" y2="5.15"/>
+		<line x1="14.62" y1="5.15" x2="16.88" y2="7.4"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-val:Displacement
+	cas:color "#80FF00" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+	<g class="fill transparent outline">
+		<path d="m 5.99,18.96 -3.46,-2 1.51,2.72 3.47,2 -1.52,-2.72"/>
+		<path d="M 5.99,18.96 C 8.8116722,15.609915 10.442404,13.681891 13.24339,11.019492 16.044376,8.3570925 17.889079,6.927567 21.47,4.32 l -3.46,-2 C 14.617296,4.7116265 13.051744,5.9588091 10.185593,8.5872881 7.3194426,11.215767 5.154765,13.642487 2.53,16.96 Z"/>
+		<path d="M 21.470703 4.3203125 C 17.889782 6.9278795 16.045127 8.3571323 13.244141 11.019531 C 10.443155 13.68193 8.8119066 15.610853 5.9902344 18.960938 L 7.5097656 21.679688 C 10.135278 18.368015 11.760226 16.548212 14.699219 13.820312 C 17.638212 11.092413 18.975545 10.013761 21.470703 8.3203125 L 21.470703 4.3203125 z"/>
+	</g>
+	<g class="outline strong">
+		<path d="M 18.010704,2.3206245 C 14.618,4.712251 13.052635,5.9597236 10.186484,8.5882026 7.320334,11.216682 5.1549994,13.643737 2.5302344,16.96125 L 4.04,19.68 l 3.4707031,2 c 2.6255119,-3.311673 4.2504609,-5.131476 7.1894539,-7.859375 2.938993,-2.7279 4.276326,-3.806552 6.771484,-5.5000005 v -4 z"/>
+	</g>
+	<g class="outline">
+		<path d="M 3.537306,14.968732 3.28,14.82 v -4 l 2.3754299,1.373081"/>
+		<path d="m 6.74,12.82 v 4 L 4.3965593,15.46541"/>
+		<path d="M 3.28,10.82 13.440254,4.9569884"/>
+		<path d="M 18.322472,10.136293 6.74,16.82 l 0,-4 10.905975,-6.2933326"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-val:ValidationBoundaryCondition
+	cas:color "#80FF00" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<polygon points="18,14.62 18,7.38 12,9.1 12,16.6"/>
+		<polygon points="6,14.62 6,7.38 12,9.1 12,16.6"/>
+		<polygon points="6,7.38 12,5.6 18,7.38 12,9.1"/>
+		<line x1="11.44" y1="18.31" x2="5.44" y2="16.33"/>
+		<line x1="12.56" y1="18.31" x2="18.56" y2="16.33"/>
+		<line x1="19.8" y1="14.62" x2="19.8" y2="7.38"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-val:ValidationCriterium
+	cas:color "#80FF00" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<line x1="12.5" y1="7" x2="6.5" y2="7"/>
+		<line x1="5" y1="12" x2="13" y2="12"/>
+		<line x1="12.5" y1="17" x2="6.5" y2="17"/>
+		<polyline points="14.5,16 14.5,19.5 4.5,19.5 4.5,16"/>
+		<polyline points="14.5,16 14.5,19.5 19.5,19.5 19.5,16"/>
+		<polyline points="4.5,8 4.5,4.5 14.5,4.5 14.5,8"/>
+		<polyline points="19.5,8 19.5,4.5 14.5,4.5 14.5,8"/>
+	</g>
+	<g class="outline fill transparent">
+		<rect x="2.5" y="9" width="13" height="6"/>
+		<rect x="15.5" y="9" width="6" height="6"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-val:ValidationPlan
+	cas:color "#80FF00" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<rect x="4.5" y="4.5" width="10" height="5"/>
+		<rect x="4.5" y="9.5" width="10" height="5"/>
+		<rect x="4.5" y="14.5" width="10" height="5"/>
+		<rect x="14.5" y="4.5" width="5" height="5"/>
+		<rect x="14.5" y="9.5" width="5" height="5"/>
+		<rect x="14.5" y="14.5" width="5" height="5"/>
+		<line x1="12.5" y1="7" x2="6.5" y2="7"/>
+		<line x1="12.5" y1="12" x2="6.5" y2="12"/>
+		<line x1="12.5" y1="17" x2="6.5" y2="17"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-val:ValidationResult
+	cas:color "#80FF00" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<line x1="12.5" y1="7" x2="6.5" y2="7"/>
+		<line x1="5" y1="12" x2="13" y2="12"/>
+		<line x1="12.5" y1="17" x2="6.5" y2="17"/>
+		<polyline points="15.75,7 16.58,7.83 18.25,6.17"/>
+		<polyline points="16.75,12 17.92,13.17 20.25,10.83"/>
+		<path d="M15.75 15.75 l2.5 2.5 m-2.5 0 l2.5 -2.5"/>
+		<polyline points="14.5,16 14.5,19.5 4.5,19.5 4.5,16"/>
+		<polyline points="14.5,16 14.5,19.5 19.5,19.5 19.5,16"/>
+		<polyline points="4.5,8 4.5,4.5 14.5,4.5 14.5,8"/>
+		<polyline points="19.5,8 19.5,4.5 14.5,4.5 14.5,8"/>
+	</g>
+	<g class="outline fill transparent">
+		<rect x="2.5" y="9" width="13" height="6"/>
+		<rect x="15.5" y="9" width="6" height="6"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-val:ValidationRun
+	cas:color "#80FF00" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<rect x="14.5" y="4.5" width="5" height="5"/>
+		<rect x="14.5" y="14.5" width="5" height="5"/>
+		<polyline points="15.75,7 16.58,7.83 18.25,6.17"/>
+		<path d="M15.75 10.75 l2.5 2.5 m-2.5 0 l2.5 -2.5"/>
+		<polyline points="15.75,17 16.58,17.83 18.25,16.17"/>
+		<polyline points="5.21,14.5 4.5,14.5 4.5,9.5 5.21,9.5"/>
+		<polyline points="14.5,13.45 14.5,14.5 19.5,14.5 19.5,9.5 14.5,9.5 14.5,10.55"/>
+		<polyline points="12.67,14.5 14.5,14.5 14.5,19.5 4.5,19.5 4.5,14.5 5.21,14.5"/>
+		<polyline points="5.21,9.5 4.5,9.5 4.5,4.5 14.5,4.5 14.5,9.5 12.67,9.5"/>
+		<line x1="12.5" y1="17" x2="8.34" y2="17"/>
+		<line x1="12.5" y1="7" x2="8.34" y2="7"/>
+	</g>
+	<g class="fill">
+		<polygon points="6.21,17 6.21,7 14.87,12"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-ver:VerificationCharacteristic
+	cas:color "#77BBFF" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<line x1="12.5" y1="7" x2="6.5" y2="7"/>
+		<line x1="5" y1="12" x2="13" y2="12"/>
+		<line x1="12.5" y1="17" x2="6.5" y2="17"/>
+		<polyline points="14.5,16 14.5,19.5 4.5,19.5 4.5,16"/>
+		<polyline points="14.5,16 14.5,19.5 19.5,19.5 19.5,16"/>
+		<polyline points="4.5,8 4.5,4.5 14.5,4.5 14.5,8"/>
+		<polyline points="19.5,8 19.5,4.5 14.5,4.5 14.5,8"/>
+	</g>
+	<g class="outline fill transparent">
+		<rect x="2.5" y="9" width="13" height="6"/>
+		<rect x="15.5" y="9" width="6" height="6"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-ver:VerificationPlan
+	cas:color "#77BBFF" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<rect x="4.5" y="4.5" width="10" height="5"/>
+		<rect x="4.5" y="9.5" width="10" height="5"/>
+		<rect x="4.5" y="14.5" width="10" height="5"/>
+		<rect x="14.5" y="4.5" width="5" height="5"/>
+		<rect x="14.5" y="9.5" width="5" height="5"/>
+		<rect x="14.5" y="14.5" width="5" height="5"/>
+		<line x1="12.5" y1="7" x2="6.5" y2="7"/>
+		<line x1="12.5" y1="12" x2="6.5" y2="12"/>
+		<line x1="12.5" y1="17" x2="6.5" y2="17"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-ver:VerificationResource
+	cas:color "#77BBFF" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<path d="M10 17.25 l0.5 0 c0.51 -0.01 0.96 -0.46 1 -0.91 l0.49 -5.59 l6.02 0 l0 -4 l-8 0 c0 3.5 0 7 0 10.5 z" />
+		<path d="M3 7.25 l6.7 0 l0 3 l-4.7 0 l0 7 l-0.5 0 c-0.51 -0.01 -0.96 -0.46 -1 -0.91 l-0.5 -5.76 c0 -1.11 0 -2.22 0 -3.33 z m15.3 0 l2.7 0 l0 3 l-2.7 0 l0 -3 z" />
+	</g>
+</svg>
+''' ;
+	.
+
+cas-ver:VerificationResult
+	cas:color "#77BBFF" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<line x1="12.5" y1="7" x2="6.5" y2="7"/>
+		<line x1="5" y1="12" x2="13" y2="12"/>
+		<line x1="12.5" y1="17" x2="6.5" y2="17"/>
+		<polyline points="15.75,7 16.58,7.83 18.25,6.17"/>
+		<polyline points="16.75,12 17.92,13.17 20.25,10.83"/>
+		<path d="M15.75 15.75 l2.5 2.5 m-2.5 0 l2.5 -2.5"/>
+		<polyline points="14.5,16 14.5,19.5 4.5,19.5 4.5,16"/>
+		<polyline points="14.5,16 14.5,19.5 19.5,19.5 19.5,16"/>
+		<polyline points="4.5,8 4.5,4.5 14.5,4.5 14.5,8"/>
+		<polyline points="19.5,8 19.5,4.5 14.5,4.5 14.5,8"/>
+	</g>
+	<g class="outline fill transparent">
+		<rect x="2.5" y="9" width="13" height="6"/>
+		<rect x="15.5" y="9" width="6" height="6"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-ver:VerificationRun
+	cas:color "#77BBFF" ;
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xml="http://www.w3.org/XML/1998/namespace" viewBox="0 0 24 24">
+	<g class="outline">
+		<rect x="14.5" y="4.5" width="5" height="5"/>
+		<rect x="14.5" y="14.5" width="5" height="5"/>
+		<polyline points="15.75,7 16.58,7.83 18.25,6.17"/>
+		<path d="M15.75 10.75 l2.5 2.5 m-2.5 0 l2.5 -2.5"/>
+		<polyline points="15.75,17 16.58,17.83 18.25,16.17"/>
+		<polyline points="5.21,14.5 4.5,14.5 4.5,9.5 5.21,9.5"/>
+		<polyline points="14.5,13.45 14.5,14.5 19.5,14.5 19.5,9.5 14.5,9.5 14.5,10.55"/>
+		<polyline points="12.67,14.5 14.5,14.5 14.5,19.5 4.5,19.5 4.5,14.5 5.21,14.5"/>
+		<polyline points="5.21,9.5 4.5,9.5 4.5,4.5 14.5,4.5 14.5,9.5 12.67,9.5"/>
+		<line x1="12.5" y1="17" x2="8.34" y2="17"/>
+		<line x1="12.5" y1="7" x2="8.34" y2="7"/>
+	</g>
+	<g class="fill">
+		<polygon points="6.21,17 6.21,7 14.87,12"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-sim:SimulationComponent
+	cas:icon '''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<line x1="1" y1="8.5" x2="3" y2="8.5"/>
+		<line x1="1" y1="15.5" x2="3" y2="15.5"/>
+		<line x1="17" y1="12" x2="19" y2="12"/>
+	</g>
+	<g class="outline">
+		<polygon points="7,7 17,7 17,17 7,17"/>
+	</g>
+	<g class="outline strong">
+		<path d="M 8,15.5 10.5,12 13.5,13 16,9"/>
+	</g>
+	<g class="fill">
+		<polygon points="7,8.5 3,7.5 3,9.5"/>
+		<polygon points="7,15.5 3,14.5 3,16.5"/>
+		<polygon points="23,12 19,11 19,13"/>
+	</g>
+</svg>
+''' ;
+	.
+
+cas-sim:SimulationInterface
+	cas:icon '''<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	<g class="outline">
+		<line x1="4" y1="7.5" x2="8" y2="7.5"/>
+		<line x1="4" y1="16.5" x2="8" y2="16.5"/>
+		<line x1="12" y1="12" x2="16" y2="12"/>
+	</g>
+	<g class="outline strong">
+		<line x1="12" y1="7" x2="12" y2="17"/>
+	</g>
+	<g class="fill">
+		<polygon points="12,7.5 8,6.5 8,8.5"/>
+		<polygon points="12,16.5 8,15.5 8,17.5"/>
+		<polygon points="20,12 16,11 16,13"/>
+	</g>
+</svg>
+''' ;
+	.
+

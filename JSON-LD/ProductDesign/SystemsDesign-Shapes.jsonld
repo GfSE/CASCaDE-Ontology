@@ -1,0 +1,2868 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "cas": "https://www.omg.org/spec/CASCaRA/metamodel/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "qudt": "http://qudt.org/schema/qudt/",
+    "unit": "http://qudt.org/vocab/unit/",
+    "quantitykind": "http://qudt.org/vocab/quantitykind/",
+    "": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/",
+    "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "cas-sys": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/",
+    "cas-org": "https://www.omg.org/spec/CASCaRA/ontology/Organization/",
+    "cas-arch": "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/",
+    "cas-mech": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+  },
+  "@graph": [
+    {
+      "@id": "",
+      "@type": "owl:Ontology",
+      "owl:imports": [
+        {
+          "@id": "cas:"
+        },
+        {
+          "@id": "cmns-av:"
+        },
+        {
+          "@id": "cmns-id:"
+        },
+        {
+          "@id": "cmns-dsg:"
+        },
+        {
+          "@id": "cmns-cls:"
+        },
+        {
+          "@id": "cmns-loc:"
+        },
+        {
+          "@id": "cas-ref:"
+        }
+      ],
+      "rdfs:label": {
+        "@value": "Domain Ontology"
+      },
+      "dcterms:title": {
+        "@value": "CASCaRA Domain Ontology"
+      },
+      "dcterms:abstract": {
+        "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
+      },
+      "dcterms:created": {
+        "@value": "2026-12-03T19:46:17.17Z"
+      },
+      "owl:versionIRI": {
+        "@id": "20261201"
+      },
+      "owl:versionInfo": {
+        "@value": "20261201"
+      },
+      "cmns-av:copyright": [
+        {
+          "@value": "Copyright (c) 2024-2026 :em engineering methods AG"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 88solutions"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Aerospace Corp."
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Airbus Operations GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 ATLAS Elektronik"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 The Boeing Company"
+        },
+        {
+          "@value": "Copyright (c) 2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 enso managers GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 INCOSE"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 INOMIC Solutions GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Intuitive Technology Partners, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Manfred Harms Consulting"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 ModelAlchemy Consulting"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 oose eG"
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 PDES, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 PROSTEP AG"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 prostep ivip Association"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 PSG Prime Solutions Group"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Collins Aerospace"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Thematix Partners, LLC"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 TU Hamburg-Harburg"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 Product and Systems Engineering Group"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 UC3 Madrid"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie"
+        },
+        {
+          "@value": "Copyright (c) 2019-2026 :em engineering methods AG"
+        },
+        {
+          "@value": "Copyright (c) 2019-2020 Airbus Operations GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2019-2026 Anark Corporation Inc."
+        },
+        {
+          "@value": "Copyright (c) 2026-2026 Aumovio SE"
+        },
+        {
+          "@value": "Copyright (c) 2019-2026 AVL List"
+        },
+        {
+          "@value": "Copyright (c) 2022-2026 The Boeing Company"
+        },
+        {
+          "@value": "Copyright (c) 2022-2026 Robert Bosch GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2019-2022 CONWEAVER GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2019-2026 ELYSIUM Inc."
+        },
+        {
+          "@value": "Copyright (c) 2019-2021 Fraunhofer IESE"
+        },
+        {
+          "@value": "Copyright (c) 2026-2026 Infineon Technologies AG"
+        },
+        {
+          "@value": "Copyright (c) 2025-2026 INOMIC Solutions GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency"
+        },
+        {
+          "@value": "Copyright (c) 2021-2024 John Deere GmbH & Co KG"
+        },
+        {
+          "@value": "Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG"
+        },
+        {
+          "@value": "Copyright (c) 2019-2026 Mercedes-Benz AG"
+        },
+        {
+          "@value": "Copyright (c) 2024-2026 MTU Aero Engines AG"
+        },
+        {
+          "@value": "Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG"
+        },
+        {
+          "@value": "Copyright (c) 2019-2026 PROSTEP AG"
+        },
+        {
+          "@value": "Copyright (c) 2025-2026 Collins Aerospace"
+        },
+        {
+          "@value": "Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Copyright (c) 2025-2026 Sodius Willert"
+        },
+        {
+          "@value": "Copyright (c) 2019-2020 SSC Services GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2026-2026 T-Systems International GmbH"
+        },
+        {
+          "@value": "Copyright (c) 2022-2026 Volkswagen AG"
+        },
+        {
+          "@value": "Copyright (c) 2019-2026 ZF Friedrichshafen"
+        }
+      ],
+      "dcterms:license": {
+        "@value": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.\nhttps://opensource.org/licenses/MIT"
+      },
+      "dcterms:contributor": [
+        {
+          "@value": "Alvarez Rodriguez, José Maria, UC3 Madrid"
+        },
+        {
+          "@value": "Arslan, Serkan, INOMIC Solutions GmbH"
+        },
+        {
+          "@value": "Balandi, Oguzhan, T-Systems International GmbH"
+        },
+        {
+          "@value": "Baleani, Massimo, RTX Technologies, Collins Aerospace"
+        },
+        {
+          "@value": "Bassam, Hamza, oose eG"
+        },
+        {
+          "@value": "Beavin, William, The Boeing Company"
+        },
+        {
+          "@value": "Bielert, René, Dr.-Ing. h.c. F. Porsche AG"
+        },
+        {
+          "@value": "Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE"
+        },
+        {
+          "@value": "Bosse, Rolf, Mercedes-Benz AG"
+        },
+        {
+          "@value": "Burkhart, Roger, Thematix Partners, LLC"
+        },
+        {
+          "@value": "Delpeuch, Ghislain, SSC Services GmbH"
+        },
+        {
+          "@value": "Dörr, Sebastian, CONWEAVER GmbH"
+        },
+        {
+          "@value": "Engelhardt, Joachim, Sodius Willert"
+        },
+        {
+          "@value": "Esquerra, Fredwilliam, The Boeing Company"
+        },
+        {
+          "@value": "Giese, Sarah, PROSTEP Group, PROSTEP AG"
+        },
+        {
+          "@value": "Gliniorz, Stefan, Robert Bosch GmbH"
+        },
+        {
+          "@value": "Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems"
+        },
+        {
+          "@value": "Grünwald, Dr. Christian, Volkswagen AG"
+        },
+        {
+          "@value": "Haarer, Alexander, TKMS Group, ATLAS Elektronik"
+        },
+        {
+          "@value": "Hahn, Hank, The Boeing Company"
+        },
+        {
+          "@value": "Hall, Kyle, Airbus Operations GmbH"
+        },
+        {
+          "@value": "Harms, Manfred, Manfred Harms Consulting"
+        },
+        {
+          "@value": "Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency"
+        },
+        {
+          "@value": "Kaufmann, Uwe, ModelAlchemy Consulting"
+        },
+        {
+          "@value": "Kendall, Elisa, Thematix Partners, LLC"
+        },
+        {
+          "@value": "Kiehlmann, Karsten, Aumovio SE"
+        },
+        {
+          "@value": "Kirsch, Michael, :em engineering methods AG"
+        },
+        {
+          "@value": "Kirsch, Michael, PROSTEP Group, PROSTEP AG"
+        },
+        {
+          "@value": "Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen"
+        },
+        {
+          "@value": "Kleiner, Dr.-Ing. Sven, :em engineering methods AG"
+        },
+        {
+          "@value": "Klöppner, Robert, MTU Aero Engines AG"
+        },
+        {
+          "@value": "Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering"
+        },
+        {
+          "@value": "Koethe, Manfred, 88solutions"
+        },
+        {
+          "@value": "Krems, Daniel, AVL List"
+        },
+        {
+          "@value": "Lehnen, Johannes, :em engineering methods AG"
+        },
+        {
+          "@value": "Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group"
+        },
+        {
+          "@value": "Martin, James, Anark Corporation Inc."
+        },
+        {
+          "@value": "Marvin, Joe, PSG Prime Solutions Group"
+        },
+        {
+          "@value": "Mendo, Juan Carlos, The Boeing Company"
+        },
+        {
+          "@value": "Meyer, Nico, Volkswagen AG"
+        },
+        {
+          "@value": "Mogo Nem, Dr. Fabrice, :em engineering methods AG"
+        },
+        {
+          "@value": "Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Moreland, Clarence Moe, Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Mueller, Andreas, Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Nielsen, Johan, ELYSIUM Inc."
+        },
+        {
+          "@value": "Noguchi, Ryan, Aerospace Corp."
+        },
+        {
+          "@value": "Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE"
+        },
+        {
+          "@value": "Rieger, Dr. Viola, Infineon Technologies AG"
+        },
+        {
+          "@value": "Rivett, Pete, Intuitive Technology Partners, Inc."
+        },
+        {
+          "@value": "Sauvage, Michel, Airbus Operations GmbH"
+        },
+        {
+          "@value": "Schmied, Torsten, PROSTEP Group, PROSTEP AG"
+        },
+        {
+          "@value": "Schopper, Dominik, Mercedes-Benz AG"
+        },
+        {
+          "@value": "Spreier, Phil, ELYSIUM Inc."
+        },
+        {
+          "@value": "Stoib, Martin, Kromberg & Schubert Automotive GmbH & Co. KG"
+        },
+        {
+          "@value": "Stürken, Dr. Momme, Schaeffler Technologies AG & Co. KG"
+        },
+        {
+          "@value": "Tazir, Nora, prostep ivip Association"
+        },
+        {
+          "@value": "Tonelli, Cecilia, RTX Technologies, Collins Aerospace"
+        },
+        {
+          "@value": "von Dungern, Dr. Oskar, enso managers GmbH"
+        },
+        {
+          "@value": "von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
+        },
+        {
+          "@value": "Weilkiens, Tim, oose eG"
+        },
+        {
+          "@value": "Weimer, Henrik, Airbus Operations GmbH"
+        },
+        {
+          "@value": "Williams, Mark, INCOSE"
+        }
+      ]
+    },
+    {
+      "@id": "SystemComponent_Shape",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "SystemComponent"
+      },
+      "sh:property": [
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/type_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/dateTime_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/revision_Shape"
+        }
+      ]
+    },
+    {
+      "@id": "ComponentInterface_Shape",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "ComponentInterface"
+      },
+      "sh:property": [
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/type_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/dateTime_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/parent_Shape"
+        }
+      ]
+    },
+    {
+      "@id": "ComponentConnection_Shape",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "ComponentConnection"
+      },
+      "sh:property": [
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/type_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/dateTime_Shape"
+        }
+      ]
+    },
+    {
+      "@id": "ComponentState_Shape",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "ComponentState"
+      },
+      "sh:property": [
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/type_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/dateTime_Shape"
+        }
+      ]
+    },
+    {
+      "@id": "Deviation_Shape",
+      "@type": "sh:NodeShape",
+      "sh:targetClass": {
+        "@id": "Deviation"
+      },
+      "sh:property": [
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/type_Shape"
+        },
+        {
+          "@id": "https://www.omg.org/spec/CASCaRA/ontology/revision_Shape"
+        },
+        {
+          "@id": "severity_Shape"
+        },
+        {
+          "@id": "occurrence_Shape"
+        },
+        {
+          "@id": "detection_Shape"
+        }
+      ]
+    },
+    {
+      "@id": "SystemComponent_partOf_SystemComponent_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4463"
+        },
+        {
+          "@id": "_:autos4465"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "SystemComponent_partOf_SystemComponent"
+      }
+    },
+    {
+      "@id": "_:autos4463",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4462"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4465",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4464"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "SystemComponent_usedIn_SystemComponent_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4467"
+        },
+        {
+          "@id": "_:autos4469"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "SystemComponent_usedIn_SystemComponent"
+      }
+    },
+    {
+      "@id": "_:autos4467",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4466"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4469",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4468"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "SystemComponent_specializes_SystemComponent_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4471"
+        },
+        {
+          "@id": "_:autos4473"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "SystemComponent_specializes_SystemComponent"
+      }
+    },
+    {
+      "@id": "_:autos4471",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4470"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4473",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4472"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "SystemComponent_ownedBy_Actor_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4475"
+        },
+        {
+          "@id": "_:autos4477"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "SystemComponent_ownedBy_Actor"
+      }
+    },
+    {
+      "@id": "_:autos4475",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4474"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4477",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4476"
+      },
+      "sh:class": {
+        "@id": "cas-org:Actor"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "SystemComponent_fulfils_Requirement_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4479"
+        },
+        {
+          "@id": "_:autos4481"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "SystemComponent_fulfils_Requirement"
+      }
+    },
+    {
+      "@id": "_:autos4479",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4478"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4481",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4480"
+      },
+      "sh:class": {
+        "@id": "cas-arch:Requirement"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "SystemComponent_implements_Function_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4483"
+        },
+        {
+          "@id": "_:autos4485"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "SystemComponent_implements_Function"
+      }
+    },
+    {
+      "@id": "_:autos4483",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4482"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4485",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4484"
+      },
+      "sh:class": {
+        "@id": "cas-arch:Function"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "SystemComponent_provides_ComponentInterface_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4487"
+        },
+        {
+          "@id": "_:autos4489"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "SystemComponent_provides_ComponentInterface"
+      }
+    },
+    {
+      "@id": "_:autos4487",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4486"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4489",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4488"
+      },
+      "sh:class": {
+        "@id": "ComponentInterface"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentInterface_partOf_ComponentInterface_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4492"
+        },
+        {
+          "@id": "_:autos4494"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentInterface_partOf_ComponentInterface"
+      }
+    },
+    {
+      "@id": "_:autos4492",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4491"
+      },
+      "sh:class": {
+        "@id": "ComponentInterface"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4494",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4493"
+      },
+      "sh:class": {
+        "@id": "ComponentInterface"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentInterface_partOf_SystemComponent_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4496"
+        },
+        {
+          "@id": "_:autos4498"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentInterface_partOf_SystemComponent"
+      }
+    },
+    {
+      "@id": "_:autos4496",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4495"
+      },
+      "sh:class": {
+        "@id": "ComponentInterface"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4498",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4497"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentInterface_usedIn_SystemComponent_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4500"
+        },
+        {
+          "@id": "_:autos4502"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentInterface_usedIn_SystemComponent"
+      }
+    },
+    {
+      "@id": "_:autos4500",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4499"
+      },
+      "sh:class": {
+        "@id": "ComponentInterface"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4502",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4501"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentInterface_specializes_ComponentInterface_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4504"
+        },
+        {
+          "@id": "_:autos4506"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentInterface_specializes_ComponentInterface"
+      }
+    },
+    {
+      "@id": "_:autos4504",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4503"
+      },
+      "sh:class": {
+        "@id": "ComponentInterface"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4506",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4505"
+      },
+      "sh:class": {
+        "@id": "ComponentInterface"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentInterface_operatedBy_Role_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4508"
+        },
+        {
+          "@id": "_:autos4510"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentInterface_operatedBy_Role"
+      }
+    },
+    {
+      "@id": "_:autos4508",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4507"
+      },
+      "sh:class": {
+        "@id": "ComponentInterface"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4510",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4509"
+      },
+      "sh:class": {
+        "@id": "cas-org:Role"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentInterface_typeOf_ComponentConnection_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4512"
+        },
+        {
+          "@id": "_:autos4514"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentInterface_typeOf_ComponentConnection"
+      }
+    },
+    {
+      "@id": "_:autos4512",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4511"
+      },
+      "sh:class": {
+        "@id": "ComponentInterface"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4514",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4513"
+      },
+      "sh:class": {
+        "@id": "ComponentConnection"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentConnection_partOf_SystemComponent_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4516"
+        },
+        {
+          "@id": "_:autos4518"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentConnection_partOf_SystemComponent"
+      }
+    },
+    {
+      "@id": "_:autos4516",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4515"
+      },
+      "sh:class": {
+        "@id": "ComponentConnection"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4518",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4517"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentConnection_usedIn_SystemComponent_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4520"
+        },
+        {
+          "@id": "_:autos4522"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentConnection_usedIn_SystemComponent"
+      }
+    },
+    {
+      "@id": "_:autos4520",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4519"
+      },
+      "sh:class": {
+        "@id": "ComponentConnection"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4522",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4521"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentConnection_specializes_ComponentConnection_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4524"
+        },
+        {
+          "@id": "_:autos4526"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentConnection_specializes_ComponentConnection"
+      }
+    },
+    {
+      "@id": "_:autos4524",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4523"
+      },
+      "sh:class": {
+        "@id": "ComponentConnection"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4526",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4525"
+      },
+      "sh:class": {
+        "@id": "ComponentConnection"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentConnection_provides_ComponentInterface_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4528"
+        },
+        {
+          "@id": "_:autos4530"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentConnection_provides_ComponentInterface"
+      }
+    },
+    {
+      "@id": "_:autos4528",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4527"
+      },
+      "sh:class": {
+        "@id": "ComponentConnection"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4530",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4529"
+      },
+      "sh:class": {
+        "@id": "ComponentInterface"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentConnection_connects_SystemComponent_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4532"
+        },
+        {
+          "@id": "_:autos4534"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentConnection_connects_SystemComponent"
+      }
+    },
+    {
+      "@id": "_:autos4532",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4531"
+      },
+      "sh:class": {
+        "@id": "ComponentConnection"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4534",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4533"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentConnection_connects_ComponentInterface_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4536"
+        },
+        {
+          "@id": "_:autos4538"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentConnection_connects_ComponentInterface"
+      }
+    },
+    {
+      "@id": "_:autos4536",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4535"
+      },
+      "sh:class": {
+        "@id": "ComponentConnection"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4538",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4537"
+      },
+      "sh:class": {
+        "@id": "ComponentInterface"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentState_partOf_ComponentState_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4540"
+        },
+        {
+          "@id": "_:autos4542"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentState_partOf_ComponentState"
+      }
+    },
+    {
+      "@id": "_:autos4540",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4539"
+      },
+      "sh:class": {
+        "@id": "ComponentState"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4542",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4541"
+      },
+      "sh:class": {
+        "@id": "ComponentState"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentState_partOf_SystemComponent_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4544"
+        },
+        {
+          "@id": "_:autos4546"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentState_partOf_SystemComponent"
+      }
+    },
+    {
+      "@id": "_:autos4544",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4543"
+      },
+      "sh:class": {
+        "@id": "ComponentState"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4546",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4545"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentState_usedIn_SystemComponent_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4548"
+        },
+        {
+          "@id": "_:autos4550"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentState_usedIn_SystemComponent"
+      }
+    },
+    {
+      "@id": "_:autos4548",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4547"
+      },
+      "sh:class": {
+        "@id": "ComponentState"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4550",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4549"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "ComponentState_changesTo_ComponentState_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4552"
+        },
+        {
+          "@id": "_:autos4554"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "ComponentState_changesTo_ComponentState"
+      }
+    },
+    {
+      "@id": "_:autos4552",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4551"
+      },
+      "sh:class": {
+        "@id": "ComponentState"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4554",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4553"
+      },
+      "sh:class": {
+        "@id": "ComponentState"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "severity_Shape",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "severity"
+      },
+      "sh:datatype": {
+        "@id": "xsd:double"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "occurrence_Shape",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "occurrence"
+      },
+      "sh:datatype": {
+        "@id": "xsd:double"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "detection_Shape",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "detection"
+      },
+      "sh:datatype": {
+        "@id": "xsd:double"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_partOf_Deviation_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4559"
+        },
+        {
+          "@id": "_:autos4561"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_partOf_Deviation"
+      }
+    },
+    {
+      "@id": "_:autos4559",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4558"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4561",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4560"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_usedIn_Deviation_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4563"
+        },
+        {
+          "@id": "_:autos4565"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_usedIn_Deviation"
+      }
+    },
+    {
+      "@id": "_:autos4563",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4562"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4565",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4564"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_specializes_Deviation_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4567"
+        },
+        {
+          "@id": "_:autos4569"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_specializes_Deviation"
+      }
+    },
+    {
+      "@id": "_:autos4567",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4566"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4569",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4568"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_affects_Function_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4571"
+        },
+        {
+          "@id": "_:autos4573"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_affects_Function"
+      }
+    },
+    {
+      "@id": "_:autos4571",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4570"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4573",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4572"
+      },
+      "sh:class": {
+        "@id": "cas-arch:Function"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_causes_Deviation_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4575"
+        },
+        {
+          "@id": "_:autos4577"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_causes_Deviation"
+      }
+    },
+    {
+      "@id": "_:autos4575",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4574"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4577",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4576"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_causedBy_Event_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4579"
+        },
+        {
+          "@id": "_:autos4581"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_causedBy_Event"
+      }
+    },
+    {
+      "@id": "_:autos4579",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4578"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4581",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4580"
+      },
+      "sh:class": {
+        "@id": "cas-org:Event"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_detectedBy_Task_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4583"
+        },
+        {
+          "@id": "_:autos4585"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_detectedBy_Task"
+      }
+    },
+    {
+      "@id": "_:autos4583",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4582"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4585",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4584"
+      },
+      "sh:class": {
+        "@id": "cas-org:Task"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_preventedBy_Task_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4587"
+        },
+        {
+          "@id": "_:autos4589"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_preventedBy_Task"
+      }
+    },
+    {
+      "@id": "_:autos4587",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4586"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4589",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4588"
+      },
+      "sh:class": {
+        "@id": "cas-org:Task"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_appliesTo_SystemComponent_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4591"
+        },
+        {
+          "@id": "_:autos4593"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_appliesTo_SystemComponent"
+      }
+    },
+    {
+      "@id": "_:autos4591",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4590"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4593",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4592"
+      },
+      "sh:class": {
+        "@id": "SystemComponent"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_appliesTo_ModelAnnotation_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4595"
+        },
+        {
+          "@id": "_:autos4597"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_appliesTo_ModelAnnotation"
+      }
+    },
+    {
+      "@id": "_:autos4595",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4594"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4597",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4596"
+      },
+      "sh:class": {
+        "@id": "cas-mech:ModelAnnotation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_appliesTo_Hole_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4599"
+        },
+        {
+          "@id": "_:autos4601"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_appliesTo_Hole"
+      }
+    },
+    {
+      "@id": "_:autos4599",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4598"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4601",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4600"
+      },
+      "sh:class": {
+        "@id": "cas-mech:Hole"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_appliesTo_Thread_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4603"
+        },
+        {
+          "@id": "_:autos4605"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_appliesTo_Thread"
+      }
+    },
+    {
+      "@id": "_:autos4603",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4602"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4605",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4604"
+      },
+      "sh:class": {
+        "@id": "cas-mech:Thread"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_appliesTo_Gearing_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4607"
+        },
+        {
+          "@id": "_:autos4609"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_appliesTo_Gearing"
+      }
+    },
+    {
+      "@id": "_:autos4607",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4606"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4609",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4608"
+      },
+      "sh:class": {
+        "@id": "cas-mech:Gearing"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_appliesTo_KinematicJoint_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4611"
+        },
+        {
+          "@id": "_:autos4613"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_appliesTo_KinematicJoint"
+      }
+    },
+    {
+      "@id": "_:autos4611",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4610"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4613",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4612"
+      },
+      "sh:class": {
+        "@id": "cas-mech:KinematicJoint"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_appliesTo_JoiningElement_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4615"
+        },
+        {
+          "@id": "_:autos4617"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_appliesTo_JoiningElement"
+      }
+    },
+    {
+      "@id": "_:autos4615",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4614"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4617",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4616"
+      },
+      "sh:class": {
+        "@id": "cas-mech:JoiningElement"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_appliesTo_PaintedCoatedArea_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4619"
+        },
+        {
+          "@id": "_:autos4621"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_appliesTo_PaintedCoatedArea"
+      }
+    },
+    {
+      "@id": "_:autos4619",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4618"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4621",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4620"
+      },
+      "sh:class": {
+        "@id": "cas-mech:PaintedCoatedArea"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_appliesTo_MarkingLabeling_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4623"
+        },
+        {
+          "@id": "_:autos4625"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_appliesTo_MarkingLabeling"
+      }
+    },
+    {
+      "@id": "_:autos4623",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4622"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4625",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4624"
+      },
+      "sh:class": {
+        "@id": "cas-mech:MarkingLabeling"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_appliesTo_HeatTreatedArea_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4627"
+        },
+        {
+          "@id": "_:autos4629"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_appliesTo_HeatTreatedArea"
+      }
+    },
+    {
+      "@id": "_:autos4627",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4626"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4629",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4628"
+      },
+      "sh:class": {
+        "@id": "cas-mech:HeatTreatedArea"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_appliesTo_BendingSpecification_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4631"
+        },
+        {
+          "@id": "_:autos4633"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_appliesTo_BendingSpecification"
+      }
+    },
+    {
+      "@id": "_:autos4631",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4630"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4633",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4632"
+      },
+      "sh:class": {
+        "@id": "cas-mech:BendingSpecification"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_appliesTo_Cleanliness_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4635"
+        },
+        {
+          "@id": "_:autos4637"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_appliesTo_Cleanliness"
+      }
+    },
+    {
+      "@id": "_:autos4635",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4634"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4637",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4636"
+      },
+      "sh:class": {
+        "@id": "cas-mech:Cleanliness"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "Deviation_appliesTo_LubriatedArea_Shape",
+      "@type": "sh:NodeShape",
+      "sh:property": [
+        {
+          "@id": "_:autos4639"
+        },
+        {
+          "@id": "_:autos4641"
+        }
+      ],
+      "sh:targetClass": {
+        "@id": "Deviation_appliesTo_LubriatedArea"
+      }
+    },
+    {
+      "@id": "_:autos4639",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4638"
+      },
+      "sh:class": {
+        "@id": "Deviation"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    },
+    {
+      "@id": "_:autos4641",
+      "@type": "sh:PropertyShape",
+      "sh:path": {
+        "@id": "_:autos4640"
+      },
+      "sh:class": {
+        "@id": "cas-mech:LubriatedArea"
+      },
+      "sh:minCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      },
+      "sh:maxCount": {
+        "@value": "1",
+        "@type": "xsd:integer"
+      }
+    }
+  ]
+}

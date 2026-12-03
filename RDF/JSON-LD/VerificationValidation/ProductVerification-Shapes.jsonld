@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "sh": "http://www.w3.org/ns/shacl#",
     "cas-ver": "https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/",
@@ -43,6 +44,9 @@
           "@id": "cmns-dsg:"
         },
         {
+          "@id": "cmns-col:"
+        },
+        {
           "@id": "cmns-cls:"
         },
         {
@@ -55,14 +59,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -90,6 +94,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -112,6 +119,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -540,10 +550,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3818"
+          "@id": "_:autos5145"
         },
         {
-          "@id": "_:autos3820"
+          "@id": "_:autos5147"
         }
       ],
       "sh:targetClass": {
@@ -551,10 +561,10 @@
       }
     },
     {
-      "@id": "_:autos3818",
+      "@id": "_:autos5145",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3817"
+        "@id": "_:autos5144"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -569,10 +579,10 @@
       }
     },
     {
-      "@id": "_:autos3820",
+      "@id": "_:autos5147",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3819"
+        "@id": "_:autos5146"
       },
       "sh:class": {
         "@id": "VerificationPlan"
@@ -591,10 +601,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3822"
+          "@id": "_:autos5149"
         },
         {
-          "@id": "_:autos3824"
+          "@id": "_:autos5151"
         }
       ],
       "sh:targetClass": {
@@ -602,10 +612,10 @@
       }
     },
     {
-      "@id": "_:autos3822",
+      "@id": "_:autos5149",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3821"
+        "@id": "_:autos5148"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -620,10 +630,10 @@
       }
     },
     {
-      "@id": "_:autos3824",
+      "@id": "_:autos5151",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3823"
+        "@id": "_:autos5150"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -642,10 +652,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3826"
+          "@id": "_:autos5153"
         },
         {
-          "@id": "_:autos3828"
+          "@id": "_:autos5155"
         }
       ],
       "sh:targetClass": {
@@ -653,10 +663,10 @@
       }
     },
     {
-      "@id": "_:autos3826",
+      "@id": "_:autos5153",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3825"
+        "@id": "_:autos5152"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -671,10 +681,10 @@
       }
     },
     {
-      "@id": "_:autos3828",
+      "@id": "_:autos5155",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3827"
+        "@id": "_:autos5154"
       },
       "sh:class": {
         "@id": "cas-ctx:Reference"
@@ -693,10 +703,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3830"
+          "@id": "_:autos5157"
         },
         {
-          "@id": "_:autos3832"
+          "@id": "_:autos5159"
         }
       ],
       "sh:targetClass": {
@@ -704,10 +714,10 @@
       }
     },
     {
-      "@id": "_:autos3830",
+      "@id": "_:autos5157",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3829"
+        "@id": "_:autos5156"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -722,10 +732,10 @@
       }
     },
     {
-      "@id": "_:autos3832",
+      "@id": "_:autos5159",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3831"
+        "@id": "_:autos5158"
       },
       "sh:class": {
         "@id": "cas-mech:Datum"
@@ -744,10 +754,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3834"
+          "@id": "_:autos5161"
         },
         {
-          "@id": "_:autos3836"
+          "@id": "_:autos5163"
         }
       ],
       "sh:targetClass": {
@@ -755,10 +765,10 @@
       }
     },
     {
-      "@id": "_:autos3834",
+      "@id": "_:autos5161",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3833"
+        "@id": "_:autos5160"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -773,10 +783,10 @@
       }
     },
     {
-      "@id": "_:autos3836",
+      "@id": "_:autos5163",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3835"
+        "@id": "_:autos5162"
       },
       "sh:class": {
         "@id": "cas-mech:GeometricTolerance"
@@ -795,10 +805,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3838"
+          "@id": "_:autos5165"
         },
         {
-          "@id": "_:autos3840"
+          "@id": "_:autos5167"
         }
       ],
       "sh:targetClass": {
@@ -806,10 +816,10 @@
       }
     },
     {
-      "@id": "_:autos3838",
+      "@id": "_:autos5165",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3837"
+        "@id": "_:autos5164"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -824,10 +834,10 @@
       }
     },
     {
-      "@id": "_:autos3840",
+      "@id": "_:autos5167",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3839"
+        "@id": "_:autos5166"
       },
       "sh:class": {
         "@id": "cas-mech:LinearDimension"
@@ -846,10 +856,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3842"
+          "@id": "_:autos5169"
         },
         {
-          "@id": "_:autos3844"
+          "@id": "_:autos5171"
         }
       ],
       "sh:targetClass": {
@@ -857,10 +867,10 @@
       }
     },
     {
-      "@id": "_:autos3842",
+      "@id": "_:autos5169",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3841"
+        "@id": "_:autos5168"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -875,10 +885,10 @@
       }
     },
     {
-      "@id": "_:autos3844",
+      "@id": "_:autos5171",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3843"
+        "@id": "_:autos5170"
       },
       "sh:class": {
         "@id": "cas-mech:AngularDimension"
@@ -897,10 +907,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3846"
+          "@id": "_:autos5173"
         },
         {
-          "@id": "_:autos3848"
+          "@id": "_:autos5175"
         }
       ],
       "sh:targetClass": {
@@ -908,10 +918,10 @@
       }
     },
     {
-      "@id": "_:autos3846",
+      "@id": "_:autos5173",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3845"
+        "@id": "_:autos5172"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -926,10 +936,10 @@
       }
     },
     {
-      "@id": "_:autos3848",
+      "@id": "_:autos5175",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3847"
+        "@id": "_:autos5174"
       },
       "sh:class": {
         "@id": "cas-mech:SurfaceTexture"
@@ -948,10 +958,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3850"
+          "@id": "_:autos5177"
         },
         {
-          "@id": "_:autos3852"
+          "@id": "_:autos5179"
         }
       ],
       "sh:targetClass": {
@@ -959,10 +969,10 @@
       }
     },
     {
-      "@id": "_:autos3850",
+      "@id": "_:autos5177",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3849"
+        "@id": "_:autos5176"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -977,10 +987,10 @@
       }
     },
     {
-      "@id": "_:autos3852",
+      "@id": "_:autos5179",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3851"
+        "@id": "_:autos5178"
       },
       "sh:class": {
         "@id": "cas-mech:Hole"
@@ -999,10 +1009,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3854"
+          "@id": "_:autos5181"
         },
         {
-          "@id": "_:autos3856"
+          "@id": "_:autos5183"
         }
       ],
       "sh:targetClass": {
@@ -1010,10 +1020,10 @@
       }
     },
     {
-      "@id": "_:autos3854",
+      "@id": "_:autos5181",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3853"
+        "@id": "_:autos5180"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -1028,10 +1038,10 @@
       }
     },
     {
-      "@id": "_:autos3856",
+      "@id": "_:autos5183",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3855"
+        "@id": "_:autos5182"
       },
       "sh:class": {
         "@id": "cas-mech:Thread"
@@ -1050,10 +1060,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3858"
+          "@id": "_:autos5185"
         },
         {
-          "@id": "_:autos3860"
+          "@id": "_:autos5187"
         }
       ],
       "sh:targetClass": {
@@ -1061,10 +1071,10 @@
       }
     },
     {
-      "@id": "_:autos3858",
+      "@id": "_:autos5185",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3857"
+        "@id": "_:autos5184"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -1079,10 +1089,10 @@
       }
     },
     {
-      "@id": "_:autos3860",
+      "@id": "_:autos5187",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3859"
+        "@id": "_:autos5186"
       },
       "sh:class": {
         "@id": "cas-mech:Gearing"
@@ -1101,10 +1111,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3862"
+          "@id": "_:autos5189"
         },
         {
-          "@id": "_:autos3864"
+          "@id": "_:autos5191"
         }
       ],
       "sh:targetClass": {
@@ -1112,10 +1122,10 @@
       }
     },
     {
-      "@id": "_:autos3862",
+      "@id": "_:autos5189",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3861"
+        "@id": "_:autos5188"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -1130,10 +1140,10 @@
       }
     },
     {
-      "@id": "_:autos3864",
+      "@id": "_:autos5191",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3863"
+        "@id": "_:autos5190"
       },
       "sh:class": {
         "@id": "cas-mech:KinematicMechanism"
@@ -1152,10 +1162,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3866"
+          "@id": "_:autos5193"
         },
         {
-          "@id": "_:autos3868"
+          "@id": "_:autos5195"
         }
       ],
       "sh:targetClass": {
@@ -1163,10 +1173,10 @@
       }
     },
     {
-      "@id": "_:autos3866",
+      "@id": "_:autos5193",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3865"
+        "@id": "_:autos5192"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -1181,10 +1191,10 @@
       }
     },
     {
-      "@id": "_:autos3868",
+      "@id": "_:autos5195",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3867"
+        "@id": "_:autos5194"
       },
       "sh:class": {
         "@id": "cas-mech:KinematicJoint"
@@ -1203,10 +1213,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3870"
+          "@id": "_:autos5197"
         },
         {
-          "@id": "_:autos3872"
+          "@id": "_:autos5199"
         }
       ],
       "sh:targetClass": {
@@ -1214,10 +1224,10 @@
       }
     },
     {
-      "@id": "_:autos3870",
+      "@id": "_:autos5197",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3869"
+        "@id": "_:autos5196"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -1232,10 +1242,10 @@
       }
     },
     {
-      "@id": "_:autos3872",
+      "@id": "_:autos5199",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3871"
+        "@id": "_:autos5198"
       },
       "sh:class": {
         "@id": "cas-mech:KinematicSensor"
@@ -1254,10 +1264,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3874"
+          "@id": "_:autos5201"
         },
         {
-          "@id": "_:autos3876"
+          "@id": "_:autos5203"
         }
       ],
       "sh:targetClass": {
@@ -1265,10 +1275,10 @@
       }
     },
     {
-      "@id": "_:autos3874",
+      "@id": "_:autos5201",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3873"
+        "@id": "_:autos5200"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -1283,10 +1293,10 @@
       }
     },
     {
-      "@id": "_:autos3876",
+      "@id": "_:autos5203",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3875"
+        "@id": "_:autos5202"
       },
       "sh:class": {
         "@id": "cas-mech:JoiningElement"
@@ -1305,10 +1315,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3878"
+          "@id": "_:autos5205"
         },
         {
-          "@id": "_:autos3880"
+          "@id": "_:autos5207"
         }
       ],
       "sh:targetClass": {
@@ -1316,10 +1326,10 @@
       }
     },
     {
-      "@id": "_:autos3878",
+      "@id": "_:autos5205",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3877"
+        "@id": "_:autos5204"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -1334,10 +1344,10 @@
       }
     },
     {
-      "@id": "_:autos3880",
+      "@id": "_:autos5207",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3879"
+        "@id": "_:autos5206"
       },
       "sh:class": {
         "@id": "cas-mech:PaintedCoatedArea"
@@ -1356,10 +1366,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3882"
+          "@id": "_:autos5209"
         },
         {
-          "@id": "_:autos3884"
+          "@id": "_:autos5211"
         }
       ],
       "sh:targetClass": {
@@ -1367,10 +1377,10 @@
       }
     },
     {
-      "@id": "_:autos3882",
+      "@id": "_:autos5209",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3881"
+        "@id": "_:autos5208"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -1385,10 +1395,10 @@
       }
     },
     {
-      "@id": "_:autos3884",
+      "@id": "_:autos5211",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3883"
+        "@id": "_:autos5210"
       },
       "sh:class": {
         "@id": "cas-mech:MarkingLabeling"
@@ -1407,10 +1417,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3886"
+          "@id": "_:autos5213"
         },
         {
-          "@id": "_:autos3888"
+          "@id": "_:autos5215"
         }
       ],
       "sh:targetClass": {
@@ -1418,10 +1428,10 @@
       }
     },
     {
-      "@id": "_:autos3886",
+      "@id": "_:autos5213",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3885"
+        "@id": "_:autos5212"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -1436,10 +1446,10 @@
       }
     },
     {
-      "@id": "_:autos3888",
+      "@id": "_:autos5215",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3887"
+        "@id": "_:autos5214"
       },
       "sh:class": {
         "@id": "cas-mech:HeatTreatedArea"
@@ -1458,10 +1468,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3890"
+          "@id": "_:autos5217"
         },
         {
-          "@id": "_:autos3892"
+          "@id": "_:autos5219"
         }
       ],
       "sh:targetClass": {
@@ -1469,10 +1479,10 @@
       }
     },
     {
-      "@id": "_:autos3890",
+      "@id": "_:autos5217",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3889"
+        "@id": "_:autos5216"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -1487,10 +1497,10 @@
       }
     },
     {
-      "@id": "_:autos3892",
+      "@id": "_:autos5219",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3891"
+        "@id": "_:autos5218"
       },
       "sh:class": {
         "@id": "cas-mech:BendingSpecification"
@@ -1509,10 +1519,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3894"
+          "@id": "_:autos5221"
         },
         {
-          "@id": "_:autos3896"
+          "@id": "_:autos5223"
         }
       ],
       "sh:targetClass": {
@@ -1520,10 +1530,10 @@
       }
     },
     {
-      "@id": "_:autos3894",
+      "@id": "_:autos5221",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3893"
+        "@id": "_:autos5220"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -1538,10 +1548,10 @@
       }
     },
     {
-      "@id": "_:autos3896",
+      "@id": "_:autos5223",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3895"
+        "@id": "_:autos5222"
       },
       "sh:class": {
         "@id": "cas-mech:Cleanliness"
@@ -1560,10 +1570,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3898"
+          "@id": "_:autos5225"
         },
         {
-          "@id": "_:autos3900"
+          "@id": "_:autos5227"
         }
       ],
       "sh:targetClass": {
@@ -1571,10 +1581,10 @@
       }
     },
     {
-      "@id": "_:autos3898",
+      "@id": "_:autos5225",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3897"
+        "@id": "_:autos5224"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -1589,10 +1599,10 @@
       }
     },
     {
-      "@id": "_:autos3900",
+      "@id": "_:autos5227",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3899"
+        "@id": "_:autos5226"
       },
       "sh:class": {
         "@id": "cas-mech:LubriatedArea"
@@ -1611,10 +1621,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3902"
+          "@id": "_:autos5229"
         },
         {
-          "@id": "_:autos3904"
+          "@id": "_:autos5231"
         }
       ],
       "sh:targetClass": {
@@ -1622,10 +1632,10 @@
       }
     },
     {
-      "@id": "_:autos3902",
+      "@id": "_:autos5229",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3901"
+        "@id": "_:autos5228"
       },
       "sh:class": {
         "@id": "VerificationCharacteristic"
@@ -1640,10 +1650,10 @@
       }
     },
     {
-      "@id": "_:autos3904",
+      "@id": "_:autos5231",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3903"
+        "@id": "_:autos5230"
       },
       "sh:class": {
         "@id": "VerificationResource"
@@ -1662,10 +1672,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3906"
+          "@id": "_:autos5233"
         },
         {
-          "@id": "_:autos3908"
+          "@id": "_:autos5235"
         }
       ],
       "sh:targetClass": {
@@ -1673,10 +1683,10 @@
       }
     },
     {
-      "@id": "_:autos3906",
+      "@id": "_:autos5233",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3905"
+        "@id": "_:autos5232"
       },
       "sh:class": {
         "@id": "VerificationPlan"
@@ -1691,10 +1701,10 @@
       }
     },
     {
-      "@id": "_:autos3908",
+      "@id": "_:autos5235",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3907"
+        "@id": "_:autos5234"
       },
       "sh:class": {
         "@id": "VerificationPlan"
@@ -1713,10 +1723,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3910"
+          "@id": "_:autos5237"
         },
         {
-          "@id": "_:autos3912"
+          "@id": "_:autos5239"
         }
       ],
       "sh:targetClass": {
@@ -1724,10 +1734,10 @@
       }
     },
     {
-      "@id": "_:autos3910",
+      "@id": "_:autos5237",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3909"
+        "@id": "_:autos5236"
       },
       "sh:class": {
         "@id": "VerificationPlan"
@@ -1742,10 +1752,10 @@
       }
     },
     {
-      "@id": "_:autos3912",
+      "@id": "_:autos5239",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3911"
+        "@id": "_:autos5238"
       },
       "sh:class": {
         "@id": "VerificationPlan"
@@ -1764,10 +1774,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3914"
+          "@id": "_:autos5241"
         },
         {
-          "@id": "_:autos3916"
+          "@id": "_:autos5243"
         }
       ],
       "sh:targetClass": {
@@ -1775,10 +1785,10 @@
       }
     },
     {
-      "@id": "_:autos3914",
+      "@id": "_:autos5241",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3913"
+        "@id": "_:autos5240"
       },
       "sh:class": {
         "@id": "VerificationPlan"
@@ -1793,10 +1803,10 @@
       }
     },
     {
-      "@id": "_:autos3916",
+      "@id": "_:autos5243",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3915"
+        "@id": "_:autos5242"
       },
       "sh:class": {
         "@id": "cas-man:ControlPlan"
@@ -1815,10 +1825,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3918"
+          "@id": "_:autos5245"
         },
         {
-          "@id": "_:autos3920"
+          "@id": "_:autos5247"
         }
       ],
       "sh:targetClass": {
@@ -1826,10 +1836,10 @@
       }
     },
     {
-      "@id": "_:autos3918",
+      "@id": "_:autos5245",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3917"
+        "@id": "_:autos5244"
       },
       "sh:class": {
         "@id": "VerificationResource"
@@ -1844,10 +1854,10 @@
       }
     },
     {
-      "@id": "_:autos3920",
+      "@id": "_:autos5247",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3919"
+        "@id": "_:autos5246"
       },
       "sh:class": {
         "@id": "cas-ctx:Reference"
@@ -1866,10 +1876,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3922"
+          "@id": "_:autos5249"
         },
         {
-          "@id": "_:autos3924"
+          "@id": "_:autos5251"
         }
       ],
       "sh:targetClass": {
@@ -1877,10 +1887,10 @@
       }
     },
     {
-      "@id": "_:autos3922",
+      "@id": "_:autos5249",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3921"
+        "@id": "_:autos5248"
       },
       "sh:class": {
         "@id": "VerificationRun"
@@ -1895,10 +1905,10 @@
       }
     },
     {
-      "@id": "_:autos3924",
+      "@id": "_:autos5251",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3923"
+        "@id": "_:autos5250"
       },
       "sh:class": {
         "@id": "cas-org:Actor"
@@ -1917,10 +1927,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3926"
+          "@id": "_:autos5253"
         },
         {
-          "@id": "_:autos3928"
+          "@id": "_:autos5255"
         }
       ],
       "sh:targetClass": {
@@ -1928,10 +1938,10 @@
       }
     },
     {
-      "@id": "_:autos3926",
+      "@id": "_:autos5253",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3925"
+        "@id": "_:autos5252"
       },
       "sh:class": {
         "@id": "VerificationRun"
@@ -1946,10 +1956,10 @@
       }
     },
     {
-      "@id": "_:autos3928",
+      "@id": "_:autos5255",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3927"
+        "@id": "_:autos5254"
       },
       "sh:class": {
         "@id": "VerificationPlan"
@@ -1978,10 +1988,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3931"
+          "@id": "_:autos5258"
         },
         {
-          "@id": "_:autos3933"
+          "@id": "_:autos5260"
         }
       ],
       "sh:targetClass": {
@@ -1989,10 +1999,10 @@
       }
     },
     {
-      "@id": "_:autos3931",
+      "@id": "_:autos5258",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3930"
+        "@id": "_:autos5257"
       },
       "sh:class": {
         "@id": "VerificationResult"
@@ -2007,10 +2017,10 @@
       }
     },
     {
-      "@id": "_:autos3933",
+      "@id": "_:autos5260",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3932"
+        "@id": "_:autos5259"
       },
       "sh:class": {
         "@id": "VerificationRun"

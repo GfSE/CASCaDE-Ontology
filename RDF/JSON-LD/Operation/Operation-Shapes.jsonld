@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/Operation/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "sh": "http://www.w3.org/ns/shacl#",
     "cas-op": "https://www.omg.org/spec/CASCaRA/ontology/Operation/",
@@ -40,6 +41,9 @@
           "@id": "cmns-dsg:"
         },
         {
+          "@id": "cmns-col:"
+        },
+        {
           "@id": "cmns-cls:"
         },
         {
@@ -52,14 +56,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -87,6 +91,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -109,6 +116,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -485,10 +495,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3955"
+          "@id": "_:autos5282"
         },
         {
-          "@id": "_:autos3957"
+          "@id": "_:autos5284"
         }
       ],
       "sh:targetClass": {
@@ -496,10 +506,10 @@
       }
     },
     {
-      "@id": "_:autos3955",
+      "@id": "_:autos5282",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3954"
+        "@id": "_:autos5281"
       },
       "sh:class": {
         "@id": "PhysicalComponent"
@@ -514,10 +524,10 @@
       }
     },
     {
-      "@id": "_:autos3957",
+      "@id": "_:autos5284",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3956"
+        "@id": "_:autos5283"
       },
       "sh:class": {
         "@id": "PhysicalComponent"
@@ -536,10 +546,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3959"
+          "@id": "_:autos5286"
         },
         {
-          "@id": "_:autos3961"
+          "@id": "_:autos5288"
         }
       ],
       "sh:targetClass": {
@@ -547,10 +557,10 @@
       }
     },
     {
-      "@id": "_:autos3959",
+      "@id": "_:autos5286",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3958"
+        "@id": "_:autos5285"
       },
       "sh:class": {
         "@id": "PhysicalComponent"
@@ -565,10 +575,10 @@
       }
     },
     {
-      "@id": "_:autos3961",
+      "@id": "_:autos5288",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3960"
+        "@id": "_:autos5287"
       },
       "sh:class": {
         "@id": "PhysicalComponent"
@@ -587,10 +597,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3963"
+          "@id": "_:autos5290"
         },
         {
-          "@id": "_:autos3965"
+          "@id": "_:autos5292"
         }
       ],
       "sh:targetClass": {
@@ -598,10 +608,10 @@
       }
     },
     {
-      "@id": "_:autos3963",
+      "@id": "_:autos5290",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3962"
+        "@id": "_:autos5289"
       },
       "sh:class": {
         "@id": "PhysicalComponent"
@@ -616,10 +626,10 @@
       }
     },
     {
-      "@id": "_:autos3965",
+      "@id": "_:autos5292",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3964"
+        "@id": "_:autos5291"
       },
       "sh:class": {
         "@id": "PhysicalComponent"
@@ -638,10 +648,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3967"
+          "@id": "_:autos5294"
         },
         {
-          "@id": "_:autos3969"
+          "@id": "_:autos5296"
         }
       ],
       "sh:targetClass": {
@@ -649,10 +659,10 @@
       }
     },
     {
-      "@id": "_:autos3967",
+      "@id": "_:autos5294",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3966"
+        "@id": "_:autos5293"
       },
       "sh:class": {
         "@id": "PhysicalComponent"
@@ -667,10 +677,10 @@
       }
     },
     {
-      "@id": "_:autos3969",
+      "@id": "_:autos5296",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3968"
+        "@id": "_:autos5295"
       },
       "sh:class": {
         "@id": "cas-org:Person"
@@ -689,10 +699,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3971"
+          "@id": "_:autos5298"
         },
         {
-          "@id": "_:autos3973"
+          "@id": "_:autos5300"
         }
       ],
       "sh:targetClass": {
@@ -700,10 +710,10 @@
       }
     },
     {
-      "@id": "_:autos3971",
+      "@id": "_:autos5298",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3970"
+        "@id": "_:autos5297"
       },
       "sh:class": {
         "@id": "PhysicalComponent"
@@ -718,10 +728,10 @@
       }
     },
     {
-      "@id": "_:autos3973",
+      "@id": "_:autos5300",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3972"
+        "@id": "_:autos5299"
       },
       "sh:class": {
         "@id": "cas-org:Actor"
@@ -740,10 +750,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3975"
+          "@id": "_:autos5302"
         },
         {
-          "@id": "_:autos3977"
+          "@id": "_:autos5304"
         }
       ],
       "sh:targetClass": {
@@ -751,10 +761,10 @@
       }
     },
     {
-      "@id": "_:autos3975",
+      "@id": "_:autos5302",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3974"
+        "@id": "_:autos5301"
       },
       "sh:class": {
         "@id": "OperationIncident"
@@ -769,10 +779,10 @@
       }
     },
     {
-      "@id": "_:autos3977",
+      "@id": "_:autos5304",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3976"
+        "@id": "_:autos5303"
       },
       "sh:class": {
         "@id": "cas-org:Person"
@@ -791,10 +801,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3979"
+          "@id": "_:autos5306"
         },
         {
-          "@id": "_:autos3981"
+          "@id": "_:autos5308"
         }
       ],
       "sh:targetClass": {
@@ -802,10 +812,10 @@
       }
     },
     {
-      "@id": "_:autos3979",
+      "@id": "_:autos5306",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3978"
+        "@id": "_:autos5305"
       },
       "sh:class": {
         "@id": "OperationIncident"
@@ -820,10 +830,10 @@
       }
     },
     {
-      "@id": "_:autos3981",
+      "@id": "_:autos5308",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3980"
+        "@id": "_:autos5307"
       },
       "sh:class": {
         "@id": "cas-org:Actor"

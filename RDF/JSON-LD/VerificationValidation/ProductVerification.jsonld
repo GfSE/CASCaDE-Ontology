@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "cas-ver": "https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/",
     "cas-mech": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/",
@@ -42,6 +43,9 @@
           "@id": "cmns-dsg:"
         },
         {
+          "@id": "cmns-col:"
+        },
+        {
           "@id": "cmns-cls:"
         },
         {
@@ -54,14 +58,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -89,6 +93,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -111,6 +118,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -427,19 +437,19 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
           "@id": "cas:Entity"
@@ -465,7 +475,7 @@
           "@value": "Stellt ein Merkmal dar, das geprüft werden muss, um die Funktion des Produkts zu gewährleisten."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-23T08:01:31.31Z",
         "@type": "xsd:dateTime"
       },
@@ -485,7 +495,7 @@
       ]
     },
     {
-      "@id": "_:autos2655",
+      "@id": "_:autos3982",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier"
@@ -499,7 +509,7 @@
       }
     },
     {
-      "@id": "_:autos2656",
+      "@id": "_:autos3983",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/number"
@@ -513,7 +523,7 @@
       }
     },
     {
-      "@id": "_:autos2657",
+      "@id": "_:autos3984",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/title"
@@ -527,7 +537,7 @@
       }
     },
     {
-      "@id": "_:autos2658",
+      "@id": "_:autos3985",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/description"
@@ -541,7 +551,7 @@
       }
     },
     {
-      "@id": "_:autos2715",
+      "@id": "_:autos4042",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/type"
@@ -559,22 +569,22 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos2740"
+          "@id": "_:autos4067"
         },
         {
           "@id": "cas:Entity"
@@ -600,7 +610,7 @@
           "@value": "Legt fest, welche Merkmale mit welchen Geräten zu welchem Zweck geprüft werden müssen."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-05-16T06:34:40.4Z",
         "@type": "xsd:dateTime"
       },
@@ -617,7 +627,7 @@
       ]
     },
     {
-      "@id": "_:autos2740",
+      "@id": "_:autos4067",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/revision"
@@ -653,7 +663,7 @@
           "@value": "Repräsentiert eine mechanische Komponente, die als Prüfmittel verwendet wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-23T22:35:17.17Z",
         "@type": "xsd:dateTime"
       },
@@ -672,22 +682,22 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3134"
+          "@id": "_:autos4461"
         },
         {
           "@id": "cas:Entity"
@@ -713,7 +723,7 @@
           "@value": "Repräsentiert einen Prüflauf, der Prüfergebnisse für jedes einem Prüfplan zugeordnete Prüfmerkmal sammelt."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-12-25T07:19:58.58Z",
         "@type": "xsd:dateTime"
       },
@@ -722,7 +732,7 @@
       }
     },
     {
-      "@id": "_:autos3134",
+      "@id": "_:autos4461",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/dateTime"
@@ -740,22 +750,22 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3929"
+          "@id": "_:autos5256"
         },
         {
           "@id": "cas:Entity"
@@ -781,7 +791,7 @@
           "@value": "Repräsentiert ein Prüfergebnis für ein Prüfkriterium"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-05-16T06:34:03.03Z",
         "@type": "xsd:dateTime"
       },
@@ -801,7 +811,7 @@
       ]
     },
     {
-      "@id": "_:autos3929",
+      "@id": "_:autos5256",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "deviation"
@@ -837,7 +847,7 @@
           "@value": "Abweichung von der Spezifikation"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2023-04-18T06:49:29.29Z",
         "@type": "xsd:dateTime"
       },
@@ -853,10 +863,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3817"
+          "@id": "_:autos5144"
         },
         {
-          "@id": "_:autos3819"
+          "@id": "_:autos5146"
         },
         {
           "@id": "cas:Relationship"
@@ -882,13 +892,13 @@
           "@value": "Übergeordneter Verifikationsplan"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-11-01T20:54:56.56Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3817",
+      "@id": "_:autos5144",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -902,7 +912,7 @@
       }
     },
     {
-      "@id": "_:autos3819",
+      "@id": "_:autos5146",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -920,10 +930,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3821"
+          "@id": "_:autos5148"
         },
         {
-          "@id": "_:autos3823"
+          "@id": "_:autos5150"
         },
         {
           "@id": "cas:Relationship"
@@ -949,13 +959,13 @@
           "@value": "Kontext-Element der Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3821",
+      "@id": "_:autos5148",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -969,7 +979,7 @@
       }
     },
     {
-      "@id": "_:autos3823",
+      "@id": "_:autos5150",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -987,10 +997,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3825"
+          "@id": "_:autos5152"
         },
         {
-          "@id": "_:autos3827"
+          "@id": "_:autos5154"
         },
         {
           "@id": "cas:Relationship"
@@ -1016,13 +1026,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3825",
+      "@id": "_:autos5152",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1036,7 +1046,7 @@
       }
     },
     {
-      "@id": "_:autos3827",
+      "@id": "_:autos5154",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1054,10 +1064,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3829"
+          "@id": "_:autos5156"
         },
         {
-          "@id": "_:autos3831"
+          "@id": "_:autos5158"
         },
         {
           "@id": "cas:Relationship"
@@ -1083,13 +1093,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3829",
+      "@id": "_:autos5156",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1103,7 +1113,7 @@
       }
     },
     {
-      "@id": "_:autos3831",
+      "@id": "_:autos5158",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1121,10 +1131,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3833"
+          "@id": "_:autos5160"
         },
         {
-          "@id": "_:autos3835"
+          "@id": "_:autos5162"
         },
         {
           "@id": "cas:Relationship"
@@ -1150,13 +1160,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3833",
+      "@id": "_:autos5160",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1170,7 +1180,7 @@
       }
     },
     {
-      "@id": "_:autos3835",
+      "@id": "_:autos5162",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1188,10 +1198,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3837"
+          "@id": "_:autos5164"
         },
         {
-          "@id": "_:autos3839"
+          "@id": "_:autos5166"
         },
         {
           "@id": "cas:Relationship"
@@ -1217,13 +1227,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3837",
+      "@id": "_:autos5164",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1237,7 +1247,7 @@
       }
     },
     {
-      "@id": "_:autos3839",
+      "@id": "_:autos5166",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1255,10 +1265,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3841"
+          "@id": "_:autos5168"
         },
         {
-          "@id": "_:autos3843"
+          "@id": "_:autos5170"
         },
         {
           "@id": "cas:Relationship"
@@ -1284,13 +1294,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3841",
+      "@id": "_:autos5168",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1304,7 +1314,7 @@
       }
     },
     {
-      "@id": "_:autos3843",
+      "@id": "_:autos5170",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1322,10 +1332,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3845"
+          "@id": "_:autos5172"
         },
         {
-          "@id": "_:autos3847"
+          "@id": "_:autos5174"
         },
         {
           "@id": "cas:Relationship"
@@ -1351,13 +1361,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3845",
+      "@id": "_:autos5172",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1371,7 +1381,7 @@
       }
     },
     {
-      "@id": "_:autos3847",
+      "@id": "_:autos5174",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1389,10 +1399,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3849"
+          "@id": "_:autos5176"
         },
         {
-          "@id": "_:autos3851"
+          "@id": "_:autos5178"
         },
         {
           "@id": "cas:Relationship"
@@ -1418,13 +1428,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3849",
+      "@id": "_:autos5176",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1438,7 +1448,7 @@
       }
     },
     {
-      "@id": "_:autos3851",
+      "@id": "_:autos5178",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1456,10 +1466,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3853"
+          "@id": "_:autos5180"
         },
         {
-          "@id": "_:autos3855"
+          "@id": "_:autos5182"
         },
         {
           "@id": "cas:Relationship"
@@ -1485,13 +1495,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3853",
+      "@id": "_:autos5180",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1505,7 +1515,7 @@
       }
     },
     {
-      "@id": "_:autos3855",
+      "@id": "_:autos5182",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1523,10 +1533,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3857"
+          "@id": "_:autos5184"
         },
         {
-          "@id": "_:autos3859"
+          "@id": "_:autos5186"
         },
         {
           "@id": "cas:Relationship"
@@ -1552,13 +1562,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3857",
+      "@id": "_:autos5184",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1572,7 +1582,7 @@
       }
     },
     {
-      "@id": "_:autos3859",
+      "@id": "_:autos5186",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1590,10 +1600,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3861"
+          "@id": "_:autos5188"
         },
         {
-          "@id": "_:autos3863"
+          "@id": "_:autos5190"
         },
         {
           "@id": "cas:Relationship"
@@ -1619,13 +1629,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3861",
+      "@id": "_:autos5188",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1639,7 +1649,7 @@
       }
     },
     {
-      "@id": "_:autos3863",
+      "@id": "_:autos5190",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1657,10 +1667,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3865"
+          "@id": "_:autos5192"
         },
         {
-          "@id": "_:autos3867"
+          "@id": "_:autos5194"
         },
         {
           "@id": "cas:Relationship"
@@ -1686,13 +1696,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3865",
+      "@id": "_:autos5192",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1706,7 +1716,7 @@
       }
     },
     {
-      "@id": "_:autos3867",
+      "@id": "_:autos5194",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1724,10 +1734,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3869"
+          "@id": "_:autos5196"
         },
         {
-          "@id": "_:autos3871"
+          "@id": "_:autos5198"
         },
         {
           "@id": "cas:Relationship"
@@ -1753,13 +1763,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3869",
+      "@id": "_:autos5196",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1773,7 +1783,7 @@
       }
     },
     {
-      "@id": "_:autos3871",
+      "@id": "_:autos5198",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1791,10 +1801,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3873"
+          "@id": "_:autos5200"
         },
         {
-          "@id": "_:autos3875"
+          "@id": "_:autos5202"
         },
         {
           "@id": "cas:Relationship"
@@ -1820,13 +1830,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3873",
+      "@id": "_:autos5200",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1840,7 +1850,7 @@
       }
     },
     {
-      "@id": "_:autos3875",
+      "@id": "_:autos5202",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1858,10 +1868,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3877"
+          "@id": "_:autos5204"
         },
         {
-          "@id": "_:autos3879"
+          "@id": "_:autos5206"
         },
         {
           "@id": "cas:Relationship"
@@ -1887,13 +1897,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3877",
+      "@id": "_:autos5204",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1907,7 +1917,7 @@
       }
     },
     {
-      "@id": "_:autos3879",
+      "@id": "_:autos5206",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1925,10 +1935,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3881"
+          "@id": "_:autos5208"
         },
         {
-          "@id": "_:autos3883"
+          "@id": "_:autos5210"
         },
         {
           "@id": "cas:Relationship"
@@ -1954,13 +1964,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3881",
+      "@id": "_:autos5208",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1974,7 +1984,7 @@
       }
     },
     {
-      "@id": "_:autos3883",
+      "@id": "_:autos5210",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1992,10 +2002,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3885"
+          "@id": "_:autos5212"
         },
         {
-          "@id": "_:autos3887"
+          "@id": "_:autos5214"
         },
         {
           "@id": "cas:Relationship"
@@ -2021,13 +2031,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3885",
+      "@id": "_:autos5212",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2041,7 +2051,7 @@
       }
     },
     {
-      "@id": "_:autos3887",
+      "@id": "_:autos5214",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2059,10 +2069,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3889"
+          "@id": "_:autos5216"
         },
         {
-          "@id": "_:autos3891"
+          "@id": "_:autos5218"
         },
         {
           "@id": "cas:Relationship"
@@ -2088,13 +2098,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3889",
+      "@id": "_:autos5216",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2108,7 +2118,7 @@
       }
     },
     {
-      "@id": "_:autos3891",
+      "@id": "_:autos5218",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2126,10 +2136,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3893"
+          "@id": "_:autos5220"
         },
         {
-          "@id": "_:autos3895"
+          "@id": "_:autos5222"
         },
         {
           "@id": "cas:Relationship"
@@ -2155,13 +2165,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3893",
+      "@id": "_:autos5220",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2175,7 +2185,7 @@
       }
     },
     {
-      "@id": "_:autos3895",
+      "@id": "_:autos5222",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2193,10 +2203,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3897"
+          "@id": "_:autos5224"
         },
         {
-          "@id": "_:autos3899"
+          "@id": "_:autos5226"
         },
         {
           "@id": "cas:Relationship"
@@ -2222,13 +2232,13 @@
           "@value": "Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:24.24Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3897",
+      "@id": "_:autos5224",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2242,7 +2252,7 @@
       }
     },
     {
-      "@id": "_:autos3899",
+      "@id": "_:autos5226",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2260,10 +2270,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3901"
+          "@id": "_:autos5228"
         },
         {
-          "@id": "_:autos3903"
+          "@id": "_:autos5230"
         },
         {
           "@id": "cas:Relationship"
@@ -2279,13 +2289,13 @@
           "@value": "Verifikationsmerkmal verwendet Verifikationsmittel"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-05T21:48:00Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3901",
+      "@id": "_:autos5228",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2299,7 +2309,7 @@
       }
     },
     {
-      "@id": "_:autos3903",
+      "@id": "_:autos5230",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2317,10 +2327,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3905"
+          "@id": "_:autos5232"
         },
         {
-          "@id": "_:autos3907"
+          "@id": "_:autos5234"
         },
         {
           "@id": "cas:Relationship"
@@ -2346,13 +2356,13 @@
           "@value": "Übergeordnetes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3905",
+      "@id": "_:autos5232",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2366,7 +2376,7 @@
       }
     },
     {
-      "@id": "_:autos3907",
+      "@id": "_:autos5234",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2384,10 +2394,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3909"
+          "@id": "_:autos5236"
         },
         {
-          "@id": "_:autos3911"
+          "@id": "_:autos5238"
         },
         {
           "@id": "cas:Relationship"
@@ -2413,13 +2423,13 @@
           "@value": "Kontext-Element der Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3909",
+      "@id": "_:autos5236",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2433,7 +2443,7 @@
       }
     },
     {
-      "@id": "_:autos3911",
+      "@id": "_:autos5238",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2451,10 +2461,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3913"
+          "@id": "_:autos5240"
         },
         {
-          "@id": "_:autos3915"
+          "@id": "_:autos5242"
         },
         {
           "@id": "cas:Relationship"
@@ -2480,13 +2490,13 @@
           "@value": "Verwende in Kontrollplan"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-11-14T19:09:44.44Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3913",
+      "@id": "_:autos5240",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2500,7 +2510,7 @@
       }
     },
     {
-      "@id": "_:autos3915",
+      "@id": "_:autos5242",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2518,10 +2528,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3917"
+          "@id": "_:autos5244"
         },
         {
-          "@id": "_:autos3919"
+          "@id": "_:autos5246"
         },
         {
           "@id": "cas:Relationship"
@@ -2547,13 +2557,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3917",
+      "@id": "_:autos5244",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2567,7 +2577,7 @@
       }
     },
     {
-      "@id": "_:autos3919",
+      "@id": "_:autos5246",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2585,10 +2595,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3921"
+          "@id": "_:autos5248"
         },
         {
-          "@id": "_:autos3923"
+          "@id": "_:autos5250"
         },
         {
           "@id": "cas:Relationship"
@@ -2614,13 +2624,13 @@
           "@value": "Akteur, dem dieses Element gehört"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-12-28T22:21:40.4Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3921",
+      "@id": "_:autos5248",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2634,7 +2644,7 @@
       }
     },
     {
-      "@id": "_:autos3923",
+      "@id": "_:autos5250",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2652,10 +2662,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3925"
+          "@id": "_:autos5252"
         },
         {
-          "@id": "_:autos3927"
+          "@id": "_:autos5254"
         },
         {
           "@id": "cas:Relationship"
@@ -2681,13 +2691,13 @@
           "@value": "Verifikationsplan, den der Verifikationslauf ausführt"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-05T22:12:49.49Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3925",
+      "@id": "_:autos5252",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2701,7 +2711,7 @@
       }
     },
     {
-      "@id": "_:autos3927",
+      "@id": "_:autos5254",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2719,10 +2729,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3930"
+          "@id": "_:autos5257"
         },
         {
-          "@id": "_:autos3932"
+          "@id": "_:autos5259"
         },
         {
           "@id": "cas:Relationship"
@@ -2748,13 +2758,13 @@
           "@value": "Übergeordneter Verifikationslauf"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-05T22:14:31.31Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3930",
+      "@id": "_:autos5257",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2768,7 +2778,7 @@
       }
     },
     {
-      "@id": "_:autos3932",
+      "@id": "_:autos5259",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"

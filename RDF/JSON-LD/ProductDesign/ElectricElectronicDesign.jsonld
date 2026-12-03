@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "cas-ee": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/",
     "cas-sys": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/",
@@ -40,6 +41,9 @@
           "@id": "cmns-dsg:"
         },
         {
+          "@id": "cmns-col:"
+        },
+        {
           "@id": "cmns-cls:"
         },
         {
@@ -52,14 +56,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -87,6 +91,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -109,6 +116,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -443,7 +453,7 @@
           "@value": "Repräsentiert eine elektrische/elektronische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:39:14.14Z",
         "@type": "xsd:dateTime"
       },
@@ -477,7 +487,7 @@
           "@value": "Repräsentiert einen eletrischen/elektronischen Anschluss an einer elektrischen/elektronischen Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:39:15.15Z",
         "@type": "xsd:dateTime"
       },
@@ -511,7 +521,7 @@
           "@value": "Repräsentiert eine elektrische/elektronische Verbindung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:39:16.16Z",
         "@type": "xsd:dateTime"
       },
@@ -527,10 +537,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3735"
+          "@id": "_:autos5062"
         },
         {
-          "@id": "_:autos3737"
+          "@id": "_:autos5064"
         },
         {
           "@id": "cas:Relationship"
@@ -556,13 +566,13 @@
           "@value": "Kontext-Element einer ortsbezogenen Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-28T20:54:38.38Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3735",
+      "@id": "_:autos5062",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -576,7 +586,7 @@
       }
     },
     {
-      "@id": "_:autos3737",
+      "@id": "_:autos5064",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -594,10 +604,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3739"
+          "@id": "_:autos5066"
         },
         {
-          "@id": "_:autos3741"
+          "@id": "_:autos5068"
         },
         {
           "@id": "cas:Relationship"
@@ -623,13 +633,13 @@
           "@value": "Mechanische Komponente, auf die sich diese elekrische/elektronische Komponente bezieht"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2023-01-08T22:44:07.07Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3739",
+      "@id": "_:autos5066",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -643,7 +653,7 @@
       }
     },
     {
-      "@id": "_:autos3741",
+      "@id": "_:autos5068",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -661,10 +671,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3743"
+          "@id": "_:autos5070"
         },
         {
-          "@id": "_:autos3745"
+          "@id": "_:autos5072"
         },
         {
           "@id": "cas:Relationship"
@@ -690,13 +700,13 @@
           "@value": "Kontext-Element einer ortsbezogenen Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-28T20:54:38.38Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3743",
+      "@id": "_:autos5070",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -710,7 +720,7 @@
       }
     },
     {
-      "@id": "_:autos3745",
+      "@id": "_:autos5072",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -728,10 +738,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3747"
+          "@id": "_:autos5074"
         },
         {
-          "@id": "_:autos3749"
+          "@id": "_:autos5076"
         },
         {
           "@id": "cas:Relationship"
@@ -757,13 +767,13 @@
           "@value": "Systemkomponenten, die durch diese Komponentenverbindung verbunden sind."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-28T03:13:04.04Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3747",
+      "@id": "_:autos5074",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -777,7 +787,7 @@
       }
     },
     {
-      "@id": "_:autos3749",
+      "@id": "_:autos5076",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"

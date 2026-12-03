@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "sh": "http://www.w3.org/ns/shacl#",
     "cas-sys": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/",
@@ -42,6 +43,9 @@
           "@id": "cmns-dsg:"
         },
         {
+          "@id": "cmns-col:"
+        },
+        {
           "@id": "cmns-cls:"
         },
         {
@@ -54,14 +58,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -89,6 +93,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -111,6 +118,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -577,10 +587,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3136"
+          "@id": "_:autos4463"
         },
         {
-          "@id": "_:autos3138"
+          "@id": "_:autos4465"
         }
       ],
       "sh:targetClass": {
@@ -588,10 +598,10 @@
       }
     },
     {
-      "@id": "_:autos3136",
+      "@id": "_:autos4463",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3135"
+        "@id": "_:autos4462"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -606,10 +616,10 @@
       }
     },
     {
-      "@id": "_:autos3138",
+      "@id": "_:autos4465",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3137"
+        "@id": "_:autos4464"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -628,10 +638,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3140"
+          "@id": "_:autos4467"
         },
         {
-          "@id": "_:autos3142"
+          "@id": "_:autos4469"
         }
       ],
       "sh:targetClass": {
@@ -639,10 +649,10 @@
       }
     },
     {
-      "@id": "_:autos3140",
+      "@id": "_:autos4467",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3139"
+        "@id": "_:autos4466"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -657,10 +667,10 @@
       }
     },
     {
-      "@id": "_:autos3142",
+      "@id": "_:autos4469",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3141"
+        "@id": "_:autos4468"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -679,10 +689,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3144"
+          "@id": "_:autos4471"
         },
         {
-          "@id": "_:autos3146"
+          "@id": "_:autos4473"
         }
       ],
       "sh:targetClass": {
@@ -690,10 +700,10 @@
       }
     },
     {
-      "@id": "_:autos3144",
+      "@id": "_:autos4471",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3143"
+        "@id": "_:autos4470"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -708,10 +718,10 @@
       }
     },
     {
-      "@id": "_:autos3146",
+      "@id": "_:autos4473",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3145"
+        "@id": "_:autos4472"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -730,10 +740,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3148"
+          "@id": "_:autos4475"
         },
         {
-          "@id": "_:autos3150"
+          "@id": "_:autos4477"
         }
       ],
       "sh:targetClass": {
@@ -741,10 +751,10 @@
       }
     },
     {
-      "@id": "_:autos3148",
+      "@id": "_:autos4475",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3147"
+        "@id": "_:autos4474"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -759,10 +769,10 @@
       }
     },
     {
-      "@id": "_:autos3150",
+      "@id": "_:autos4477",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3149"
+        "@id": "_:autos4476"
       },
       "sh:class": {
         "@id": "cas-org:Actor"
@@ -781,10 +791,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3152"
+          "@id": "_:autos4479"
         },
         {
-          "@id": "_:autos3154"
+          "@id": "_:autos4481"
         }
       ],
       "sh:targetClass": {
@@ -792,10 +802,10 @@
       }
     },
     {
-      "@id": "_:autos3152",
+      "@id": "_:autos4479",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3151"
+        "@id": "_:autos4478"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -810,10 +820,10 @@
       }
     },
     {
-      "@id": "_:autos3154",
+      "@id": "_:autos4481",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3153"
+        "@id": "_:autos4480"
       },
       "sh:class": {
         "@id": "cas-arch:Requirement"
@@ -832,10 +842,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3156"
+          "@id": "_:autos4483"
         },
         {
-          "@id": "_:autos3158"
+          "@id": "_:autos4485"
         }
       ],
       "sh:targetClass": {
@@ -843,10 +853,10 @@
       }
     },
     {
-      "@id": "_:autos3156",
+      "@id": "_:autos4483",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3155"
+        "@id": "_:autos4482"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -861,10 +871,10 @@
       }
     },
     {
-      "@id": "_:autos3158",
+      "@id": "_:autos4485",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3157"
+        "@id": "_:autos4484"
       },
       "sh:class": {
         "@id": "cas-arch:Function"
@@ -883,10 +893,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3160"
+          "@id": "_:autos4487"
         },
         {
-          "@id": "_:autos3162"
+          "@id": "_:autos4489"
         }
       ],
       "sh:targetClass": {
@@ -894,10 +904,10 @@
       }
     },
     {
-      "@id": "_:autos3160",
+      "@id": "_:autos4487",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3159"
+        "@id": "_:autos4486"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -912,10 +922,10 @@
       }
     },
     {
-      "@id": "_:autos3162",
+      "@id": "_:autos4489",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3161"
+        "@id": "_:autos4488"
       },
       "sh:class": {
         "@id": "ComponentInterface"
@@ -934,10 +944,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3165"
+          "@id": "_:autos4492"
         },
         {
-          "@id": "_:autos3167"
+          "@id": "_:autos4494"
         }
       ],
       "sh:targetClass": {
@@ -945,10 +955,10 @@
       }
     },
     {
-      "@id": "_:autos3165",
+      "@id": "_:autos4492",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3164"
+        "@id": "_:autos4491"
       },
       "sh:class": {
         "@id": "ComponentInterface"
@@ -963,10 +973,10 @@
       }
     },
     {
-      "@id": "_:autos3167",
+      "@id": "_:autos4494",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3166"
+        "@id": "_:autos4493"
       },
       "sh:class": {
         "@id": "ComponentInterface"
@@ -985,10 +995,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3169"
+          "@id": "_:autos4496"
         },
         {
-          "@id": "_:autos3171"
+          "@id": "_:autos4498"
         }
       ],
       "sh:targetClass": {
@@ -996,10 +1006,10 @@
       }
     },
     {
-      "@id": "_:autos3169",
+      "@id": "_:autos4496",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3168"
+        "@id": "_:autos4495"
       },
       "sh:class": {
         "@id": "ComponentInterface"
@@ -1014,10 +1024,10 @@
       }
     },
     {
-      "@id": "_:autos3171",
+      "@id": "_:autos4498",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3170"
+        "@id": "_:autos4497"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -1036,10 +1046,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3173"
+          "@id": "_:autos4500"
         },
         {
-          "@id": "_:autos3175"
+          "@id": "_:autos4502"
         }
       ],
       "sh:targetClass": {
@@ -1047,10 +1057,10 @@
       }
     },
     {
-      "@id": "_:autos3173",
+      "@id": "_:autos4500",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3172"
+        "@id": "_:autos4499"
       },
       "sh:class": {
         "@id": "ComponentInterface"
@@ -1065,10 +1075,10 @@
       }
     },
     {
-      "@id": "_:autos3175",
+      "@id": "_:autos4502",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3174"
+        "@id": "_:autos4501"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -1087,10 +1097,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3177"
+          "@id": "_:autos4504"
         },
         {
-          "@id": "_:autos3179"
+          "@id": "_:autos4506"
         }
       ],
       "sh:targetClass": {
@@ -1098,10 +1108,10 @@
       }
     },
     {
-      "@id": "_:autos3177",
+      "@id": "_:autos4504",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3176"
+        "@id": "_:autos4503"
       },
       "sh:class": {
         "@id": "ComponentInterface"
@@ -1116,10 +1126,10 @@
       }
     },
     {
-      "@id": "_:autos3179",
+      "@id": "_:autos4506",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3178"
+        "@id": "_:autos4505"
       },
       "sh:class": {
         "@id": "ComponentInterface"
@@ -1138,10 +1148,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3181"
+          "@id": "_:autos4508"
         },
         {
-          "@id": "_:autos3183"
+          "@id": "_:autos4510"
         }
       ],
       "sh:targetClass": {
@@ -1149,10 +1159,10 @@
       }
     },
     {
-      "@id": "_:autos3181",
+      "@id": "_:autos4508",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3180"
+        "@id": "_:autos4507"
       },
       "sh:class": {
         "@id": "ComponentInterface"
@@ -1167,10 +1177,10 @@
       }
     },
     {
-      "@id": "_:autos3183",
+      "@id": "_:autos4510",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3182"
+        "@id": "_:autos4509"
       },
       "sh:class": {
         "@id": "cas-org:Role"
@@ -1189,10 +1199,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3185"
+          "@id": "_:autos4512"
         },
         {
-          "@id": "_:autos3187"
+          "@id": "_:autos4514"
         }
       ],
       "sh:targetClass": {
@@ -1200,10 +1210,10 @@
       }
     },
     {
-      "@id": "_:autos3185",
+      "@id": "_:autos4512",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3184"
+        "@id": "_:autos4511"
       },
       "sh:class": {
         "@id": "ComponentInterface"
@@ -1218,10 +1228,10 @@
       }
     },
     {
-      "@id": "_:autos3187",
+      "@id": "_:autos4514",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3186"
+        "@id": "_:autos4513"
       },
       "sh:class": {
         "@id": "ComponentConnection"
@@ -1240,10 +1250,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3189"
+          "@id": "_:autos4516"
         },
         {
-          "@id": "_:autos3191"
+          "@id": "_:autos4518"
         }
       ],
       "sh:targetClass": {
@@ -1251,10 +1261,10 @@
       }
     },
     {
-      "@id": "_:autos3189",
+      "@id": "_:autos4516",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3188"
+        "@id": "_:autos4515"
       },
       "sh:class": {
         "@id": "ComponentConnection"
@@ -1269,10 +1279,10 @@
       }
     },
     {
-      "@id": "_:autos3191",
+      "@id": "_:autos4518",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3190"
+        "@id": "_:autos4517"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -1291,10 +1301,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3193"
+          "@id": "_:autos4520"
         },
         {
-          "@id": "_:autos3195"
+          "@id": "_:autos4522"
         }
       ],
       "sh:targetClass": {
@@ -1302,10 +1312,10 @@
       }
     },
     {
-      "@id": "_:autos3193",
+      "@id": "_:autos4520",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3192"
+        "@id": "_:autos4519"
       },
       "sh:class": {
         "@id": "ComponentConnection"
@@ -1320,10 +1330,10 @@
       }
     },
     {
-      "@id": "_:autos3195",
+      "@id": "_:autos4522",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3194"
+        "@id": "_:autos4521"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -1342,10 +1352,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3197"
+          "@id": "_:autos4524"
         },
         {
-          "@id": "_:autos3199"
+          "@id": "_:autos4526"
         }
       ],
       "sh:targetClass": {
@@ -1353,10 +1363,10 @@
       }
     },
     {
-      "@id": "_:autos3197",
+      "@id": "_:autos4524",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3196"
+        "@id": "_:autos4523"
       },
       "sh:class": {
         "@id": "ComponentConnection"
@@ -1371,10 +1381,10 @@
       }
     },
     {
-      "@id": "_:autos3199",
+      "@id": "_:autos4526",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3198"
+        "@id": "_:autos4525"
       },
       "sh:class": {
         "@id": "ComponentConnection"
@@ -1393,10 +1403,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3201"
+          "@id": "_:autos4528"
         },
         {
-          "@id": "_:autos3203"
+          "@id": "_:autos4530"
         }
       ],
       "sh:targetClass": {
@@ -1404,10 +1414,10 @@
       }
     },
     {
-      "@id": "_:autos3201",
+      "@id": "_:autos4528",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3200"
+        "@id": "_:autos4527"
       },
       "sh:class": {
         "@id": "ComponentConnection"
@@ -1422,10 +1432,10 @@
       }
     },
     {
-      "@id": "_:autos3203",
+      "@id": "_:autos4530",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3202"
+        "@id": "_:autos4529"
       },
       "sh:class": {
         "@id": "ComponentInterface"
@@ -1444,10 +1454,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3205"
+          "@id": "_:autos4532"
         },
         {
-          "@id": "_:autos3207"
+          "@id": "_:autos4534"
         }
       ],
       "sh:targetClass": {
@@ -1455,10 +1465,10 @@
       }
     },
     {
-      "@id": "_:autos3205",
+      "@id": "_:autos4532",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3204"
+        "@id": "_:autos4531"
       },
       "sh:class": {
         "@id": "ComponentConnection"
@@ -1473,10 +1483,10 @@
       }
     },
     {
-      "@id": "_:autos3207",
+      "@id": "_:autos4534",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3206"
+        "@id": "_:autos4533"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -1495,10 +1505,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3209"
+          "@id": "_:autos4536"
         },
         {
-          "@id": "_:autos3211"
+          "@id": "_:autos4538"
         }
       ],
       "sh:targetClass": {
@@ -1506,10 +1516,10 @@
       }
     },
     {
-      "@id": "_:autos3209",
+      "@id": "_:autos4536",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3208"
+        "@id": "_:autos4535"
       },
       "sh:class": {
         "@id": "ComponentConnection"
@@ -1524,10 +1534,10 @@
       }
     },
     {
-      "@id": "_:autos3211",
+      "@id": "_:autos4538",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3210"
+        "@id": "_:autos4537"
       },
       "sh:class": {
         "@id": "ComponentInterface"
@@ -1546,10 +1556,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3213"
+          "@id": "_:autos4540"
         },
         {
-          "@id": "_:autos3215"
+          "@id": "_:autos4542"
         }
       ],
       "sh:targetClass": {
@@ -1557,10 +1567,10 @@
       }
     },
     {
-      "@id": "_:autos3213",
+      "@id": "_:autos4540",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3212"
+        "@id": "_:autos4539"
       },
       "sh:class": {
         "@id": "ComponentState"
@@ -1575,10 +1585,10 @@
       }
     },
     {
-      "@id": "_:autos3215",
+      "@id": "_:autos4542",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3214"
+        "@id": "_:autos4541"
       },
       "sh:class": {
         "@id": "ComponentState"
@@ -1597,10 +1607,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3217"
+          "@id": "_:autos4544"
         },
         {
-          "@id": "_:autos3219"
+          "@id": "_:autos4546"
         }
       ],
       "sh:targetClass": {
@@ -1608,10 +1618,10 @@
       }
     },
     {
-      "@id": "_:autos3217",
+      "@id": "_:autos4544",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3216"
+        "@id": "_:autos4543"
       },
       "sh:class": {
         "@id": "ComponentState"
@@ -1626,10 +1636,10 @@
       }
     },
     {
-      "@id": "_:autos3219",
+      "@id": "_:autos4546",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3218"
+        "@id": "_:autos4545"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -1648,10 +1658,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3221"
+          "@id": "_:autos4548"
         },
         {
-          "@id": "_:autos3223"
+          "@id": "_:autos4550"
         }
       ],
       "sh:targetClass": {
@@ -1659,10 +1669,10 @@
       }
     },
     {
-      "@id": "_:autos3221",
+      "@id": "_:autos4548",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3220"
+        "@id": "_:autos4547"
       },
       "sh:class": {
         "@id": "ComponentState"
@@ -1677,10 +1687,10 @@
       }
     },
     {
-      "@id": "_:autos3223",
+      "@id": "_:autos4550",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3222"
+        "@id": "_:autos4549"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -1699,10 +1709,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3225"
+          "@id": "_:autos4552"
         },
         {
-          "@id": "_:autos3227"
+          "@id": "_:autos4554"
         }
       ],
       "sh:targetClass": {
@@ -1710,10 +1720,10 @@
       }
     },
     {
-      "@id": "_:autos3225",
+      "@id": "_:autos4552",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3224"
+        "@id": "_:autos4551"
       },
       "sh:class": {
         "@id": "ComponentState"
@@ -1728,10 +1738,10 @@
       }
     },
     {
-      "@id": "_:autos3227",
+      "@id": "_:autos4554",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3226"
+        "@id": "_:autos4553"
       },
       "sh:class": {
         "@id": "ComponentState"
@@ -1792,10 +1802,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3232"
+          "@id": "_:autos4559"
         },
         {
-          "@id": "_:autos3234"
+          "@id": "_:autos4561"
         }
       ],
       "sh:targetClass": {
@@ -1803,10 +1813,10 @@
       }
     },
     {
-      "@id": "_:autos3232",
+      "@id": "_:autos4559",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3231"
+        "@id": "_:autos4558"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -1821,10 +1831,10 @@
       }
     },
     {
-      "@id": "_:autos3234",
+      "@id": "_:autos4561",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3233"
+        "@id": "_:autos4560"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -1843,10 +1853,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3236"
+          "@id": "_:autos4563"
         },
         {
-          "@id": "_:autos3238"
+          "@id": "_:autos4565"
         }
       ],
       "sh:targetClass": {
@@ -1854,10 +1864,10 @@
       }
     },
     {
-      "@id": "_:autos3236",
+      "@id": "_:autos4563",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3235"
+        "@id": "_:autos4562"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -1872,10 +1882,10 @@
       }
     },
     {
-      "@id": "_:autos3238",
+      "@id": "_:autos4565",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3237"
+        "@id": "_:autos4564"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -1894,10 +1904,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3240"
+          "@id": "_:autos4567"
         },
         {
-          "@id": "_:autos3242"
+          "@id": "_:autos4569"
         }
       ],
       "sh:targetClass": {
@@ -1905,10 +1915,10 @@
       }
     },
     {
-      "@id": "_:autos3240",
+      "@id": "_:autos4567",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3239"
+        "@id": "_:autos4566"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -1923,10 +1933,10 @@
       }
     },
     {
-      "@id": "_:autos3242",
+      "@id": "_:autos4569",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3241"
+        "@id": "_:autos4568"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -1945,10 +1955,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3244"
+          "@id": "_:autos4571"
         },
         {
-          "@id": "_:autos3246"
+          "@id": "_:autos4573"
         }
       ],
       "sh:targetClass": {
@@ -1956,10 +1966,10 @@
       }
     },
     {
-      "@id": "_:autos3244",
+      "@id": "_:autos4571",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3243"
+        "@id": "_:autos4570"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -1974,10 +1984,10 @@
       }
     },
     {
-      "@id": "_:autos3246",
+      "@id": "_:autos4573",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3245"
+        "@id": "_:autos4572"
       },
       "sh:class": {
         "@id": "cas-arch:Function"
@@ -1996,10 +2006,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3248"
+          "@id": "_:autos4575"
         },
         {
-          "@id": "_:autos3250"
+          "@id": "_:autos4577"
         }
       ],
       "sh:targetClass": {
@@ -2007,10 +2017,10 @@
       }
     },
     {
-      "@id": "_:autos3248",
+      "@id": "_:autos4575",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3247"
+        "@id": "_:autos4574"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2025,10 +2035,10 @@
       }
     },
     {
-      "@id": "_:autos3250",
+      "@id": "_:autos4577",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3249"
+        "@id": "_:autos4576"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2047,10 +2057,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3252"
+          "@id": "_:autos4579"
         },
         {
-          "@id": "_:autos3254"
+          "@id": "_:autos4581"
         }
       ],
       "sh:targetClass": {
@@ -2058,10 +2068,10 @@
       }
     },
     {
-      "@id": "_:autos3252",
+      "@id": "_:autos4579",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3251"
+        "@id": "_:autos4578"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2076,10 +2086,10 @@
       }
     },
     {
-      "@id": "_:autos3254",
+      "@id": "_:autos4581",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3253"
+        "@id": "_:autos4580"
       },
       "sh:class": {
         "@id": "cas-org:Event"
@@ -2098,10 +2108,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3256"
+          "@id": "_:autos4583"
         },
         {
-          "@id": "_:autos3258"
+          "@id": "_:autos4585"
         }
       ],
       "sh:targetClass": {
@@ -2109,10 +2119,10 @@
       }
     },
     {
-      "@id": "_:autos3256",
+      "@id": "_:autos4583",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3255"
+        "@id": "_:autos4582"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2127,10 +2137,10 @@
       }
     },
     {
-      "@id": "_:autos3258",
+      "@id": "_:autos4585",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3257"
+        "@id": "_:autos4584"
       },
       "sh:class": {
         "@id": "cas-org:Task"
@@ -2149,10 +2159,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3260"
+          "@id": "_:autos4587"
         },
         {
-          "@id": "_:autos3262"
+          "@id": "_:autos4589"
         }
       ],
       "sh:targetClass": {
@@ -2160,10 +2170,10 @@
       }
     },
     {
-      "@id": "_:autos3260",
+      "@id": "_:autos4587",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3259"
+        "@id": "_:autos4586"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2178,10 +2188,10 @@
       }
     },
     {
-      "@id": "_:autos3262",
+      "@id": "_:autos4589",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3261"
+        "@id": "_:autos4588"
       },
       "sh:class": {
         "@id": "cas-org:Task"
@@ -2200,10 +2210,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3264"
+          "@id": "_:autos4591"
         },
         {
-          "@id": "_:autos3266"
+          "@id": "_:autos4593"
         }
       ],
       "sh:targetClass": {
@@ -2211,10 +2221,10 @@
       }
     },
     {
-      "@id": "_:autos3264",
+      "@id": "_:autos4591",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3263"
+        "@id": "_:autos4590"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2229,10 +2239,10 @@
       }
     },
     {
-      "@id": "_:autos3266",
+      "@id": "_:autos4593",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3265"
+        "@id": "_:autos4592"
       },
       "sh:class": {
         "@id": "SystemComponent"
@@ -2251,10 +2261,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3268"
+          "@id": "_:autos4595"
         },
         {
-          "@id": "_:autos3270"
+          "@id": "_:autos4597"
         }
       ],
       "sh:targetClass": {
@@ -2262,10 +2272,10 @@
       }
     },
     {
-      "@id": "_:autos3268",
+      "@id": "_:autos4595",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3267"
+        "@id": "_:autos4594"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2280,10 +2290,10 @@
       }
     },
     {
-      "@id": "_:autos3270",
+      "@id": "_:autos4597",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3269"
+        "@id": "_:autos4596"
       },
       "sh:class": {
         "@id": "cas-mech:ModelAnnotation"
@@ -2302,10 +2312,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3272"
+          "@id": "_:autos4599"
         },
         {
-          "@id": "_:autos3274"
+          "@id": "_:autos4601"
         }
       ],
       "sh:targetClass": {
@@ -2313,10 +2323,10 @@
       }
     },
     {
-      "@id": "_:autos3272",
+      "@id": "_:autos4599",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3271"
+        "@id": "_:autos4598"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2331,10 +2341,10 @@
       }
     },
     {
-      "@id": "_:autos3274",
+      "@id": "_:autos4601",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3273"
+        "@id": "_:autos4600"
       },
       "sh:class": {
         "@id": "cas-mech:Hole"
@@ -2353,10 +2363,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3276"
+          "@id": "_:autos4603"
         },
         {
-          "@id": "_:autos3278"
+          "@id": "_:autos4605"
         }
       ],
       "sh:targetClass": {
@@ -2364,10 +2374,10 @@
       }
     },
     {
-      "@id": "_:autos3276",
+      "@id": "_:autos4603",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3275"
+        "@id": "_:autos4602"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2382,10 +2392,10 @@
       }
     },
     {
-      "@id": "_:autos3278",
+      "@id": "_:autos4605",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3277"
+        "@id": "_:autos4604"
       },
       "sh:class": {
         "@id": "cas-mech:Thread"
@@ -2404,10 +2414,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3280"
+          "@id": "_:autos4607"
         },
         {
-          "@id": "_:autos3282"
+          "@id": "_:autos4609"
         }
       ],
       "sh:targetClass": {
@@ -2415,10 +2425,10 @@
       }
     },
     {
-      "@id": "_:autos3280",
+      "@id": "_:autos4607",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3279"
+        "@id": "_:autos4606"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2433,10 +2443,10 @@
       }
     },
     {
-      "@id": "_:autos3282",
+      "@id": "_:autos4609",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3281"
+        "@id": "_:autos4608"
       },
       "sh:class": {
         "@id": "cas-mech:Gearing"
@@ -2455,10 +2465,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3284"
+          "@id": "_:autos4611"
         },
         {
-          "@id": "_:autos3286"
+          "@id": "_:autos4613"
         }
       ],
       "sh:targetClass": {
@@ -2466,10 +2476,10 @@
       }
     },
     {
-      "@id": "_:autos3284",
+      "@id": "_:autos4611",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3283"
+        "@id": "_:autos4610"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2484,10 +2494,10 @@
       }
     },
     {
-      "@id": "_:autos3286",
+      "@id": "_:autos4613",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3285"
+        "@id": "_:autos4612"
       },
       "sh:class": {
         "@id": "cas-mech:KinematicJoint"
@@ -2506,10 +2516,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3288"
+          "@id": "_:autos4615"
         },
         {
-          "@id": "_:autos3290"
+          "@id": "_:autos4617"
         }
       ],
       "sh:targetClass": {
@@ -2517,10 +2527,10 @@
       }
     },
     {
-      "@id": "_:autos3288",
+      "@id": "_:autos4615",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3287"
+        "@id": "_:autos4614"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2535,10 +2545,10 @@
       }
     },
     {
-      "@id": "_:autos3290",
+      "@id": "_:autos4617",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3289"
+        "@id": "_:autos4616"
       },
       "sh:class": {
         "@id": "cas-mech:JoiningElement"
@@ -2557,10 +2567,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3292"
+          "@id": "_:autos4619"
         },
         {
-          "@id": "_:autos3294"
+          "@id": "_:autos4621"
         }
       ],
       "sh:targetClass": {
@@ -2568,10 +2578,10 @@
       }
     },
     {
-      "@id": "_:autos3292",
+      "@id": "_:autos4619",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3291"
+        "@id": "_:autos4618"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2586,10 +2596,10 @@
       }
     },
     {
-      "@id": "_:autos3294",
+      "@id": "_:autos4621",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3293"
+        "@id": "_:autos4620"
       },
       "sh:class": {
         "@id": "cas-mech:PaintedCoatedArea"
@@ -2608,10 +2618,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3296"
+          "@id": "_:autos4623"
         },
         {
-          "@id": "_:autos3298"
+          "@id": "_:autos4625"
         }
       ],
       "sh:targetClass": {
@@ -2619,10 +2629,10 @@
       }
     },
     {
-      "@id": "_:autos3296",
+      "@id": "_:autos4623",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3295"
+        "@id": "_:autos4622"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2637,10 +2647,10 @@
       }
     },
     {
-      "@id": "_:autos3298",
+      "@id": "_:autos4625",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3297"
+        "@id": "_:autos4624"
       },
       "sh:class": {
         "@id": "cas-mech:MarkingLabeling"
@@ -2659,10 +2669,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3300"
+          "@id": "_:autos4627"
         },
         {
-          "@id": "_:autos3302"
+          "@id": "_:autos4629"
         }
       ],
       "sh:targetClass": {
@@ -2670,10 +2680,10 @@
       }
     },
     {
-      "@id": "_:autos3300",
+      "@id": "_:autos4627",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3299"
+        "@id": "_:autos4626"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2688,10 +2698,10 @@
       }
     },
     {
-      "@id": "_:autos3302",
+      "@id": "_:autos4629",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3301"
+        "@id": "_:autos4628"
       },
       "sh:class": {
         "@id": "cas-mech:HeatTreatedArea"
@@ -2710,10 +2720,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3304"
+          "@id": "_:autos4631"
         },
         {
-          "@id": "_:autos3306"
+          "@id": "_:autos4633"
         }
       ],
       "sh:targetClass": {
@@ -2721,10 +2731,10 @@
       }
     },
     {
-      "@id": "_:autos3304",
+      "@id": "_:autos4631",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3303"
+        "@id": "_:autos4630"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2739,10 +2749,10 @@
       }
     },
     {
-      "@id": "_:autos3306",
+      "@id": "_:autos4633",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3305"
+        "@id": "_:autos4632"
       },
       "sh:class": {
         "@id": "cas-mech:BendingSpecification"
@@ -2761,10 +2771,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3308"
+          "@id": "_:autos4635"
         },
         {
-          "@id": "_:autos3310"
+          "@id": "_:autos4637"
         }
       ],
       "sh:targetClass": {
@@ -2772,10 +2782,10 @@
       }
     },
     {
-      "@id": "_:autos3308",
+      "@id": "_:autos4635",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3307"
+        "@id": "_:autos4634"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2790,10 +2800,10 @@
       }
     },
     {
-      "@id": "_:autos3310",
+      "@id": "_:autos4637",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3309"
+        "@id": "_:autos4636"
       },
       "sh:class": {
         "@id": "cas-mech:Cleanliness"
@@ -2812,10 +2822,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3312"
+          "@id": "_:autos4639"
         },
         {
-          "@id": "_:autos3314"
+          "@id": "_:autos4641"
         }
       ],
       "sh:targetClass": {
@@ -2823,10 +2833,10 @@
       }
     },
     {
-      "@id": "_:autos3312",
+      "@id": "_:autos4639",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3311"
+        "@id": "_:autos4638"
       },
       "sh:class": {
         "@id": "Deviation"
@@ -2841,10 +2851,10 @@
       }
     },
     {
-      "@id": "_:autos3314",
+      "@id": "_:autos4641",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3313"
+        "@id": "_:autos4640"
       },
       "sh:class": {
         "@id": "cas-mech:LubriatedArea"

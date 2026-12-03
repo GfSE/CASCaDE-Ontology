@@ -1,10 +1,11 @@
 # imports: https://www.omg.org/spec/CASCaRA/metamodel/
 # imports: https://www.omg.org/spec/CASCaRA/references/
 # imports: https://www.omg.org/spec/Commons/AnnotationVocabulary/
-# imports: https://www.omg.org/spec/Commons/Classifiers
-# imports: https://www.omg.org/spec/Commons/Designators
-# imports: https://www.omg.org/spec/Commons/Identifiers
-# imports: https://www.omg.org/spec/Commons/Locations
+# imports: https://www.omg.org/spec/Commons/Classifiers/
+# imports: https://www.omg.org/spec/Commons/Collections/
+# imports: https://www.omg.org/spec/Commons/Designators/
+# imports: https://www.omg.org/spec/Commons/Identifiers/
+# imports: https://www.omg.org/spec/Commons/Locations/
 
 @prefix : <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/> .
 @prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
@@ -15,10 +16,11 @@
 @prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
 @prefix cas-ver: <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/> .
 @prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
-@prefix cmns-cls: <https://www.omg.org/spec/Commons/Classifiers> .
-@prefix cmns-dsg: <https://www.omg.org/spec/Commons/Designators> .
-@prefix cmns-id: <https://www.omg.org/spec/Commons/Identifiers> .
-@prefix cmns-loc: <https://www.omg.org/spec/Commons/Locations> .
+@prefix cmns-cls: <https://www.omg.org/spec/Commons/Classifiers/> .
+@prefix cmns-col: <https://www.omg.org/spec/Commons/Collections/> .
+@prefix cmns-dsg: <https://www.omg.org/spec/Commons/Designators/> .
+@prefix cmns-id: <https://www.omg.org/spec/Commons/Identifiers/> .
+@prefix cmns-loc: <https://www.omg.org/spec/Commons/Locations/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -33,9 +35,65 @@
 <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/>
 	a owl:Ontology ;
 	rdfs:label "Domain Ontology" ;
-	dcterms:abstract "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice." ;
-	dcterms:created "2026-12-03T19:29:44.44Z" ;
-	dcterms:title "CASCaRA Domain Ontology" ;
+	cmns-av:copyright
+		"Copyright (c) 2019-2020 Airbus Operations GmbH" ,
+		"Copyright (c) 2019-2020 SSC Services GmbH" ,
+		"Copyright (c) 2019-2021 Fraunhofer IESE" ,
+		"Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG" ,
+		"Copyright (c) 2019-2022 CONWEAVER GmbH" ,
+		"Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG" ,
+		"Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG" ,
+		"Copyright (c) 2019-2026 :em engineering methods AG" ,
+		"Copyright (c) 2019-2026 AVL List" ,
+		"Copyright (c) 2019-2026 Anark Corporation Inc." ,
+		"Copyright (c) 2019-2026 ELYSIUM Inc." ,
+		"Copyright (c) 2019-2026 Mercedes-Benz AG" ,
+		"Copyright (c) 2019-2026 PROSTEP AG" ,
+		"Copyright (c) 2019-2026 ZF Friedrichshafen" ,
+		"Copyright (c) 2021-2024 John Deere GmbH & Co KG" ,
+		"Copyright (c) 2022-2026 Robert Bosch GmbH" ,
+		"Copyright (c) 2022-2026 The Boeing Company" ,
+		"Copyright (c) 2022-2026 Volkswagen AG" ,
+		"Copyright (c) 2024-2025 Object Management Group, Inc." ,
+		"Copyright (c) 2024-2025 PDES, Inc." ,
+		"Copyright (c) 2024-2026 88solutions" ,
+		"Copyright (c) 2024-2026 :em engineering methods AG" ,
+		"Copyright (c) 2024-2026 ATLAS Elektronik" ,
+		"Copyright (c) 2024-2026 Aerospace Corp." ,
+		"Copyright (c) 2024-2026 Airbus Operations GmbH" ,
+		"Copyright (c) 2024-2026 Collins Aerospace" ,
+		"Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems" ,
+		"Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering" ,
+		"Copyright (c) 2024-2026 INCOSE" ,
+		"Copyright (c) 2024-2026 INOMIC Solutions GmbH" ,
+		"Copyright (c) 2024-2026 Intuitive Technology Partners, Inc." ,
+		"Copyright (c) 2024-2026 MTU Aero Engines AG" ,
+		"Copyright (c) 2024-2026 Manfred Harms Consulting" ,
+		"Copyright (c) 2024-2026 ModelAlchemy Consulting" ,
+		"Copyright (c) 2024-2026 Modern Technology Solutions, Inc." ,
+		"Copyright (c) 2024-2026 PROSTEP AG" ,
+		"Copyright (c) 2024-2026 PSG Prime Solutions Group" ,
+		"Copyright (c) 2024-2026 Product and Systems Engineering Group" ,
+		"Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG" ,
+		"Copyright (c) 2024-2026 TU Hamburg-Harburg" ,
+		"Copyright (c) 2024-2026 The Boeing Company" ,
+		"Copyright (c) 2024-2026 Thematix Partners, LLC" ,
+		"Copyright (c) 2024-2026 UC3 Madrid" ,
+		"Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie" ,
+		"Copyright (c) 2024-2026 enso managers GmbH" ,
+		"Copyright (c) 2024-2026 oose eG" ,
+		"Copyright (c) 2024-2026 prostep ivip Association" ,
+		"Copyright (c) 2025-2026 Collins Aerospace" ,
+		"Copyright (c) 2025-2026 INOMIC Solutions GmbH" ,
+		"Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency" ,
+		"Copyright (c) 2025-2026 Sodius Willert" ,
+		"Copyright (c) 2026-2026 Aumovio SE" ,
+		"Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association" ,
+		"Copyright (c) 2026-2026 Infineon Technologies AG" ,
+		"Copyright (c) 2026-2026 T-Systems International GmbH"
+		;
+	dc:created "2026-12-03T20:55:18.18Z" ;
+	dc:title "CASCaRA Domain Ontology" ;
 	dcterms:contributor
 		"Alvarez Rodriguez, José Maria, UC3 Madrid" ,
 		"Arslan, Serkan, INOMIC Solutions GmbH" ,
@@ -102,72 +160,19 @@
 		;
 	dcterms:license """Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT""" ;
+	dcterms:abstract "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice." ;
 	owl:imports
 		<https://www.omg.org/spec/CASCaRA/metamodel/> ,
 		<https://www.omg.org/spec/CASCaRA/references/> ,
 		<https://www.omg.org/spec/Commons/AnnotationVocabulary/> ,
-		<https://www.omg.org/spec/Commons/Classifiers> ,
-		<https://www.omg.org/spec/Commons/Designators> ,
-		<https://www.omg.org/spec/Commons/Identifiers> ,
-		<https://www.omg.org/spec/Commons/Locations>
+		<https://www.omg.org/spec/Commons/Classifiers/> ,
+		<https://www.omg.org/spec/Commons/Collections/> ,
+		<https://www.omg.org/spec/Commons/Designators/> ,
+		<https://www.omg.org/spec/Commons/Identifiers/> ,
+		<https://www.omg.org/spec/Commons/Locations/>
 		;
 	owl:versionIRI cas-ver:20261201 ;
 	owl:versionInfo "20261201" ;
-	cmns-av:copyright
-		"Copyright (c) 2019-2020 Airbus Operations GmbH" ,
-		"Copyright (c) 2019-2020 SSC Services GmbH" ,
-		"Copyright (c) 2019-2021 Fraunhofer IESE" ,
-		"Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG" ,
-		"Copyright (c) 2019-2022 CONWEAVER GmbH" ,
-		"Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG" ,
-		"Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG" ,
-		"Copyright (c) 2019-2026 :em engineering methods AG" ,
-		"Copyright (c) 2019-2026 AVL List" ,
-		"Copyright (c) 2019-2026 Anark Corporation Inc." ,
-		"Copyright (c) 2019-2026 ELYSIUM Inc." ,
-		"Copyright (c) 2019-2026 Mercedes-Benz AG" ,
-		"Copyright (c) 2019-2026 PROSTEP AG" ,
-		"Copyright (c) 2019-2026 ZF Friedrichshafen" ,
-		"Copyright (c) 2021-2024 John Deere GmbH & Co KG" ,
-		"Copyright (c) 2022-2026 Robert Bosch GmbH" ,
-		"Copyright (c) 2022-2026 The Boeing Company" ,
-		"Copyright (c) 2022-2026 Volkswagen AG" ,
-		"Copyright (c) 2024-2025 PDES, Inc." ,
-		"Copyright (c) 2024-2026 88solutions" ,
-		"Copyright (c) 2024-2026 :em engineering methods AG" ,
-		"Copyright (c) 2024-2026 ATLAS Elektronik" ,
-		"Copyright (c) 2024-2026 Aerospace Corp." ,
-		"Copyright (c) 2024-2026 Airbus Operations GmbH" ,
-		"Copyright (c) 2024-2026 Collins Aerospace" ,
-		"Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems" ,
-		"Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering" ,
-		"Copyright (c) 2024-2026 INCOSE" ,
-		"Copyright (c) 2024-2026 INOMIC Solutions GmbH" ,
-		"Copyright (c) 2024-2026 Intuitive Technology Partners, Inc." ,
-		"Copyright (c) 2024-2026 MTU Aero Engines AG" ,
-		"Copyright (c) 2024-2026 Manfred Harms Consulting" ,
-		"Copyright (c) 2024-2026 ModelAlchemy Consulting" ,
-		"Copyright (c) 2024-2026 Modern Technology Solutions, Inc." ,
-		"Copyright (c) 2024-2026 PROSTEP AG" ,
-		"Copyright (c) 2024-2026 PSG Prime Solutions Group" ,
-		"Copyright (c) 2024-2026 Product and Systems Engineering Group" ,
-		"Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG" ,
-		"Copyright (c) 2024-2026 TU Hamburg-Harburg" ,
-		"Copyright (c) 2024-2026 The Boeing Company" ,
-		"Copyright (c) 2024-2026 Thematix Partners, LLC" ,
-		"Copyright (c) 2024-2026 UC3 Madrid" ,
-		"Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie" ,
-		"Copyright (c) 2024-2026 enso managers GmbH" ,
-		"Copyright (c) 2024-2026 oose eG" ,
-		"Copyright (c) 2024-2026 prostep ivip Association" ,
-		"Copyright (c) 2025-2026 Collins Aerospace" ,
-		"Copyright (c) 2025-2026 INOMIC Solutions GmbH" ,
-		"Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency" ,
-		"Copyright (c) 2025-2026 Sodius Willert" ,
-		"Copyright (c) 2026-2026 Aumovio SE" ,
-		"Copyright (c) 2026-2026 Infineon Technologies AG" ,
-		"Copyright (c) 2026-2026 T-Systems International GmbH"
-		;
 	.
 
 cas-ver:VerificationCharacteristic
@@ -209,7 +214,7 @@ cas-ver:VerificationCharacteristic
 		"Verification Characteristic"@en ,
 		"Verifikationsmerkmal"@de
 		;
-	dcterms:modified "2026-07-23T08:01:31.31Z"^^xsd:dateTime ;
+	dc:modified "2026-07-23T08:01:31.31Z"^^xsd:dateTime ;
 	dcterms:source
 		cas-ref:DIN-23601 ,
 		cas-ref:ISO-7533 ,
@@ -243,7 +248,7 @@ cas-ver:VerificationCharacteristic_partOf_VerificationPlan
 		"Verification Characteristic part of Verification Plan"@en ,
 		"Verifikationsmerkmal Bestandteil von Verifikationsplan"@de
 		;
-	dcterms:modified "2026-11-01T20:54:56.56Z"^^xsd:dateTime ;
+	dc:modified "2026-11-01T20:54:56.56Z"^^xsd:dateTime ;
 	skos:definition
 		"Parent verification plan this characteristic is allocated to"@en ,
 		"Übergeordneter Verifikationsplan"@de
@@ -271,7 +276,7 @@ cas-ver:VerificationCharacteristic_specifiedBy_Reference
 		"Verification Characteristic specified by Reference"@en ,
 		"Verifikationsmerkmal spezifiziert durch Referenz"@de
 		;
-	dcterms:modified "2026-08-13T14:26:51.51Z"^^xsd:dateTime ;
+	dc:modified "2026-08-13T14:26:51.51Z"^^xsd:dateTime ;
 	skos:definition
 		"Reference specifying this element"@en ,
 		"Referenz die dieses Element spezifiziert"@de
@@ -299,7 +304,7 @@ cas-ver:VerificationCharacteristic_usedIn_VerificationCharacteristic
 		"Verification Characteristic used in Verification Characteristic"@en ,
 		"Verifikationsmerkmal verwendet in Verifikationsmerkmal"@de
 		;
-	dcterms:modified "2026-04-01T20:29:12.12Z"^^xsd:dateTime ;
+	dc:modified "2026-04-01T20:29:12.12Z"^^xsd:dateTime ;
 	skos:definition
 		"Context element of the usage"@en ,
 		"Kontext-Element der Verwendung"@de
@@ -327,7 +332,7 @@ cas-ver:VerificationCharacteristic_uses_VerificationResource
 		"Verification Characteristic uses Verification Resource"@en ,
 		"Verifikationsmerkmal verwendet Verifikationsmittel"@de
 		;
-	dcterms:modified "2024-08-05T21:48:00.00Z"^^xsd:dateTime ;
+	dc:modified "2024-08-05T21:48:00.00Z"^^xsd:dateTime ;
 	.
 
 cas-ver:VerificationCharacteristic_verifies_AngularDimension
@@ -351,7 +356,7 @@ cas-ver:VerificationCharacteristic_verifies_AngularDimension
 		"Verification Characteristic verifies Angular Dimension"@en ,
 		"Verifikationsmerkmal verifiziert Winkelgrößenmaß"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -379,7 +384,7 @@ cas-ver:VerificationCharacteristic_verifies_BendingSpecification
 		"Verification Characteristic verifies Bending Specification"@en ,
 		"Verifikationsmerkmal verifiziert Biegespezifikation"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -407,7 +412,7 @@ cas-ver:VerificationCharacteristic_verifies_Cleanliness
 		"Verification Characteristic verifies Cleanliness"@en ,
 		"Verifikationsmerkmal verifiziert Sauberkeit"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -435,7 +440,7 @@ cas-ver:VerificationCharacteristic_verifies_Datum
 		"Verification Characteristic verifies Datum"@en ,
 		"Verifikationsmerkmal verifiziert Bezug"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -463,7 +468,7 @@ cas-ver:VerificationCharacteristic_verifies_Gearing
 		"Verification Characteristic verifies Gearing"@en ,
 		"Verifikationsmerkmal verifiziert Verzahnung"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -491,7 +496,7 @@ cas-ver:VerificationCharacteristic_verifies_GeometricTolerance
 		"Verification Characteristic verifies Geometric Tolerance"@en ,
 		"Verifikationsmerkmal verifiziert Geometrische Toleranz"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -519,7 +524,7 @@ cas-ver:VerificationCharacteristic_verifies_HeatTreatedArea
 		"Verification Characteristic verifies Heat-treated Area"@en ,
 		"Verifikationsmerkmal verifiziert Wärmebehandelter Bereich"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -547,7 +552,7 @@ cas-ver:VerificationCharacteristic_verifies_Hole
 		"Verification Characteristic verifies Hole"@en ,
 		"Verifikationsmerkmal verifiziert Bohrung"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -575,7 +580,7 @@ cas-ver:VerificationCharacteristic_verifies_JoiningElement
 		"Verification Characteristic verifies Joining Element"@en ,
 		"Verifikationsmerkmal verifiziert Fügeverbindung"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -603,7 +608,7 @@ cas-ver:VerificationCharacteristic_verifies_KinematicJoint
 		"Verification Characteristic verifies Kinematic Joint"@en ,
 		"Verifikationsmerkmal verifiziert Kinematisches Gelenk"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -631,7 +636,7 @@ cas-ver:VerificationCharacteristic_verifies_KinematicMechanism
 		"Verification Characteristic verifies Kinematic Mechanism"@en ,
 		"Verifikationsmerkmal verifiziert Kinematischer Mechanismus"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -659,7 +664,7 @@ cas-ver:VerificationCharacteristic_verifies_KinematicSensor
 		"Verification Characteristic verifies Kinematic Sensor"@en ,
 		"Verifikationsmerkmal verifiziert Kinematischer Sensor"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -687,7 +692,7 @@ cas-ver:VerificationCharacteristic_verifies_LinearDimension
 		"Verification Characteristic verifies Linear Dimension"@en ,
 		"Verifikationsmerkmal verifiziert Lineares Größenmaß"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -715,7 +720,7 @@ cas-ver:VerificationCharacteristic_verifies_LubriatedArea
 		"Verification Characteristic verifies Lubriated Area"@en ,
 		"Verifikationsmerkmal verifiziert Schmierbereich"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -743,7 +748,7 @@ cas-ver:VerificationCharacteristic_verifies_MarkingLabeling
 		"Verification Characteristic verifies Marking & Labeling"@en ,
 		"Verifikationsmerkmal verifiziert Markierung & Beschriftung"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -771,7 +776,7 @@ cas-ver:VerificationCharacteristic_verifies_PaintedCoatedArea
 		"Verification Characteristic verifies Painted & Coated Area"@en ,
 		"Verifikationsmerkmal verifiziert Lackierter & Beschichteter Bereich"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -799,7 +804,7 @@ cas-ver:VerificationCharacteristic_verifies_SurfaceTexture
 		"Verification Characteristic verifies Surface Texture"@en ,
 		"Verifikationsmerkmal verifiziert Oberflächenbeschaffenheit"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -827,7 +832,7 @@ cas-ver:VerificationCharacteristic_verifies_Thread
 		"Verification Characteristic verifies Thread"@en ,
 		"Verifikationsmerkmal verifiziert Gewinde"@de
 		;
-	dcterms:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
+	dc:modified "2026-10-30T14:07:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function verified by this verification characteristic"@en ,
 		"Funktion, die durch dieses Verifikationsmerkmal verifiziert wird"@de
@@ -879,7 +884,7 @@ cas-ver:VerificationPlan
 		"Verification Plan"@en ,
 		"Verifikationsplan"@de
 		;
-	dcterms:modified "2026-05-16T06:34:40.40Z"^^xsd:dateTime ;
+	dc:modified "2026-05-16T06:34:40.40Z"^^xsd:dateTime ;
 	dcterms:source
 		cas-ref:DIN-23601 ,
 		cas-ref:ISO-22514-7
@@ -912,7 +917,7 @@ cas-ver:VerificationPlan_partOf_VerificationPlan
 		"Verification Plan part of Verification Plan"@en ,
 		"Verifikationsplan Bestandteil von Verifikationsplan"@de
 		;
-	dcterms:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
+	dc:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
 	skos:definition
 		"Parent element"@en ,
 		"Übergeordnetes Element"@de
@@ -940,7 +945,7 @@ cas-ver:VerificationPlan_usedIn_ControlPlan
 		"Verification Plan used in Control Plan"@en ,
 		"Verifikationsplan verwendet in Kontrollplan"@de
 		;
-	dcterms:modified "2024-11-14T19:09:44.44Z"^^xsd:dateTime ;
+	dc:modified "2024-11-14T19:09:44.44Z"^^xsd:dateTime ;
 	skos:definition
 		"Used in a control plan"@en ,
 		"Verwende in Kontrollplan"@de
@@ -968,7 +973,7 @@ cas-ver:VerificationPlan_usedIn_VerificationPlan
 		"Verification Plan used in Verification Plan"@en ,
 		"Verifikationsplan verwendet in Verifikationsplan"@de
 		;
-	dcterms:modified "2026-04-01T20:29:12.12Z"^^xsd:dateTime ;
+	dc:modified "2026-04-01T20:29:12.12Z"^^xsd:dateTime ;
 	skos:definition
 		"Context element of the usage"@en ,
 		"Kontext-Element der Verwendung"@de
@@ -982,7 +987,7 @@ cas-ver:VerificationResource
 		"Verification Resource"@en ,
 		"Verifikationsmittel"@de
 		;
-	dcterms:modified "2026-07-23T22:35:17.17Z"^^xsd:dateTime ;
+	dc:modified "2026-07-23T22:35:17.17Z"^^xsd:dateTime ;
 	dcterms:source cas-ref:DIN-23601 ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
@@ -1012,7 +1017,7 @@ cas-ver:VerificationResource_specifiedBy_Reference
 		"Verification Resource specified by Reference"@en ,
 		"Verifikationsmittel spezifiziert durch Referenz"@de
 		;
-	dcterms:modified "2026-08-13T14:26:51.51Z"^^xsd:dateTime ;
+	dc:modified "2026-08-13T14:26:51.51Z"^^xsd:dateTime ;
 	skos:definition
 		"Reference specifying this element"@en ,
 		"Referenz die dieses Element spezifiziert"@de
@@ -1064,7 +1069,7 @@ cas-ver:VerificationResult
 		"Verification Result"@en ,
 		"Verifikationsergebnis"@de
 		;
-	dcterms:modified "2026-05-16T06:34:03.03Z"^^xsd:dateTime ;
+	dc:modified "2026-05-16T06:34:03.03Z"^^xsd:dateTime ;
 	dcterms:source
 		cas-ref:ISO-20170 ,
 		cas-ref:ISO-22514-2 ,
@@ -1098,7 +1103,7 @@ cas-ver:VerificationResult_partOf_VerificationRun
 		"Verification Result part of Verification Run"@en ,
 		"Verifikationsergebnis Bestandteil von Verifikationslauf"@de
 		;
-	dcterms:modified "2024-08-05T22:14:31.31Z"^^xsd:dateTime ;
+	dc:modified "2024-08-05T22:14:31.31Z"^^xsd:dateTime ;
 	skos:definition
 		"Parent verification run"@en ,
 		"Übergeordneter Verifikationslauf"@de
@@ -1150,7 +1155,7 @@ cas-ver:VerificationRun
 		"Verification Run"@en ,
 		"Verifikationslauf"@de
 		;
-	dcterms:modified "2025-12-25T07:19:58.58Z"^^xsd:dateTime ;
+	dc:modified "2025-12-25T07:19:58.58Z"^^xsd:dateTime ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"Represents an inspection run that collects inspection results for each inspection characteristic allocated to an inspection plan."@en ,
@@ -1179,7 +1184,7 @@ cas-ver:VerificationRun_executes_VerificationPlan
 		"Verification Run executes Verification Plan"@en ,
 		"Verifikationslauf führt aus Verifikationsplan"@de
 		;
-	dcterms:modified "2024-08-05T22:12:49.49Z"^^xsd:dateTime ;
+	dc:modified "2024-08-05T22:12:49.49Z"^^xsd:dateTime ;
 	skos:definition
 		"Verification plan executed by the verification run"@en ,
 		"Verifikationsplan, den der Verifikationslauf ausführt"@de
@@ -1207,7 +1212,7 @@ cas-ver:VerificationRun_ownedBy_Actor
 		"Verification Run owned by Actor"@en ,
 		"Verifikationslauf gehört Akteur"@de
 		;
-	dcterms:modified "2025-12-28T22:21:40.40Z"^^xsd:dateTime ;
+	dc:modified "2025-12-28T22:21:40.40Z"^^xsd:dateTime ;
 	skos:definition
 		"Actor owning this element"@en ,
 		"Akteur, dem dieses Element gehört"@de
@@ -1221,7 +1226,7 @@ cas-ver:deviation
 		"Abweichung"@de ,
 		"Deviation"@en
 		;
-	dcterms:modified "2023-04-18T06:49:29.29Z"^^xsd:dateTime ;
+	dc:modified "2023-04-18T06:49:29.29Z"^^xsd:dateTime ;
 	rdfs:range xsd:string ;
 	skos:definition
 		"Abweichung von der Spezifikation"@de ,

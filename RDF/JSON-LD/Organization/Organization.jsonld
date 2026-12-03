@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/Organization/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "cas-org": "https://www.omg.org/spec/CASCaRA/ontology/Organization/"
   },
@@ -38,6 +39,9 @@
           "@id": "cmns-dsg:"
         },
         {
+          "@id": "cmns-col:"
+        },
+        {
           "@id": "cmns-cls:"
         },
         {
@@ -50,14 +54,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -85,6 +89,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -107,6 +114,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -423,16 +433,16 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
           "@id": "cas:Entity"
@@ -458,7 +468,7 @@
           "@value": "Eine definierte Funktion, die von einem Mitglied des Projektteams auszuführen ist, z. B. Testen, Ablegen, Prüfen, Codieren.\nhttps://intranet.prostep.org/display/PROJ/Glossary"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-29T21:23:58.58Z",
         "@type": "xsd:dateTime"
       },
@@ -467,7 +477,7 @@
       }
     },
     {
-      "@id": "_:autos2655",
+      "@id": "_:autos3982",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier"
@@ -481,7 +491,7 @@
       }
     },
     {
-      "@id": "_:autos2656",
+      "@id": "_:autos3983",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/number"
@@ -495,7 +505,7 @@
       }
     },
     {
-      "@id": "_:autos2657",
+      "@id": "_:autos3984",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/title"
@@ -509,7 +519,7 @@
       }
     },
     {
-      "@id": "_:autos2658",
+      "@id": "_:autos3985",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/description"
@@ -527,13 +537,13 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2671"
+          "@id": "_:autos3998"
         },
         {
-          "@id": "_:autos2672"
+          "@id": "_:autos3999"
         },
         {
           "@id": "cas:Entity"
@@ -559,7 +569,7 @@
           "@value": "Abstrakte Klasse für einen Akteur. Abgeleitete konkrete Ausprägungen sind Person und Organisationseinheit."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-03-10T05:51:37.37Z",
         "@type": "xsd:dateTime"
       },
@@ -568,7 +578,7 @@
       }
     },
     {
-      "@id": "_:autos2671",
+      "@id": "_:autos3998",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "mail"
@@ -604,7 +614,7 @@
           "@value": "E-Mail-Addresse des Akteurs"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-07T21:42:16.16Z",
         "@type": "xsd:dateTime"
       },
@@ -616,7 +626,7 @@
       }
     },
     {
-      "@id": "_:autos2672",
+      "@id": "_:autos3999",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "phone"
@@ -652,7 +662,7 @@
           "@value": "Telefonnummer des Akteurs"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-07T21:42:21.21Z",
         "@type": "xsd:dateTime"
       },
@@ -668,19 +678,19 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2677"
+          "@id": "_:autos4004"
         },
         {
-          "@id": "_:autos2678"
+          "@id": "_:autos4005"
         },
         {
-          "@id": "_:autos2679"
+          "@id": "_:autos4006"
         },
         {
           "@id": "Actor"
@@ -706,7 +716,7 @@
           "@value": "Repräsentiert eine natürliche Person, kann aber auch einen System-User repräsentieren, der in Quelldaten erscheint."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-07T07:24:09.09Z",
         "@type": "xsd:dateTime"
       },
@@ -715,7 +725,7 @@
       }
     },
     {
-      "@id": "_:autos2677",
+      "@id": "_:autos4004",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "title"
@@ -751,7 +761,7 @@
           "@value": "Titel oder akademischer Grad der Person"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-07T21:42:00Z",
         "@type": "xsd:dateTime"
       },
@@ -763,7 +773,7 @@
       }
     },
     {
-      "@id": "_:autos2678",
+      "@id": "_:autos4005",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "firstname"
@@ -799,7 +809,7 @@
           "@value": "Vorname der Person"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-07T21:41:46.46Z",
         "@type": "xsd:dateTime"
       },
@@ -811,7 +821,7 @@
       }
     },
     {
-      "@id": "_:autos2679",
+      "@id": "_:autos4006",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "lastname"
@@ -847,7 +857,7 @@
           "@value": "Nachname der Person"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-07T21:41:55.55Z",
         "@type": "xsd:dateTime"
       },
@@ -863,13 +873,13 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
           "@id": "Actor"
@@ -895,7 +905,7 @@
           "@value": "Eine Organisationseinheit ist Teil einer Unternehmensstruktur. Sie umfasst sowohl Personen als auch untergeordnete Organisationseinheiten."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-08T15:46:42.42Z",
         "@type": "xsd:dateTime"
       },
@@ -926,7 +936,7 @@
           "@value": "Ein Produktionswerk, das Fertigungskapazitäten und Ressourcen bereitstellt und Fertigungsvorgänge ausführt."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-12-24T13:12:03.03Z",
         "@type": "xsd:dateTime"
       },
@@ -942,22 +952,22 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2688"
+          "@id": "_:autos4015"
         },
         {
-          "@id": "_:autos2689"
+          "@id": "_:autos4016"
         },
         {
           "@id": "cas:Entity"
@@ -973,7 +983,7 @@
           "@value": "Ereignis"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-06T18:40:03.03Z",
         "@type": "xsd:dateTime"
       },
@@ -982,7 +992,7 @@
       }
     },
     {
-      "@id": "_:autos2688",
+      "@id": "_:autos4015",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/startDateTime"
@@ -996,7 +1006,7 @@
       }
     },
     {
-      "@id": "_:autos2689",
+      "@id": "_:autos4016",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/endDateTime"
@@ -1032,7 +1042,7 @@
           "@value": "Eine Aufgabe ist eine definierte Handlung, die einer Person oder Organisation zugewiesen wird."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-06T18:40:24.24Z",
         "@type": "xsd:dateTime"
       },
@@ -1048,7 +1058,7 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2706"
+          "@id": "_:autos4033"
         },
         {
           "@id": "Task"
@@ -1074,7 +1084,7 @@
           "@value": "Repräsentiert ein Projekt oder Teilprojekt"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-03-19T00:51:47.47Z",
         "@type": "xsd:dateTime"
       },
@@ -1083,7 +1093,7 @@
       }
     },
     {
-      "@id": "_:autos2706",
+      "@id": "_:autos4033",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "costCenter"
@@ -1119,7 +1129,7 @@
           "@value": "Kostenstelle des Projekts"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-03T13:22:22.22Z",
         "@type": "xsd:dateTime"
       },
@@ -1135,25 +1145,25 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2707"
+          "@id": "_:autos4034"
         },
         {
-          "@id": "_:autos2708"
+          "@id": "_:autos4035"
         },
         {
-          "@id": "_:autos2709"
+          "@id": "_:autos4036"
         },
         {
-          "@id": "_:autos2710"
+          "@id": "_:autos4037"
         },
         {
           "@id": "cas:Entity"
@@ -1169,7 +1179,7 @@
           "@value": "Ort"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T17:55:56.56Z",
         "@type": "xsd:dateTime"
       },
@@ -1178,7 +1188,7 @@
       }
     },
     {
-      "@id": "_:autos2707",
+      "@id": "_:autos4034",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "street"
@@ -1214,7 +1224,7 @@
           "@value": "Straße des Akteurs"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-03-21T18:31:50.5Z",
         "@type": "xsd:dateTime"
       },
@@ -1226,7 +1236,7 @@
       }
     },
     {
-      "@id": "_:autos2708",
+      "@id": "_:autos4035",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "zipCode"
@@ -1262,7 +1272,7 @@
           "@value": "Postleitzahl des Akteurs"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-03-21T18:31:59.59Z",
         "@type": "xsd:dateTime"
       },
@@ -1274,7 +1284,7 @@
       }
     },
     {
-      "@id": "_:autos2709",
+      "@id": "_:autos4036",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "city"
@@ -1310,7 +1320,7 @@
           "@value": "Ort des Akteurs"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-03-21T18:32:07.07Z",
         "@type": "xsd:dateTime"
       },
@@ -1322,7 +1332,7 @@
       }
     },
     {
-      "@id": "_:autos2710",
+      "@id": "_:autos4037",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "country"
@@ -1358,7 +1368,7 @@
           "@value": "Land des Akteurs"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-03-21T18:32:16.16Z",
         "@type": "xsd:dateTime"
       },
@@ -1374,10 +1384,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2659"
+          "@id": "_:autos3986"
         },
         {
-          "@id": "_:autos2661"
+          "@id": "_:autos3988"
         },
         {
           "@id": "cas:Relationship"
@@ -1403,13 +1413,13 @@
           "@value": "Übergeordnetes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos2659",
+      "@id": "_:autos3986",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1423,7 +1433,7 @@
       }
     },
     {
-      "@id": "_:autos2661",
+      "@id": "_:autos3988",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1441,10 +1451,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2663"
+          "@id": "_:autos3990"
         },
         {
-          "@id": "_:autos2665"
+          "@id": "_:autos3992"
         },
         {
           "@id": "cas:Relationship"
@@ -1470,13 +1480,13 @@
           "@value": "Kontext-Element der Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos2663",
+      "@id": "_:autos3990",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1490,7 +1500,7 @@
       }
     },
     {
-      "@id": "_:autos2665",
+      "@id": "_:autos3992",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1508,10 +1518,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2667"
+          "@id": "_:autos3994"
         },
         {
-          "@id": "_:autos2669"
+          "@id": "_:autos3996"
         },
         {
           "@id": "cas:Relationship"
@@ -1537,13 +1547,13 @@
           "@value": "Verallgemeinertes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-27T18:15:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos2667",
+      "@id": "_:autos3994",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1557,7 +1567,7 @@
       }
     },
     {
-      "@id": "_:autos2669",
+      "@id": "_:autos3996",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1575,10 +1585,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2673"
+          "@id": "_:autos4000"
         },
         {
-          "@id": "_:autos2675"
+          "@id": "_:autos4002"
         },
         {
           "@id": "cas:Relationship"
@@ -1604,13 +1614,13 @@
           "@value": "Ort, an dem sich dieses Element befindet"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-12-03T13:42:26.26Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos2673",
+      "@id": "_:autos4000",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1624,7 +1634,7 @@
       }
     },
     {
-      "@id": "_:autos2675",
+      "@id": "_:autos4002",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1642,10 +1652,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2680"
+          "@id": "_:autos4007"
         },
         {
-          "@id": "_:autos2682"
+          "@id": "_:autos4009"
         },
         {
           "@id": "cas:Relationship"
@@ -1671,13 +1681,13 @@
           "@value": "Übergeordnete Organisationseinheit"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-28T11:33:03.03Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos2680",
+      "@id": "_:autos4007",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1691,7 +1701,7 @@
       }
     },
     {
-      "@id": "_:autos2682",
+      "@id": "_:autos4009",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1709,10 +1719,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2684"
+          "@id": "_:autos4011"
         },
         {
-          "@id": "_:autos2686"
+          "@id": "_:autos4013"
         },
         {
           "@id": "cas:Relationship"
@@ -1738,13 +1748,13 @@
           "@value": "Übergeordnetes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos2684",
+      "@id": "_:autos4011",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1758,7 +1768,7 @@
       }
     },
     {
-      "@id": "_:autos2686",
+      "@id": "_:autos4013",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1776,10 +1786,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2690"
+          "@id": "_:autos4017"
         },
         {
-          "@id": "_:autos2692"
+          "@id": "_:autos4019"
         },
         {
           "@id": "cas:Relationship"
@@ -1805,13 +1815,13 @@
           "@value": "Übergeordnetes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos2690",
+      "@id": "_:autos4017",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1825,7 +1835,7 @@
       }
     },
     {
-      "@id": "_:autos2692",
+      "@id": "_:autos4019",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1843,10 +1853,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2694"
+          "@id": "_:autos4021"
         },
         {
-          "@id": "_:autos2696"
+          "@id": "_:autos4023"
         },
         {
           "@id": "cas:Relationship"
@@ -1872,13 +1882,13 @@
           "@value": "Ort, an dem sich dieses Element befindet"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-12-03T13:42:26.26Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos2694",
+      "@id": "_:autos4021",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1892,7 +1902,7 @@
       }
     },
     {
-      "@id": "_:autos2696",
+      "@id": "_:autos4023",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1910,10 +1920,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2698"
+          "@id": "_:autos4025"
         },
         {
-          "@id": "_:autos2700"
+          "@id": "_:autos4027"
         },
         {
           "@id": "cas:Relationship"
@@ -1939,13 +1949,13 @@
           "@value": "Akteur, dem dieses Element gehört"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-12-28T22:21:40.4Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos2698",
+      "@id": "_:autos4025",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1959,7 +1969,7 @@
       }
     },
     {
-      "@id": "_:autos2700",
+      "@id": "_:autos4027",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1977,10 +1987,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2702"
+          "@id": "_:autos4029"
         },
         {
-          "@id": "_:autos2704"
+          "@id": "_:autos4031"
         },
         {
           "@id": "cas:Relationship"
@@ -2006,13 +2016,13 @@
           "@value": "Die Person, die dieses Element erstellt hat"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-26T07:06:38.38Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos2702",
+      "@id": "_:autos4029",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2026,7 +2036,7 @@
       }
     },
     {
-      "@id": "_:autos2704",
+      "@id": "_:autos4031",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2044,10 +2054,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2711"
+          "@id": "_:autos4038"
         },
         {
-          "@id": "_:autos2713"
+          "@id": "_:autos4040"
         },
         {
           "@id": "cas:Relationship"
@@ -2073,13 +2083,13 @@
           "@value": "Übergeordnetes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos2711",
+      "@id": "_:autos4038",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2093,7 +2103,7 @@
       }
     },
     {
-      "@id": "_:autos2713",
+      "@id": "_:autos4040",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"

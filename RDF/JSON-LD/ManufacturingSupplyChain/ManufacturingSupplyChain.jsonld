@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "cas-man": "https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/",
     "cas-proc": "https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/",
@@ -40,6 +41,9 @@
           "@id": "cmns-dsg:"
         },
         {
+          "@id": "cmns-col:"
+        },
+        {
           "@id": "cmns-cls:"
         },
         {
@@ -52,14 +56,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -87,6 +91,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -109,6 +116,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -449,7 +459,7 @@
       "rdfs:subClassOf": {
         "@id": "cas:EntityGroup"
       },
-      "dcterms:hasPart": [
+      "cmns-col:hasPart": [
         {
           "@id": "cas-proc:ManufacturingOperation"
         },
@@ -487,7 +497,7 @@
           "@value": "Steht für alle Arten von Werkzeugen und Ausrüstungen, die zur Herstellung von Teilen und zum Zusammenbau des Produkts verwendet werden."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-28T17:17:27.27Z",
         "@type": "xsd:dateTime"
       },
@@ -503,22 +513,22 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2688"
+          "@id": "_:autos4015"
         },
         {
-          "@id": "_:autos2689"
+          "@id": "_:autos4016"
         },
         {
           "@id": "cas:Entity"
@@ -544,7 +554,7 @@
           "@value": "Legt fest, welche Verifizierungs- und Validierungsmaßnahmen von der Produktentwicklung über den Hochlauf bis zur Serienproduktion verwendet werden."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-07-28T22:15:05.05Z",
         "@type": "xsd:dateTime"
       },
@@ -553,7 +563,7 @@
       }
     },
     {
-      "@id": "_:autos2655",
+      "@id": "_:autos3982",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier"
@@ -567,7 +577,7 @@
       }
     },
     {
-      "@id": "_:autos2656",
+      "@id": "_:autos3983",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/number"
@@ -581,7 +591,7 @@
       }
     },
     {
-      "@id": "_:autos2657",
+      "@id": "_:autos3984",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/title"
@@ -595,7 +605,7 @@
       }
     },
     {
-      "@id": "_:autos2658",
+      "@id": "_:autos3985",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/description"
@@ -609,7 +619,7 @@
       }
     },
     {
-      "@id": "_:autos2688",
+      "@id": "_:autos4015",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/startDateTime"
@@ -623,7 +633,7 @@
       }
     },
     {
-      "@id": "_:autos2689",
+      "@id": "_:autos4016",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/endDateTime"

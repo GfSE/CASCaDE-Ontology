@@ -13,10 +13,11 @@
 	<!ENTITY quantitykind 'http://qudt.org/vocab/quantitykind/'>
 	<!ENTITY cas-act 'https://www.omg.org/spec/CASCaRA/activities/'>
 	<!ENTITY cmns-av 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'>
-	<!ENTITY cmns-id 'https://www.omg.org/spec/Commons/Identifiers'>
-	<!ENTITY cmns-dsg 'https://www.omg.org/spec/Commons/Designators'>
-	<!ENTITY cmns-cls 'https://www.omg.org/spec/Commons/Classifiers'>
-	<!ENTITY cmns-loc 'https://www.omg.org/spec/Commons/Locations'>
+	<!ENTITY cmns-id 'https://www.omg.org/spec/Commons/Identifiers/'>
+	<!ENTITY cmns-dsg 'https://www.omg.org/spec/Commons/Designators/'>
+	<!ENTITY cmns-col 'https://www.omg.org/spec/Commons/Collections/'>
+	<!ENTITY cmns-cls 'https://www.omg.org/spec/Commons/Classifiers/'>
+	<!ENTITY cmns-loc 'https://www.omg.org/spec/Commons/Locations/'>
 	<!ENTITY cas-pro 'https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/'>
 	<!ENTITY cas-con 'https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ConceptDefinition/'>
 	<!ENTITY cas-org 'https://www.omg.org/spec/CASCaRA/ontology/Organization/'>
@@ -33,141 +34,144 @@
 	<!ENTITY cas-man 'https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/'>
 	<!ENTITY cas-op 'https://www.omg.org/spec/CASCaRA/ontology/Operation/'>
 ]>
-<rdf:RDF xml:base="https://www.omg.org/spec/CASCaRA/activities/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:cas="https://www.omg.org/spec/CASCaRA/metamodel/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:qudt="http://qudt.org/schema/qudt/" xmlns:unit="http://qudt.org/vocab/unit/" xmlns:quantitykind="http://qudt.org/vocab/quantitykind/" xmlns:cas-act="https://www.omg.org/spec/CASCaRA/activities/" xmlns:cmns-av="https://www.omg.org/spec/Commons/AnnotationVocabulary/" xmlns:cmns-id="https://www.omg.org/spec/Commons/Identifiers" xmlns:cmns-dsg="https://www.omg.org/spec/Commons/Designators" xmlns:cmns-cls="https://www.omg.org/spec/Commons/Classifiers" xmlns:cmns-loc="https://www.omg.org/spec/Commons/Locations" xmlns="https://www.omg.org/spec/CASCaRA/ontology/" xmlns:cas-pro="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/" xmlns:cas-con="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ConceptDefinition/" xmlns:cas-org="https://www.omg.org/spec/CASCaRA/ontology/Organization/" xmlns:cas-arch="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/" xmlns:cas-sys="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/" xmlns:cas-mech="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/" xmlns:cas-fld="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/" xmlns:cas-proc="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/" xmlns:cas-ctx="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/" xmlns:cas-ee="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/" xmlns:cas-sw="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/" xmlns:cas-ver="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/VerificationValidationUsingSimulation/" xmlns:cas-val="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/" xmlns:cas-man="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/" xmlns:cas-op="https://www.omg.org/spec/CASCaRA/ontology/Operation/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<rdf:RDF xml:base="https://www.omg.org/spec/CASCaRA/activities/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:cas="https://www.omg.org/spec/CASCaRA/metamodel/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:qudt="http://qudt.org/schema/qudt/" xmlns:unit="http://qudt.org/vocab/unit/" xmlns:quantitykind="http://qudt.org/vocab/quantitykind/" xmlns:cas-act="https://www.omg.org/spec/CASCaRA/activities/" xmlns:cmns-av="https://www.omg.org/spec/Commons/AnnotationVocabulary/" xmlns:cmns-id="https://www.omg.org/spec/Commons/Identifiers/" xmlns:cmns-dsg="https://www.omg.org/spec/Commons/Designators/" xmlns:cmns-col="https://www.omg.org/spec/Commons/Collections/" xmlns:cmns-cls="https://www.omg.org/spec/Commons/Classifiers/" xmlns:cmns-loc="https://www.omg.org/spec/Commons/Locations/" xmlns="https://www.omg.org/spec/CASCaRA/ontology/" xmlns:cas-pro="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/" xmlns:cas-con="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ConceptDefinition/" xmlns:cas-org="https://www.omg.org/spec/CASCaRA/ontology/Organization/" xmlns:cas-arch="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/" xmlns:cas-sys="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/" xmlns:cas-mech="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/" xmlns:cas-fld="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/" xmlns:cas-proc="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/" xmlns:cas-ctx="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/" xmlns:cas-ee="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/" xmlns:cas-sw="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/" xmlns:cas-ver="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/VerificationValidationUsingSimulation/" xmlns:cas-val="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/" xmlns:cas-man="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/" xmlns:cas-op="https://www.omg.org/spec/CASCaRA/ontology/Operation/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <owl:Ontology rdf:about="https://www.omg.org/spec/CASCaRA/activities/">
-    <ns0:abstract xmlns:ns0="dcterms:">The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\nNote that this version of the ontology is in development and may be subject to modifications without notice.</ns0:abstract>
-    <ns1:created xmlns:ns1="dcterms:">2026-12-03T19:29:26.26Z</ns1:created>
-    <ns2:title xmlns:ns2="dcterms:">CASCaRA Process Ontology</ns2:title>
-    <dcterms:contributor>Alvarez Rodriguez, José Maria, UC3 Madrid</dcterms:contributor>
-    <dcterms:contributor>Arslan, Serkan, INOMIC Solutions GmbH</dcterms:contributor>
-    <dcterms:contributor>Balandi, Oguzhan, T-Systems International GmbH</dcterms:contributor>
-    <dcterms:contributor>Baleani, Massimo, RTX Technologies, Collins Aerospace</dcterms:contributor>
-    <dcterms:contributor>Bassam, Hamza, oose eG</dcterms:contributor>
-    <dcterms:contributor>Beavin, William, The Boeing Company</dcterms:contributor>
-    <dcterms:contributor>Bielert, René, Dr.-Ing. h.c. F. Porsche AG</dcterms:contributor>
-    <dcterms:contributor>Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE</dcterms:contributor>
-    <dcterms:contributor>Bosse, Rolf, Mercedes-Benz AG</dcterms:contributor>
-    <dcterms:contributor>Burkhart, Roger, Thematix Partners, LLC</dcterms:contributor>
-    <dcterms:contributor>Delpeuch, Ghislain, SSC Services GmbH</dcterms:contributor>
-    <dcterms:contributor>Dörr, Sebastian, CONWEAVER GmbH</dcterms:contributor>
-    <dcterms:contributor>Engelhardt, Joachim, Sodius Willert</dcterms:contributor>
-    <dcterms:contributor>Esquerra, Fredwilliam, The Boeing Company</dcterms:contributor>
-    <dcterms:contributor>Giese, Sarah, PROSTEP Group, PROSTEP AG</dcterms:contributor>
-    <dcterms:contributor>Gliniorz, Stefan, Robert Bosch GmbH</dcterms:contributor>
-    <dcterms:contributor>Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems</dcterms:contributor>
-    <dcterms:contributor>Grünwald, Dr. Christian, Volkswagen AG</dcterms:contributor>
-    <dcterms:contributor>Haarer, Alexander, TKMS Group, ATLAS Elektronik</dcterms:contributor>
-    <dcterms:contributor>Hahn, Hank, The Boeing Company</dcterms:contributor>
-    <dcterms:contributor>Hall, Kyle, Airbus Operations GmbH</dcterms:contributor>
-    <dcterms:contributor>Harms, Manfred, Manfred Harms Consulting</dcterms:contributor>
-    <dcterms:contributor>Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency</dcterms:contributor>
-    <dcterms:contributor>Kaufmann, Uwe, ModelAlchemy Consulting</dcterms:contributor>
-    <dcterms:contributor>Kendall, Elisa, Thematix Partners, LLC</dcterms:contributor>
-    <dcterms:contributor>Kiehlmann, Karsten, Aumovio SE</dcterms:contributor>
-    <dcterms:contributor>Kirsch, Michael, :em engineering methods AG</dcterms:contributor>
-    <dcterms:contributor>Kirsch, Michael, PROSTEP Group, PROSTEP AG</dcterms:contributor>
-    <dcterms:contributor>Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen</dcterms:contributor>
-    <dcterms:contributor>Kleiner, Dr.-Ing. Sven, :em engineering methods AG</dcterms:contributor>
-    <dcterms:contributor>Klöppner, Robert, MTU Aero Engines AG</dcterms:contributor>
-    <dcterms:contributor>Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering</dcterms:contributor>
-    <dcterms:contributor>Koethe, Manfred, 88solutions</dcterms:contributor>
-    <dcterms:contributor>Krems, Daniel, AVL List</dcterms:contributor>
-    <dcterms:contributor>Lehnen, Johannes, :em engineering methods AG</dcterms:contributor>
-    <dcterms:contributor>Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group</dcterms:contributor>
-    <dcterms:contributor>Martin, James, Anark Corporation Inc.</dcterms:contributor>
-    <dcterms:contributor>Marvin, Joe, PSG Prime Solutions Group</dcterms:contributor>
-    <dcterms:contributor>Mendo, Juan Carlos, The Boeing Company</dcterms:contributor>
-    <dcterms:contributor>Meyer, Nico, Volkswagen AG</dcterms:contributor>
-    <dcterms:contributor>Mogo Nem, Dr. Fabrice, :em engineering methods AG</dcterms:contributor>
-    <dcterms:contributor>Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
-    <dcterms:contributor>Moreland, Clarence Moe, Modern Technology Solutions, Inc.</dcterms:contributor>
-    <dcterms:contributor>Mueller, Andreas, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
-    <dcterms:contributor>Nielsen, Johan, ELYSIUM Inc.</dcterms:contributor>
-    <dcterms:contributor>Noguchi, Ryan, Aerospace Corp.</dcterms:contributor>
-    <dcterms:contributor>Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE</dcterms:contributor>
-    <dcterms:contributor>Rieger, Dr. Viola, Infineon Technologies AG</dcterms:contributor>
-    <dcterms:contributor>Rivett, Pete, Intuitive Technology Partners, Inc.</dcterms:contributor>
-    <dcterms:contributor>Sauvage, Michel, Airbus Operations GmbH</dcterms:contributor>
-    <dcterms:contributor>Schmied, Torsten, PROSTEP Group, PROSTEP AG</dcterms:contributor>
-    <dcterms:contributor>Schopper, Dominik, Mercedes-Benz AG</dcterms:contributor>
-    <dcterms:contributor>Spreier, Phil, ELYSIUM Inc.</dcterms:contributor>
-    <dcterms:contributor>Stoib, Martin, Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG</dcterms:contributor>
-    <dcterms:contributor>Stürken, Dr. Momme, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
-    <dcterms:contributor>Tazir, Nora, prostep ivip Association</dcterms:contributor>
-    <dcterms:contributor>Tonelli, Cecilia, RTX Technologies, Collins Aerospace</dcterms:contributor>
-    <dcterms:contributor>von Dungern, Dr. Oskar, enso managers GmbH</dcterms:contributor>
-    <dcterms:contributor>von Holst, Dr.-Ing. Christian, John Deere GmbH &amp; Co KG</dcterms:contributor>
-    <dcterms:contributor>Weilkiens, Tim, oose eG</dcterms:contributor>
-    <dcterms:contributor>Weimer, Henrik, Airbus Operations GmbH</dcterms:contributor>
-    <dcterms:contributor>Williams, Mark, INCOSE</dcterms:contributor>
-    <dcterms:license>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
-https://opensource.org/licenses/MIT</dcterms:license>
+    <ns0:copyright xmlns:ns0="cmns-av:">Copyright (c) 2019-2020 Airbus Operations GmbH</ns0:copyright>
+    <ns1:copyright xmlns:ns1="cmns-av:">Copyright (c) 2019-2020 SSC Services GmbH</ns1:copyright>
+    <ns2:copyright xmlns:ns2="cmns-av:">Copyright (c) 2019-2021 Fraunhofer IESE</ns2:copyright>
+    <ns3:copyright xmlns:ns3="cmns-av:">Copyright (c) 2019-2021 Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG</ns3:copyright>
+    <ns4:copyright xmlns:ns4="cmns-av:">Copyright (c) 2019-2022 CONWEAVER GmbH</ns4:copyright>
+    <ns5:copyright xmlns:ns5="cmns-av:">Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG</ns5:copyright>
+    <ns6:copyright xmlns:ns6="cmns-av:">Copyright (c) 2019-2024 Schaeffler Technologies AG &amp; Co. KG</ns6:copyright>
+    <ns7:copyright xmlns:ns7="cmns-av:">Copyright (c) 2019-2026 :em engineering methods AG</ns7:copyright>
+    <ns8:copyright xmlns:ns8="cmns-av:">Copyright (c) 2019-2026 Anark Corporation Inc.</ns8:copyright>
+    <ns9:copyright xmlns:ns9="cmns-av:">Copyright (c) 2019-2026 AVL List</ns9:copyright>
+    <ns10:copyright xmlns:ns10="cmns-av:">Copyright (c) 2019-2026 ELYSIUM Inc.</ns10:copyright>
+    <ns11:copyright xmlns:ns11="cmns-av:">Copyright (c) 2019-2026 Mercedes-Benz AG</ns11:copyright>
+    <ns12:copyright xmlns:ns12="cmns-av:">Copyright (c) 2019-2026 PROSTEP AG</ns12:copyright>
+    <ns13:copyright xmlns:ns13="cmns-av:">Copyright (c) 2019-2026 ZF Friedrichshafen</ns13:copyright>
+    <ns14:copyright xmlns:ns14="cmns-av:">Copyright (c) 2021-2024 John Deere GmbH &amp; Co KG</ns14:copyright>
+    <ns15:copyright xmlns:ns15="cmns-av:">Copyright (c) 2022-2026 Robert Bosch GmbH</ns15:copyright>
+    <ns16:copyright xmlns:ns16="cmns-av:">Copyright (c) 2022-2026 The Boeing Company</ns16:copyright>
+    <ns17:copyright xmlns:ns17="cmns-av:">Copyright (c) 2022-2026 Volkswagen AG</ns17:copyright>
+    <ns18:copyright xmlns:ns18="cmns-av:">Copyright (c) 2024-2025 Object Management Group, Inc.</ns18:copyright>
+    <ns19:copyright xmlns:ns19="cmns-av:">Copyright (c) 2024-2025 PDES, Inc.</ns19:copyright>
+    <ns20:copyright xmlns:ns20="cmns-av:">Copyright (c) 2024-2026 :em engineering methods AG</ns20:copyright>
+    <ns21:copyright xmlns:ns21="cmns-av:">Copyright (c) 2024-2026 88solutions</ns21:copyright>
+    <ns22:copyright xmlns:ns22="cmns-av:">Copyright (c) 2024-2026 Aerospace Corp.</ns22:copyright>
+    <ns23:copyright xmlns:ns23="cmns-av:">Copyright (c) 2024-2026 Airbus Operations GmbH</ns23:copyright>
+    <ns24:copyright xmlns:ns24="cmns-av:">Copyright (c) 2024-2026 ATLAS Elektronik</ns24:copyright>
+    <ns25:copyright xmlns:ns25="cmns-av:">Copyright (c) 2024-2026 Collins Aerospace</ns25:copyright>
+    <ns26:copyright xmlns:ns26="cmns-av:">Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems</ns26:copyright>
+    <ns27:copyright xmlns:ns27="cmns-av:">Copyright (c) 2024-2026 enso managers GmbH</ns27:copyright>
+    <ns28:copyright xmlns:ns28="cmns-av:">Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering</ns28:copyright>
+    <ns29:copyright xmlns:ns29="cmns-av:">Copyright (c) 2024-2026 INCOSE</ns29:copyright>
+    <ns30:copyright xmlns:ns30="cmns-av:">Copyright (c) 2024-2026 INOMIC Solutions GmbH</ns30:copyright>
+    <ns31:copyright xmlns:ns31="cmns-av:">Copyright (c) 2024-2026 Intuitive Technology Partners, Inc.</ns31:copyright>
+    <ns32:copyright xmlns:ns32="cmns-av:">Copyright (c) 2024-2026 Manfred Harms Consulting</ns32:copyright>
+    <ns33:copyright xmlns:ns33="cmns-av:">Copyright (c) 2024-2026 ModelAlchemy Consulting</ns33:copyright>
+    <ns34:copyright xmlns:ns34="cmns-av:">Copyright (c) 2024-2026 Modern Technology Solutions, Inc.</ns34:copyright>
+    <ns35:copyright xmlns:ns35="cmns-av:">Copyright (c) 2024-2026 MTU Aero Engines AG</ns35:copyright>
+    <ns36:copyright xmlns:ns36="cmns-av:">Copyright (c) 2024-2026 oose eG</ns36:copyright>
+    <ns37:copyright xmlns:ns37="cmns-av:">Copyright (c) 2024-2026 Product and Systems Engineering Group</ns37:copyright>
+    <ns38:copyright xmlns:ns38="cmns-av:">Copyright (c) 2024-2026 PROSTEP AG</ns38:copyright>
+    <ns39:copyright xmlns:ns39="cmns-av:">Copyright (c) 2024-2026 prostep ivip Association</ns39:copyright>
+    <ns40:copyright xmlns:ns40="cmns-av:">Copyright (c) 2024-2026 PSG Prime Solutions Group</ns40:copyright>
+    <ns41:copyright xmlns:ns41="cmns-av:">Copyright (c) 2024-2026 Schaeffler Technologies AG &amp; Co. KG</ns41:copyright>
+    <ns42:copyright xmlns:ns42="cmns-av:">Copyright (c) 2024-2026 The Boeing Company</ns42:copyright>
+    <ns43:copyright xmlns:ns43="cmns-av:">Copyright (c) 2024-2026 Thematix Partners, LLC</ns43:copyright>
+    <ns44:copyright xmlns:ns44="cmns-av:">Copyright (c) 2024-2026 TU Hamburg-Harburg</ns44:copyright>
+    <ns45:copyright xmlns:ns45="cmns-av:">Copyright (c) 2024-2026 UC3 Madrid</ns45:copyright>
+    <ns46:copyright xmlns:ns46="cmns-av:">Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie</ns46:copyright>
+    <ns47:copyright xmlns:ns47="cmns-av:">Copyright (c) 2025-2026 Collins Aerospace</ns47:copyright>
+    <ns48:copyright xmlns:ns48="cmns-av:">Copyright (c) 2025-2026 INOMIC Solutions GmbH</ns48:copyright>
+    <ns49:copyright xmlns:ns49="cmns-av:">Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency</ns49:copyright>
+    <ns50:copyright xmlns:ns50="cmns-av:">Copyright (c) 2025-2026 Sodius Willert</ns50:copyright>
+    <ns51:copyright xmlns:ns51="cmns-av:">Copyright (c) 2026-2026 Aumovio SE</ns51:copyright>
+    <ns52:copyright xmlns:ns52="cmns-av:">Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association</ns52:copyright>
+    <ns53:copyright xmlns:ns53="cmns-av:">Copyright (c) 2026-2026 Infineon Technologies AG</ns53:copyright>
+    <ns54:copyright xmlns:ns54="cmns-av:">Copyright (c) 2026-2026 T-Systems International GmbH</ns54:copyright>
+    <ns55:created xmlns:ns55="dc:">2026-12-03T20:55:31.31Z</ns55:created>
+    <ns56:title xmlns:ns56="dc:">CASCaRA Process Ontology</ns56:title>
+    <ns57:contributor xmlns:ns57="dcterms:">Alvarez Rodriguez, José Maria, UC3 Madrid</ns57:contributor>
+    <ns58:contributor xmlns:ns58="dcterms:">Arslan, Serkan, INOMIC Solutions GmbH</ns58:contributor>
+    <ns59:contributor xmlns:ns59="dcterms:">Balandi, Oguzhan, T-Systems International GmbH</ns59:contributor>
+    <ns60:contributor xmlns:ns60="dcterms:">Baleani, Massimo, RTX Technologies, Collins Aerospace</ns60:contributor>
+    <ns61:contributor xmlns:ns61="dcterms:">Bassam, Hamza, oose eG</ns61:contributor>
+    <ns62:contributor xmlns:ns62="dcterms:">Beavin, William, The Boeing Company</ns62:contributor>
+    <ns63:contributor xmlns:ns63="dcterms:">Bielert, René, Dr.-Ing. h.c. F. Porsche AG</ns63:contributor>
+    <ns64:contributor xmlns:ns64="dcterms:">Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE</ns64:contributor>
+    <ns65:contributor xmlns:ns65="dcterms:">Bosse, Rolf, Mercedes-Benz AG</ns65:contributor>
+    <ns66:contributor xmlns:ns66="dcterms:">Burkhart, Roger, Thematix Partners, LLC</ns66:contributor>
+    <ns67:contributor xmlns:ns67="dcterms:">Delpeuch, Ghislain, SSC Services GmbH</ns67:contributor>
+    <ns68:contributor xmlns:ns68="dcterms:">Dörr, Sebastian, CONWEAVER GmbH</ns68:contributor>
+    <ns69:contributor xmlns:ns69="dcterms:">Engelhardt, Joachim, Sodius Willert</ns69:contributor>
+    <ns70:contributor xmlns:ns70="dcterms:">Esquerra, Fredwilliam, The Boeing Company</ns70:contributor>
+    <ns71:contributor xmlns:ns71="dcterms:">Giese, Sarah, PROSTEP Group, PROSTEP AG</ns71:contributor>
+    <ns72:contributor xmlns:ns72="dcterms:">Gliniorz, Stefan, Robert Bosch GmbH</ns72:contributor>
+    <ns73:contributor xmlns:ns73="dcterms:">Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems</ns73:contributor>
+    <ns74:contributor xmlns:ns74="dcterms:">Grünwald, Dr. Christian, Volkswagen AG</ns74:contributor>
+    <ns75:contributor xmlns:ns75="dcterms:">Haarer, Alexander, TKMS Group, ATLAS Elektronik</ns75:contributor>
+    <ns76:contributor xmlns:ns76="dcterms:">Hahn, Hank, The Boeing Company</ns76:contributor>
+    <ns77:contributor xmlns:ns77="dcterms:">Hall, Kyle, Airbus Operations GmbH</ns77:contributor>
+    <ns78:contributor xmlns:ns78="dcterms:">Harms, Manfred, Manfred Harms Consulting</ns78:contributor>
+    <ns79:contributor xmlns:ns79="dcterms:">Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency</ns79:contributor>
+    <ns80:contributor xmlns:ns80="dcterms:">Kaufmann, Uwe, ModelAlchemy Consulting</ns80:contributor>
+    <ns81:contributor xmlns:ns81="dcterms:">Kendall, Elisa, Thematix Partners, LLC</ns81:contributor>
+    <ns82:contributor xmlns:ns82="dcterms:">Kiehlmann, Karsten, Aumovio SE</ns82:contributor>
+    <ns83:contributor xmlns:ns83="dcterms:">Kirsch, Michael, :em engineering methods AG</ns83:contributor>
+    <ns84:contributor xmlns:ns84="dcterms:">Kirsch, Michael, PROSTEP Group, PROSTEP AG</ns84:contributor>
+    <ns85:contributor xmlns:ns85="dcterms:">Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen</ns85:contributor>
+    <ns86:contributor xmlns:ns86="dcterms:">Kleiner, Dr.-Ing. Sven, :em engineering methods AG</ns86:contributor>
+    <ns87:contributor xmlns:ns87="dcterms:">Klöppner, Robert, MTU Aero Engines AG</ns87:contributor>
+    <ns88:contributor xmlns:ns88="dcterms:">Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering</ns88:contributor>
+    <ns89:contributor xmlns:ns89="dcterms:">Koethe, Manfred, 88solutions</ns89:contributor>
+    <ns90:contributor xmlns:ns90="dcterms:">Krems, Daniel, AVL List</ns90:contributor>
+    <ns91:contributor xmlns:ns91="dcterms:">Lehnen, Johannes, :em engineering methods AG</ns91:contributor>
+    <ns92:contributor xmlns:ns92="dcterms:">Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group</ns92:contributor>
+    <ns93:contributor xmlns:ns93="dcterms:">Martin, James, Anark Corporation Inc.</ns93:contributor>
+    <ns94:contributor xmlns:ns94="dcterms:">Marvin, Joe, PSG Prime Solutions Group</ns94:contributor>
+    <ns95:contributor xmlns:ns95="dcterms:">Mendo, Juan Carlos, The Boeing Company</ns95:contributor>
+    <ns96:contributor xmlns:ns96="dcterms:">Meyer, Nico, Volkswagen AG</ns96:contributor>
+    <ns97:contributor xmlns:ns97="dcterms:">Mogo Nem, Dr. Fabrice, :em engineering methods AG</ns97:contributor>
+    <ns98:contributor xmlns:ns98="dcterms:">Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG &amp; Co. KG</ns98:contributor>
+    <ns99:contributor xmlns:ns99="dcterms:">Moreland, Clarence Moe, Modern Technology Solutions, Inc.</ns99:contributor>
+    <ns100:contributor xmlns:ns100="dcterms:">Mueller, Andreas, Schaeffler Technologies AG &amp; Co. KG</ns100:contributor>
+    <ns101:contributor xmlns:ns101="dcterms:">Nielsen, Johan, ELYSIUM Inc.</ns101:contributor>
+    <ns102:contributor xmlns:ns102="dcterms:">Noguchi, Ryan, Aerospace Corp.</ns102:contributor>
+    <ns103:contributor xmlns:ns103="dcterms:">Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE</ns103:contributor>
+    <ns104:contributor xmlns:ns104="dcterms:">Rieger, Dr. Viola, Infineon Technologies AG</ns104:contributor>
+    <ns105:contributor xmlns:ns105="dcterms:">Rivett, Pete, Intuitive Technology Partners, Inc.</ns105:contributor>
+    <ns106:contributor xmlns:ns106="dcterms:">Sauvage, Michel, Airbus Operations GmbH</ns106:contributor>
+    <ns107:contributor xmlns:ns107="dcterms:">Schmied, Torsten, PROSTEP Group, PROSTEP AG</ns107:contributor>
+    <ns108:contributor xmlns:ns108="dcterms:">Schopper, Dominik, Mercedes-Benz AG</ns108:contributor>
+    <ns109:contributor xmlns:ns109="dcterms:">Spreier, Phil, ELYSIUM Inc.</ns109:contributor>
+    <ns110:contributor xmlns:ns110="dcterms:">Stoib, Martin, Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG</ns110:contributor>
+    <ns111:contributor xmlns:ns111="dcterms:">Stürken, Dr. Momme, Schaeffler Technologies AG &amp; Co. KG</ns111:contributor>
+    <ns112:contributor xmlns:ns112="dcterms:">Tazir, Nora, prostep ivip Association</ns112:contributor>
+    <ns113:contributor xmlns:ns113="dcterms:">Tonelli, Cecilia, RTX Technologies, Collins Aerospace</ns113:contributor>
+    <ns114:contributor xmlns:ns114="dcterms:">von Dungern, Dr. Oskar, enso managers GmbH</ns114:contributor>
+    <ns115:contributor xmlns:ns115="dcterms:">von Holst, Dr.-Ing. Christian, John Deere GmbH &amp; Co KG</ns115:contributor>
+    <ns116:contributor xmlns:ns116="dcterms:">Weilkiens, Tim, oose eG</ns116:contributor>
+    <ns117:contributor xmlns:ns117="dcterms:">Weimer, Henrik, Airbus Operations GmbH</ns117:contributor>
+    <ns118:contributor xmlns:ns118="dcterms:">Williams, Mark, INCOSE</ns118:contributor>
+    <ns119:license xmlns:ns119="dcterms:">Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
+https://opensource.org/licenses/MIT</ns119:license>
+    <dcterms:abstract>The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\nNote that this version of the ontology is in development and may be subject to modifications without notice.</dcterms:abstract>
     <rdfs:label>Process Ontology</rdfs:label>
     <owl:imports rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/" />
     <owl:imports rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/" />
     <owl:imports rdf:resource="https://www.omg.org/spec/Commons/AnnotationVocabulary/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Classifiers" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Designators" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Identifiers" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Locations" />
+    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Classifiers/" />
+    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Collections/" />
+    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Designators/" />
+    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Identifiers/" />
+    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Locations/" />
     <owl:versionIRI rdf:resource="https://www.omg.org/spec/CASCaRA/activities/20261201" />
     <owl:versionInfo>20261201</owl:versionInfo>
-    <cmns-av:copyright>Copyright (c) 2019-2020 Airbus Operations GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2020 SSC Services GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2021 Fraunhofer IESE</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2021 Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2022 CONWEAVER GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2024 Schaeffler Technologies AG &amp; Co. KG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 :em engineering methods AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 Anark Corporation Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 AVL List</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 ELYSIUM Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 Mercedes-Benz AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 PROSTEP AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 ZF Friedrichshafen</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2021-2024 John Deere GmbH &amp; Co KG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2022-2026 Robert Bosch GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2022-2026 The Boeing Company</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2022-2026 Volkswagen AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2025 PDES, Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 :em engineering methods AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 88solutions</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Aerospace Corp.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Airbus Operations GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 ATLAS Elektronik</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Collins Aerospace</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 enso managers GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 INCOSE</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 INOMIC Solutions GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Intuitive Technology Partners, Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Manfred Harms Consulting</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 ModelAlchemy Consulting</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Modern Technology Solutions, Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 MTU Aero Engines AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 oose eG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Product and Systems Engineering Group</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 PROSTEP AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 prostep ivip Association</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 PSG Prime Solutions Group</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Schaeffler Technologies AG &amp; Co. KG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 The Boeing Company</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Thematix Partners, LLC</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 TU Hamburg-Harburg</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 UC3 Madrid</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2025-2026 Collins Aerospace</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2025-2026 INOMIC Solutions GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2025-2026 Sodius Willert</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2026-2026 Aumovio SE</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2026-2026 Infineon Technologies AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2026-2026 T-Systems International GmbH</cmns-av:copyright>
   </owl:Ontology>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/AnalyzeDesignFailureModesAndEffectsDFmea">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-07T16:04:07.07Z</dcterms:modified>
+    <ns120:modified xmlns:ns120="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-07T16:04:07.07Z</ns120:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Analyze design failure modes and effects (D-FMEA)</rdfs:label>
     <rdfs:label xml:lang="de">Fehlermöglichkeiten und -einfluss analysieren (D-FMEA)</rdfs:label>
@@ -175,7 +179,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <skos:definition xml:lang="en">Design Failure Modes and Effects Analysis (D-FMEA) is performed to systematically identify and evaluate potential failure modes in a product design before implementation. It assesses the impact, causes, and likelihood of failures, enabling teams to prioritize risks and define corrective actions early in the development process. This proactive approach improves product reliability, safety, and overall design quality while reducing development costs and rework.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/AssessFunctionalSafety">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-07T16:03:47.47Z</dcterms:modified>
+    <ns121:modified xmlns:ns121="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-07T16:03:47.47Z</ns121:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Assess functional safety</rdfs:label>
     <rdfs:label xml:lang="de">Funktionale Sicherheit bewerten</rdfs:label>
@@ -183,7 +187,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <skos:definition xml:lang="en">A Functional Safety Assessment (FSA) is conducted to independently evaluate whether a product, system, or process complies with applicable functional safety standards and safety requirements throughout its lifecycle. The assessment verifies the effectiveness of safety activities, identifies potential gaps, and provides evidence that safety objectives have been achieved before release or operation. It supports risk reduction and strengthens confidence in the safety integrity of the overall system.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/BusinessOrMissionAnalysis">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-16T13:43:43.43Z</dcterms:modified>
+    <ns122:modified xmlns:ns122="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-16T13:43:43.43Z</ns122:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Business or Mission Analysis</rdfs:label>
     <rdfs:label xml:lang="de">Geschäfts- oder Einsatzanalyse</rdfs:label>
@@ -196,7 +200,7 @@ Also includes the identification of relevant legal requirements as well as custo
 Description based on: https://en.wikipedia.org/wiki/Product_planning</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ConceptDefinition">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-02-18T11:17:54.54Z</dcterms:modified>
+    <ns123:modified xmlns:ns123="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-02-18T11:17:54.54Z</ns123:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Concept definition</rdfs:label>
     <rdfs:label xml:lang="de">Konzeptdefinition</rdfs:label>
@@ -207,7 +211,7 @@ Conceptual design is usually performed at a high abstraction level and low level
 For the Digital Data Package, model-based methods and data for product conceptual design are assumed.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/CostCalculation">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:54:38.38Z</dcterms:modified>
+    <ns124:modified xmlns:ns124="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:54:38.38Z</ns124:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Cost Calculation</rdfs:label>
     <rdfs:label xml:lang="de">Kostenkalkulation</rdfs:label>
@@ -215,7 +219,7 @@ For the Digital Data Package, model-based methods and data for product conceptua
     <skos:definition xml:lang="en">Includes the calculation of product cost using relevant information from product and production specifications, including dimensions, material, mass, geometric &amp; topological complexity, surface finish including paint or coatings.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/DefineProductAssetInstance">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:50.50Z</dcterms:modified>
+    <ns125:modified xmlns:ns125="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:50.50Z</ns125:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Define product asset instance</rdfs:label>
     <rdfs:label xml:lang="de">Produktausprägung definieren</rdfs:label>
@@ -223,7 +227,7 @@ For the Digital Data Package, model-based methods and data for product conceptua
     <skos:definition xml:lang="en">Design of the CU product asset instance, implying the definition of the bill of features: the ultimate goal of this collaboration use case is the specification of the features, selected from the feature catalogue, that define the solution to the specific customer problem within the solution/family portfolio. The bill of feature is basically the set of actual values assigned to the variation point, which fully determine a single specific family instance. Collaboration still happens between product and CU architects, with the former specifying requirements and high level architecture for a specific problem (within their problem domain) and the latter providing a set of potential solutions, all belonging to the same CU family.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/DefineProductAssetInstanceConfigurabilitySpace">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:52.52Z</dcterms:modified>
+    <ns126:modified xmlns:ns126="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:52.52Z</ns126:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Define product asset instance configurability space</rdfs:label>
     <rdfs:label xml:lang="de">Konfigurationsraum der Produktinstanz definieren</rdfs:label>
@@ -231,7 +235,7 @@ For the Digital Data Package, model-based methods and data for product conceptua
     <skos:definition xml:lang="en">Definition of the CU product asset instance configurability space: the objective is to define the set of configuration options that will be made available to the CU end user for each CU instance. Typical options available for CU include clock selection, clock speed, caching and cache policy, protocol for external bus interfaces, general purpose I/O configuration (direction, active etc.) as well as dedicated options for peripherals and co-processors. A key aspect is also the definition of the configuration mechanisms that will be made available to the user including configuration protection features to prevent undesired/unauthorized changes. This is a collaborative efforts involving the same actors as Use Case 1, though driven by different criteria. The CU architect must balance the flexibility provided by configurability options with the added complexity it typically brings in terms of hardware design as well as verification effort. The product owner must balance programming complexity, potential higher cost and lower efficiency, with the capability of having their single CU instance capable of covering a broader problem space.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/DefineProductLine">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:49.49Z</dcterms:modified>
+    <ns127:modified xmlns:ns127="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:49.49Z</ns127:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Define product line</rdfs:label>
     <rdfs:label xml:lang="de">Produktlinie definieren</rdfs:label>
@@ -239,7 +243,7 @@ For the Digital Data Package, model-based methods and data for product conceptua
     <skos:definition xml:lang="en">Definition of the “shared asset supersets” and feature catalog: this is a collaborative effort typically involving the CU architect, customer product owner and possibly supplier tech marketing team. The goal is eventually to define the product family i.e. to identify all the assets and their potential variations that can be used to provide a solution to any given problem within the target problem domain, rather than building for each problem an ad-hoc solution. The problem domain is specified by the customer/product owner, but can be typically expanded by the tech marketing team who captures requirements from other customers and push for alignment with strategic objectives. In defining the product line the CU architect is driven by objectives as costs, reuse, IPs while the product owner wants the product family to allow for a problem solution as close as possible to an “optimal” ad-hoc architecture.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/DefineSystemsArchitecture">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-04T21:45:52.52Z</dcterms:modified>
+    <ns128:modified xmlns:ns128="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-04T21:45:52.52Z</ns128:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Define systems Architecture</rdfs:label>
     <rdfs:label xml:lang="de">Systemarchitektur definieren</rdfs:label>
@@ -247,7 +251,7 @@ For the Digital Data Package, model-based methods and data for product conceptua
     <skos:definition xml:lang="en">Systems architecture refers to the cross-domain definition of functions and logical structures at systems level, that will be pursued in detail by the individual domains mechanical design, electric/electronic design and software design.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/DisassemblyRecycling">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:24:37.37Z</dcterms:modified>
+    <ns129:modified xmlns:ns129="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:24:37.37Z</ns129:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Disassembly &amp; Recycling</rdfs:label>
     <rdfs:label xml:lang="de">Zerlegung &amp; Recycling</rdfs:label>
@@ -255,7 +259,7 @@ For the Digital Data Package, model-based methods and data for product conceptua
     <skos:definition xml:lang="en">Includes all end-of-life activities required to putting a product or its component to recycling.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ElectricalElectronicalDesign">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:44.44Z</dcterms:modified>
+    <ns130:modified xmlns:ns130="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:44.44Z</ns130:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Electrical/Electronical Design</rdfs:label>
     <rdfs:label xml:lang="de">Elektrik-/Elektronikentwicklung</rdfs:label>
@@ -264,7 +268,7 @@ For the Digital Data Package, model-based methods and data for product conceptua
 Electrical/Electronic Design is usually performed using an electrical/electronic CAD system.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ElectricalMechanicalDesignCollaboration">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:42.42Z</dcterms:modified>
+    <ns131:modified xmlns:ns131="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:42.42Z</ns131:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Electrical/Mechanical Design Collaboration</rdfs:label>
     <rdfs:label xml:lang="de">Zusammenarbeit Elektrik/Mechanik-Konstruktion</rdfs:label>
@@ -272,7 +276,7 @@ Electrical/Electronic Design is usually performed using an electrical/electronic
     <skos:definition xml:lang="en">In Electrical/Mechanical Design Collaboration, both design disciplines involved will collaborate in a common 3D space in order to adjust and coordinate allocation, dimensioning and positioning of components.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/InspectionPlanning">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-04T21:50:24.24Z</dcterms:modified>
+    <ns132:modified xmlns:ns132="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-04T21:50:24.24Z</ns132:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Inspection Planning</rdfs:label>
     <rdfs:label xml:lang="de">Prüfplanung</rdfs:label>
@@ -280,7 +284,7 @@ Electrical/Electronic Design is usually performed using an electrical/electronic
     <skos:definition xml:lang="en">Includes the selection of relevant inspection criteria from product and production specifications, identification and assignment of appropriate inspection methods and equipment, as well as the allocation of appropriate inspection criteria per inspection event (first-article inspection, re-qualification, inspection in production, etc.)</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/LongTermArchiving">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:58.58Z</dcterms:modified>
+    <ns133:modified xmlns:ns133="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:58.58Z</ns133:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="de">Langzeitarchivierung</rdfs:label>
     <rdfs:label xml:lang="en">Long-Term Archiving</rdfs:label>
@@ -333,7 +337,7 @@ Electrical/Electronic Design is usually performed using an electrical/electronic
     <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationRun" />
   </cas:Activity>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/MaintenanceService">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:23:43.43Z</dcterms:modified>
+    <ns134:modified xmlns:ns134="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:23:43.43Z</ns134:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Maintenance &amp; Service</rdfs:label>
     <rdfs:label xml:lang="de">Wartung &amp; Instandhaltung</rdfs:label>
@@ -341,7 +345,7 @@ Electrical/Electronic Design is usually performed using an electrical/electronic
     <skos:definition xml:lang="en">Includes all activities performed in order to maintain a product in operation.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ManufacturingSupplyChain">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-11-24T10:35:16.16Z</dcterms:modified>
+    <ns135:modified xmlns:ns135="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-11-24T10:35:16.16Z</ns135:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Manufacturing &amp; Supply Chain</rdfs:label>
     <rdfs:label xml:lang="de">Produktion &amp; Lieferkette</rdfs:label>
@@ -428,7 +432,7 @@ Electrical/Electronic Design is usually performed using an electrical/electronic
     <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResource" />
   </cas:Activity>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/MechanicalDesign">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:39.39Z</dcterms:modified>
+    <ns136:modified xmlns:ns136="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:39.39Z</ns136:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Mechanical Design</rdfs:label>
     <rdfs:label xml:lang="de">Mechanische Konstruktion</rdfs:label>
@@ -438,7 +442,7 @@ This includes shape, dimensioning and tolerancing, material (including semi-fini
 Mechanical design is usually conducted using a mechanical CAD system.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PackagingLogistics">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:30:19.19Z</dcterms:modified>
+    <ns137:modified xmlns:ns137="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:30:19.19Z</ns137:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Packaging &amp; Logistics</rdfs:label>
     <rdfs:label xml:lang="de">Verpackung &amp; Logistik</rdfs:label>
@@ -446,7 +450,7 @@ Mechanical design is usually conducted using a mechanical CAD system.</skos:defi
     <skos:definition xml:lang="en">Includes the definition of all kinds of packaging and transport equipment to ensure a product or its components will be supplied to their destination safely.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PartsManufacturing">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:29:08.08Z</dcterms:modified>
+    <ns138:modified xmlns:ns138="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:29:08.08Z</ns138:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Parts Manufacturing</rdfs:label>
     <rdfs:label xml:lang="de">Teilefertigung</rdfs:label>
@@ -454,7 +458,7 @@ Mechanical design is usually conducted using a mechanical CAD system.</skos:defi
     <skos:definition xml:lang="en">Manufacturing of single parts using a variety of production processes and methods, each with specific sets of data, such as CNC programs, bending specification, holes specifications, joining features, etc.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PerformAndDocumentSimulation">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:53.53Z</dcterms:modified>
+    <ns139:modified xmlns:ns139="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:53.53Z</ns139:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Perform and document Simulation</rdfs:label>
     <rdfs:label xml:lang="de">Simulation durchführen und dokumentieren</rdfs:label>
@@ -462,7 +466,7 @@ Mechanical design is usually conducted using a mechanical CAD system.</skos:defi
     <skos:definition xml:lang="en">Simulation execution includes performing the simulation as well as documenting and summarizing the simulation results.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PerformAndDocumentTesting">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:27:17.17Z</dcterms:modified>
+    <ns140:modified xmlns:ns140="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:27:17.17Z</ns140:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Perform and document Testing</rdfs:label>
     <rdfs:label xml:lang="de">Versuch durchführen und dokumentieren</rdfs:label>
@@ -470,14 +474,14 @@ Mechanical design is usually conducted using a mechanical CAD system.</skos:defi
     <skos:definition xml:lang="en">Testing execution includes scheduling tests, allocating the test rig, executing and documenting the test.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PerformProductionFailureModesAndEffectsPFmea">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:18.18Z</dcterms:modified>
+    <ns141:modified xmlns:ns141="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:18.18Z</ns141:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Perform production failure modes and effects (P-FMEA)</rdfs:label>
     <rdfs:label xml:lang="de">Produktions-Fehlermöglichkeits- und Einflussanalyse durchführen (P-FMEA)</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PlanAndPrepareSimulation">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:51.51Z</dcterms:modified>
+    <ns142:modified xmlns:ns142="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:51.51Z</ns142:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Plan and prepare Simulation</rdfs:label>
     <rdfs:label xml:lang="de">Simulation planen und vorbereiten</rdfs:label>
@@ -486,7 +490,7 @@ Mechanical design is usually conducted using a mechanical CAD system.</skos:defi
     <skos:definition xml:lang="en">Planning and preparation of a simulation includes the specification of the simulation objectives based on product requirements and functions. This is followed by the definition of the simulation boundary conditions and the createion of simulation models according to simulation objectives.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PlantLayout">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-04T21:50:36.36Z</dcterms:modified>
+    <ns143:modified xmlns:ns143="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-04T21:50:36.36Z</ns143:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="de">Fabriklayout</rdfs:label>
     <rdfs:label xml:lang="en">Plant Layout</rdfs:label>
@@ -494,7 +498,7 @@ Mechanical design is usually conducted using a mechanical CAD system.</skos:defi
     <skos:definition xml:lang="en">Defines the logical and physical layout of a production line in a plant or buiding using information from product and production specifications, including production steps, material handling, as well as the physical dimensions of product components, tools, fixtures and equipment within the  topology and systems of the manufacturing site or building.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PrepareTesting">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:27:15.15Z</dcterms:modified>
+    <ns144:modified xmlns:ns144="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:27:15.15Z</ns144:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Prepare Testing</rdfs:label>
     <rdfs:label xml:lang="de">Versuch vorbereiten</rdfs:label>
@@ -502,7 +506,7 @@ Mechanical design is usually conducted using a mechanical CAD system.</skos:defi
     <skos:definition xml:lang="en">Testing preparation includes the definition of product requirements and functions to be validated, the specification, design and manufacturing of samples, prototypes and test rigs.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProcessPlanning">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:49:02.02Z</dcterms:modified>
+    <ns145:modified xmlns:ns145="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:49:02.02Z</ns145:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Process Planning</rdfs:label>
     <rdfs:label xml:lang="de">Prozessplanung</rdfs:label>
@@ -511,7 +515,7 @@ Mechanical design is usually conducted using a mechanical CAD system.</skos:defi
 Source: https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume15/ambite01a-html/node23.html</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/Procurement">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:28:39.39Z</dcterms:modified>
+    <ns146:modified xmlns:ns146="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:28:39.39Z</ns146:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="de">Beschaffung</rdfs:label>
     <rdfs:label xml:lang="en">Procurement</rdfs:label>
@@ -545,7 +549,7 @@ Source: https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume15/ambite01a-html/n
     <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Thread" />
   </cas:Activity>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductAssembly">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:29:22.22Z</dcterms:modified>
+    <ns147:modified xmlns:ns147="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:29:22.22Z</ns147:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="de">Montage</rdfs:label>
     <rdfs:label xml:lang="en">Product Assembly</rdfs:label>
@@ -553,7 +557,7 @@ Source: https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume15/ambite01a-html/n
     <skos:definition xml:lang="en">Assembly of components or products from single parts or sub-components according to a production plan, using all kinds of joinig and bonding.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDesign">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-11-29T12:59:20.20Z</dcterms:modified>
+    <ns148:modified xmlns:ns148="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-11-29T12:59:20.20Z</ns148:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Product Design</rdfs:label>
     <rdfs:label xml:lang="de">Produktentwurf</rdfs:label>
@@ -562,7 +566,7 @@ Source: https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume15/ambite01a-html/n
 Product design comprises the domain-specific design processes of mechanical, electrical/electronical design, and software engineering.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-02-18T11:15:52.52Z</dcterms:modified>
+    <ns149:modified xmlns:ns149="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-02-18T11:15:52.52Z</ns149:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Product Development</rdfs:label>
     <rdfs:label xml:lang="de">Produktentwicklung</rdfs:label>
@@ -834,7 +838,7 @@ Description based on: https://cio-wiki.org/wiki/Product_Development</skos:defini
     <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/SystemRequirement" />
   </cas:Activity>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductLineEngineering">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-07T16:05:14.14Z</dcterms:modified>
+    <ns150:modified xmlns:ns150="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-07T16:05:14.14Z</ns150:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Product Line Engineering</rdfs:label>
     <rdfs:label xml:lang="de">Produktlinienentwicklung</rdfs:label>
@@ -869,7 +873,7 @@ Description based on: https://cio-wiki.org/wiki/Product_Development</skos:defini
     <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/SystemRequirement" />
   </cas:Activity>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductOperation">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-11-24T10:30:35.35Z</dcterms:modified>
+    <ns151:modified xmlns:ns151="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-11-24T10:30:35.35Z</ns151:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Product Operation</rdfs:label>
     <rdfs:label xml:lang="de">Produktbetrieb</rdfs:label>
@@ -935,7 +939,7 @@ Description based on: https://cio-wiki.org/wiki/Product_Development</skos:defini
     <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/UseCase" />
   </cas:Activity>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductUsage">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:49:14.14Z</dcterms:modified>
+    <ns152:modified xmlns:ns152="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:49:14.14Z</ns152:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Product Usage</rdfs:label>
     <rdfs:label xml:lang="de">Produktnutzung</rdfs:label>
@@ -943,7 +947,7 @@ Description based on: https://cio-wiki.org/wiki/Product_Development</skos:defini
     <skos:definition xml:lang="en">Usage of a product according to the designated purpose and function.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductionDevelopment">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2020-10-29T12:15:18.18Z</dcterms:modified>
+    <ns153:modified xmlns:ns153="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2020-10-29T12:15:18.18Z</ns153:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Production Development</rdfs:label>
     <rdfs:label xml:lang="de">Produktionsentwicklung</rdfs:label>
@@ -1100,7 +1104,7 @@ Source: https://en.wikipedia.org/wiki/Manufacturing_engineering</skos:definition
     <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/SurfaceTexture" />
   </cas:Activity>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/QualityInspection">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:29:56.56Z</dcterms:modified>
+    <ns154:modified xmlns:ns154="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:29:56.56Z</ns154:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="de">Qualitätskontrolle</rdfs:label>
     <rdfs:label xml:lang="en">Quality Inspection</rdfs:label>
@@ -1108,7 +1112,7 @@ Source: https://en.wikipedia.org/wiki/Manufacturing_engineering</skos:definition
     <skos:definition xml:lang="en">Includes the inspection of single parts, components or products during or after the manufacturing process, as well as the documentation of inspection results.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/RequirementsEngineering">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:47:36.36Z</dcterms:modified>
+    <ns155:modified xmlns:ns155="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:47:36.36Z</ns155:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="de">Anforderungsmanagement</rdfs:label>
     <rdfs:label xml:lang="en">Requirements Engineering</rdfs:label>
@@ -1117,7 +1121,7 @@ Source: https://en.wikipedia.org/wiki/Manufacturing_engineering</skos:definition
 Description based on: https://en.wikipedia.org/wiki/Requirements_engineering</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/SoftwareEngineering">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:53:58.58Z</dcterms:modified>
+    <ns156:modified xmlns:ns156="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:53:58.58Z</ns156:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Software Engineering</rdfs:label>
     <rdfs:label xml:lang="de">Softwareentwicklung</rdfs:label>
@@ -1126,7 +1130,7 @@ Description based on: https://en.wikipedia.org/wiki/Requirements_engineering</sk
 For configuration reasons it may be that software is treated a part to be considered in Bills of Material of products or systems and to be configured related to mechanical or electronic configurations of a system.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ToolsEquipmentDesign">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-04T21:50:45.45Z</dcterms:modified>
+    <ns157:modified xmlns:ns157="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-04T21:50:45.45Z</ns157:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Tools &amp; Equipment Design</rdfs:label>
     <rdfs:label xml:lang="de">Werkzeug- &amp; Vorrichtungsbau</rdfs:label>
@@ -1134,7 +1138,7 @@ For configuration reasons it may be that software is treated a part to be consid
     <skos:definition xml:lang="en">The design of tools and equipment aligned with product design, the manufacturing process plan and plant layout.</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/VerificationValidationUsingSimulation">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-03-10T07:09:37.37Z</dcterms:modified>
+    <ns158:modified xmlns:ns158="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-03-10T07:09:37.37Z</ns158:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Verification &amp; Validation using Simulation</rdfs:label>
     <rdfs:label xml:lang="de">Verifikation &amp; Validierung durch Simulation</rdfs:label>
@@ -1146,7 +1150,7 @@ Validation aims at the demonstration of conformance to stakeholder requirements.
 Description based on: https://en.wikipedia.org/wiki/Modeling_and_simulation, ISO 29148, ISO 15288</skos:definition>
   </owl:Class>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/VerificationValidationUsingTest">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-03-10T07:29:10.10Z</dcterms:modified>
+    <ns159:modified xmlns:ns159="dc:" rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-03-10T07:29:10.10Z</ns159:modified>
     <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
     <rdfs:label xml:lang="en">Verification &amp; Validation using Test</rdfs:label>
     <rdfs:label xml:lang="de">Verifikation &amp; Validierung durch Test</rdfs:label>

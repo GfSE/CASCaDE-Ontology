@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "cas-mech": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/",
     "cas-sys": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/",
@@ -42,6 +43,9 @@
           "@id": "cmns-dsg:"
         },
         {
+          "@id": "cmns-col:"
+        },
+        {
           "@id": "cmns-cls:"
         },
         {
@@ -54,14 +58,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -89,6 +93,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -111,6 +118,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -427,7 +437,7 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3315"
+          "@id": "_:autos4642"
         },
         {
           "@id": "cas-sys:SystemComponent"
@@ -453,7 +463,7 @@
           "@value": "Repräsentiert ein mechanisches Einzelteil, eine Baugruppe oder das gesamte Produkt"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-23T07:55:11.11Z",
         "@type": "xsd:dateTime"
       },
@@ -462,7 +472,7 @@
       }
     },
     {
-      "@id": "_:autos3315",
+      "@id": "_:autos4642",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "mass"
@@ -498,7 +508,7 @@
           "@value": "Gewicht der mechanischen Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-13T18:23:49.49Z",
         "@type": "xsd:dateTime"
       },
@@ -514,19 +524,19 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3324"
+          "@id": "_:autos4651"
         },
         {
           "@id": "cas:Entity"
@@ -552,7 +562,7 @@
           "@value": "Geometrische Repräsentation der mechanischen Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-12T20:47:32.32Z",
         "@type": "xsd:dateTime"
       },
@@ -561,7 +571,7 @@
       }
     },
     {
-      "@id": "_:autos2655",
+      "@id": "_:autos3982",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier"
@@ -575,7 +585,7 @@
       }
     },
     {
-      "@id": "_:autos2656",
+      "@id": "_:autos3983",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/number"
@@ -589,7 +599,7 @@
       }
     },
     {
-      "@id": "_:autos2657",
+      "@id": "_:autos3984",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/title"
@@ -603,7 +613,7 @@
       }
     },
     {
-      "@id": "_:autos2715",
+      "@id": "_:autos4042",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/type"
@@ -617,7 +627,7 @@
       }
     },
     {
-      "@id": "_:autos3324",
+      "@id": "_:autos4651",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "volume"
@@ -653,7 +663,7 @@
           "@value": "Geometrisches Volumen des Elements"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-12-15T13:59:13.13Z",
         "@type": "xsd:dateTime"
       },
@@ -669,13 +679,13 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
           "@id": "cas:Entity"
@@ -701,7 +711,7 @@
           "@value": "Teilfläche der geometrische Repräsentation der mechanischen Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-23T07:59:45.45Z",
         "@type": "xsd:dateTime"
       },
@@ -717,13 +727,13 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
           "@id": "cas:Entity"
@@ -749,7 +759,7 @@
           "@value": "Kante der geometrische Repräsentation einer mechanischen Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-05-11T16:25:30.3Z",
         "@type": "xsd:dateTime"
       },
@@ -762,19 +772,19 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
           "@id": "cas:Entity"
@@ -800,7 +810,7 @@
           "@value": "Überschneidung (Nähe, Kontakt oder Kollision) zwischen zwei Komponenteninstanzen"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-05-11T16:25:52.52Z",
         "@type": "xsd:dateTime"
       },
@@ -809,7 +819,7 @@
       }
     },
     {
-      "@id": "_:autos2658",
+      "@id": "_:autos3985",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/description"
@@ -827,37 +837,37 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3353"
+          "@id": "_:autos4680"
         },
         {
-          "@id": "_:autos3354"
+          "@id": "_:autos4681"
         },
         {
-          "@id": "_:autos3355"
+          "@id": "_:autos4682"
         },
         {
-          "@id": "_:autos3356"
+          "@id": "_:autos4683"
         },
         {
-          "@id": "_:autos3357"
+          "@id": "_:autos4684"
         },
         {
-          "@id": "_:autos3358"
+          "@id": "_:autos4685"
         },
         {
           "@id": "cas:Entity"
@@ -883,7 +893,7 @@
           "@value": "Werkstoff, das dieser mechanischen Komponente zugeordnet ist"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-12T08:51:55.55Z",
         "@type": "xsd:dateTime"
       },
@@ -900,7 +910,7 @@
       ]
     },
     {
-      "@id": "_:autos3353",
+      "@id": "_:autos4680",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "density"
@@ -936,7 +946,7 @@
           "@value": "Spezifische Dichte des Werkstoffs"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-13T18:19:00Z",
         "@type": "xsd:dateTime"
       },
@@ -948,7 +958,7 @@
       }
     },
     {
-      "@id": "_:autos3354",
+      "@id": "_:autos4681",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "thermalExpansion"
@@ -984,7 +994,7 @@
           "@value": "Thermische Ausdehnung des Werkstoffs"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-05T11:03:02.02Z",
         "@type": "xsd:dateTime"
       },
@@ -996,7 +1006,7 @@
       }
     },
     {
-      "@id": "_:autos3355",
+      "@id": "_:autos4682",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "elasticLimit"
@@ -1032,7 +1042,7 @@
           "@value": "Elastizitätsgrenze des Werkstoffs"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-14T07:07:03.03Z",
         "@type": "xsd:dateTime"
       },
@@ -1044,7 +1054,7 @@
       }
     },
     {
-      "@id": "_:autos3356",
+      "@id": "_:autos4683",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "tensileStrength"
@@ -1080,7 +1090,7 @@
           "@value": "Zugfestigkeit des Werkstoffs"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-05T11:03:19.19Z",
         "@type": "xsd:dateTime"
       },
@@ -1092,7 +1102,7 @@
       }
     },
     {
-      "@id": "_:autos3357",
+      "@id": "_:autos4684",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "elongationAtBreak"
@@ -1128,7 +1138,7 @@
           "@value": "Bruchdehnung des Werkstoffs"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-05T11:03:27.27Z",
         "@type": "xsd:dateTime"
       },
@@ -1140,7 +1150,7 @@
       }
     },
     {
-      "@id": "_:autos3358",
+      "@id": "_:autos4685",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "flammability"
@@ -1176,7 +1186,7 @@
           "@value": "Entflammbarkeit des Werkstoffs"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-05T11:03:36.36Z",
         "@type": "xsd:dateTime"
       },
@@ -1192,16 +1202,16 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
           "@id": "cas:Entity"
@@ -1227,7 +1237,7 @@
           "@value": "Chemische Substanz, aus der ein Werkstoff zusammensetzt ist"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:36:39.39Z",
         "@type": "xsd:dateTime"
       },
@@ -1240,19 +1250,19 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
           "@id": "cas:Entity"
@@ -1278,7 +1288,7 @@
           "@value": "Stellt eine Ansicht der Produktgeometrie dar, einschließlich der Definition des Blickpunkts und der Sichtbarkeit mechanischer Komponenten und Annotationen"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-23T07:55:06.06Z",
         "@type": "xsd:dateTime"
       },
@@ -1291,25 +1301,25 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3163"
+          "@id": "_:autos4490"
         },
         {
-          "@id": "_:autos3375"
+          "@id": "_:autos4702"
         },
         {
           "@id": "cas:Entity"
@@ -1335,7 +1345,7 @@
           "@value": "Eine Textannotation, Dimension, Toleranz, Oberflächenangabe, etc. mit Bezug zur Produktgeometrie"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:38:43.43Z",
         "@type": "xsd:dateTime"
       },
@@ -1344,7 +1354,7 @@
       }
     },
     {
-      "@id": "_:autos3163",
+      "@id": "_:autos4490",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/parent"
@@ -1358,7 +1368,7 @@
       }
     },
     {
-      "@id": "_:autos3375",
+      "@id": "_:autos4702",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "classification"
@@ -1394,7 +1404,7 @@
           "@value": "Klassifikation der Annotation"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-04-20T20:33:03.03Z",
         "@type": "xsd:dateTime"
       },
@@ -1428,7 +1438,7 @@
           "@value": "Repräsentiert einen Toleranzbezug oder eine Bezugsstelle"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-23T07:28:30.3Z",
         "@type": "xsd:dateTime"
       },
@@ -1444,7 +1454,7 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3412"
+          "@id": "_:autos4739"
         },
         {
           "@id": "ModelAnnotation"
@@ -1470,7 +1480,7 @@
           "@value": "Repräsentiert eine geometrische Toleranz wie z. B. Form, Ort, Richtung und Lauf"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-28T14:15:44.44Z",
         "@type": "xsd:dateTime"
       },
@@ -1482,7 +1492,7 @@
       }
     },
     {
-      "@id": "_:autos3412",
+      "@id": "_:autos4739",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "toleranceValue"
@@ -1518,7 +1528,7 @@
           "@value": "Toleranzwert einer geometrischen Toleranz"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-11-18T06:26:42.42Z",
         "@type": "xsd:dateTime"
       },
@@ -1534,13 +1544,13 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3417"
+          "@id": "_:autos4744"
         },
         {
-          "@id": "_:autos3418"
+          "@id": "_:autos4745"
         },
         {
-          "@id": "_:autos3419"
+          "@id": "_:autos4746"
         },
         {
           "@id": "ModelAnnotation"
@@ -1566,7 +1576,7 @@
           "@value": "Repräsentiert ein lineares Größenmaß"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:00:25.25Z",
         "@type": "xsd:dateTime"
       },
@@ -1586,7 +1596,7 @@
       ]
     },
     {
-      "@id": "_:autos3417",
+      "@id": "_:autos4744",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "nominalValue"
@@ -1622,7 +1632,7 @@
           "@value": "Nominalwert der Annotation"
         }
       ],
-      "dcterms:modified": [
+      "dc:modified": [
         {
           "@value": "2026-08-13T14:10:48.48Z",
           "@type": "xsd:dateTime"
@@ -1640,7 +1650,7 @@
       }
     },
     {
-      "@id": "_:autos3418",
+      "@id": "_:autos4745",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "upperTolerance"
@@ -1676,7 +1686,7 @@
           "@value": "Untere Toleranz der Annotation"
         }
       ],
-      "dcterms:modified": [
+      "dc:modified": [
         {
           "@value": "2026-08-13T14:01:45.45Z",
           "@type": "xsd:dateTime"
@@ -1694,7 +1704,7 @@
       }
     },
     {
-      "@id": "_:autos3419",
+      "@id": "_:autos4746",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "lowerTolerance"
@@ -1730,7 +1740,7 @@
           "@value": "Untere Toleranz der Annotation"
         }
       ],
-      "dcterms:modified": [
+      "dc:modified": [
         {
           "@value": "2026-08-13T14:12:32.32Z",
           "@type": "xsd:dateTime"
@@ -1752,13 +1762,13 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3420"
+          "@id": "_:autos4747"
         },
         {
-          "@id": "_:autos3421"
+          "@id": "_:autos4748"
         },
         {
-          "@id": "_:autos3422"
+          "@id": "_:autos4749"
         },
         {
           "@id": "ModelAnnotation"
@@ -1784,7 +1794,7 @@
           "@value": "Repräsentiert ein Größenmaß"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:13:35.35Z",
         "@type": "xsd:dateTime"
       },
@@ -1804,7 +1814,7 @@
       ]
     },
     {
-      "@id": "_:autos3420",
+      "@id": "_:autos4747",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "nominalValue"
@@ -1818,7 +1828,7 @@
       }
     },
     {
-      "@id": "_:autos3421",
+      "@id": "_:autos4748",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "upperTolerance"
@@ -1832,7 +1842,7 @@
       }
     },
     {
-      "@id": "_:autos3422",
+      "@id": "_:autos4749",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "lowerTolerance"
@@ -1868,7 +1878,7 @@
           "@value": "Repräsentiert die Oberflächenbeschaffenheit wie z. B. Rauheit und Welligkeit"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-28T14:15:57.57Z",
         "@type": "xsd:dateTime"
       },
@@ -1895,25 +1905,25 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3423"
+          "@id": "_:autos4750"
         },
         {
-          "@id": "_:autos3424"
+          "@id": "_:autos4751"
         },
         {
-          "@id": "_:autos3425"
+          "@id": "_:autos4752"
         },
         {
           "@id": "cas:Entity"
@@ -1939,7 +1949,7 @@
           "@value": "Ein zylindrisches oder konisches Loch in einem Teil. Repräsentiert typischerweise eine mechanische Schnittstelle zu anderen mechanischen Komponenten."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:38:35.35Z",
         "@type": "xsd:dateTime"
       },
@@ -1951,7 +1961,7 @@
       }
     },
     {
-      "@id": "_:autos3423",
+      "@id": "_:autos4750",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/nominalDiameter"
@@ -1965,7 +1975,7 @@
       }
     },
     {
-      "@id": "_:autos3424",
+      "@id": "_:autos4751",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/length"
@@ -1979,7 +1989,7 @@
       }
     },
     {
-      "@id": "_:autos3425",
+      "@id": "_:autos4752",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "tipAngle"
@@ -2015,7 +2025,7 @@
           "@value": "Spitzenwinkel der Bohrung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-09-03T16:10:13.13Z",
         "@type": "xsd:dateTime"
       },
@@ -2031,28 +2041,28 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3423"
+          "@id": "_:autos4750"
         },
         {
-          "@id": "_:autos3424"
+          "@id": "_:autos4751"
         },
         {
-          "@id": "_:autos3442"
+          "@id": "_:autos4769"
         },
         {
-          "@id": "_:autos3443"
+          "@id": "_:autos4770"
         },
         {
           "@id": "cas:Entity"
@@ -2078,7 +2088,7 @@
           "@value": "Eine Innen- oder Außengewinde an einem Bauteil. Repräsentiert typischerweise eine mechanische Schnittstelle zu anderen mechanischen Komponenten."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:38:34.34Z",
         "@type": "xsd:dateTime"
       },
@@ -2090,7 +2100,7 @@
       }
     },
     {
-      "@id": "_:autos3442",
+      "@id": "_:autos4769",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "pitch"
@@ -2126,7 +2136,7 @@
           "@value": "Steigung des Gewindes"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-09-03T16:27:57.57Z",
         "@type": "xsd:dateTime"
       },
@@ -2138,7 +2148,7 @@
       }
     },
     {
-      "@id": "_:autos3443",
+      "@id": "_:autos4770",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "handedness"
@@ -2174,7 +2184,7 @@
           "@value": "Richtungssinn des Gewindes"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-09-03T16:30:34.34Z",
         "@type": "xsd:dateTime"
       },
@@ -2190,19 +2200,19 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3468"
+          "@id": "_:autos4795"
         },
         {
           "@id": "cas:Entity"
@@ -2228,7 +2238,7 @@
           "@value": "Verzahnungsspezifikation"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:38:33.33Z",
         "@type": "xsd:dateTime"
       },
@@ -2240,7 +2250,7 @@
       }
     },
     {
-      "@id": "_:autos3468",
+      "@id": "_:autos4795",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "spacing"
@@ -2276,7 +2286,7 @@
           "@value": "Teilung der Verzahnung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-09-03T21:11:41.41Z",
         "@type": "xsd:dateTime"
       },
@@ -2292,13 +2302,13 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
           "@id": "cas:Entity"
@@ -2324,7 +2334,7 @@
           "@value": "Repräsentiert einen kinematischen Mechanismus"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:38:31.31Z",
         "@type": "xsd:dateTime"
       },
@@ -2355,7 +2365,7 @@
           "@value": "Stellt eine kinematische Verbindung zwischen einem Paar von Komponenteninstanzen dar"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-26T01:44:43.43Z",
         "@type": "xsd:dateTime"
       },
@@ -2371,19 +2381,19 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
           "@id": "cas:Entity"
@@ -2409,7 +2419,7 @@
           "@value": "Repräsentiert einen kinematischen Sensor"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-26T01:44:30.3Z",
         "@type": "xsd:dateTime"
       },
@@ -2422,16 +2432,16 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
           "@id": "cas:Entity"
@@ -2457,7 +2467,7 @@
           "@value": "Repräsentiert eine kinematische Bewegung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-26T01:44:23.23Z",
         "@type": "xsd:dateTime"
       },
@@ -2470,7 +2480,7 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3549"
+          "@id": "_:autos4876"
         },
         {
           "@id": "cas-sys:ComponentConnection"
@@ -2496,7 +2506,7 @@
           "@value": "Repräsentiert eine Fügeverbindung wie z. B. einen Schweißpunkt, einen Niet, etc."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:38:04.04Z",
         "@type": "xsd:dateTime"
       },
@@ -2505,7 +2515,7 @@
       }
     },
     {
-      "@id": "_:autos3549",
+      "@id": "_:autos4876",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "side"
@@ -2541,7 +2551,7 @@
           "@value": "Seite der Fügeverbindung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-05T19:02:32.32Z",
         "@type": "xsd:dateTime"
       },
@@ -2557,22 +2567,22 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3594"
+          "@id": "_:autos4921"
         },
         {
           "@id": "cas:Entity"
@@ -2598,7 +2608,7 @@
           "@value": "Beschreibung einer Lackierung oder Beschichtung für diese mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:38:23.23Z",
         "@type": "xsd:dateTime"
       },
@@ -2607,7 +2617,7 @@
       }
     },
     {
-      "@id": "_:autos3594",
+      "@id": "_:autos4921",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "thickness"
@@ -2643,7 +2653,7 @@
           "@value": "Dicke der Lackierung oder Beschichtung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-12-15T13:53:12.12Z",
         "@type": "xsd:dateTime"
       },
@@ -2659,19 +2669,19 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
           "@id": "cas:Entity"
@@ -2697,7 +2707,7 @@
           "@value": "Markierung oder Beschriftung in einem definierten Bereich"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:38:21.21Z",
         "@type": "xsd:dateTime"
       },
@@ -2710,22 +2720,22 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3651"
+          "@id": "_:autos4978"
         },
         {
           "@id": "cas:Entity"
@@ -2751,7 +2761,7 @@
           "@value": "Bereich, der wärmebehandelt werden muss"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:38:22.22Z",
         "@type": "xsd:dateTime"
       },
@@ -2763,7 +2773,7 @@
       }
     },
     {
-      "@id": "_:autos3651",
+      "@id": "_:autos4978",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "hardness"
@@ -2799,7 +2809,7 @@
           "@value": "Härte der wärmebehandelten Fläche"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-07-01T07:33:41.41Z",
         "@type": "xsd:dateTime"
       },
@@ -2815,16 +2825,16 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos3684"
+          "@id": "_:autos5011"
         },
         {
           "@id": "cas:Entity"
@@ -2850,7 +2860,7 @@
           "@value": "Stellt eine räumliche Biegespezifikation dar, die einen Biegewinkel um eine Achse anwendet."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:37:31.31Z",
         "@type": "xsd:dateTime"
       },
@@ -2859,7 +2869,7 @@
       }
     },
     {
-      "@id": "_:autos3684",
+      "@id": "_:autos5011",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "bendingAngle"
@@ -2895,7 +2905,7 @@
           "@value": "Winkel der Biegespezifikation"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-13T18:01:17.17Z",
         "@type": "xsd:dateTime"
       },
@@ -2911,25 +2921,25 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3689"
+          "@id": "_:autos5016"
         },
         {
-          "@id": "_:autos3690"
+          "@id": "_:autos5017"
         },
         {
           "@id": "cas:Entity"
@@ -2955,7 +2965,7 @@
           "@value": "Technische Sauberkeit für eine Gruppe von Teilflächen"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:38:13.13Z",
         "@type": "xsd:dateTime"
       },
@@ -2967,7 +2977,7 @@
       }
     },
     {
-      "@id": "_:autos3689",
+      "@id": "_:autos5016",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "particleSize"
@@ -3003,7 +3013,7 @@
           "@value": "Größe der zulässigen Partikel"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-03-30T09:15:39.39Z",
         "@type": "xsd:dateTime"
       },
@@ -3015,7 +3025,7 @@
       }
     },
     {
-      "@id": "_:autos3690",
+      "@id": "_:autos5017",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "particleDensity"
@@ -3051,7 +3061,7 @@
           "@value": "Anzahl von Partikeln pro Fläche"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-03-30T09:19:41.41Z",
         "@type": "xsd:dateTime"
       },
@@ -3067,19 +3077,19 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
           "@id": "cas:Entity"
@@ -3105,7 +3115,7 @@
           "@value": "Bereich, auf den ein Schmiermittel aufgetragen werden muss"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:38:12.12Z",
         "@type": "xsd:dateTime"
       },
@@ -3118,10 +3128,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3316"
+          "@id": "_:autos4643"
         },
         {
-          "@id": "_:autos3318"
+          "@id": "_:autos4645"
         },
         {
           "@id": "cas:Relationship"
@@ -3147,13 +3157,13 @@
           "@value": "Kontext-Element einer ortsbezogenen Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-28T20:54:38.38Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3316",
+      "@id": "_:autos4643",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3167,7 +3177,7 @@
       }
     },
     {
-      "@id": "_:autos3318",
+      "@id": "_:autos4645",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3185,10 +3195,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3320"
+          "@id": "_:autos4647"
         },
         {
-          "@id": "_:autos3322"
+          "@id": "_:autos4649"
         },
         {
           "@id": "cas:Relationship"
@@ -3214,13 +3224,13 @@
           "@value": "Werkstoff, der dieser mechanischen Komponente zugeordnet ist"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3320",
+      "@id": "_:autos4647",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3234,7 +3244,7 @@
       }
     },
     {
-      "@id": "_:autos3322",
+      "@id": "_:autos4649",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3252,10 +3262,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3325"
+          "@id": "_:autos4652"
         },
         {
-          "@id": "_:autos3327"
+          "@id": "_:autos4654"
         },
         {
           "@id": "cas:Relationship"
@@ -3281,13 +3291,13 @@
           "@value": "Übergeordnete Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-07T04:30:03.03Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3325",
+      "@id": "_:autos4652",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3301,7 +3311,7 @@
       }
     },
     {
-      "@id": "_:autos3327",
+      "@id": "_:autos4654",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3319,10 +3329,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3329"
+          "@id": "_:autos4656"
         },
         {
-          "@id": "_:autos3331"
+          "@id": "_:autos4658"
         },
         {
           "@id": "cas:Relationship"
@@ -3348,13 +3358,13 @@
           "@value": "Körper, auf dem dieser Körper basiert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-26T06:40:49.49Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3329",
+      "@id": "_:autos4656",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3368,7 +3378,7 @@
       }
     },
     {
-      "@id": "_:autos3331",
+      "@id": "_:autos4658",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3386,10 +3396,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3333"
+          "@id": "_:autos4660"
         },
         {
-          "@id": "_:autos3335"
+          "@id": "_:autos4662"
         },
         {
           "@id": "cas:Relationship"
@@ -3415,13 +3425,13 @@
           "@value": "Werkstoff, der dieser mechanischen Komponente zugeordnet ist"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3333",
+      "@id": "_:autos4660",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3435,7 +3445,7 @@
       }
     },
     {
-      "@id": "_:autos3335",
+      "@id": "_:autos4662",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3453,10 +3463,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3337"
+          "@id": "_:autos4664"
         },
         {
-          "@id": "_:autos3339"
+          "@id": "_:autos4666"
         },
         {
           "@id": "cas:Relationship"
@@ -3482,13 +3492,13 @@
           "@value": "Übergeordneter Körper"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-07T09:14:33.33Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3337",
+      "@id": "_:autos4664",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3502,7 +3512,7 @@
       }
     },
     {
-      "@id": "_:autos3339",
+      "@id": "_:autos4666",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3520,10 +3530,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3341"
+          "@id": "_:autos4668"
         },
         {
-          "@id": "_:autos3343"
+          "@id": "_:autos4670"
         },
         {
           "@id": "cas:Relationship"
@@ -3549,13 +3559,13 @@
           "@value": "Übergeordneter Körper"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-07T09:14:33.33Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3341",
+      "@id": "_:autos4668",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3569,7 +3579,7 @@
       }
     },
     {
-      "@id": "_:autos3343",
+      "@id": "_:autos4670",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3587,10 +3597,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3345"
+          "@id": "_:autos4672"
         },
         {
-          "@id": "_:autos3347"
+          "@id": "_:autos4674"
         },
         {
           "@id": "cas:Relationship"
@@ -3616,13 +3626,13 @@
           "@value": "Übergeordnete Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-07T04:30:03.03Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3345",
+      "@id": "_:autos4672",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3636,7 +3646,7 @@
       }
     },
     {
-      "@id": "_:autos3347",
+      "@id": "_:autos4674",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3654,10 +3664,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3349"
+          "@id": "_:autos4676"
         },
         {
-          "@id": "_:autos3351"
+          "@id": "_:autos4678"
         },
         {
           "@id": "cas:Relationship"
@@ -3683,13 +3693,13 @@
           "@value": "Mechanische Komponenteninstanz, auf die sich diese Überschneidung bezieht"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-10-03T03:36:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3349",
+      "@id": "_:autos4676",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3703,7 +3713,7 @@
       }
     },
     {
-      "@id": "_:autos3351",
+      "@id": "_:autos4678",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3721,10 +3731,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3359"
+          "@id": "_:autos4686"
         },
         {
-          "@id": "_:autos3361"
+          "@id": "_:autos4688"
         },
         {
           "@id": "cas:Relationship"
@@ -3750,13 +3760,13 @@
           "@value": "Verallgemeinertes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-27T18:15:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3359",
+      "@id": "_:autos4686",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3770,7 +3780,7 @@
       }
     },
     {
-      "@id": "_:autos3361",
+      "@id": "_:autos4688",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3788,10 +3798,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3363"
+          "@id": "_:autos4690"
         },
         {
-          "@id": "_:autos3365"
+          "@id": "_:autos4692"
         },
         {
           "@id": "cas:Relationship"
@@ -3817,13 +3827,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3363",
+      "@id": "_:autos4690",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3837,7 +3847,7 @@
       }
     },
     {
-      "@id": "_:autos3365",
+      "@id": "_:autos4692",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3855,10 +3865,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3367"
+          "@id": "_:autos4694"
         },
         {
-          "@id": "_:autos3369"
+          "@id": "_:autos4696"
         },
         {
           "@id": "cas:Relationship"
@@ -3884,13 +3894,13 @@
           "@value": "Substanzen, aus denen sich dieser Werkstoff zusammensetzt"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-12-12T12:53:17.17Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3367",
+      "@id": "_:autos4694",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3904,7 +3914,7 @@
       }
     },
     {
-      "@id": "_:autos3369",
+      "@id": "_:autos4696",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3922,10 +3932,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3371"
+          "@id": "_:autos4698"
         },
         {
-          "@id": "_:autos3373"
+          "@id": "_:autos4700"
         },
         {
           "@id": "cas:Relationship"
@@ -3951,13 +3961,13 @@
           "@value": "Übergeordnete Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-07T04:30:03.03Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3371",
+      "@id": "_:autos4698",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3971,7 +3981,7 @@
       }
     },
     {
-      "@id": "_:autos3373",
+      "@id": "_:autos4700",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3989,10 +3999,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3376"
+          "@id": "_:autos4703"
         },
         {
-          "@id": "_:autos3378"
+          "@id": "_:autos4705"
         },
         {
           "@id": "cas:Relationship"
@@ -4018,13 +4028,13 @@
           "@value": "Übergeordnete Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-07T04:30:03.03Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3376",
+      "@id": "_:autos4703",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4038,7 +4048,7 @@
       }
     },
     {
-      "@id": "_:autos3378",
+      "@id": "_:autos4705",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4056,10 +4066,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3380"
+          "@id": "_:autos4707"
         },
         {
-          "@id": "_:autos3382"
+          "@id": "_:autos4709"
         },
         {
           "@id": "cas:Relationship"
@@ -4085,13 +4095,13 @@
           "@value": "Übergeordnete Modellansicht"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-01-28T00:25:56.56Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3380",
+      "@id": "_:autos4707",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4105,7 +4115,7 @@
       }
     },
     {
-      "@id": "_:autos3382",
+      "@id": "_:autos4709",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4123,10 +4133,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3384"
+          "@id": "_:autos4711"
         },
         {
-          "@id": "_:autos3386"
+          "@id": "_:autos4713"
         },
         {
           "@id": "cas:Relationship"
@@ -4152,13 +4162,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3384",
+      "@id": "_:autos4711",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4172,7 +4182,7 @@
       }
     },
     {
-      "@id": "_:autos3386",
+      "@id": "_:autos4713",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4190,10 +4200,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3388"
+          "@id": "_:autos4715"
         },
         {
-          "@id": "_:autos3390"
+          "@id": "_:autos4717"
         },
         {
           "@id": "cas:Relationship"
@@ -4219,13 +4229,13 @@
           "@value": "Produktfunktion, die durch diese Komponente erfüllt wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-03T21:42:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3388",
+      "@id": "_:autos4715",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4239,7 +4249,7 @@
       }
     },
     {
-      "@id": "_:autos3390",
+      "@id": "_:autos4717",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4257,10 +4267,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3392"
+          "@id": "_:autos4719"
         },
         {
-          "@id": "_:autos3394"
+          "@id": "_:autos4721"
         },
         {
           "@id": "cas:Relationship"
@@ -4286,13 +4296,13 @@
           "@value": "Referenzierte Annotationen, z. B. Bezüge"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-05T11:10:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3392",
+      "@id": "_:autos4719",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4306,7 +4316,7 @@
       }
     },
     {
-      "@id": "_:autos3394",
+      "@id": "_:autos4721",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4324,10 +4334,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3396"
+          "@id": "_:autos4723"
         },
         {
-          "@id": "_:autos3398"
+          "@id": "_:autos4725"
         },
         {
           "@id": "cas:Relationship"
@@ -4343,13 +4353,13 @@
           "@value": "Modell-Annotation anwendbar auf Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3396",
+      "@id": "_:autos4723",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4363,7 +4373,7 @@
       }
     },
     {
-      "@id": "_:autos3398",
+      "@id": "_:autos4725",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4381,10 +4391,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3400"
+          "@id": "_:autos4727"
         },
         {
-          "@id": "_:autos3402"
+          "@id": "_:autos4729"
         },
         {
           "@id": "cas:Relationship"
@@ -4400,13 +4410,13 @@
           "@value": "Modell-Annotation anwendbar auf Körper"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3400",
+      "@id": "_:autos4727",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4420,7 +4430,7 @@
       }
     },
     {
-      "@id": "_:autos3402",
+      "@id": "_:autos4729",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4438,10 +4448,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3404"
+          "@id": "_:autos4731"
         },
         {
-          "@id": "_:autos3406"
+          "@id": "_:autos4733"
         },
         {
           "@id": "cas:Relationship"
@@ -4457,13 +4467,13 @@
           "@value": "Modell-Annotation anwendbar auf Teilfläche"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3404",
+      "@id": "_:autos4731",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4477,7 +4487,7 @@
       }
     },
     {
-      "@id": "_:autos3406",
+      "@id": "_:autos4733",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4495,10 +4505,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3408"
+          "@id": "_:autos4735"
         },
         {
-          "@id": "_:autos3410"
+          "@id": "_:autos4737"
         },
         {
           "@id": "cas:Relationship"
@@ -4514,13 +4524,13 @@
           "@value": "Modell-Annotation anwendbar auf Kante"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3408",
+      "@id": "_:autos4735",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4534,7 +4544,7 @@
       }
     },
     {
-      "@id": "_:autos3410",
+      "@id": "_:autos4737",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4552,10 +4562,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3413"
+          "@id": "_:autos4740"
         },
         {
-          "@id": "_:autos3415"
+          "@id": "_:autos4742"
         },
         {
           "@id": "cas:Relationship"
@@ -4581,13 +4591,13 @@
           "@value": "Referenzierte Bezüge"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-03-30T08:56:45.45Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3413",
+      "@id": "_:autos4740",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4601,7 +4611,7 @@
       }
     },
     {
-      "@id": "_:autos3415",
+      "@id": "_:autos4742",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4619,10 +4629,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3426"
+          "@id": "_:autos4753"
         },
         {
-          "@id": "_:autos3428"
+          "@id": "_:autos4755"
         },
         {
           "@id": "cas:Relationship"
@@ -4648,13 +4658,13 @@
           "@value": "Übergeordneter Körper"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-07T09:14:33.33Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3426",
+      "@id": "_:autos4753",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4668,7 +4678,7 @@
       }
     },
     {
-      "@id": "_:autos3428",
+      "@id": "_:autos4755",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4686,10 +4696,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3430"
+          "@id": "_:autos4757"
         },
         {
-          "@id": "_:autos3432"
+          "@id": "_:autos4759"
         },
         {
           "@id": "cas:Relationship"
@@ -4715,13 +4725,13 @@
           "@value": "Kontext-Element einer ortsbezogenen Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-28T20:54:38.38Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3430",
+      "@id": "_:autos4757",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4735,7 +4745,7 @@
       }
     },
     {
-      "@id": "_:autos3432",
+      "@id": "_:autos4759",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4753,10 +4763,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3434"
+          "@id": "_:autos4761"
         },
         {
-          "@id": "_:autos3436"
+          "@id": "_:autos4763"
         },
         {
           "@id": "cas:Relationship"
@@ -4782,13 +4792,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3434",
+      "@id": "_:autos4761",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4802,7 +4812,7 @@
       }
     },
     {
-      "@id": "_:autos3436",
+      "@id": "_:autos4763",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4820,10 +4830,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3438"
+          "@id": "_:autos4765"
         },
         {
-          "@id": "_:autos3440"
+          "@id": "_:autos4767"
         },
         {
           "@id": "cas:Relationship"
@@ -4849,13 +4859,13 @@
           "@value": "Produktfunktion, die durch diese Komponente erfüllt wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-03T21:42:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3438",
+      "@id": "_:autos4765",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4869,7 +4879,7 @@
       }
     },
     {
-      "@id": "_:autos3440",
+      "@id": "_:autos4767",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4887,10 +4897,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3444"
+          "@id": "_:autos4771"
         },
         {
-          "@id": "_:autos3446"
+          "@id": "_:autos4773"
         },
         {
           "@id": "cas:Relationship"
@@ -4916,13 +4926,13 @@
           "@value": "Übergeordneter Körper"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-07T09:14:33.33Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3444",
+      "@id": "_:autos4771",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -4936,7 +4946,7 @@
       }
     },
     {
-      "@id": "_:autos3446",
+      "@id": "_:autos4773",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -4954,10 +4964,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3448"
+          "@id": "_:autos4775"
         },
         {
-          "@id": "_:autos3450"
+          "@id": "_:autos4777"
         },
         {
           "@id": "cas:Relationship"
@@ -4983,13 +4993,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3448",
+      "@id": "_:autos4775",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5003,7 +5013,7 @@
       }
     },
     {
-      "@id": "_:autos3450",
+      "@id": "_:autos4777",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5021,10 +5031,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3452"
+          "@id": "_:autos4779"
         },
         {
-          "@id": "_:autos3454"
+          "@id": "_:autos4781"
         },
         {
           "@id": "cas:Relationship"
@@ -5040,13 +5050,13 @@
           "@value": "Gewinde anwendbar auf Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3452",
+      "@id": "_:autos4779",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5060,7 +5070,7 @@
       }
     },
     {
-      "@id": "_:autos3454",
+      "@id": "_:autos4781",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5078,10 +5088,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3456"
+          "@id": "_:autos4783"
         },
         {
-          "@id": "_:autos3458"
+          "@id": "_:autos4785"
         },
         {
           "@id": "cas:Relationship"
@@ -5097,13 +5107,13 @@
           "@value": "Gewinde anwendbar auf Körper"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3456",
+      "@id": "_:autos4783",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5117,7 +5127,7 @@
       }
     },
     {
-      "@id": "_:autos3458",
+      "@id": "_:autos4785",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5135,10 +5145,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3460"
+          "@id": "_:autos4787"
         },
         {
-          "@id": "_:autos3462"
+          "@id": "_:autos4789"
         },
         {
           "@id": "cas:Relationship"
@@ -5154,13 +5164,13 @@
           "@value": "Gewinde anwendbar auf Teilfläche"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3460",
+      "@id": "_:autos4787",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5174,7 +5184,7 @@
       }
     },
     {
-      "@id": "_:autos3462",
+      "@id": "_:autos4789",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5192,10 +5202,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3464"
+          "@id": "_:autos4791"
         },
         {
-          "@id": "_:autos3466"
+          "@id": "_:autos4793"
         },
         {
           "@id": "cas:Relationship"
@@ -5211,13 +5221,13 @@
           "@value": "Gewinde anwendbar auf Kante"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3464",
+      "@id": "_:autos4791",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5231,7 +5241,7 @@
       }
     },
     {
-      "@id": "_:autos3466",
+      "@id": "_:autos4793",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5249,10 +5259,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3469"
+          "@id": "_:autos4796"
         },
         {
-          "@id": "_:autos3471"
+          "@id": "_:autos4798"
         },
         {
           "@id": "cas:Relationship"
@@ -5278,13 +5288,13 @@
           "@value": "Kontext-Element einer ortsbezogenen Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-28T20:54:38.38Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3469",
+      "@id": "_:autos4796",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5298,7 +5308,7 @@
       }
     },
     {
-      "@id": "_:autos3471",
+      "@id": "_:autos4798",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5316,10 +5326,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3473"
+          "@id": "_:autos4800"
         },
         {
-          "@id": "_:autos3475"
+          "@id": "_:autos4802"
         },
         {
           "@id": "cas:Relationship"
@@ -5345,13 +5355,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3473",
+      "@id": "_:autos4800",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5365,7 +5375,7 @@
       }
     },
     {
-      "@id": "_:autos3475",
+      "@id": "_:autos4802",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5383,10 +5393,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3477"
+          "@id": "_:autos4804"
         },
         {
-          "@id": "_:autos3479"
+          "@id": "_:autos4806"
         },
         {
           "@id": "cas:Relationship"
@@ -5402,13 +5412,13 @@
           "@value": "Verzahnung anwendbar auf Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3477",
+      "@id": "_:autos4804",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5422,7 +5432,7 @@
       }
     },
     {
-      "@id": "_:autos3479",
+      "@id": "_:autos4806",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5440,10 +5450,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3481"
+          "@id": "_:autos4808"
         },
         {
-          "@id": "_:autos3483"
+          "@id": "_:autos4810"
         },
         {
           "@id": "cas:Relationship"
@@ -5459,13 +5469,13 @@
           "@value": "Verzahnung anwendbar auf Körper"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3481",
+      "@id": "_:autos4808",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5479,7 +5489,7 @@
       }
     },
     {
-      "@id": "_:autos3483",
+      "@id": "_:autos4810",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5497,10 +5507,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3485"
+          "@id": "_:autos4812"
         },
         {
-          "@id": "_:autos3487"
+          "@id": "_:autos4814"
         },
         {
           "@id": "cas:Relationship"
@@ -5516,13 +5526,13 @@
           "@value": "Verzahnung anwendbar auf Teilfläche"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3485",
+      "@id": "_:autos4812",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5536,7 +5546,7 @@
       }
     },
     {
-      "@id": "_:autos3487",
+      "@id": "_:autos4814",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5554,10 +5564,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3489"
+          "@id": "_:autos4816"
         },
         {
-          "@id": "_:autos3491"
+          "@id": "_:autos4818"
         },
         {
           "@id": "cas:Relationship"
@@ -5573,13 +5583,13 @@
           "@value": "Verzahnung anwendbar auf Kante"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3489",
+      "@id": "_:autos4816",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5593,7 +5603,7 @@
       }
     },
     {
-      "@id": "_:autos3491",
+      "@id": "_:autos4818",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5611,10 +5621,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3493"
+          "@id": "_:autos4820"
         },
         {
-          "@id": "_:autos3495"
+          "@id": "_:autos4822"
         },
         {
           "@id": "cas:Relationship"
@@ -5640,13 +5650,13 @@
           "@value": "Übergeordnete Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-07T04:30:03.03Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3493",
+      "@id": "_:autos4820",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5660,7 +5670,7 @@
       }
     },
     {
-      "@id": "_:autos3495",
+      "@id": "_:autos4822",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5678,10 +5688,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3497"
+          "@id": "_:autos4824"
         },
         {
-          "@id": "_:autos3499"
+          "@id": "_:autos4826"
         },
         {
           "@id": "cas:Relationship"
@@ -5707,13 +5717,13 @@
           "@value": "Übergeordnete Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-07T04:30:03.03Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3497",
+      "@id": "_:autos4824",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5727,7 +5737,7 @@
       }
     },
     {
-      "@id": "_:autos3499",
+      "@id": "_:autos4826",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5745,10 +5755,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3501"
+          "@id": "_:autos4828"
         },
         {
-          "@id": "_:autos3503"
+          "@id": "_:autos4830"
         },
         {
           "@id": "cas:Relationship"
@@ -5774,13 +5784,13 @@
           "@value": "Kontext-Element einer ortsbezogenen Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-28T20:54:38.38Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3501",
+      "@id": "_:autos4828",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5794,7 +5804,7 @@
       }
     },
     {
-      "@id": "_:autos3503",
+      "@id": "_:autos4830",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5812,10 +5822,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3505"
+          "@id": "_:autos4832"
         },
         {
-          "@id": "_:autos3507"
+          "@id": "_:autos4834"
         },
         {
           "@id": "cas:Relationship"
@@ -5841,13 +5851,13 @@
           "@value": "Systemkomponenten, die durch diese Komponentenverbindung verbunden sind."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-28T03:13:26.26Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3505",
+      "@id": "_:autos4832",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5861,7 +5871,7 @@
       }
     },
     {
-      "@id": "_:autos3507",
+      "@id": "_:autos4834",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5879,10 +5889,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3509"
+          "@id": "_:autos4836"
         },
         {
-          "@id": "_:autos3511"
+          "@id": "_:autos4838"
         },
         {
           "@id": "cas:Relationship"
@@ -5908,13 +5918,13 @@
           "@value": "Produktfunktion, die durch diese Komponente erfüllt wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-03T21:42:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3509",
+      "@id": "_:autos4836",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5928,7 +5938,7 @@
       }
     },
     {
-      "@id": "_:autos3511",
+      "@id": "_:autos4838",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -5946,10 +5956,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3513"
+          "@id": "_:autos4840"
         },
         {
-          "@id": "_:autos3515"
+          "@id": "_:autos4842"
         },
         {
           "@id": "cas:Relationship"
@@ -5965,13 +5975,13 @@
           "@value": "Kinematisches Gelenk anwendbar auf Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3513",
+      "@id": "_:autos4840",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -5985,7 +5995,7 @@
       }
     },
     {
-      "@id": "_:autos3515",
+      "@id": "_:autos4842",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6003,10 +6013,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3517"
+          "@id": "_:autos4844"
         },
         {
-          "@id": "_:autos3519"
+          "@id": "_:autos4846"
         },
         {
           "@id": "cas:Relationship"
@@ -6022,13 +6032,13 @@
           "@value": "Kinematisches Gelenk anwendbar auf Körper"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3517",
+      "@id": "_:autos4844",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6042,7 +6052,7 @@
       }
     },
     {
-      "@id": "_:autos3519",
+      "@id": "_:autos4846",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6060,10 +6070,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3521"
+          "@id": "_:autos4848"
         },
         {
-          "@id": "_:autos3523"
+          "@id": "_:autos4850"
         },
         {
           "@id": "cas:Relationship"
@@ -6079,13 +6089,13 @@
           "@value": "Kinematisches Gelenk anwendbar auf Teilfläche"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3521",
+      "@id": "_:autos4848",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6099,7 +6109,7 @@
       }
     },
     {
-      "@id": "_:autos3523",
+      "@id": "_:autos4850",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6117,10 +6127,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3525"
+          "@id": "_:autos4852"
         },
         {
-          "@id": "_:autos3527"
+          "@id": "_:autos4854"
         },
         {
           "@id": "cas:Relationship"
@@ -6136,13 +6146,13 @@
           "@value": "Kinematisches Gelenk anwendbar auf Kante"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3525",
+      "@id": "_:autos4852",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6156,7 +6166,7 @@
       }
     },
     {
-      "@id": "_:autos3527",
+      "@id": "_:autos4854",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6174,10 +6184,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3529"
+          "@id": "_:autos4856"
         },
         {
-          "@id": "_:autos3531"
+          "@id": "_:autos4858"
         },
         {
           "@id": "cas:Relationship"
@@ -6203,13 +6213,13 @@
           "@value": "Übergeordneter kinematischer Mechanismus"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2022-03-27T12:51:46.46Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3529",
+      "@id": "_:autos4856",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6223,7 +6233,7 @@
       }
     },
     {
-      "@id": "_:autos3531",
+      "@id": "_:autos4858",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6241,10 +6251,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3533"
+          "@id": "_:autos4860"
         },
         {
-          "@id": "_:autos3535"
+          "@id": "_:autos4862"
         },
         {
           "@id": "cas:Relationship"
@@ -6270,13 +6280,13 @@
           "@value": "Kontext-Element einer ortsbezogenen Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-28T20:54:38.38Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3533",
+      "@id": "_:autos4860",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6290,7 +6300,7 @@
       }
     },
     {
-      "@id": "_:autos3535",
+      "@id": "_:autos4862",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6308,10 +6318,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3537"
+          "@id": "_:autos4864"
         },
         {
-          "@id": "_:autos3539"
+          "@id": "_:autos4866"
         },
         {
           "@id": "cas:Relationship"
@@ -6337,13 +6347,13 @@
           "@value": "Kinematisches Gelenk, das durch diesen Sensor überwacht wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-05T18:51:38.38Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3537",
+      "@id": "_:autos4864",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6357,7 +6367,7 @@
       }
     },
     {
-      "@id": "_:autos3539",
+      "@id": "_:autos4866",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6375,10 +6385,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3541"
+          "@id": "_:autos4868"
         },
         {
-          "@id": "_:autos3543"
+          "@id": "_:autos4870"
         },
         {
           "@id": "cas:Relationship"
@@ -6404,13 +6414,13 @@
           "@value": "Übergeordneter kinematischer Mechanismus"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2022-03-27T12:51:46.46Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3541",
+      "@id": "_:autos4868",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6424,7 +6434,7 @@
       }
     },
     {
-      "@id": "_:autos3543",
+      "@id": "_:autos4870",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6442,10 +6452,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3545"
+          "@id": "_:autos4872"
         },
         {
-          "@id": "_:autos3547"
+          "@id": "_:autos4874"
         },
         {
           "@id": "cas:Relationship"
@@ -6471,13 +6481,13 @@
           "@value": "Komponenten, die an der aktuellen Bewegung beteiligt sind"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2022-02-06T15:42:57.57Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3545",
+      "@id": "_:autos4872",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6491,7 +6501,7 @@
       }
     },
     {
-      "@id": "_:autos3547",
+      "@id": "_:autos4874",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6509,10 +6519,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3550"
+          "@id": "_:autos4877"
         },
         {
-          "@id": "_:autos3552"
+          "@id": "_:autos4879"
         },
         {
           "@id": "cas:Relationship"
@@ -6538,13 +6548,13 @@
           "@value": "Übergeordnete Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-07T04:30:03.03Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3550",
+      "@id": "_:autos4877",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6558,7 +6568,7 @@
       }
     },
     {
-      "@id": "_:autos3552",
+      "@id": "_:autos4879",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6576,10 +6586,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3554"
+          "@id": "_:autos4881"
         },
         {
-          "@id": "_:autos3556"
+          "@id": "_:autos4883"
         },
         {
           "@id": "cas:Relationship"
@@ -6605,13 +6615,13 @@
           "@value": "Kontext-Element einer ortsbezogenen Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-28T20:54:38.38Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3554",
+      "@id": "_:autos4881",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6625,7 +6635,7 @@
       }
     },
     {
-      "@id": "_:autos3556",
+      "@id": "_:autos4883",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6643,10 +6653,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3558"
+          "@id": "_:autos4885"
         },
         {
-          "@id": "_:autos3560"
+          "@id": "_:autos4887"
         },
         {
           "@id": "cas:Relationship"
@@ -6672,13 +6682,13 @@
           "@value": "Systemkomponenten, die durch diese Komponentenverbindung verbunden sind."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-28T03:13:26.26Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3558",
+      "@id": "_:autos4885",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6692,7 +6702,7 @@
       }
     },
     {
-      "@id": "_:autos3560",
+      "@id": "_:autos4887",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6710,10 +6720,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3562"
+          "@id": "_:autos4889"
         },
         {
-          "@id": "_:autos3564"
+          "@id": "_:autos4891"
         },
         {
           "@id": "cas:Relationship"
@@ -6739,13 +6749,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3562",
+      "@id": "_:autos4889",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6759,7 +6769,7 @@
       }
     },
     {
-      "@id": "_:autos3564",
+      "@id": "_:autos4891",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6777,10 +6787,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3566"
+          "@id": "_:autos4893"
         },
         {
-          "@id": "_:autos3568"
+          "@id": "_:autos4895"
         },
         {
           "@id": "cas:Relationship"
@@ -6806,13 +6816,13 @@
           "@value": "Produktfunktion, die durch diese Komponente erfüllt wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-03T21:42:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3566",
+      "@id": "_:autos4893",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6826,7 +6836,7 @@
       }
     },
     {
-      "@id": "_:autos3568",
+      "@id": "_:autos4895",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6844,10 +6854,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3570"
+          "@id": "_:autos4897"
         },
         {
-          "@id": "_:autos3572"
+          "@id": "_:autos4899"
         },
         {
           "@id": "cas:Relationship"
@@ -6873,13 +6883,13 @@
           "@value": "Werkstoff, der dieser mechanischen Komponente zugeordnet ist"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3570",
+      "@id": "_:autos4897",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6893,7 +6903,7 @@
       }
     },
     {
-      "@id": "_:autos3572",
+      "@id": "_:autos4899",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6911,10 +6921,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3574"
+          "@id": "_:autos4901"
         },
         {
-          "@id": "_:autos3576"
+          "@id": "_:autos4903"
         },
         {
           "@id": "cas:Relationship"
@@ -6940,13 +6950,13 @@
           "@value": "Fügeverfahren, das für diese Fügeverbindung eingesetzt wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-26T02:29:30.3Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3574",
+      "@id": "_:autos4901",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -6960,7 +6970,7 @@
       }
     },
     {
-      "@id": "_:autos3576",
+      "@id": "_:autos4903",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -6978,10 +6988,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3578"
+          "@id": "_:autos4905"
         },
         {
-          "@id": "_:autos3580"
+          "@id": "_:autos4907"
         },
         {
           "@id": "cas:Relationship"
@@ -6997,13 +7007,13 @@
           "@value": "Fügeverbindung anwendbar auf Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3578",
+      "@id": "_:autos4905",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7017,7 +7027,7 @@
       }
     },
     {
-      "@id": "_:autos3580",
+      "@id": "_:autos4907",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7035,10 +7045,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3582"
+          "@id": "_:autos4909"
         },
         {
-          "@id": "_:autos3584"
+          "@id": "_:autos4911"
         },
         {
           "@id": "cas:Relationship"
@@ -7054,13 +7064,13 @@
           "@value": "Fügeverbindung anwendbar auf Körper"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3582",
+      "@id": "_:autos4909",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7074,7 +7084,7 @@
       }
     },
     {
-      "@id": "_:autos3584",
+      "@id": "_:autos4911",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7092,10 +7102,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3586"
+          "@id": "_:autos4913"
         },
         {
-          "@id": "_:autos3588"
+          "@id": "_:autos4915"
         },
         {
           "@id": "cas:Relationship"
@@ -7111,13 +7121,13 @@
           "@value": "Fügeverbindung anwendbar auf Teilfläche"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3586",
+      "@id": "_:autos4913",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7131,7 +7141,7 @@
       }
     },
     {
-      "@id": "_:autos3588",
+      "@id": "_:autos4915",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7149,10 +7159,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3590"
+          "@id": "_:autos4917"
         },
         {
-          "@id": "_:autos3592"
+          "@id": "_:autos4919"
         },
         {
           "@id": "cas:Relationship"
@@ -7168,13 +7178,13 @@
           "@value": "Fügeverbindung anwendbar auf Kante"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3590",
+      "@id": "_:autos4917",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7188,7 +7198,7 @@
       }
     },
     {
-      "@id": "_:autos3592",
+      "@id": "_:autos4919",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7206,10 +7216,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3595"
+          "@id": "_:autos4922"
         },
         {
-          "@id": "_:autos3597"
+          "@id": "_:autos4924"
         },
         {
           "@id": "cas:Relationship"
@@ -7235,13 +7245,13 @@
           "@value": "Kontext-Element der Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3595",
+      "@id": "_:autos4922",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7255,7 +7265,7 @@
       }
     },
     {
-      "@id": "_:autos3597",
+      "@id": "_:autos4924",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7273,10 +7283,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3599"
+          "@id": "_:autos4926"
         },
         {
-          "@id": "_:autos3601"
+          "@id": "_:autos4928"
         },
         {
           "@id": "cas:Relationship"
@@ -7302,13 +7312,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3599",
+      "@id": "_:autos4926",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7322,7 +7332,7 @@
       }
     },
     {
-      "@id": "_:autos3601",
+      "@id": "_:autos4928",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7340,10 +7350,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3603"
+          "@id": "_:autos4930"
         },
         {
-          "@id": "_:autos3605"
+          "@id": "_:autos4932"
         },
         {
           "@id": "cas:Relationship"
@@ -7369,13 +7379,13 @@
           "@value": "Produktfunktion, die durch diese Komponente erfüllt wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-03T21:42:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3603",
+      "@id": "_:autos4930",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7389,7 +7399,7 @@
       }
     },
     {
-      "@id": "_:autos3605",
+      "@id": "_:autos4932",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7407,10 +7417,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3607"
+          "@id": "_:autos4934"
         },
         {
-          "@id": "_:autos3609"
+          "@id": "_:autos4936"
         },
         {
           "@id": "cas:Relationship"
@@ -7436,13 +7446,13 @@
           "@value": "Werkstoff, der dieser mechanischen Komponente zugeordnet ist"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3607",
+      "@id": "_:autos4934",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7456,7 +7466,7 @@
       }
     },
     {
-      "@id": "_:autos3609",
+      "@id": "_:autos4936",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7474,10 +7484,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3611"
+          "@id": "_:autos4938"
         },
         {
-          "@id": "_:autos3613"
+          "@id": "_:autos4940"
         },
         {
           "@id": "cas:Relationship"
@@ -7493,13 +7503,13 @@
           "@value": "Lackierter & Beschichteter Bereich anwendbar auf Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3611",
+      "@id": "_:autos4938",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7513,7 +7523,7 @@
       }
     },
     {
-      "@id": "_:autos3613",
+      "@id": "_:autos4940",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7531,10 +7541,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3615"
+          "@id": "_:autos4942"
         },
         {
-          "@id": "_:autos3617"
+          "@id": "_:autos4944"
         },
         {
           "@id": "cas:Relationship"
@@ -7550,13 +7560,13 @@
           "@value": "Lackierter & Beschichteter Bereich anwendbar auf Körper"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3615",
+      "@id": "_:autos4942",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7570,7 +7580,7 @@
       }
     },
     {
-      "@id": "_:autos3617",
+      "@id": "_:autos4944",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7588,10 +7598,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3619"
+          "@id": "_:autos4946"
         },
         {
-          "@id": "_:autos3621"
+          "@id": "_:autos4948"
         },
         {
           "@id": "cas:Relationship"
@@ -7607,13 +7617,13 @@
           "@value": "Lackierter & Beschichteter Bereich anwendbar auf Teilfläche"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3619",
+      "@id": "_:autos4946",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7627,7 +7637,7 @@
       }
     },
     {
-      "@id": "_:autos3621",
+      "@id": "_:autos4948",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7645,10 +7655,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3623"
+          "@id": "_:autos4950"
         },
         {
-          "@id": "_:autos3625"
+          "@id": "_:autos4952"
         },
         {
           "@id": "cas:Relationship"
@@ -7664,13 +7674,13 @@
           "@value": "Lackierter & Beschichteter Bereich anwendbar auf Kante"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3623",
+      "@id": "_:autos4950",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7684,7 +7694,7 @@
       }
     },
     {
-      "@id": "_:autos3625",
+      "@id": "_:autos4952",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7702,10 +7712,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3627"
+          "@id": "_:autos4954"
         },
         {
-          "@id": "_:autos3629"
+          "@id": "_:autos4956"
         },
         {
           "@id": "cas:Relationship"
@@ -7731,13 +7741,13 @@
           "@value": "Kontext-Element der Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3627",
+      "@id": "_:autos4954",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7751,7 +7761,7 @@
       }
     },
     {
-      "@id": "_:autos3629",
+      "@id": "_:autos4956",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7769,10 +7779,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3631"
+          "@id": "_:autos4958"
         },
         {
-          "@id": "_:autos3633"
+          "@id": "_:autos4960"
         },
         {
           "@id": "cas:Relationship"
@@ -7798,13 +7808,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3631",
+      "@id": "_:autos4958",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7818,7 +7828,7 @@
       }
     },
     {
-      "@id": "_:autos3633",
+      "@id": "_:autos4960",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7836,10 +7846,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3635"
+          "@id": "_:autos4962"
         },
         {
-          "@id": "_:autos3637"
+          "@id": "_:autos4964"
         },
         {
           "@id": "cas:Relationship"
@@ -7855,13 +7865,13 @@
           "@value": "Markierung & Beschriftung anwendbar auf Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3635",
+      "@id": "_:autos4962",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7875,7 +7885,7 @@
       }
     },
     {
-      "@id": "_:autos3637",
+      "@id": "_:autos4964",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7893,10 +7903,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3639"
+          "@id": "_:autos4966"
         },
         {
-          "@id": "_:autos3641"
+          "@id": "_:autos4968"
         },
         {
           "@id": "cas:Relationship"
@@ -7912,13 +7922,13 @@
           "@value": "Markierung & Beschriftung anwendbar auf Körper"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3639",
+      "@id": "_:autos4966",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7932,7 +7942,7 @@
       }
     },
     {
-      "@id": "_:autos3641",
+      "@id": "_:autos4968",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -7950,10 +7960,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3643"
+          "@id": "_:autos4970"
         },
         {
-          "@id": "_:autos3645"
+          "@id": "_:autos4972"
         },
         {
           "@id": "cas:Relationship"
@@ -7969,13 +7979,13 @@
           "@value": "Markierung & Beschriftung anwendbar auf Teilfläche"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3643",
+      "@id": "_:autos4970",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -7989,7 +7999,7 @@
       }
     },
     {
-      "@id": "_:autos3645",
+      "@id": "_:autos4972",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8007,10 +8017,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3647"
+          "@id": "_:autos4974"
         },
         {
-          "@id": "_:autos3649"
+          "@id": "_:autos4976"
         },
         {
           "@id": "cas:Relationship"
@@ -8026,13 +8036,13 @@
           "@value": "Markierung & Beschriftung anwendbar auf Kante"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3647",
+      "@id": "_:autos4974",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8046,7 +8056,7 @@
       }
     },
     {
-      "@id": "_:autos3649",
+      "@id": "_:autos4976",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8064,10 +8074,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3652"
+          "@id": "_:autos4979"
         },
         {
-          "@id": "_:autos3654"
+          "@id": "_:autos4981"
         },
         {
           "@id": "cas:Relationship"
@@ -8093,13 +8103,13 @@
           "@value": "Kontext-Element der Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3652",
+      "@id": "_:autos4979",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8113,7 +8123,7 @@
       }
     },
     {
-      "@id": "_:autos3654",
+      "@id": "_:autos4981",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8131,10 +8141,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3656"
+          "@id": "_:autos4983"
         },
         {
-          "@id": "_:autos3658"
+          "@id": "_:autos4985"
         },
         {
           "@id": "cas:Relationship"
@@ -8160,13 +8170,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3656",
+      "@id": "_:autos4983",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8180,7 +8190,7 @@
       }
     },
     {
-      "@id": "_:autos3658",
+      "@id": "_:autos4985",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8198,10 +8208,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3660"
+          "@id": "_:autos4987"
         },
         {
-          "@id": "_:autos3662"
+          "@id": "_:autos4989"
         },
         {
           "@id": "cas:Relationship"
@@ -8227,13 +8237,13 @@
           "@value": "Produktfunktion, die durch diese Komponente erfüllt wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-03T21:42:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3660",
+      "@id": "_:autos4987",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8247,7 +8257,7 @@
       }
     },
     {
-      "@id": "_:autos3662",
+      "@id": "_:autos4989",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8265,10 +8275,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3664"
+          "@id": "_:autos4991"
         },
         {
-          "@id": "_:autos3666"
+          "@id": "_:autos4993"
         },
         {
           "@id": "cas:Relationship"
@@ -8284,13 +8294,13 @@
           "@value": "Wärmebehandelter Bereich anwendbar auf Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3664",
+      "@id": "_:autos4991",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8304,7 +8314,7 @@
       }
     },
     {
-      "@id": "_:autos3666",
+      "@id": "_:autos4993",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8322,10 +8332,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3668"
+          "@id": "_:autos4995"
         },
         {
-          "@id": "_:autos3670"
+          "@id": "_:autos4997"
         },
         {
           "@id": "cas:Relationship"
@@ -8341,13 +8351,13 @@
           "@value": "Wärmebehandelter Bereich anwendbar auf Körper"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3668",
+      "@id": "_:autos4995",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8361,7 +8371,7 @@
       }
     },
     {
-      "@id": "_:autos3670",
+      "@id": "_:autos4997",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8379,10 +8389,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3672"
+          "@id": "_:autos4999"
         },
         {
-          "@id": "_:autos3674"
+          "@id": "_:autos5001"
         },
         {
           "@id": "cas:Relationship"
@@ -8398,13 +8408,13 @@
           "@value": "Wärmebehandelter Bereich anwendbar auf Teilfläche"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3672",
+      "@id": "_:autos4999",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8418,7 +8428,7 @@
       }
     },
     {
-      "@id": "_:autos3674",
+      "@id": "_:autos5001",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8436,10 +8446,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3676"
+          "@id": "_:autos5003"
         },
         {
-          "@id": "_:autos3678"
+          "@id": "_:autos5005"
         },
         {
           "@id": "cas:Relationship"
@@ -8455,13 +8465,13 @@
           "@value": "Wärmebehandelter Bereich anwendbar auf Kante"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3676",
+      "@id": "_:autos5003",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8475,7 +8485,7 @@
       }
     },
     {
-      "@id": "_:autos3678",
+      "@id": "_:autos5005",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8493,10 +8503,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3680"
+          "@id": "_:autos5007"
         },
         {
-          "@id": "_:autos3682"
+          "@id": "_:autos5009"
         },
         {
           "@id": "cas:Relationship"
@@ -8522,13 +8532,13 @@
           "@value": "Wärmebehandlungsverfahren, das für diese Wärmebehandlungs-Spezifikation eingesetzt wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-26T02:32:03.03Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3680",
+      "@id": "_:autos5007",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8542,7 +8552,7 @@
       }
     },
     {
-      "@id": "_:autos3682",
+      "@id": "_:autos5009",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8560,10 +8570,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3685"
+          "@id": "_:autos5012"
         },
         {
-          "@id": "_:autos3687"
+          "@id": "_:autos5014"
         },
         {
           "@id": "cas:Relationship"
@@ -8589,13 +8599,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3685",
+      "@id": "_:autos5012",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8609,7 +8619,7 @@
       }
     },
     {
-      "@id": "_:autos3687",
+      "@id": "_:autos5014",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8627,10 +8637,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3691"
+          "@id": "_:autos5018"
         },
         {
-          "@id": "_:autos3693"
+          "@id": "_:autos5020"
         },
         {
           "@id": "cas:Relationship"
@@ -8656,13 +8666,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3691",
+      "@id": "_:autos5018",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8676,7 +8686,7 @@
       }
     },
     {
-      "@id": "_:autos3693",
+      "@id": "_:autos5020",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8694,10 +8704,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3695"
+          "@id": "_:autos5022"
         },
         {
-          "@id": "_:autos3697"
+          "@id": "_:autos5024"
         },
         {
           "@id": "cas:Relationship"
@@ -8713,13 +8723,13 @@
           "@value": "Sauberkeit anwendbar auf Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3695",
+      "@id": "_:autos5022",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8733,7 +8743,7 @@
       }
     },
     {
-      "@id": "_:autos3697",
+      "@id": "_:autos5024",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8751,10 +8761,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3699"
+          "@id": "_:autos5026"
         },
         {
-          "@id": "_:autos3701"
+          "@id": "_:autos5028"
         },
         {
           "@id": "cas:Relationship"
@@ -8770,13 +8780,13 @@
           "@value": "Sauberkeit anwendbar auf Körper"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3699",
+      "@id": "_:autos5026",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8790,7 +8800,7 @@
       }
     },
     {
-      "@id": "_:autos3701",
+      "@id": "_:autos5028",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8808,10 +8818,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3703"
+          "@id": "_:autos5030"
         },
         {
-          "@id": "_:autos3705"
+          "@id": "_:autos5032"
         },
         {
           "@id": "cas:Relationship"
@@ -8827,13 +8837,13 @@
           "@value": "Sauberkeit anwendbar auf Teilfläche"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3703",
+      "@id": "_:autos5030",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8847,7 +8857,7 @@
       }
     },
     {
-      "@id": "_:autos3705",
+      "@id": "_:autos5032",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8865,10 +8875,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3707"
+          "@id": "_:autos5034"
         },
         {
-          "@id": "_:autos3709"
+          "@id": "_:autos5036"
         },
         {
           "@id": "cas:Relationship"
@@ -8884,13 +8894,13 @@
           "@value": "Sauberkeit anwendbar auf Kante"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3707",
+      "@id": "_:autos5034",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8904,7 +8914,7 @@
       }
     },
     {
-      "@id": "_:autos3709",
+      "@id": "_:autos5036",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8922,10 +8932,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3711"
+          "@id": "_:autos5038"
         },
         {
-          "@id": "_:autos3713"
+          "@id": "_:autos5040"
         },
         {
           "@id": "cas:Relationship"
@@ -8951,13 +8961,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3711",
+      "@id": "_:autos5038",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -8971,7 +8981,7 @@
       }
     },
     {
-      "@id": "_:autos3713",
+      "@id": "_:autos5040",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -8989,10 +8999,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3715"
+          "@id": "_:autos5042"
         },
         {
-          "@id": "_:autos3717"
+          "@id": "_:autos5044"
         },
         {
           "@id": "cas:Relationship"
@@ -9018,13 +9028,13 @@
           "@value": "Werkstoff, der dieser mechanischen Komponente zugeordnet ist"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3715",
+      "@id": "_:autos5042",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -9038,7 +9048,7 @@
       }
     },
     {
-      "@id": "_:autos3717",
+      "@id": "_:autos5044",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -9056,10 +9066,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3719"
+          "@id": "_:autos5046"
         },
         {
-          "@id": "_:autos3721"
+          "@id": "_:autos5048"
         },
         {
           "@id": "cas:Relationship"
@@ -9075,13 +9085,13 @@
           "@value": "Schmierbereich anwendbar auf Mechanische Komponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3719",
+      "@id": "_:autos5046",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -9095,7 +9105,7 @@
       }
     },
     {
-      "@id": "_:autos3721",
+      "@id": "_:autos5048",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -9113,10 +9123,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3723"
+          "@id": "_:autos5050"
         },
         {
-          "@id": "_:autos3725"
+          "@id": "_:autos5052"
         },
         {
           "@id": "cas:Relationship"
@@ -9132,13 +9142,13 @@
           "@value": "Schmierbereich anwendbar auf Körper"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3723",
+      "@id": "_:autos5050",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -9152,7 +9162,7 @@
       }
     },
     {
-      "@id": "_:autos3725",
+      "@id": "_:autos5052",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -9170,10 +9180,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3727"
+          "@id": "_:autos5054"
         },
         {
-          "@id": "_:autos3729"
+          "@id": "_:autos5056"
         },
         {
           "@id": "cas:Relationship"
@@ -9189,13 +9199,13 @@
           "@value": "Schmierbereich anwendbar auf Teilfläche"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3727",
+      "@id": "_:autos5054",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -9209,7 +9219,7 @@
       }
     },
     {
-      "@id": "_:autos3729",
+      "@id": "_:autos5056",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -9227,10 +9237,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3731"
+          "@id": "_:autos5058"
         },
         {
-          "@id": "_:autos3733"
+          "@id": "_:autos5060"
         },
         {
           "@id": "cas:Relationship"
@@ -9246,13 +9256,13 @@
           "@value": "Schmierbereich anwendbar auf Kante"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:20:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3731",
+      "@id": "_:autos5058",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -9266,7 +9276,7 @@
       }
     },
     {
-      "@id": "_:autos3733",
+      "@id": "_:autos5060",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"

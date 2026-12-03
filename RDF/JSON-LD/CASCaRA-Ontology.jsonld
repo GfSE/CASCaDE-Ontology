@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "cas-org": "https://www.omg.org/spec/CASCaRA/ontology/Organization/",
     "cas-arch": "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/",
@@ -46,6 +47,9 @@
         },
         {
           "@id": "cmns-dsg:"
+        },
+        {
+          "@id": "cmns-col:"
         },
         {
           "@id": "cmns-cls:"
@@ -108,14 +112,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -143,6 +147,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -165,6 +172,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -505,7 +515,7 @@
       "rdfs:subClassOf": {
         "@id": "cas:EntityGroup"
       },
-      "dcterms:hasPart": [
+      "cmns-col:hasPart": [
         {
           "@id": "cas-org:Role"
         },
@@ -564,7 +574,7 @@
       "rdfs:subClassOf": {
         "@id": "cas:EntityGroup"
       },
-      "dcterms:hasPart": [
+      "cmns-col:hasPart": [
         {
           "@id": "cas-arch:UseCase"
         },
@@ -629,7 +639,7 @@
       "rdfs:subClassOf": {
         "@id": "cas:EntityGroup"
       },
-      "dcterms:hasPart": [
+      "cmns-col:hasPart": [
         {
           "@id": "cas-ctx:Configuration"
         },
@@ -673,7 +683,7 @@
       "rdfs:subClassOf": {
         "@id": "cas:EntityGroup"
       },
-      "dcterms:hasPart": [
+      "cmns-col:hasPart": [
         {
           "@id": "ProductDesign/SystemsDesign"
         },
@@ -720,7 +730,7 @@
       "rdfs:subClassOf": {
         "@id": "cas:EntityGroup"
       },
-      "dcterms:hasPart": [
+      "cmns-col:hasPart": [
         {
           "@id": "cas-sys:SystemComponent"
         },
@@ -767,7 +777,7 @@
       "rdfs:subClassOf": {
         "@id": "cas:EntityGroup"
       },
-      "dcterms:hasPart": [
+      "cmns-col:hasPart": [
         {
           "@id": "cas-mech:MechanicalComponent"
         },
@@ -883,7 +893,7 @@
       "rdfs:subClassOf": {
         "@id": "cas:EntityGroup"
       },
-      "dcterms:hasPart": [
+      "cmns-col:hasPart": [
         {
           "@id": "cas-ee:ElectricElectronicComponent"
         },
@@ -924,7 +934,7 @@
       "rdfs:subClassOf": {
         "@id": "cas:EntityGroup"
       },
-      "dcterms:hasPart": [
+      "cmns-col:hasPart": [
         {
           "@id": "cas-sw:SoftwareClass"
         },
@@ -965,7 +975,7 @@
       "rdfs:subClassOf": {
         "@id": "cas:EntityGroup"
       },
-      "dcterms:hasPart": [
+      "cmns-col:hasPart": [
         {
           "@id": "cas-fld:HydraulicPneumaticConnection"
         },
@@ -1003,7 +1013,7 @@
       "rdfs:subClassOf": {
         "@id": "cas:EntityGroup"
       },
-      "dcterms:hasPart": [
+      "cmns-col:hasPart": [
         {
           "@id": "cas-man:ManufacturingProcess"
         },
@@ -1034,7 +1044,7 @@
       "rdfs:subClassOf": {
         "@id": "cas:EntityGroup"
       },
-      "dcterms:hasPart": [
+      "cmns-col:hasPart": [
         {
           "@id": "cas-vv:Simulation"
         },
@@ -1075,7 +1085,7 @@
       "rdfs:subClassOf": {
         "@id": "cas:EntityGroup"
       },
-      "dcterms:hasPart": [
+      "cmns-col:hasPart": [
         {
           "@id": "cas-op:PhysicalComponent"
         },
@@ -1107,7 +1117,7 @@
           "@value": "Eindeutiger Identifikator des Elements"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-12-03T13:23:35.35Z",
         "@type": "xsd:dateTime"
       },
@@ -1141,7 +1151,7 @@
           "@value": "Lesbare Nummer oder Name des Elements, z. B. Sachnummer"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-12-03T13:25:14.14Z",
         "@type": "xsd:dateTime"
       },
@@ -1175,7 +1185,7 @@
           "@value": "Titel des Elements"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-11-01T20:53:57.57Z",
         "@type": "xsd:dateTime"
       },
@@ -1209,7 +1219,7 @@
           "@value": "Beschreibung des Elements"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-11-01T20:53:58.58Z",
         "@type": "xsd:dateTime"
       },
@@ -1243,7 +1253,7 @@
           "@value": "Startdatum und -zeit des Elements"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-26T07:06:30.3Z",
         "@type": "xsd:dateTime"
       },
@@ -1277,7 +1287,7 @@
           "@value": "Enddatum und -zeit des Elements"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-26T07:06:33.33Z",
         "@type": "xsd:dateTime"
       },
@@ -1311,7 +1321,7 @@
           "@value": "Typ eines Elements"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-12-03T13:28:43.43Z",
         "@type": "xsd:dateTime"
       },
@@ -1345,7 +1355,7 @@
           "@value": "Revision identifier of the element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-05T22:56:21.21Z",
         "@type": "xsd:dateTime"
       },
@@ -1379,7 +1389,7 @@
           "@value": "Einheitliche Referenz des Elements"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-12-01T00:05:28.28Z",
         "@type": "xsd:dateTime"
       },
@@ -1413,7 +1423,7 @@
           "@value": "Datum und -zeit des Elements"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-12-03T13:30:15.15Z",
         "@type": "xsd:dateTime"
       },
@@ -1437,7 +1447,7 @@
           "@value": "Übergeordnetes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-09T00:17:07.07Z",
         "@type": "xsd:dateTime"
       },
@@ -1471,7 +1481,7 @@
           "@value": "Nominaler Durchmesser der Bohrung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-09-03T16:26:22.22Z",
         "@type": "xsd:dateTime"
       },
@@ -1505,7 +1515,7 @@
           "@value": "Länge der Bohrung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-09-03T16:27:09.09Z",
         "@type": "xsd:dateTime"
       },

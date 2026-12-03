@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "cas-proc": "https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/",
     "cas-org": "https://www.omg.org/spec/CASCaRA/ontology/Organization/",
@@ -42,6 +43,9 @@
           "@id": "cmns-dsg:"
         },
         {
+          "@id": "cmns-col:"
+        },
+        {
           "@id": "cmns-cls:"
         },
         {
@@ -54,14 +58,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -89,6 +93,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -111,6 +118,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -427,19 +437,19 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
           "@id": "cas:Entity"
@@ -465,7 +475,7 @@
           "@value": "Stellt einen einzelnen oder eine Gruppe von Fertigungsvorgängen dar, die zu einem fertigen, montierten Produkt führen."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-12-05T17:07:03.03Z",
         "@type": "xsd:dateTime"
       },
@@ -474,7 +484,7 @@
       }
     },
     {
-      "@id": "_:autos2655",
+      "@id": "_:autos3982",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier"
@@ -488,7 +498,7 @@
       }
     },
     {
-      "@id": "_:autos2656",
+      "@id": "_:autos3983",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/number"
@@ -502,7 +512,7 @@
       }
     },
     {
-      "@id": "_:autos2657",
+      "@id": "_:autos3984",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/title"
@@ -516,7 +526,7 @@
       }
     },
     {
-      "@id": "_:autos2658",
+      "@id": "_:autos3985",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/description"
@@ -530,7 +540,7 @@
       }
     },
     {
-      "@id": "_:autos2715",
+      "@id": "_:autos4042",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/type"
@@ -566,7 +576,7 @@
           "@value": "Hinzufügen eines Einzelteils oder einer Unterbaugruppe zu einem vorhanden Einzelteils oder Unterbaugruppe"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:39:48.48Z",
         "@type": "xsd:dateTime"
       },
@@ -582,10 +592,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3807"
+          "@id": "_:autos5134"
         },
         {
-          "@id": "_:autos3808"
+          "@id": "_:autos5135"
         },
         {
           "@id": "ManufacturingOperation"
@@ -611,7 +621,7 @@
           "@value": "Vorgang, bei dem ein bestimmter Bereich eines Bauteils oder das gesamte Bauteil über einen bestimmten Zeitraum hinweg erwärmt wird, um die Materialeigenschaften zu verändern"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:39:53.53Z",
         "@type": "xsd:dateTime"
       },
@@ -623,7 +633,7 @@
       }
     },
     {
-      "@id": "_:autos3807",
+      "@id": "_:autos5134",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "temperature"
@@ -659,7 +669,7 @@
           "@value": "Temperatur der Wärmebehandlung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-26T01:11:51.51Z",
         "@type": "xsd:dateTime"
       },
@@ -671,7 +681,7 @@
       }
     },
     {
-      "@id": "_:autos3808",
+      "@id": "_:autos5135",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "duration"
@@ -707,7 +717,7 @@
           "@value": "Dauer der Wärmebehandlung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-26T01:11:52.52Z",
         "@type": "xsd:dateTime"
       },
@@ -741,7 +751,7 @@
           "@value": "Repräsentiert ein Fügeverfahren wie z. B. Schweißen, Nieten, etc."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-12-01T03:06:44.44Z",
         "@type": "xsd:dateTime"
       },
@@ -757,10 +767,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3763"
+          "@id": "_:autos5090"
         },
         {
-          "@id": "_:autos3765"
+          "@id": "_:autos5092"
         },
         {
           "@id": "cas:Relationship"
@@ -786,13 +796,13 @@
           "@value": "Übergeordnetes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3763",
+      "@id": "_:autos5090",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -806,7 +816,7 @@
       }
     },
     {
-      "@id": "_:autos3765",
+      "@id": "_:autos5092",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -824,10 +834,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3767"
+          "@id": "_:autos5094"
         },
         {
-          "@id": "_:autos3769"
+          "@id": "_:autos5096"
         },
         {
           "@id": "cas:Relationship"
@@ -853,13 +863,13 @@
           "@value": "Kontext-Element der Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3767",
+      "@id": "_:autos5094",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -873,7 +883,7 @@
       }
     },
     {
-      "@id": "_:autos3769",
+      "@id": "_:autos5096",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -891,10 +901,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3771"
+          "@id": "_:autos5098"
         },
         {
-          "@id": "_:autos3773"
+          "@id": "_:autos5100"
         },
         {
           "@id": "cas:Relationship"
@@ -920,13 +930,13 @@
           "@value": "Verallgemeinertes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-27T18:15:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3771",
+      "@id": "_:autos5098",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -940,7 +950,7 @@
       }
     },
     {
-      "@id": "_:autos3773",
+      "@id": "_:autos5100",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -958,10 +968,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3775"
+          "@id": "_:autos5102"
         },
         {
-          "@id": "_:autos3777"
+          "@id": "_:autos5104"
         },
         {
           "@id": "cas:Relationship"
@@ -987,13 +997,13 @@
           "@value": "Die Person, die dieses Element erstellt hat"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-26T07:06:38.38Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3775",
+      "@id": "_:autos5102",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1007,7 +1017,7 @@
       }
     },
     {
-      "@id": "_:autos3777",
+      "@id": "_:autos5104",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1025,10 +1035,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3779"
+          "@id": "_:autos5106"
         },
         {
-          "@id": "_:autos3781"
+          "@id": "_:autos5108"
         },
         {
           "@id": "cas:Relationship"
@@ -1054,13 +1064,13 @@
           "@value": "Rolle, der dieses Element gehört"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-26T07:06:52.52Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3779",
+      "@id": "_:autos5106",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1074,7 +1084,7 @@
       }
     },
     {
-      "@id": "_:autos3781",
+      "@id": "_:autos5108",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1092,10 +1102,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3783"
+          "@id": "_:autos5110"
         },
         {
-          "@id": "_:autos3785"
+          "@id": "_:autos5112"
         },
         {
           "@id": "cas:Relationship"
@@ -1121,13 +1131,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3783",
+      "@id": "_:autos5110",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1141,7 +1151,7 @@
       }
     },
     {
-      "@id": "_:autos3785",
+      "@id": "_:autos5112",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1159,10 +1169,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3787"
+          "@id": "_:autos5114"
         },
         {
-          "@id": "_:autos3789"
+          "@id": "_:autos5116"
         },
         {
           "@id": "cas:Relationship"
@@ -1188,13 +1198,13 @@
           "@value": "Mechanische oder elektrische Komponente, auf die sich dieser Fertigungsvorgang bezieht"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-06T00:30:49.49Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3787",
+      "@id": "_:autos5114",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1208,7 +1218,7 @@
       }
     },
     {
-      "@id": "_:autos3789",
+      "@id": "_:autos5116",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1226,10 +1236,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3791"
+          "@id": "_:autos5118"
         },
         {
-          "@id": "_:autos3793"
+          "@id": "_:autos5120"
         },
         {
           "@id": "cas:Relationship"
@@ -1255,13 +1265,13 @@
           "@value": "Vorhergehender Fertigungsvorgang"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-26T01:32:31.31Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3791",
+      "@id": "_:autos5118",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1275,7 +1285,7 @@
       }
     },
     {
-      "@id": "_:autos3793",
+      "@id": "_:autos5120",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1293,10 +1303,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3795"
+          "@id": "_:autos5122"
         },
         {
-          "@id": "_:autos3797"
+          "@id": "_:autos5124"
         },
         {
           "@id": "cas:Relationship"
@@ -1322,13 +1332,13 @@
           "@value": "Alle Werkzeuge und Vorrichtungen, die zur Durchführung des Herstellungsvorgangs verwendet werden."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-26T01:31:30.3Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3795",
+      "@id": "_:autos5122",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1342,7 +1352,7 @@
       }
     },
     {
-      "@id": "_:autos3797",
+      "@id": "_:autos5124",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1360,10 +1370,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3799"
+          "@id": "_:autos5126"
         },
         {
-          "@id": "_:autos3801"
+          "@id": "_:autos5128"
         },
         {
           "@id": "cas:Relationship"
@@ -1389,13 +1399,13 @@
           "@value": "Werk, das den Fertigungsvorgang ausführt."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-12-05T17:06:17.17Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3799",
+      "@id": "_:autos5126",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1409,7 +1419,7 @@
       }
     },
     {
-      "@id": "_:autos3801",
+      "@id": "_:autos5128",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1427,10 +1437,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3803"
+          "@id": "_:autos5130"
         },
         {
-          "@id": "_:autos3805"
+          "@id": "_:autos5132"
         },
         {
           "@id": "cas:Relationship"
@@ -1456,13 +1466,13 @@
           "@value": "Mechanische oder elektrische Komponenten, die in diesem Herstellungsvorgang hinzugefügt werden"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-24T09:40:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3803",
+      "@id": "_:autos5130",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1476,7 +1486,7 @@
       }
     },
     {
-      "@id": "_:autos3805",
+      "@id": "_:autos5132",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"

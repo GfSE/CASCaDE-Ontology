@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "sh": "http://www.w3.org/ns/shacl#",
     "cas-ee": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/",
@@ -40,6 +41,9 @@
           "@id": "cmns-dsg:"
         },
         {
+          "@id": "cmns-col:"
+        },
+        {
           "@id": "cmns-cls:"
         },
         {
@@ -52,14 +56,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -87,6 +91,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -109,6 +116,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -446,10 +456,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3736"
+          "@id": "_:autos5063"
         },
         {
-          "@id": "_:autos3738"
+          "@id": "_:autos5065"
         }
       ],
       "sh:targetClass": {
@@ -457,10 +467,10 @@
       }
     },
     {
-      "@id": "_:autos3736",
+      "@id": "_:autos5063",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3735"
+        "@id": "_:autos5062"
       },
       "sh:class": {
         "@id": "ElectricElectronicComponent"
@@ -475,10 +485,10 @@
       }
     },
     {
-      "@id": "_:autos3738",
+      "@id": "_:autos5065",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3737"
+        "@id": "_:autos5064"
       },
       "sh:class": {
         "@id": "cas-mech:MechanicalComponent"
@@ -497,10 +507,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3740"
+          "@id": "_:autos5067"
         },
         {
-          "@id": "_:autos3742"
+          "@id": "_:autos5069"
         }
       ],
       "sh:targetClass": {
@@ -508,10 +518,10 @@
       }
     },
     {
-      "@id": "_:autos3740",
+      "@id": "_:autos5067",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3739"
+        "@id": "_:autos5066"
       },
       "sh:class": {
         "@id": "ElectricElectronicComponent"
@@ -526,10 +536,10 @@
       }
     },
     {
-      "@id": "_:autos3742",
+      "@id": "_:autos5069",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3741"
+        "@id": "_:autos5068"
       },
       "sh:class": {
         "@id": "cas-mech:MechanicalComponent"
@@ -548,10 +558,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3744"
+          "@id": "_:autos5071"
         },
         {
-          "@id": "_:autos3746"
+          "@id": "_:autos5073"
         }
       ],
       "sh:targetClass": {
@@ -559,10 +569,10 @@
       }
     },
     {
-      "@id": "_:autos3744",
+      "@id": "_:autos5071",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3743"
+        "@id": "_:autos5070"
       },
       "sh:class": {
         "@id": "ElectricElectronicPort"
@@ -577,10 +587,10 @@
       }
     },
     {
-      "@id": "_:autos3746",
+      "@id": "_:autos5073",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3745"
+        "@id": "_:autos5072"
       },
       "sh:class": {
         "@id": "cas-mech:MechanicalComponent"
@@ -599,10 +609,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos3748"
+          "@id": "_:autos5075"
         },
         {
-          "@id": "_:autos3750"
+          "@id": "_:autos5077"
         }
       ],
       "sh:targetClass": {
@@ -610,10 +620,10 @@
       }
     },
     {
-      "@id": "_:autos3748",
+      "@id": "_:autos5075",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3747"
+        "@id": "_:autos5074"
       },
       "sh:class": {
         "@id": "ElectricElectronicConnection"
@@ -628,10 +638,10 @@
       }
     },
     {
-      "@id": "_:autos3750",
+      "@id": "_:autos5077",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos3749"
+        "@id": "_:autos5076"
       },
       "sh:class": {
         "@id": "ElectricElectronicComponent"

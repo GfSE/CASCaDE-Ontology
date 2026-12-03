@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "cas-sys": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/",
     "cas-org": "https://www.omg.org/spec/CASCaRA/ontology/Organization/",
@@ -41,6 +42,9 @@
           "@id": "cmns-dsg:"
         },
         {
+          "@id": "cmns-col:"
+        },
+        {
           "@id": "cmns-cls:"
         },
         {
@@ -53,14 +57,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -88,6 +92,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -110,6 +117,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -426,25 +436,25 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3134"
+          "@id": "_:autos4461"
         },
         {
-          "@id": "_:autos2740"
+          "@id": "_:autos4067"
         },
         {
           "@id": "cas:Entity"
@@ -470,7 +480,7 @@
           "@value": "Repräsentiert eine generische Systemkomponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:34:48.48Z",
         "@type": "xsd:dateTime"
       },
@@ -490,7 +500,7 @@
       ]
     },
     {
-      "@id": "_:autos2655",
+      "@id": "_:autos3982",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier"
@@ -504,7 +514,7 @@
       }
     },
     {
-      "@id": "_:autos2656",
+      "@id": "_:autos3983",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/number"
@@ -518,7 +528,7 @@
       }
     },
     {
-      "@id": "_:autos2657",
+      "@id": "_:autos3984",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/title"
@@ -532,7 +542,7 @@
       }
     },
     {
-      "@id": "_:autos2658",
+      "@id": "_:autos3985",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/description"
@@ -546,7 +556,7 @@
       }
     },
     {
-      "@id": "_:autos2715",
+      "@id": "_:autos4042",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/type"
@@ -560,7 +570,7 @@
       }
     },
     {
-      "@id": "_:autos3134",
+      "@id": "_:autos4461",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/dateTime"
@@ -574,7 +584,7 @@
       }
     },
     {
-      "@id": "_:autos2740",
+      "@id": "_:autos4067",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/revision"
@@ -592,25 +602,25 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3134"
+          "@id": "_:autos4461"
         },
         {
-          "@id": "_:autos3163"
+          "@id": "_:autos4490"
         },
         {
           "@id": "cas:Entity"
@@ -636,7 +646,7 @@
           "@value": "Repräsentiert eine generische Schnittstelle einer Systemkomponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:34:50.5Z",
         "@type": "xsd:dateTime"
       },
@@ -648,7 +658,7 @@
       }
     },
     {
-      "@id": "_:autos3163",
+      "@id": "_:autos4490",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/parent"
@@ -666,22 +676,22 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3134"
+          "@id": "_:autos4461"
         },
         {
           "@id": "cas:Entity"
@@ -707,7 +717,7 @@
           "@value": "Repräsentiert eine Verbindung zwischen zwei Komponenten über Schnittstellen"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:34:54.54Z",
         "@type": "xsd:dateTime"
       },
@@ -723,22 +733,22 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3134"
+          "@id": "_:autos4461"
         },
         {
           "@id": "cas:Entity"
@@ -764,7 +774,7 @@
           "@value": "Stellt den Zustand einer Systemkomponente dar. Es kann sich um einen Wert, eine Bedingung, eine Information oder eine physische Gestalt handeln."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-16T18:34:57.57Z",
         "@type": "xsd:dateTime"
       },
@@ -780,31 +790,31 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos2740"
+          "@id": "_:autos4067"
         },
         {
-          "@id": "_:autos3228"
+          "@id": "_:autos4555"
         },
         {
-          "@id": "_:autos3229"
+          "@id": "_:autos4556"
         },
         {
-          "@id": "_:autos3230"
+          "@id": "_:autos4557"
         },
         {
           "@id": "cas:Entity"
@@ -830,7 +840,7 @@
           "@value": "Repräsentiert eine Abweichung eines Systems, Produkts oder einer Komponente. Eine Abweichung beeinträchtigt eine Funktion. Abweichungen werden typischerweise in einer FMEA verwaltet."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-16T23:18:42.42Z",
         "@type": "xsd:dateTime"
       },
@@ -859,7 +869,7 @@
       ]
     },
     {
-      "@id": "_:autos3228",
+      "@id": "_:autos4555",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "severity"
@@ -895,7 +905,7 @@
           "@value": "Schwere einer Fehlfunktion für den Fall, dass sie eintritt."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-02T13:27:33.33Z",
         "@type": "xsd:dateTime"
       },
@@ -907,7 +917,7 @@
       }
     },
     {
-      "@id": "_:autos3229",
+      "@id": "_:autos4556",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "occurrence"
@@ -943,7 +953,7 @@
           "@value": "Risiko für das Auftreten einer Fehlfunktion."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-02T13:28:08.08Z",
         "@type": "xsd:dateTime"
       },
@@ -955,7 +965,7 @@
       }
     },
     {
-      "@id": "_:autos3230",
+      "@id": "_:autos4557",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "detection"
@@ -991,7 +1001,7 @@
           "@value": "Wahrscheinlichkeit, dass das Auftreten einer Fehlfunktion erkannt wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-02T13:28:52.52Z",
         "@type": "xsd:dateTime"
       },
@@ -1007,10 +1017,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3135"
+          "@id": "_:autos4462"
         },
         {
-          "@id": "_:autos3137"
+          "@id": "_:autos4464"
         },
         {
           "@id": "cas:Relationship"
@@ -1036,13 +1046,13 @@
           "@value": "Übergeordnetes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3135",
+      "@id": "_:autos4462",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1056,7 +1066,7 @@
       }
     },
     {
-      "@id": "_:autos3137",
+      "@id": "_:autos4464",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1074,10 +1084,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3139"
+          "@id": "_:autos4466"
         },
         {
-          "@id": "_:autos3141"
+          "@id": "_:autos4468"
         },
         {
           "@id": "cas:Relationship"
@@ -1103,13 +1113,13 @@
           "@value": "Kontext-Element der Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3139",
+      "@id": "_:autos4466",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1123,7 +1133,7 @@
       }
     },
     {
-      "@id": "_:autos3141",
+      "@id": "_:autos4468",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1141,10 +1151,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3143"
+          "@id": "_:autos4470"
         },
         {
-          "@id": "_:autos3145"
+          "@id": "_:autos4472"
         },
         {
           "@id": "cas:Relationship"
@@ -1170,13 +1180,13 @@
           "@value": "Verallgemeinertes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-27T18:15:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3143",
+      "@id": "_:autos4470",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1190,7 +1200,7 @@
       }
     },
     {
-      "@id": "_:autos3145",
+      "@id": "_:autos4472",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1208,10 +1218,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3147"
+          "@id": "_:autos4474"
         },
         {
-          "@id": "_:autos3149"
+          "@id": "_:autos4476"
         },
         {
           "@id": "cas:Relationship"
@@ -1237,13 +1247,13 @@
           "@value": "Akteur, dem dieses Element gehört"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-12-28T22:21:40.4Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3147",
+      "@id": "_:autos4474",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1257,7 +1267,7 @@
       }
     },
     {
-      "@id": "_:autos3149",
+      "@id": "_:autos4476",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1275,10 +1285,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3151"
+          "@id": "_:autos4478"
         },
         {
-          "@id": "_:autos3153"
+          "@id": "_:autos4480"
         },
         {
           "@id": "cas:Relationship"
@@ -1304,13 +1314,13 @@
           "@value": "Anforderung, die durch die Komponente erfüllt wird. Gemäß Systems-Engineering-Best-Practice sollte eine Anforderung zunächst durch eine Funktion beantwortet werden, und die Funktion wird durch eine Komponente implementiert. Dieser direkte Bezug sollte daher nur verwendet werden, wenn keine Funktionen definiert wurden."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-03-03T09:00:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3151",
+      "@id": "_:autos4478",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1324,7 +1334,7 @@
       }
     },
     {
-      "@id": "_:autos3153",
+      "@id": "_:autos4480",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1342,10 +1352,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3155"
+          "@id": "_:autos4482"
         },
         {
-          "@id": "_:autos3157"
+          "@id": "_:autos4484"
         },
         {
           "@id": "cas:Relationship"
@@ -1371,13 +1381,13 @@
           "@value": "Produktfunktion, die durch diese Komponente erfüllt wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-03T21:42:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3155",
+      "@id": "_:autos4482",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1391,7 +1401,7 @@
       }
     },
     {
-      "@id": "_:autos3157",
+      "@id": "_:autos4484",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1409,10 +1419,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3159"
+          "@id": "_:autos4486"
         },
         {
-          "@id": "_:autos3161"
+          "@id": "_:autos4488"
         },
         {
           "@id": "cas:Relationship"
@@ -1428,13 +1438,13 @@
           "@value": "Systemkomponente stellt bereit Komponenten-Schnittstelle"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-03T21:41:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3159",
+      "@id": "_:autos4486",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1448,7 +1458,7 @@
       }
     },
     {
-      "@id": "_:autos3161",
+      "@id": "_:autos4488",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1466,10 +1476,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3164"
+          "@id": "_:autos4491"
         },
         {
-          "@id": "_:autos3166"
+          "@id": "_:autos4493"
         },
         {
           "@id": "cas:Relationship"
@@ -1495,13 +1505,13 @@
           "@value": "Übergeordnetes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3164",
+      "@id": "_:autos4491",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1515,7 +1525,7 @@
       }
     },
     {
-      "@id": "_:autos3166",
+      "@id": "_:autos4493",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1533,10 +1543,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3168"
+          "@id": "_:autos4495"
         },
         {
-          "@id": "_:autos3170"
+          "@id": "_:autos4497"
         },
         {
           "@id": "cas:Relationship"
@@ -1562,13 +1572,13 @@
           "@value": "Übergeordnete Systemkomponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-30T00:25:44.44Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3168",
+      "@id": "_:autos4495",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1582,7 +1592,7 @@
       }
     },
     {
-      "@id": "_:autos3170",
+      "@id": "_:autos4497",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1600,10 +1610,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3172"
+          "@id": "_:autos4499"
         },
         {
-          "@id": "_:autos3174"
+          "@id": "_:autos4501"
         },
         {
           "@id": "cas:Relationship"
@@ -1629,13 +1639,13 @@
           "@value": "Kontext-Systemkomponente der Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-28T14:05:03.03Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3172",
+      "@id": "_:autos4499",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1649,7 +1659,7 @@
       }
     },
     {
-      "@id": "_:autos3174",
+      "@id": "_:autos4501",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1667,10 +1677,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3176"
+          "@id": "_:autos4503"
         },
         {
-          "@id": "_:autos3178"
+          "@id": "_:autos4505"
         },
         {
           "@id": "cas:Relationship"
@@ -1696,13 +1706,13 @@
           "@value": "Verallgemeinertes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-27T18:15:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3176",
+      "@id": "_:autos4503",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1716,7 +1726,7 @@
       }
     },
     {
-      "@id": "_:autos3178",
+      "@id": "_:autos4505",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1734,10 +1744,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3180"
+          "@id": "_:autos4507"
         },
         {
-          "@id": "_:autos3182"
+          "@id": "_:autos4509"
         },
         {
           "@id": "cas:Relationship"
@@ -1763,13 +1773,13 @@
           "@value": "Interagierende Rolle"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-03T08:41:32.32Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3180",
+      "@id": "_:autos4507",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1783,7 +1793,7 @@
       }
     },
     {
-      "@id": "_:autos3182",
+      "@id": "_:autos4509",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1801,10 +1811,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3184"
+          "@id": "_:autos4511"
         },
         {
-          "@id": "_:autos3186"
+          "@id": "_:autos4513"
         },
         {
           "@id": "cas:Relationship"
@@ -1820,13 +1830,13 @@
           "@value": "Komponenten-Schnittstelle ist Typ Komponenten-Verbindung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-10-06T07:08:41.41Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3184",
+      "@id": "_:autos4511",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1840,7 +1850,7 @@
       }
     },
     {
-      "@id": "_:autos3186",
+      "@id": "_:autos4513",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1858,10 +1868,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3188"
+          "@id": "_:autos4515"
         },
         {
-          "@id": "_:autos3190"
+          "@id": "_:autos4517"
         },
         {
           "@id": "cas:Relationship"
@@ -1887,13 +1897,13 @@
           "@value": "Übergeordnete Systemkomponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-30T00:25:44.44Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3188",
+      "@id": "_:autos4515",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1907,7 +1917,7 @@
       }
     },
     {
-      "@id": "_:autos3190",
+      "@id": "_:autos4517",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1925,10 +1935,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3192"
+          "@id": "_:autos4519"
         },
         {
-          "@id": "_:autos3194"
+          "@id": "_:autos4521"
         },
         {
           "@id": "cas:Relationship"
@@ -1954,13 +1964,13 @@
           "@value": "Kontext-Systemkomponente der Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-28T14:05:03.03Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3192",
+      "@id": "_:autos4519",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1974,7 +1984,7 @@
       }
     },
     {
-      "@id": "_:autos3194",
+      "@id": "_:autos4521",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1992,10 +2002,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3196"
+          "@id": "_:autos4523"
         },
         {
-          "@id": "_:autos3198"
+          "@id": "_:autos4525"
         },
         {
           "@id": "cas:Relationship"
@@ -2021,13 +2031,13 @@
           "@value": "Verallgemeinertes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-27T18:15:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3196",
+      "@id": "_:autos4523",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2041,7 +2051,7 @@
       }
     },
     {
-      "@id": "_:autos3198",
+      "@id": "_:autos4525",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2059,10 +2069,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3200"
+          "@id": "_:autos4527"
         },
         {
-          "@id": "_:autos3202"
+          "@id": "_:autos4529"
         },
         {
           "@id": "cas:Relationship"
@@ -2078,13 +2088,13 @@
           "@value": "Komponenten-Verbindung stellt bereit Komponenten-Schnittstelle"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-03T21:41:48.48Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3200",
+      "@id": "_:autos4527",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2098,7 +2108,7 @@
       }
     },
     {
-      "@id": "_:autos3202",
+      "@id": "_:autos4529",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2116,10 +2126,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3204"
+          "@id": "_:autos4531"
         },
         {
-          "@id": "_:autos3206"
+          "@id": "_:autos4533"
         },
         {
           "@id": "cas:Relationship"
@@ -2145,13 +2155,13 @@
           "@value": "Systemkomponenten, die durch diese Komponentenverbindung verbunden sind."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-28T03:17:06.06Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3204",
+      "@id": "_:autos4531",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2165,7 +2175,7 @@
       }
     },
     {
-      "@id": "_:autos3206",
+      "@id": "_:autos4533",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2183,10 +2193,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3208"
+          "@id": "_:autos4535"
         },
         {
-          "@id": "_:autos3210"
+          "@id": "_:autos4537"
         },
         {
           "@id": "cas:Relationship"
@@ -2212,13 +2222,13 @@
           "@value": "Systemkomponenten, die durch diese Komponentenverbindung verbunden sind."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-28T03:17:06.06Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3208",
+      "@id": "_:autos4535",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2232,7 +2242,7 @@
       }
     },
     {
-      "@id": "_:autos3210",
+      "@id": "_:autos4537",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2250,10 +2260,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3212"
+          "@id": "_:autos4539"
         },
         {
-          "@id": "_:autos3214"
+          "@id": "_:autos4541"
         },
         {
           "@id": "cas:Relationship"
@@ -2279,13 +2289,13 @@
           "@value": "Übergeordnetes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3212",
+      "@id": "_:autos4539",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2299,7 +2309,7 @@
       }
     },
     {
-      "@id": "_:autos3214",
+      "@id": "_:autos4541",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2317,10 +2327,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3216"
+          "@id": "_:autos4543"
         },
         {
-          "@id": "_:autos3218"
+          "@id": "_:autos4545"
         },
         {
           "@id": "cas:Relationship"
@@ -2346,13 +2356,13 @@
           "@value": "Übergeordnete Systemkomponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-06-30T00:25:44.44Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3216",
+      "@id": "_:autos4543",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2366,7 +2376,7 @@
       }
     },
     {
-      "@id": "_:autos3218",
+      "@id": "_:autos4545",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2384,10 +2394,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3220"
+          "@id": "_:autos4547"
         },
         {
-          "@id": "_:autos3222"
+          "@id": "_:autos4549"
         },
         {
           "@id": "cas:Relationship"
@@ -2413,13 +2423,13 @@
           "@value": "Kontext-Systemkomponente der Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-09-28T14:05:03.03Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3220",
+      "@id": "_:autos4547",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2433,7 +2443,7 @@
       }
     },
     {
-      "@id": "_:autos3222",
+      "@id": "_:autos4549",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2451,10 +2461,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3224"
+          "@id": "_:autos4551"
         },
         {
-          "@id": "_:autos3226"
+          "@id": "_:autos4553"
         },
         {
           "@id": "cas:Relationship"
@@ -2480,13 +2490,13 @@
           "@value": "Zielzustand, der ausgehend von einem Ausgangszustand erreicht wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2022-02-10T09:28:31.31Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3224",
+      "@id": "_:autos4551",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2500,7 +2510,7 @@
       }
     },
     {
-      "@id": "_:autos3226",
+      "@id": "_:autos4553",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2518,10 +2528,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3231"
+          "@id": "_:autos4558"
         },
         {
-          "@id": "_:autos3233"
+          "@id": "_:autos4560"
         },
         {
           "@id": "cas:Relationship"
@@ -2547,13 +2557,13 @@
           "@value": "Übergeordnetes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3231",
+      "@id": "_:autos4558",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2567,7 +2577,7 @@
       }
     },
     {
-      "@id": "_:autos3233",
+      "@id": "_:autos4560",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2585,10 +2595,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3235"
+          "@id": "_:autos4562"
         },
         {
-          "@id": "_:autos3237"
+          "@id": "_:autos4564"
         },
         {
           "@id": "cas:Relationship"
@@ -2614,13 +2624,13 @@
           "@value": "Kontext-Element der Verwendung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-01T20:29:12.12Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3235",
+      "@id": "_:autos4562",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2634,7 +2644,7 @@
       }
     },
     {
-      "@id": "_:autos3237",
+      "@id": "_:autos4564",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2652,10 +2662,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3239"
+          "@id": "_:autos4566"
         },
         {
-          "@id": "_:autos3241"
+          "@id": "_:autos4568"
         },
         {
           "@id": "cas:Relationship"
@@ -2681,13 +2691,13 @@
           "@value": "Verallgemeinertes Element"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-27T18:15:10.1Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3239",
+      "@id": "_:autos4566",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2701,7 +2711,7 @@
       }
     },
     {
-      "@id": "_:autos3241",
+      "@id": "_:autos4568",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2719,10 +2729,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3243"
+          "@id": "_:autos4570"
         },
         {
-          "@id": "_:autos3245"
+          "@id": "_:autos4572"
         },
         {
           "@id": "cas:Relationship"
@@ -2748,13 +2758,13 @@
           "@value": "Produktfunktion, die von dieser Produkt-Fehlfunktion beeinträchtigt wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-03T20:32:23.23Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3243",
+      "@id": "_:autos4570",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2768,7 +2778,7 @@
       }
     },
     {
-      "@id": "_:autos3245",
+      "@id": "_:autos4572",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2786,10 +2796,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3247"
+          "@id": "_:autos4574"
         },
         {
-          "@id": "_:autos3249"
+          "@id": "_:autos4576"
         },
         {
           "@id": "cas:Relationship"
@@ -2815,13 +2825,13 @@
           "@value": "Produkt-Fehlfunktion, die von dieser Fehlfunktion hervorgerufen wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-03T20:32:45.45Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3247",
+      "@id": "_:autos4574",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2835,7 +2845,7 @@
       }
     },
     {
-      "@id": "_:autos3249",
+      "@id": "_:autos4576",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2853,10 +2863,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3251"
+          "@id": "_:autos4578"
         },
         {
-          "@id": "_:autos3253"
+          "@id": "_:autos4580"
         },
         {
           "@id": "cas:Relationship"
@@ -2882,13 +2892,13 @@
           "@value": "Ereignis, das diese Fehlfunktion hervorruft"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-02T18:00:47.47Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3251",
+      "@id": "_:autos4578",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2902,7 +2912,7 @@
       }
     },
     {
-      "@id": "_:autos3253",
+      "@id": "_:autos4580",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2920,10 +2930,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3255"
+          "@id": "_:autos4582"
         },
         {
-          "@id": "_:autos3257"
+          "@id": "_:autos4584"
         },
         {
           "@id": "cas:Relationship"
@@ -2949,13 +2959,13 @@
           "@value": "Aufgabe zur Erkennung einer Fehlfunktion"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-02T18:00:00Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3255",
+      "@id": "_:autos4582",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -2969,7 +2979,7 @@
       }
     },
     {
-      "@id": "_:autos3257",
+      "@id": "_:autos4584",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -2987,10 +2997,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3259"
+          "@id": "_:autos4586"
         },
         {
-          "@id": "_:autos3261"
+          "@id": "_:autos4588"
         },
         {
           "@id": "cas:Relationship"
@@ -3016,13 +3026,13 @@
           "@value": "Aufgabe zur Erkennung einer Fehlfunktion"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-04-02T18:02:15.15Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3259",
+      "@id": "_:autos4586",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3036,7 +3046,7 @@
       }
     },
     {
-      "@id": "_:autos3261",
+      "@id": "_:autos4588",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3054,10 +3064,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3263"
+          "@id": "_:autos4590"
         },
         {
-          "@id": "_:autos3265"
+          "@id": "_:autos4592"
         },
         {
           "@id": "cas:Relationship"
@@ -3073,13 +3083,13 @@
           "@value": "Abweichung betrifft Systemkomponente"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:22:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3263",
+      "@id": "_:autos4590",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3093,7 +3103,7 @@
       }
     },
     {
-      "@id": "_:autos3265",
+      "@id": "_:autos4592",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3111,10 +3121,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3267"
+          "@id": "_:autos4594"
         },
         {
-          "@id": "_:autos3269"
+          "@id": "_:autos4596"
         },
         {
           "@id": "cas:Relationship"
@@ -3130,13 +3140,13 @@
           "@value": "Abweichung betrifft Modell-Annotation"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:22:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3267",
+      "@id": "_:autos4594",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3150,7 +3160,7 @@
       }
     },
     {
-      "@id": "_:autos3269",
+      "@id": "_:autos4596",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3168,10 +3178,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3271"
+          "@id": "_:autos4598"
         },
         {
-          "@id": "_:autos3273"
+          "@id": "_:autos4600"
         },
         {
           "@id": "cas:Relationship"
@@ -3187,13 +3197,13 @@
           "@value": "Abweichung betrifft Bohrung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:22:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3271",
+      "@id": "_:autos4598",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3207,7 +3217,7 @@
       }
     },
     {
-      "@id": "_:autos3273",
+      "@id": "_:autos4600",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3225,10 +3235,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3275"
+          "@id": "_:autos4602"
         },
         {
-          "@id": "_:autos3277"
+          "@id": "_:autos4604"
         },
         {
           "@id": "cas:Relationship"
@@ -3244,13 +3254,13 @@
           "@value": "Abweichung betrifft Gewinde"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:22:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3275",
+      "@id": "_:autos4602",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3264,7 +3274,7 @@
       }
     },
     {
-      "@id": "_:autos3277",
+      "@id": "_:autos4604",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3282,10 +3292,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3279"
+          "@id": "_:autos4606"
         },
         {
-          "@id": "_:autos3281"
+          "@id": "_:autos4608"
         },
         {
           "@id": "cas:Relationship"
@@ -3301,13 +3311,13 @@
           "@value": "Abweichung betrifft Verzahnung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:22:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3279",
+      "@id": "_:autos4606",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3321,7 +3331,7 @@
       }
     },
     {
-      "@id": "_:autos3281",
+      "@id": "_:autos4608",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3339,10 +3349,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3283"
+          "@id": "_:autos4610"
         },
         {
-          "@id": "_:autos3285"
+          "@id": "_:autos4612"
         },
         {
           "@id": "cas:Relationship"
@@ -3358,13 +3368,13 @@
           "@value": "Abweichung betrifft Kinematisches Gelenk"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:22:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3283",
+      "@id": "_:autos4610",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3378,7 +3388,7 @@
       }
     },
     {
-      "@id": "_:autos3285",
+      "@id": "_:autos4612",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3396,10 +3406,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3287"
+          "@id": "_:autos4614"
         },
         {
-          "@id": "_:autos3289"
+          "@id": "_:autos4616"
         },
         {
           "@id": "cas:Relationship"
@@ -3415,13 +3425,13 @@
           "@value": "Abweichung betrifft Fügeverbindung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:22:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3287",
+      "@id": "_:autos4614",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3435,7 +3445,7 @@
       }
     },
     {
-      "@id": "_:autos3289",
+      "@id": "_:autos4616",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3453,10 +3463,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3291"
+          "@id": "_:autos4618"
         },
         {
-          "@id": "_:autos3293"
+          "@id": "_:autos4620"
         },
         {
           "@id": "cas:Relationship"
@@ -3472,13 +3482,13 @@
           "@value": "Abweichung betrifft Lackierter & Beschichteter Bereich"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:22:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3291",
+      "@id": "_:autos4618",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3492,7 +3502,7 @@
       }
     },
     {
-      "@id": "_:autos3293",
+      "@id": "_:autos4620",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3510,10 +3520,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3295"
+          "@id": "_:autos4622"
         },
         {
-          "@id": "_:autos3297"
+          "@id": "_:autos4624"
         },
         {
           "@id": "cas:Relationship"
@@ -3529,13 +3539,13 @@
           "@value": "Abweichung betrifft Markierung & Beschriftung"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:22:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3295",
+      "@id": "_:autos4622",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3549,7 +3559,7 @@
       }
     },
     {
-      "@id": "_:autos3297",
+      "@id": "_:autos4624",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3567,10 +3577,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3299"
+          "@id": "_:autos4626"
         },
         {
-          "@id": "_:autos3301"
+          "@id": "_:autos4628"
         },
         {
           "@id": "cas:Relationship"
@@ -3586,13 +3596,13 @@
           "@value": "Abweichung betrifft Wärmebehandelter Bereich"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:22:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3299",
+      "@id": "_:autos4626",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3606,7 +3616,7 @@
       }
     },
     {
-      "@id": "_:autos3301",
+      "@id": "_:autos4628",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3624,10 +3634,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3303"
+          "@id": "_:autos4630"
         },
         {
-          "@id": "_:autos3305"
+          "@id": "_:autos4632"
         },
         {
           "@id": "cas:Relationship"
@@ -3643,13 +3653,13 @@
           "@value": "Abweichung betrifft Biegespezifikation"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:22:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3303",
+      "@id": "_:autos4630",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3663,7 +3673,7 @@
       }
     },
     {
-      "@id": "_:autos3305",
+      "@id": "_:autos4632",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3681,10 +3691,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3307"
+          "@id": "_:autos4634"
         },
         {
-          "@id": "_:autos3309"
+          "@id": "_:autos4636"
         },
         {
           "@id": "cas:Relationship"
@@ -3700,13 +3710,13 @@
           "@value": "Abweichung betrifft Sauberkeit"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:22:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3307",
+      "@id": "_:autos4634",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3720,7 +3730,7 @@
       }
     },
     {
-      "@id": "_:autos3309",
+      "@id": "_:autos4636",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -3738,10 +3748,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3311"
+          "@id": "_:autos4638"
         },
         {
-          "@id": "_:autos3313"
+          "@id": "_:autos4640"
         },
         {
           "@id": "cas:Relationship"
@@ -3757,13 +3767,13 @@
           "@value": "Abweichung betrifft Schmierbereich"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-07-22T22:22:35.35Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3311",
+      "@id": "_:autos4638",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -3777,7 +3787,7 @@
       }
     },
     {
-      "@id": "_:autos3313",
+      "@id": "_:autos4640",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"

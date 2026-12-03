@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/Simulation/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "cas-sim": "https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/Simulation/",
     "cas-sys": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/",
@@ -40,6 +41,9 @@
           "@id": "cmns-dsg:"
         },
         {
+          "@id": "cmns-col:"
+        },
+        {
           "@id": "cmns-cls:"
         },
         {
@@ -52,14 +56,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -87,6 +91,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -109,6 +116,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -443,7 +453,7 @@
           "@value": "repräsentiert eine Komponente in einer Simulation"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-11-01T20:54:09.09Z",
         "@type": "xsd:dateTime"
       },
@@ -477,7 +487,7 @@
           "@value": "repräsentiert eine Schnittstelle in einer Simulation"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-11-01T20:55:14.14Z",
         "@type": "xsd:dateTime"
       },
@@ -493,10 +503,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3809"
+          "@id": "_:autos5136"
         },
         {
-          "@id": "_:autos3811"
+          "@id": "_:autos5138"
         },
         {
           "@id": "cas:Relationship"
@@ -522,13 +532,13 @@
           "@value": "Übergeordneter Verifikationsplan"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-11-01T20:54:56.56Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3809",
+      "@id": "_:autos5136",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -542,7 +552,7 @@
       }
     },
     {
-      "@id": "_:autos3811",
+      "@id": "_:autos5138",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -560,10 +570,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3813"
+          "@id": "_:autos5140"
         },
         {
-          "@id": "_:autos3815"
+          "@id": "_:autos5142"
         },
         {
           "@id": "cas:Relationship"
@@ -589,13 +599,13 @@
           "@value": "Übergeordneter Verifikationsplan"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-11-01T20:54:56.56Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3813",
+      "@id": "_:autos5140",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -609,7 +619,7 @@
       }
     },
     {
-      "@id": "_:autos3815",
+      "@id": "_:autos5142",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"

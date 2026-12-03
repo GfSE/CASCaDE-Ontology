@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "cas-val": "https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/",
     "cas-ctx": "https://www.omg.org/spec/CASCaRA/ontology/ContextElements/",
@@ -41,6 +42,9 @@
           "@id": "cmns-dsg:"
         },
         {
+          "@id": "cmns-col:"
+        },
+        {
           "@id": "cmns-cls:"
         },
         {
@@ -53,14 +57,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -88,6 +92,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -110,6 +117,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -426,19 +436,19 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
           "@id": "cas:Entity"
@@ -464,7 +474,7 @@
           "@value": "Ein spezifisches Validierungskriterium als Teil eines Validierungsplans."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-12-01T01:51:03.03Z",
         "@type": "xsd:dateTime"
       },
@@ -476,7 +486,7 @@
       }
     },
     {
-      "@id": "_:autos2655",
+      "@id": "_:autos3982",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier"
@@ -490,7 +500,7 @@
       }
     },
     {
-      "@id": "_:autos2656",
+      "@id": "_:autos3983",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/number"
@@ -504,7 +514,7 @@
       }
     },
     {
-      "@id": "_:autos2657",
+      "@id": "_:autos3984",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/title"
@@ -518,7 +528,7 @@
       }
     },
     {
-      "@id": "_:autos2658",
+      "@id": "_:autos3985",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/description"
@@ -532,7 +542,7 @@
       }
     },
     {
-      "@id": "_:autos2715",
+      "@id": "_:autos4042",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/type"
@@ -550,19 +560,19 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
           "@id": "cas:Entity"
@@ -588,7 +598,7 @@
           "@value": "Ein spezifischer, ausführbarer Test, der alle Aspekte, einschließlich der Eingaben und Ausgaben eines Systems, untersucht und dann eine detaillierte Beschreibung der Schritte, die durchgeführt werden sollten, der Ergebnisse, die erzielt werden sollten, und anderer Elemente, die identifiziert werden sollten, liefert. Die in einem Testfall erläuterten Schritte umfassen alle Details, auch wenn sie als allgemein bekannt vorausgesetzt werden. Testfälle werden als technische Erklärung und Referenz für Systeme verwendet."
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-08-02T14:08:33.33Z",
         "@type": "xsd:dateTime"
       },
@@ -601,19 +611,19 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
           "@id": "cas:Entity"
@@ -639,7 +649,7 @@
           "@value": "Randbedingung für eine Validierung, z. B. Kraft, Druck, Temperatur und Zeit"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2024-12-06T09:23:47.47Z",
         "@type": "xsd:dateTime"
       },
@@ -652,22 +662,22 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
-          "@id": "_:autos3134"
+          "@id": "_:autos4461"
         },
         {
           "@id": "cas:Entity"
@@ -693,7 +703,7 @@
           "@value": "Process of a validation"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-07-28T22:06:21.21Z",
         "@type": "xsd:dateTime"
       },
@@ -702,7 +712,7 @@
       }
     },
     {
-      "@id": "_:autos3134",
+      "@id": "_:autos4461",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "https://www.omg.org/spec/CASCaRA/ontology/dateTime"
@@ -720,19 +730,19 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
-          "@id": "_:autos2657"
+          "@id": "_:autos3984"
         },
         {
-          "@id": "_:autos2658"
+          "@id": "_:autos3985"
         },
         {
-          "@id": "_:autos2715"
+          "@id": "_:autos4042"
         },
         {
           "@id": "cas:Entity"
@@ -758,7 +768,7 @@
           "@value": "Result of a validation"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-07-28T22:06:22.22Z",
         "@type": "xsd:dateTime"
       },
@@ -771,10 +781,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos2655"
+          "@id": "_:autos3982"
         },
         {
-          "@id": "_:autos2656"
+          "@id": "_:autos3983"
         },
         {
           "@id": "cas:Entity"
@@ -800,7 +810,7 @@
           "@value": "Verformte Punktkoordinaten"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-07-28T22:06:24.24Z",
         "@type": "xsd:dateTime"
       },
@@ -813,10 +823,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3934"
+          "@id": "_:autos5261"
         },
         {
-          "@id": "_:autos3936"
+          "@id": "_:autos5263"
         },
         {
           "@id": "cas:Relationship"
@@ -842,13 +852,13 @@
           "@value": "Referenz die dieses Element spezifiziert"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-08-13T14:26:51.51Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3934",
+      "@id": "_:autos5261",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -862,7 +872,7 @@
       }
     },
     {
-      "@id": "_:autos3936",
+      "@id": "_:autos5263",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -880,10 +890,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3938"
+          "@id": "_:autos5265"
         },
         {
-          "@id": "_:autos3940"
+          "@id": "_:autos5267"
         },
         {
           "@id": "cas:Relationship"
@@ -909,13 +919,13 @@
           "@value": "Anforderung, die durch dieses Validierungskriterium validiert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:52.52Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3938",
+      "@id": "_:autos5265",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -929,7 +939,7 @@
       }
     },
     {
-      "@id": "_:autos3940",
+      "@id": "_:autos5267",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -947,10 +957,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3942"
+          "@id": "_:autos5269"
         },
         {
-          "@id": "_:autos3944"
+          "@id": "_:autos5271"
         },
         {
           "@id": "cas:Relationship"
@@ -976,13 +986,13 @@
           "@value": "Anforderung, die durch dieses Validierungskriterium validiert wird"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2026-10-30T14:07:52.52Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3942",
+      "@id": "_:autos5269",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -996,7 +1006,7 @@
       }
     },
     {
-      "@id": "_:autos3944",
+      "@id": "_:autos5271",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1014,10 +1024,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3946"
+          "@id": "_:autos5273"
         },
         {
-          "@id": "_:autos3948"
+          "@id": "_:autos5275"
         },
         {
           "@id": "cas:Relationship"
@@ -1043,13 +1053,13 @@
           "@value": "Akteur, dem dieses Element gehört"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-12-28T22:21:40.4Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3946",
+      "@id": "_:autos5273",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1063,7 +1073,7 @@
       }
     },
     {
-      "@id": "_:autos3948",
+      "@id": "_:autos5275",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"
@@ -1081,10 +1091,10 @@
       "@type": "owl:Class",
       "rdfs:subClassOf": [
         {
-          "@id": "_:autos3950"
+          "@id": "_:autos5277"
         },
         {
-          "@id": "_:autos3952"
+          "@id": "_:autos5279"
         },
         {
           "@id": "cas:Relationship"
@@ -1110,13 +1120,13 @@
           "@value": "Validierungsplan, den der Validierungslauf ausführt"
         }
       ],
-      "dcterms:modified": {
+      "dc:modified": {
         "@value": "2025-11-26T02:51:07.07Z",
         "@type": "xsd:dateTime"
       }
     },
     {
-      "@id": "_:autos3950",
+      "@id": "_:autos5277",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksSource"
@@ -1130,7 +1140,7 @@
       }
     },
     {
-      "@id": "_:autos3952",
+      "@id": "_:autos5279",
       "@type": "owl:Restriction",
       "owl:onProperty": {
         "@id": "cas:linksTarget"

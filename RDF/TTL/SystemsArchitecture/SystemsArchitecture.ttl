@@ -1,10 +1,11 @@
 # imports: https://www.omg.org/spec/CASCaRA/metamodel/
 # imports: https://www.omg.org/spec/CASCaRA/references/
 # imports: https://www.omg.org/spec/Commons/AnnotationVocabulary/
-# imports: https://www.omg.org/spec/Commons/Classifiers
-# imports: https://www.omg.org/spec/Commons/Designators
-# imports: https://www.omg.org/spec/Commons/Identifiers
-# imports: https://www.omg.org/spec/Commons/Locations
+# imports: https://www.omg.org/spec/Commons/Classifiers/
+# imports: https://www.omg.org/spec/Commons/Collections/
+# imports: https://www.omg.org/spec/Commons/Designators/
+# imports: https://www.omg.org/spec/Commons/Identifiers/
+# imports: https://www.omg.org/spec/Commons/Locations/
 
 @prefix : <https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/> .
 @prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
@@ -14,10 +15,11 @@
 @prefix cas-ref: <https://www.omg.org/spec/CASCaRA/references/> .
 @prefix cas-sys: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
 @prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
-@prefix cmns-cls: <https://www.omg.org/spec/Commons/Classifiers> .
-@prefix cmns-dsg: <https://www.omg.org/spec/Commons/Designators> .
-@prefix cmns-id: <https://www.omg.org/spec/Commons/Identifiers> .
-@prefix cmns-loc: <https://www.omg.org/spec/Commons/Locations> .
+@prefix cmns-cls: <https://www.omg.org/spec/Commons/Classifiers/> .
+@prefix cmns-col: <https://www.omg.org/spec/Commons/Collections/> .
+@prefix cmns-dsg: <https://www.omg.org/spec/Commons/Designators/> .
+@prefix cmns-id: <https://www.omg.org/spec/Commons/Identifiers/> .
+@prefix cmns-loc: <https://www.omg.org/spec/Commons/Locations/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -32,9 +34,65 @@
 <https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/>
 	a owl:Ontology ;
 	rdfs:label "Domain Ontology" ;
-	dcterms:abstract "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice." ;
-	dcterms:created "2026-12-03T19:29:44.44Z" ;
-	dcterms:title "CASCaRA Domain Ontology" ;
+	cmns-av:copyright
+		"Copyright (c) 2019-2020 Airbus Operations GmbH" ,
+		"Copyright (c) 2019-2020 SSC Services GmbH" ,
+		"Copyright (c) 2019-2021 Fraunhofer IESE" ,
+		"Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG" ,
+		"Copyright (c) 2019-2022 CONWEAVER GmbH" ,
+		"Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG" ,
+		"Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG" ,
+		"Copyright (c) 2019-2026 :em engineering methods AG" ,
+		"Copyright (c) 2019-2026 AVL List" ,
+		"Copyright (c) 2019-2026 Anark Corporation Inc." ,
+		"Copyright (c) 2019-2026 ELYSIUM Inc." ,
+		"Copyright (c) 2019-2026 Mercedes-Benz AG" ,
+		"Copyright (c) 2019-2026 PROSTEP AG" ,
+		"Copyright (c) 2019-2026 ZF Friedrichshafen" ,
+		"Copyright (c) 2021-2024 John Deere GmbH & Co KG" ,
+		"Copyright (c) 2022-2026 Robert Bosch GmbH" ,
+		"Copyright (c) 2022-2026 The Boeing Company" ,
+		"Copyright (c) 2022-2026 Volkswagen AG" ,
+		"Copyright (c) 2024-2025 Object Management Group, Inc." ,
+		"Copyright (c) 2024-2025 PDES, Inc." ,
+		"Copyright (c) 2024-2026 88solutions" ,
+		"Copyright (c) 2024-2026 :em engineering methods AG" ,
+		"Copyright (c) 2024-2026 ATLAS Elektronik" ,
+		"Copyright (c) 2024-2026 Aerospace Corp." ,
+		"Copyright (c) 2024-2026 Airbus Operations GmbH" ,
+		"Copyright (c) 2024-2026 Collins Aerospace" ,
+		"Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems" ,
+		"Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering" ,
+		"Copyright (c) 2024-2026 INCOSE" ,
+		"Copyright (c) 2024-2026 INOMIC Solutions GmbH" ,
+		"Copyright (c) 2024-2026 Intuitive Technology Partners, Inc." ,
+		"Copyright (c) 2024-2026 MTU Aero Engines AG" ,
+		"Copyright (c) 2024-2026 Manfred Harms Consulting" ,
+		"Copyright (c) 2024-2026 ModelAlchemy Consulting" ,
+		"Copyright (c) 2024-2026 Modern Technology Solutions, Inc." ,
+		"Copyright (c) 2024-2026 PROSTEP AG" ,
+		"Copyright (c) 2024-2026 PSG Prime Solutions Group" ,
+		"Copyright (c) 2024-2026 Product and Systems Engineering Group" ,
+		"Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG" ,
+		"Copyright (c) 2024-2026 TU Hamburg-Harburg" ,
+		"Copyright (c) 2024-2026 The Boeing Company" ,
+		"Copyright (c) 2024-2026 Thematix Partners, LLC" ,
+		"Copyright (c) 2024-2026 UC3 Madrid" ,
+		"Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie" ,
+		"Copyright (c) 2024-2026 enso managers GmbH" ,
+		"Copyright (c) 2024-2026 oose eG" ,
+		"Copyright (c) 2024-2026 prostep ivip Association" ,
+		"Copyright (c) 2025-2026 Collins Aerospace" ,
+		"Copyright (c) 2025-2026 INOMIC Solutions GmbH" ,
+		"Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency" ,
+		"Copyright (c) 2025-2026 Sodius Willert" ,
+		"Copyright (c) 2026-2026 Aumovio SE" ,
+		"Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association" ,
+		"Copyright (c) 2026-2026 Infineon Technologies AG" ,
+		"Copyright (c) 2026-2026 T-Systems International GmbH"
+		;
+	dc:created "2026-12-03T20:55:18.18Z" ;
+	dc:title "CASCaRA Domain Ontology" ;
 	dcterms:contributor
 		"Alvarez Rodriguez, José Maria, UC3 Madrid" ,
 		"Arslan, Serkan, INOMIC Solutions GmbH" ,
@@ -101,72 +159,19 @@
 		;
 	dcterms:license """Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT""" ;
+	dcterms:abstract "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice." ;
 	owl:imports
 		<https://www.omg.org/spec/CASCaRA/metamodel/> ,
 		<https://www.omg.org/spec/CASCaRA/references/> ,
 		<https://www.omg.org/spec/Commons/AnnotationVocabulary/> ,
-		<https://www.omg.org/spec/Commons/Classifiers> ,
-		<https://www.omg.org/spec/Commons/Designators> ,
-		<https://www.omg.org/spec/Commons/Identifiers> ,
-		<https://www.omg.org/spec/Commons/Locations>
+		<https://www.omg.org/spec/Commons/Classifiers/> ,
+		<https://www.omg.org/spec/Commons/Collections/> ,
+		<https://www.omg.org/spec/Commons/Designators/> ,
+		<https://www.omg.org/spec/Commons/Identifiers/> ,
+		<https://www.omg.org/spec/Commons/Locations/>
 		;
 	owl:versionIRI cas-arch:20261201 ;
 	owl:versionInfo "20261201" ;
-	cmns-av:copyright
-		"Copyright (c) 2019-2020 Airbus Operations GmbH" ,
-		"Copyright (c) 2019-2020 SSC Services GmbH" ,
-		"Copyright (c) 2019-2021 Fraunhofer IESE" ,
-		"Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG" ,
-		"Copyright (c) 2019-2022 CONWEAVER GmbH" ,
-		"Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG" ,
-		"Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG" ,
-		"Copyright (c) 2019-2026 :em engineering methods AG" ,
-		"Copyright (c) 2019-2026 AVL List" ,
-		"Copyright (c) 2019-2026 Anark Corporation Inc." ,
-		"Copyright (c) 2019-2026 ELYSIUM Inc." ,
-		"Copyright (c) 2019-2026 Mercedes-Benz AG" ,
-		"Copyright (c) 2019-2026 PROSTEP AG" ,
-		"Copyright (c) 2019-2026 ZF Friedrichshafen" ,
-		"Copyright (c) 2021-2024 John Deere GmbH & Co KG" ,
-		"Copyright (c) 2022-2026 Robert Bosch GmbH" ,
-		"Copyright (c) 2022-2026 The Boeing Company" ,
-		"Copyright (c) 2022-2026 Volkswagen AG" ,
-		"Copyright (c) 2024-2025 PDES, Inc." ,
-		"Copyright (c) 2024-2026 88solutions" ,
-		"Copyright (c) 2024-2026 :em engineering methods AG" ,
-		"Copyright (c) 2024-2026 ATLAS Elektronik" ,
-		"Copyright (c) 2024-2026 Aerospace Corp." ,
-		"Copyright (c) 2024-2026 Airbus Operations GmbH" ,
-		"Copyright (c) 2024-2026 Collins Aerospace" ,
-		"Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems" ,
-		"Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering" ,
-		"Copyright (c) 2024-2026 INCOSE" ,
-		"Copyright (c) 2024-2026 INOMIC Solutions GmbH" ,
-		"Copyright (c) 2024-2026 Intuitive Technology Partners, Inc." ,
-		"Copyright (c) 2024-2026 MTU Aero Engines AG" ,
-		"Copyright (c) 2024-2026 Manfred Harms Consulting" ,
-		"Copyright (c) 2024-2026 ModelAlchemy Consulting" ,
-		"Copyright (c) 2024-2026 Modern Technology Solutions, Inc." ,
-		"Copyright (c) 2024-2026 PROSTEP AG" ,
-		"Copyright (c) 2024-2026 PSG Prime Solutions Group" ,
-		"Copyright (c) 2024-2026 Product and Systems Engineering Group" ,
-		"Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG" ,
-		"Copyright (c) 2024-2026 TU Hamburg-Harburg" ,
-		"Copyright (c) 2024-2026 The Boeing Company" ,
-		"Copyright (c) 2024-2026 Thematix Partners, LLC" ,
-		"Copyright (c) 2024-2026 UC3 Madrid" ,
-		"Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie" ,
-		"Copyright (c) 2024-2026 enso managers GmbH" ,
-		"Copyright (c) 2024-2026 oose eG" ,
-		"Copyright (c) 2024-2026 prostep ivip Association" ,
-		"Copyright (c) 2025-2026 Collins Aerospace" ,
-		"Copyright (c) 2025-2026 INOMIC Solutions GmbH" ,
-		"Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency" ,
-		"Copyright (c) 2025-2026 Sodius Willert" ,
-		"Copyright (c) 2026-2026 Aumovio SE" ,
-		"Copyright (c) 2026-2026 Infineon Technologies AG" ,
-		"Copyright (c) 2026-2026 T-Systems International GmbH"
-		;
 	.
 
 cas-arch:EnergyFlow
@@ -176,7 +181,7 @@ cas-arch:EnergyFlow
 		"Energiefluss"@de ,
 		"Energy Flow"@en
 		;
-	dcterms:modified "2026-07-16T23:16:15.15Z"^^xsd:dateTime ;
+	dc:modified "2026-07-16T23:16:15.15Z"^^xsd:dateTime ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"Represents the transfer of energy between functions."@en ,
@@ -229,7 +234,7 @@ cas-arch:Function
 		"Function"@en ,
 		"Funktion"@de
 		;
-	dcterms:modified "2026-07-16T23:19:00.00Z"^^xsd:dateTime ;
+	dc:modified "2026-07-16T23:19:00.00Z"^^xsd:dateTime ;
 	dcterms:source
 		cas-ref:CSA-ISO-IEC-IEEE-15288 ,
 		cas-ref:ISO-IEC-20246 ,
@@ -263,7 +268,7 @@ cas-arch:Function_follows_Function
 		"Function follows Function"@en ,
 		"Funktion folgt nach Funktion"@de
 		;
-	dcterms:modified "2024-10-03T09:59:14.14Z"^^xsd:dateTime ;
+	dc:modified "2024-10-03T09:59:14.14Z"^^xsd:dateTime ;
 	skos:definition
 		"In a sequence of product functions, specifies the previous product function."@en ,
 		"Spezifiziert in einer Sequenz von Funktionen eine Produktfunktion, auf welche diese Produktfunktion folgt."@de
@@ -291,7 +296,7 @@ cas-arch:Function_ownedBy_Role
 		"Function owned by Role"@en ,
 		"Funktion gehört Rolle"@de
 		;
-	dcterms:modified "2025-09-26T07:06:52.52Z"^^xsd:dateTime ;
+	dc:modified "2025-09-26T07:06:52.52Z"^^xsd:dateTime ;
 	skos:definition
 		"Role owning this element"@en ,
 		"Rolle, der dieses Element gehört"@de
@@ -319,7 +324,7 @@ cas-arch:Function_ownedBy_UseCase
 		"Function owned by Use Case"@en ,
 		"Funktion gehört Anwendungsfall"@de
 		;
-	dcterms:modified "2024-10-03T04:11:10.10Z"^^xsd:dateTime ;
+	dc:modified "2024-10-03T04:11:10.10Z"^^xsd:dateTime ;
 	skos:definition
 		"Plant this manufacturing operation is owned by"@en ,
 		"Werk, dem dieser Fertigungsschritt gehört"@de
@@ -347,7 +352,7 @@ cas-arch:Function_partOf_Function
 		"Function part of Function"@en ,
 		"Funktion Bestandteil von Funktion"@de
 		;
-	dcterms:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
+	dc:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
 	skos:definition
 		"Parent element"@en ,
 		"Übergeordnetes Element"@de
@@ -375,7 +380,7 @@ cas-arch:Function_realizes_UseCase
 		"Function realizes Use Case"@en ,
 		"Funktion realisiert Anwendungsfall"@de
 		;
-	dcterms:modified "2025-03-10T06:56:39.39Z"^^xsd:dateTime ;
+	dc:modified "2025-03-10T06:56:39.39Z"^^xsd:dateTime ;
 	skos:definition
 		"Use cases realized with this function"@en ,
 		"Use-Case, den diese Funktion realisiert"@de
@@ -403,7 +408,7 @@ cas-arch:Function_satisfies_Requirement
 		"Function satisfies Requirement"@en ,
 		"Funktion erfüllt Anforderung"@de
 		;
-	dcterms:modified "2024-10-04T08:43:25.25Z"^^xsd:dateTime ;
+	dc:modified "2024-10-04T08:43:25.25Z"^^xsd:dateTime ;
 	skos:definition
 		"Anforderung, die durch diese Funktion erfüllt wird"@de ,
 		"Requirement satisfied by this function"@en
@@ -431,7 +436,7 @@ cas-arch:Function_specializes_Function
 		"Function specializes Function"@en ,
 		"Funktion spezialisiert Funktion"@de
 		;
-	dcterms:modified "2025-11-27T18:15:10.10Z"^^xsd:dateTime ;
+	dc:modified "2025-11-27T18:15:10.10Z"^^xsd:dateTime ;
 	skos:definition
 		"More generic item"@en ,
 		"Verallgemeinertes Element"@de
@@ -459,7 +464,7 @@ cas-arch:Function_usedIn_Function
 		"Function used in Function"@en ,
 		"Funktion verwendet in Funktion"@de
 		;
-	dcterms:modified "2026-04-01T20:29:12.12Z"^^xsd:dateTime ;
+	dc:modified "2026-04-01T20:29:12.12Z"^^xsd:dateTime ;
 	skos:definition
 		"Context element of the usage"@en ,
 		"Kontext-Element der Verwendung"@de
@@ -487,7 +492,7 @@ cas-arch:Function_uses_Function
 		"Function uses Function"@en ,
 		"Funktion verwendet Funktion"@de
 		;
-	dcterms:modified "2024-10-03T09:59:24.24Z"^^xsd:dateTime ;
+	dc:modified "2024-10-03T09:59:24.24Z"^^xsd:dateTime ;
 	skos:definition
 		"Function used by this Function"@en ,
 		"Funktion, die von dieser Funktion verwendet wird"@de
@@ -533,7 +538,7 @@ cas-arch:FunctionalInterface
 		"Functional Interface"@en ,
 		"Funktionsschnittstelle"@de
 		;
-	dcterms:modified "2026-08-16T18:34:33.33Z"^^xsd:dateTime ;
+	dc:modified "2026-08-16T18:34:33.33Z"^^xsd:dateTime ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"Represents an interface between functions that interact by exchanging flows of material, energy, or information."@en ,
@@ -562,7 +567,7 @@ cas-arch:FunctionalInterface_partOf_Function
 		"Functional Interface part of Function"@en ,
 		"Funktionsschnittstelle Bestandteil von Funktion"@de
 		;
-	dcterms:modified "2026-06-30T00:27:26.26Z"^^xsd:dateTime ;
+	dc:modified "2026-06-30T00:27:26.26Z"^^xsd:dateTime ;
 	skos:definition
 		"Parent system component"@en ,
 		"Übergeordnete Systemkomponente"@de
@@ -576,7 +581,7 @@ cas-arch:InformationFlow
 		"Information Flow"@en ,
 		"Informationsfluss"@de
 		;
-	dcterms:modified "2026-07-16T23:16:34.34Z"^^xsd:dateTime ;
+	dc:modified "2026-07-16T23:16:34.34Z"^^xsd:dateTime ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"Represents the exchange of data or signals between functions."@en ,
@@ -623,7 +628,7 @@ cas-arch:ItemFlow
 		"Elementfluss"@de ,
 		"Item Flow"@en
 		;
-	dcterms:modified "2026-08-16T18:34:35.35Z"^^xsd:dateTime ;
+	dc:modified "2026-08-16T18:34:35.35Z"^^xsd:dateTime ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"Beschreibt, wie eine Funktion Eingaben transformiert und an andere Funktionen oder Systemelemente weitergibt."@de ,
@@ -652,7 +657,7 @@ cas-arch:ItemFlow_flowsFrom_FunctionalInterface
 		"Elementfluss fließt von Funktionsschnittstelle"@de ,
 		"Item Flow flows from Functional Interface"@en
 		;
-	dcterms:modified "2026-07-02T07:19:55.55Z"^^xsd:dateTime ;
+	dc:modified "2026-07-02T07:19:55.55Z"^^xsd:dateTime ;
 	skos:definition
 		"Functional interface from which this function flow originates"@en ,
 		"Funktionsschnittstelle, von der aus diese Funktion ausgeht"@de
@@ -680,7 +685,7 @@ cas-arch:ItemFlow_flowsTo_FunctionalInterface
 		"Elementfluss fließt nach Funktionsschnittstelle"@de ,
 		"Item Flow flows to Functional Interface"@en
 		;
-	dcterms:modified "2026-07-05T22:02:47.47Z"^^xsd:dateTime ;
+	dc:modified "2026-07-05T22:02:47.47Z"^^xsd:dateTime ;
 	skos:definition
 		"Function interface to which this function flows"@de ,
 		"Funktionsschnittstelle, zu der diese Funktion fließt"@en
@@ -694,7 +699,7 @@ cas-arch:MaterialFlow
 		"Material Flow"@en ,
 		"Materialfluss"@de
 		;
-	dcterms:modified "2026-07-16T23:16:17.17Z"^^xsd:dateTime ;
+	dc:modified "2026-07-16T23:16:17.17Z"^^xsd:dateTime ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"Represents the transfer or movement of material between functions."@en ,
@@ -747,7 +752,7 @@ cas-arch:Requirement
 		"Anforderung"@de ,
 		"Requirement"@en
 		;
-	dcterms:modified "2026-06-29T23:31:48.48Z"^^xsd:dateTime ;
+	dc:modified "2026-06-29T23:31:48.48Z"^^xsd:dateTime ;
 	dcterms:source
 		cas-ref:CSA-ISO-IEC-IEEE-15288 ,
 		cas-ref:ISO-IEC-IEEE-29148 ,
@@ -791,7 +796,7 @@ cas-arch:Requirement_createdBy_Person
 		"Anforderung erstellt von Person"@de ,
 		"Requirement created by Person"@en
 		;
-	dcterms:modified "2025-09-26T07:06:38.38Z"^^xsd:dateTime ;
+	dc:modified "2025-09-26T07:06:38.38Z"^^xsd:dateTime ;
 	skos:definition
 		"Die Person, die dieses Element erstellt hat"@de ,
 		"The person who created this element"@en
@@ -819,7 +824,7 @@ cas-arch:Requirement_derivedFrom_Requirement
 		"Anforderung abgeleitet von Anforderung"@de ,
 		"Requirement derived from Requirement"@en
 		;
-	dcterms:modified "2026-07-05T16:26:52.52Z"^^xsd:dateTime ;
+	dc:modified "2026-07-05T16:26:52.52Z"^^xsd:dateTime ;
 	skos:definition
 		"Element this element is derived from "@en ,
 		"Element, von dem dieses Element abgeleitet wurde"@de
@@ -847,7 +852,7 @@ cas-arch:Requirement_ownedBy_Role
 		"Anforderung gehört Rolle"@de ,
 		"Requirement owned by Role"@en
 		;
-	dcterms:modified "2025-09-26T07:06:52.52Z"^^xsd:dateTime ;
+	dc:modified "2025-09-26T07:06:52.52Z"^^xsd:dateTime ;
 	skos:definition
 		"Role owning this element"@en ,
 		"Rolle, der dieses Element gehört"@de
@@ -875,7 +880,7 @@ cas-arch:Requirement_partOf_Requirement
 		"Anforderung Bestandteil von Anforderung"@de ,
 		"Requirement part of Requirement"@en
 		;
-	dcterms:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
+	dc:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
 	skos:definition
 		"Parent element"@en ,
 		"Übergeordnetes Element"@de
@@ -903,7 +908,7 @@ cas-arch:Requirement_relatedTo_Requirement
 		"Anforderung bezieht sich auf Anforderung"@de ,
 		"Requirement related to Requirement"@en
 		;
-	dcterms:modified "2026-06-09T22:33:19.19Z"^^xsd:dateTime ;
+	dc:modified "2026-06-09T22:33:19.19Z"^^xsd:dateTime ;
 	skos:definition
 		"Anforderung, auf die sich diese Anforderung bezieht."@de ,
 		"Requirement this requirement relates to."@en
@@ -931,7 +936,7 @@ cas-arch:Requirement_relatedTo_SystemComponent
 		"Anforderung bezieht sich auf Systemkomponente"@de ,
 		"Requirement related to System Component"@en
 		;
-	dcterms:modified "2026-06-09T22:32:22.22Z"^^xsd:dateTime ;
+	dc:modified "2026-06-09T22:32:22.22Z"^^xsd:dateTime ;
 	skos:definition
 		"System Component this requirement relates to."@en ,
 		"Systemkomponente, auf die sich diese Anforderung bezieht."@de
@@ -959,7 +964,7 @@ cas-arch:Requirement_satisfies_Requirement
 		"Anforderung erfüllt Anforderung"@de ,
 		"Requirement satisfies Requirement"@en
 		;
-	dcterms:modified "2024-10-04T08:41:22.22Z"^^xsd:dateTime ;
+	dc:modified "2024-10-04T08:41:22.22Z"^^xsd:dateTime ;
 	skos:definition
 		"Anforderung, welche von dieser Anforderung erfüllt wird. Dies wird üblicherweise verwendet für eine Stakeholder-Anforderung, die durch eine Systemanforderung erfüllt wird."@de ,
 		"Requirement satisfied by this requirement. This is typically used for a stakeholder requirement satisfied by a system requirement"@en
@@ -987,7 +992,7 @@ cas-arch:Requirement_specializes_Requirement
 		"Anforderung spezialisiert Anforderung"@de ,
 		"Requirement specializes Requirement"@en
 		;
-	dcterms:modified "2025-11-27T18:15:10.10Z"^^xsd:dateTime ;
+	dc:modified "2025-11-27T18:15:10.10Z"^^xsd:dateTime ;
 	skos:definition
 		"More generic item"@en ,
 		"Verallgemeinertes Element"@de
@@ -1015,7 +1020,7 @@ cas-arch:Requirement_specifiedBy_Reference
 		"Anforderung spezifiziert durch Referenz"@de ,
 		"Requirement specified by Reference"@en
 		;
-	dcterms:modified "2026-08-13T14:26:51.51Z"^^xsd:dateTime ;
+	dc:modified "2026-08-13T14:26:51.51Z"^^xsd:dateTime ;
 	skos:definition
 		"Reference specifying this element"@en ,
 		"Referenz die dieses Element spezifiziert"@de
@@ -1029,7 +1034,7 @@ cas-arch:StakeholderRequirement
 		"Stakeholder Requirement"@en ,
 		"Stakeholder-Anforderung"@de
 		;
-	dcterms:modified "2026-09-02T07:51:46.46Z"^^xsd:dateTime ;
+	dc:modified "2026-09-02T07:51:46.46Z"^^xsd:dateTime ;
 	dcterms:source cas-ref:CSA-ISO-IEC-IEEE-15288 ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	.
@@ -1067,7 +1072,7 @@ cas-arch:SystemBehavior
 		"System Behavior"@en ,
 		"Systemverhalten"@de
 		;
-	dcterms:modified "2026-07-16T23:18:12.12Z"^^xsd:dateTime ;
+	dc:modified "2026-07-16T23:18:12.12Z"^^xsd:dateTime ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"Behavior of a system, correlating an output parameter to an input parameter"@en ,
@@ -1096,7 +1101,7 @@ cas-arch:SystemBehavior_partOf_SystemBehavior
 		"System Behavior part of System Behavior"@en ,
 		"Systemverhalten Bestandteil von Systemverhalten"@de
 		;
-	dcterms:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
+	dc:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
 	skos:definition
 		"Parent element"@en ,
 		"Übergeordnetes Element"@de
@@ -1124,7 +1129,7 @@ cas-arch:SystemBehavior_usedIn_SystemBehavior
 		"System Behavior used in System Behavior"@en ,
 		"Systemverhalten verwendet in Systemverhalten"@de
 		;
-	dcterms:modified "2026-04-01T20:29:12.12Z"^^xsd:dateTime ;
+	dc:modified "2026-04-01T20:29:12.12Z"^^xsd:dateTime ;
 	skos:definition
 		"Context element of the usage"@en ,
 		"Kontext-Element der Verwendung"@de
@@ -1138,7 +1143,7 @@ cas-arch:SystemRequirement
 		"System Requirement"@en ,
 		"Systemanforderung"@de
 		;
-	dcterms:modified "2026-08-16T18:34:28.28Z"^^xsd:dateTime ;
+	dc:modified "2026-08-16T18:34:28.28Z"^^xsd:dateTime ;
 	dcterms:source
 		cas-ref:CSA-ISO-IEC-IEEE-15288 ,
 		cas-ref:ISO-IEC-20246
@@ -1185,7 +1190,7 @@ cas-arch:UseCase
 		"Anwendungsfall"@de ,
 		"Use Case"@en
 		;
-	dcterms:modified "2026-08-16T18:34:00.00Z"^^xsd:dateTime ;
+	dc:modified "2026-08-16T18:34:00.00Z"^^xsd:dateTime ;
 	dcterms:source cas-ref:VDI-2519-Sheet-1 ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
@@ -1215,7 +1220,7 @@ cas-arch:UseCase_createdBy_Person
 		"Anwendungsfall erstellt von Person"@de ,
 		"Use Case created by Person"@en
 		;
-	dcterms:modified "2025-09-26T07:06:38.38Z"^^xsd:dateTime ;
+	dc:modified "2025-09-26T07:06:38.38Z"^^xsd:dateTime ;
 	skos:definition
 		"Die Person, die dieses Element erstellt hat"@de ,
 		"The person who created this element"@en
@@ -1243,7 +1248,7 @@ cas-arch:UseCase_derivedFrom_UseCase
 		"Anwendungsfall abgeleitet von Anwendungsfall"@de ,
 		"Use Case derived from Use Case"@en
 		;
-	dcterms:modified "2026-07-05T16:26:52.52Z"^^xsd:dateTime ;
+	dc:modified "2026-07-05T16:26:52.52Z"^^xsd:dateTime ;
 	skos:definition
 		"Element this element is derived from "@en ,
 		"Element, von dem dieses Element abgeleitet wurde"@de
@@ -1271,7 +1276,7 @@ cas-arch:UseCase_ownedBy_Role
 		"Anwendungsfall gehört Rolle"@de ,
 		"Use Case owned by Role"@en
 		;
-	dcterms:modified "2025-09-26T07:06:52.52Z"^^xsd:dateTime ;
+	dc:modified "2025-09-26T07:06:52.52Z"^^xsd:dateTime ;
 	skos:definition
 		"Role owning this element"@en ,
 		"Rolle, der dieses Element gehört"@de
@@ -1299,7 +1304,7 @@ cas-arch:UseCase_partOf_UseCase
 		"Anwendungsfall Bestandteil von Anwendungsfall"@de ,
 		"Use Case part of Use Case"@en
 		;
-	dcterms:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
+	dc:modified "2026-04-01T20:29:10.10Z"^^xsd:dateTime ;
 	skos:definition
 		"Parent element"@en ,
 		"Übergeordnetes Element"@de
@@ -1327,7 +1332,7 @@ cas-arch:UseCase_requires_UseCase
 		"Anwendungsfall erfordert Anwendungsfall"@de ,
 		"Use Case requires Use Case"@en
 		;
-	dcterms:modified "2026-04-01T22:53:10.10Z"^^xsd:dateTime ;
+	dc:modified "2026-04-01T22:53:10.10Z"^^xsd:dateTime ;
 	.
 
 cas-arch:UseCase_specializes_UseCase
@@ -1351,7 +1356,7 @@ cas-arch:UseCase_specializes_UseCase
 		"Anwendungsfall spezialisiert Anwendungsfall"@de ,
 		"Use Case specializes Use Case"@en
 		;
-	dcterms:modified "2025-11-27T18:15:10.10Z"^^xsd:dateTime ;
+	dc:modified "2025-11-27T18:15:10.10Z"^^xsd:dateTime ;
 	skos:definition
 		"More generic item"@en ,
 		"Verallgemeinertes Element"@de

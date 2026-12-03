@@ -13,10 +13,11 @@
     "quantitykind": "http://qudt.org/vocab/quantitykind/",
     "": "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/",
     "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations",
+    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
+    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
+    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
+    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
+    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
     "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
     "sh": "http://www.w3.org/ns/shacl#",
     "cas-arch": "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/",
@@ -42,6 +43,9 @@
           "@id": "cmns-dsg:"
         },
         {
+          "@id": "cmns-col:"
+        },
+        {
           "@id": "cmns-cls:"
         },
         {
@@ -54,14 +58,14 @@
       "rdfs:label": {
         "@value": "Domain Ontology"
       },
-      "dcterms:title": {
+      "dc:title": {
         "@value": "CASCaRA Domain Ontology"
       },
       "dcterms:abstract": {
         "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
       },
-      "dcterms:created": {
-        "@value": "2026-12-03T19:29:52.52Z"
+      "dc:created": {
+        "@value": "2026-12-03T20:55:51.51Z"
       },
       "owl:versionIRI": {
         "@id": "20261201"
@@ -89,6 +93,9 @@
           "@value": "Copyright (c) 2024-2026 The Boeing Company"
         },
         {
+          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+        },
+        {
           "@value": "Copyright (c) 2024-2026 enso managers GmbH"
         },
         {
@@ -111,6 +118,9 @@
         },
         {
           "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+        },
+        {
+          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
         },
         {
           "@value": "Copyright (c) 2024-2026 oose eG"
@@ -609,10 +619,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2717"
+          "@id": "_:autos4044"
         },
         {
-          "@id": "_:autos2719"
+          "@id": "_:autos4046"
         }
       ],
       "sh:targetClass": {
@@ -620,10 +630,10 @@
       }
     },
     {
-      "@id": "_:autos2717",
+      "@id": "_:autos4044",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2716"
+        "@id": "_:autos4043"
       },
       "sh:class": {
         "@id": "UseCase"
@@ -638,10 +648,10 @@
       }
     },
     {
-      "@id": "_:autos2719",
+      "@id": "_:autos4046",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2718"
+        "@id": "_:autos4045"
       },
       "sh:class": {
         "@id": "UseCase"
@@ -660,10 +670,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2721"
+          "@id": "_:autos4048"
         },
         {
-          "@id": "_:autos2723"
+          "@id": "_:autos4050"
         }
       ],
       "sh:targetClass": {
@@ -671,10 +681,10 @@
       }
     },
     {
-      "@id": "_:autos2721",
+      "@id": "_:autos4048",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2720"
+        "@id": "_:autos4047"
       },
       "sh:class": {
         "@id": "UseCase"
@@ -689,10 +699,10 @@
       }
     },
     {
-      "@id": "_:autos2723",
+      "@id": "_:autos4050",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2722"
+        "@id": "_:autos4049"
       },
       "sh:class": {
         "@id": "UseCase"
@@ -711,10 +721,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2725"
+          "@id": "_:autos4052"
         },
         {
-          "@id": "_:autos2727"
+          "@id": "_:autos4054"
         }
       ],
       "sh:targetClass": {
@@ -722,10 +732,10 @@
       }
     },
     {
-      "@id": "_:autos2725",
+      "@id": "_:autos4052",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2724"
+        "@id": "_:autos4051"
       },
       "sh:class": {
         "@id": "UseCase"
@@ -740,10 +750,10 @@
       }
     },
     {
-      "@id": "_:autos2727",
+      "@id": "_:autos4054",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2726"
+        "@id": "_:autos4053"
       },
       "sh:class": {
         "@id": "cas-org:Person"
@@ -762,10 +772,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2729"
+          "@id": "_:autos4056"
         },
         {
-          "@id": "_:autos2731"
+          "@id": "_:autos4058"
         }
       ],
       "sh:targetClass": {
@@ -773,10 +783,10 @@
       }
     },
     {
-      "@id": "_:autos2729",
+      "@id": "_:autos4056",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2728"
+        "@id": "_:autos4055"
       },
       "sh:class": {
         "@id": "UseCase"
@@ -791,10 +801,10 @@
       }
     },
     {
-      "@id": "_:autos2731",
+      "@id": "_:autos4058",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2730"
+        "@id": "_:autos4057"
       },
       "sh:class": {
         "@id": "cas-org:Role"
@@ -813,10 +823,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2733"
+          "@id": "_:autos4060"
         },
         {
-          "@id": "_:autos2735"
+          "@id": "_:autos4062"
         }
       ],
       "sh:targetClass": {
@@ -824,10 +834,10 @@
       }
     },
     {
-      "@id": "_:autos2733",
+      "@id": "_:autos4060",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2732"
+        "@id": "_:autos4059"
       },
       "sh:class": {
         "@id": "UseCase"
@@ -842,10 +852,10 @@
       }
     },
     {
-      "@id": "_:autos2735",
+      "@id": "_:autos4062",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2734"
+        "@id": "_:autos4061"
       },
       "sh:class": {
         "@id": "UseCase"
@@ -864,10 +874,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2737"
+          "@id": "_:autos4064"
         },
         {
-          "@id": "_:autos2739"
+          "@id": "_:autos4066"
         }
       ],
       "sh:targetClass": {
@@ -875,10 +885,10 @@
       }
     },
     {
-      "@id": "_:autos2737",
+      "@id": "_:autos4064",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2736"
+        "@id": "_:autos4063"
       },
       "sh:class": {
         "@id": "UseCase"
@@ -893,10 +903,10 @@
       }
     },
     {
-      "@id": "_:autos2739",
+      "@id": "_:autos4066",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2738"
+        "@id": "_:autos4065"
       },
       "sh:class": {
         "@id": "UseCase"
@@ -915,10 +925,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2742"
+          "@id": "_:autos4069"
         },
         {
-          "@id": "_:autos2744"
+          "@id": "_:autos4071"
         }
       ],
       "sh:targetClass": {
@@ -926,10 +936,10 @@
       }
     },
     {
-      "@id": "_:autos2742",
+      "@id": "_:autos4069",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2741"
+        "@id": "_:autos4068"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -944,10 +954,10 @@
       }
     },
     {
-      "@id": "_:autos2744",
+      "@id": "_:autos4071",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2743"
+        "@id": "_:autos4070"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -966,10 +976,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2746"
+          "@id": "_:autos4073"
         },
         {
-          "@id": "_:autos2748"
+          "@id": "_:autos4075"
         }
       ],
       "sh:targetClass": {
@@ -977,10 +987,10 @@
       }
     },
     {
-      "@id": "_:autos2746",
+      "@id": "_:autos4073",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2745"
+        "@id": "_:autos4072"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -995,10 +1005,10 @@
       }
     },
     {
-      "@id": "_:autos2748",
+      "@id": "_:autos4075",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2747"
+        "@id": "_:autos4074"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -1017,10 +1027,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2750"
+          "@id": "_:autos4077"
         },
         {
-          "@id": "_:autos2752"
+          "@id": "_:autos4079"
         }
       ],
       "sh:targetClass": {
@@ -1028,10 +1038,10 @@
       }
     },
     {
-      "@id": "_:autos2750",
+      "@id": "_:autos4077",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2749"
+        "@id": "_:autos4076"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -1046,10 +1056,10 @@
       }
     },
     {
-      "@id": "_:autos2752",
+      "@id": "_:autos4079",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2751"
+        "@id": "_:autos4078"
       },
       "sh:class": {
         "@id": "cas-org:Person"
@@ -1068,10 +1078,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2754"
+          "@id": "_:autos4081"
         },
         {
-          "@id": "_:autos2756"
+          "@id": "_:autos4083"
         }
       ],
       "sh:targetClass": {
@@ -1079,10 +1089,10 @@
       }
     },
     {
-      "@id": "_:autos2754",
+      "@id": "_:autos4081",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2753"
+        "@id": "_:autos4080"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -1097,10 +1107,10 @@
       }
     },
     {
-      "@id": "_:autos2756",
+      "@id": "_:autos4083",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2755"
+        "@id": "_:autos4082"
       },
       "sh:class": {
         "@id": "cas-org:Role"
@@ -1119,10 +1129,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2758"
+          "@id": "_:autos4085"
         },
         {
-          "@id": "_:autos2760"
+          "@id": "_:autos4087"
         }
       ],
       "sh:targetClass": {
@@ -1130,10 +1140,10 @@
       }
     },
     {
-      "@id": "_:autos2758",
+      "@id": "_:autos4085",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2757"
+        "@id": "_:autos4084"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -1148,10 +1158,10 @@
       }
     },
     {
-      "@id": "_:autos2760",
+      "@id": "_:autos4087",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2759"
+        "@id": "_:autos4086"
       },
       "sh:class": {
         "@id": "cas-ctx:Reference"
@@ -1170,10 +1180,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2762"
+          "@id": "_:autos4089"
         },
         {
-          "@id": "_:autos2764"
+          "@id": "_:autos4091"
         }
       ],
       "sh:targetClass": {
@@ -1181,10 +1191,10 @@
       }
     },
     {
-      "@id": "_:autos2762",
+      "@id": "_:autos4089",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2761"
+        "@id": "_:autos4088"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -1199,10 +1209,10 @@
       }
     },
     {
-      "@id": "_:autos2764",
+      "@id": "_:autos4091",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2763"
+        "@id": "_:autos4090"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -1221,10 +1231,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2766"
+          "@id": "_:autos4093"
         },
         {
-          "@id": "_:autos2768"
+          "@id": "_:autos4095"
         }
       ],
       "sh:targetClass": {
@@ -1232,10 +1242,10 @@
       }
     },
     {
-      "@id": "_:autos2766",
+      "@id": "_:autos4093",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2765"
+        "@id": "_:autos4092"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -1250,10 +1260,10 @@
       }
     },
     {
-      "@id": "_:autos2768",
+      "@id": "_:autos4095",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2767"
+        "@id": "_:autos4094"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -1272,10 +1282,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2770"
+          "@id": "_:autos4097"
         },
         {
-          "@id": "_:autos2772"
+          "@id": "_:autos4099"
         }
       ],
       "sh:targetClass": {
@@ -1283,10 +1293,10 @@
       }
     },
     {
-      "@id": "_:autos2770",
+      "@id": "_:autos4097",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2769"
+        "@id": "_:autos4096"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -1301,10 +1311,10 @@
       }
     },
     {
-      "@id": "_:autos2772",
+      "@id": "_:autos4099",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2771"
+        "@id": "_:autos4098"
       },
       "sh:class": {
         "@id": "cas-sys:SystemComponent"
@@ -1323,10 +1333,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2774"
+          "@id": "_:autos4101"
         },
         {
-          "@id": "_:autos2776"
+          "@id": "_:autos4103"
         }
       ],
       "sh:targetClass": {
@@ -1334,10 +1344,10 @@
       }
     },
     {
-      "@id": "_:autos2774",
+      "@id": "_:autos4101",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2773"
+        "@id": "_:autos4100"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -1352,10 +1362,10 @@
       }
     },
     {
-      "@id": "_:autos2776",
+      "@id": "_:autos4103",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2775"
+        "@id": "_:autos4102"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -1374,10 +1384,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2778"
+          "@id": "_:autos4105"
         },
         {
-          "@id": "_:autos2780"
+          "@id": "_:autos4107"
         }
       ],
       "sh:targetClass": {
@@ -1385,10 +1395,10 @@
       }
     },
     {
-      "@id": "_:autos2778",
+      "@id": "_:autos4105",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2777"
+        "@id": "_:autos4104"
       },
       "sh:class": {
         "@id": "Function"
@@ -1403,10 +1413,10 @@
       }
     },
     {
-      "@id": "_:autos2780",
+      "@id": "_:autos4107",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2779"
+        "@id": "_:autos4106"
       },
       "sh:class": {
         "@id": "Function"
@@ -1425,10 +1435,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2782"
+          "@id": "_:autos4109"
         },
         {
-          "@id": "_:autos2784"
+          "@id": "_:autos4111"
         }
       ],
       "sh:targetClass": {
@@ -1436,10 +1446,10 @@
       }
     },
     {
-      "@id": "_:autos2782",
+      "@id": "_:autos4109",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2781"
+        "@id": "_:autos4108"
       },
       "sh:class": {
         "@id": "Function"
@@ -1454,10 +1464,10 @@
       }
     },
     {
-      "@id": "_:autos2784",
+      "@id": "_:autos4111",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2783"
+        "@id": "_:autos4110"
       },
       "sh:class": {
         "@id": "Function"
@@ -1476,10 +1486,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2786"
+          "@id": "_:autos4113"
         },
         {
-          "@id": "_:autos2788"
+          "@id": "_:autos4115"
         }
       ],
       "sh:targetClass": {
@@ -1487,10 +1497,10 @@
       }
     },
     {
-      "@id": "_:autos2786",
+      "@id": "_:autos4113",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2785"
+        "@id": "_:autos4112"
       },
       "sh:class": {
         "@id": "Function"
@@ -1505,10 +1515,10 @@
       }
     },
     {
-      "@id": "_:autos2788",
+      "@id": "_:autos4115",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2787"
+        "@id": "_:autos4114"
       },
       "sh:class": {
         "@id": "Function"
@@ -1527,10 +1537,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2790"
+          "@id": "_:autos4117"
         },
         {
-          "@id": "_:autos2792"
+          "@id": "_:autos4119"
         }
       ],
       "sh:targetClass": {
@@ -1538,10 +1548,10 @@
       }
     },
     {
-      "@id": "_:autos2790",
+      "@id": "_:autos4117",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2789"
+        "@id": "_:autos4116"
       },
       "sh:class": {
         "@id": "Function"
@@ -1556,10 +1566,10 @@
       }
     },
     {
-      "@id": "_:autos2792",
+      "@id": "_:autos4119",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2791"
+        "@id": "_:autos4118"
       },
       "sh:class": {
         "@id": "cas-org:Role"
@@ -1578,10 +1588,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2794"
+          "@id": "_:autos4121"
         },
         {
-          "@id": "_:autos2796"
+          "@id": "_:autos4123"
         }
       ],
       "sh:targetClass": {
@@ -1589,10 +1599,10 @@
       }
     },
     {
-      "@id": "_:autos2794",
+      "@id": "_:autos4121",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2793"
+        "@id": "_:autos4120"
       },
       "sh:class": {
         "@id": "Function"
@@ -1607,10 +1617,10 @@
       }
     },
     {
-      "@id": "_:autos2796",
+      "@id": "_:autos4123",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2795"
+        "@id": "_:autos4122"
       },
       "sh:class": {
         "@id": "Requirement"
@@ -1629,10 +1639,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2798"
+          "@id": "_:autos4125"
         },
         {
-          "@id": "_:autos2800"
+          "@id": "_:autos4127"
         }
       ],
       "sh:targetClass": {
@@ -1640,10 +1650,10 @@
       }
     },
     {
-      "@id": "_:autos2798",
+      "@id": "_:autos4125",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2797"
+        "@id": "_:autos4124"
       },
       "sh:class": {
         "@id": "Function"
@@ -1658,10 +1668,10 @@
       }
     },
     {
-      "@id": "_:autos2800",
+      "@id": "_:autos4127",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2799"
+        "@id": "_:autos4126"
       },
       "sh:class": {
         "@id": "Function"
@@ -1680,10 +1690,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2802"
+          "@id": "_:autos4129"
         },
         {
-          "@id": "_:autos2804"
+          "@id": "_:autos4131"
         }
       ],
       "sh:targetClass": {
@@ -1691,10 +1701,10 @@
       }
     },
     {
-      "@id": "_:autos2802",
+      "@id": "_:autos4129",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2801"
+        "@id": "_:autos4128"
       },
       "sh:class": {
         "@id": "Function"
@@ -1709,10 +1719,10 @@
       }
     },
     {
-      "@id": "_:autos2804",
+      "@id": "_:autos4131",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2803"
+        "@id": "_:autos4130"
       },
       "sh:class": {
         "@id": "Function"
@@ -1731,10 +1741,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2806"
+          "@id": "_:autos4133"
         },
         {
-          "@id": "_:autos2808"
+          "@id": "_:autos4135"
         }
       ],
       "sh:targetClass": {
@@ -1742,10 +1752,10 @@
       }
     },
     {
-      "@id": "_:autos2806",
+      "@id": "_:autos4133",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2805"
+        "@id": "_:autos4132"
       },
       "sh:class": {
         "@id": "Function"
@@ -1760,10 +1770,10 @@
       }
     },
     {
-      "@id": "_:autos2808",
+      "@id": "_:autos4135",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2807"
+        "@id": "_:autos4134"
       },
       "sh:class": {
         "@id": "UseCase"
@@ -1782,10 +1792,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2810"
+          "@id": "_:autos4137"
         },
         {
-          "@id": "_:autos2812"
+          "@id": "_:autos4139"
         }
       ],
       "sh:targetClass": {
@@ -1793,10 +1803,10 @@
       }
     },
     {
-      "@id": "_:autos2810",
+      "@id": "_:autos4137",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2809"
+        "@id": "_:autos4136"
       },
       "sh:class": {
         "@id": "Function"
@@ -1811,10 +1821,10 @@
       }
     },
     {
-      "@id": "_:autos2812",
+      "@id": "_:autos4139",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2811"
+        "@id": "_:autos4138"
       },
       "sh:class": {
         "@id": "UseCase"
@@ -1833,10 +1843,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2814"
+          "@id": "_:autos4141"
         },
         {
-          "@id": "_:autos2816"
+          "@id": "_:autos4143"
         }
       ],
       "sh:targetClass": {
@@ -1844,10 +1854,10 @@
       }
     },
     {
-      "@id": "_:autos2814",
+      "@id": "_:autos4141",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2813"
+        "@id": "_:autos4140"
       },
       "sh:class": {
         "@id": "FunctionalInterface"
@@ -1862,10 +1872,10 @@
       }
     },
     {
-      "@id": "_:autos2816",
+      "@id": "_:autos4143",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2815"
+        "@id": "_:autos4142"
       },
       "sh:class": {
         "@id": "Function"
@@ -1884,10 +1894,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2818"
+          "@id": "_:autos4145"
         },
         {
-          "@id": "_:autos2820"
+          "@id": "_:autos4147"
         }
       ],
       "sh:targetClass": {
@@ -1895,10 +1905,10 @@
       }
     },
     {
-      "@id": "_:autos2818",
+      "@id": "_:autos4145",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2817"
+        "@id": "_:autos4144"
       },
       "sh:class": {
         "@id": "ItemFlow"
@@ -1913,10 +1923,10 @@
       }
     },
     {
-      "@id": "_:autos2820",
+      "@id": "_:autos4147",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2819"
+        "@id": "_:autos4146"
       },
       "sh:class": {
         "@id": "FunctionalInterface"
@@ -1935,10 +1945,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2822"
+          "@id": "_:autos4149"
         },
         {
-          "@id": "_:autos2824"
+          "@id": "_:autos4151"
         }
       ],
       "sh:targetClass": {
@@ -1946,10 +1956,10 @@
       }
     },
     {
-      "@id": "_:autos2822",
+      "@id": "_:autos4149",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2821"
+        "@id": "_:autos4148"
       },
       "sh:class": {
         "@id": "ItemFlow"
@@ -1964,10 +1974,10 @@
       }
     },
     {
-      "@id": "_:autos2824",
+      "@id": "_:autos4151",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2823"
+        "@id": "_:autos4150"
       },
       "sh:class": {
         "@id": "FunctionalInterface"
@@ -1986,10 +1996,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2826"
+          "@id": "_:autos4153"
         },
         {
-          "@id": "_:autos2828"
+          "@id": "_:autos4155"
         }
       ],
       "sh:targetClass": {
@@ -1997,10 +2007,10 @@
       }
     },
     {
-      "@id": "_:autos2826",
+      "@id": "_:autos4153",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2825"
+        "@id": "_:autos4152"
       },
       "sh:class": {
         "@id": "SystemBehavior"
@@ -2015,10 +2025,10 @@
       }
     },
     {
-      "@id": "_:autos2828",
+      "@id": "_:autos4155",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2827"
+        "@id": "_:autos4154"
       },
       "sh:class": {
         "@id": "SystemBehavior"
@@ -2037,10 +2047,10 @@
       "@type": "sh:NodeShape",
       "sh:property": [
         {
-          "@id": "_:autos2830"
+          "@id": "_:autos4157"
         },
         {
-          "@id": "_:autos2832"
+          "@id": "_:autos4159"
         }
       ],
       "sh:targetClass": {
@@ -2048,10 +2058,10 @@
       }
     },
     {
-      "@id": "_:autos2830",
+      "@id": "_:autos4157",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2829"
+        "@id": "_:autos4156"
       },
       "sh:class": {
         "@id": "SystemBehavior"
@@ -2066,10 +2076,10 @@
       }
     },
     {
-      "@id": "_:autos2832",
+      "@id": "_:autos4159",
       "@type": "sh:PropertyShape",
       "sh:path": {
-        "@id": "_:autos2831"
+        "@id": "_:autos4158"
       },
       "sh:class": {
         "@id": "SystemBehavior"

@@ -11,7 +11,11 @@
 	<!ENTITY qudt 'http://qudt.org/schema/qudt/'>
 	<!ENTITY unit 'http://qudt.org/vocab/unit/'>
 	<!ENTITY quantitykind 'http://qudt.org/vocab/quantitykind/'>
-	<!ENTITY cmns-abt 'https://www.omg.org/spec/Commons/AboutCommons/'>
+	<!ENTITY cmns-av 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'>
+	<!ENTITY cmns-id 'https://www.omg.org/spec/Commons/Identifiers'>
+	<!ENTITY cmns-dsg 'https://www.omg.org/spec/Commons/Designators'>
+	<!ENTITY cmns-cls 'https://www.omg.org/spec/Commons/Classifiers'>
+	<!ENTITY cmns-loc 'https://www.omg.org/spec/Commons/Locations'>
 	<!ENTITY cas-ref 'https://www.omg.org/spec/CASCaRA/references/'>
 	<!ENTITY cas-mech 'https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/'>
 	<!ENTITY cas-sys 'https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/'>
@@ -19,10 +23,10 @@
 	<!ENTITY cas-arch 'https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/'>
 	<!ENTITY cas-proc 'https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/'>
 ]>
-<rdf:RDF xml:base="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:cas="https://www.omg.org/spec/CASCaRA/metamodel/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:qudt="http://qudt.org/schema/qudt/" xmlns:unit="http://qudt.org/vocab/unit/" xmlns:quantitykind="http://qudt.org/vocab/quantitykind/" xmlns="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/" xmlns:cmns-abt="https://www.omg.org/spec/Commons/AboutCommons/" xmlns:cas-ref="https://www.omg.org/spec/CASCaRA/references/" xmlns:cas-mech="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/" xmlns:cas-sys="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/" xmlns:cas-ctx="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/" xmlns:cas-arch="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/" xmlns:cas-proc="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<rdf:RDF xml:base="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:cas="https://www.omg.org/spec/CASCaRA/metamodel/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:qudt="http://qudt.org/schema/qudt/" xmlns:unit="http://qudt.org/vocab/unit/" xmlns:quantitykind="http://qudt.org/vocab/quantitykind/" xmlns="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/" xmlns:cmns-av="https://www.omg.org/spec/Commons/AnnotationVocabulary/" xmlns:cmns-id="https://www.omg.org/spec/Commons/Identifiers" xmlns:cmns-dsg="https://www.omg.org/spec/Commons/Designators" xmlns:cmns-cls="https://www.omg.org/spec/Commons/Classifiers" xmlns:cmns-loc="https://www.omg.org/spec/Commons/Locations" xmlns:cas-ref="https://www.omg.org/spec/CASCaRA/references/" xmlns:cas-mech="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/" xmlns:cas-sys="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/" xmlns:cas-ctx="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/" xmlns:cas-arch="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/" xmlns:cas-proc="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <owl:Ontology rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/">
     <ns0:abstract xmlns:ns0="dcterms:">The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\nNote that this version of the ontology is in development and may be subject to modifications without notice.</ns0:abstract>
-    <ns1:created xmlns:ns1="dcterms:">2026-12-03T16:06:41.41Z</ns1:created>
+    <ns1:created xmlns:ns1="dcterms:">2026-12-03T19:29:26.26Z</ns1:created>
     <ns2:title xmlns:ns2="dcterms:">CASCaRA Domain Ontology</ns2:title>
     <dcterms:contributor>Alvarez Rodriguez, José Maria, UC3 Madrid</dcterms:contributor>
     <dcterms:contributor>Arslan, Serkan, INOMIC Solutions GmbH</dcterms:contributor>
@@ -33,7 +37,7 @@
     <dcterms:contributor>Bielert, René, Dr.-Ing. h.c. F. Porsche AG</dcterms:contributor>
     <dcterms:contributor>Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE</dcterms:contributor>
     <dcterms:contributor>Bosse, Rolf, Mercedes-Benz AG</dcterms:contributor>
-    <dcterms:contributor>Burkhart, Roger, Thematix Partners</dcterms:contributor>
+    <dcterms:contributor>Burkhart, Roger, Thematix Partners, LLC</dcterms:contributor>
     <dcterms:contributor>Delpeuch, Ghislain, SSC Services GmbH</dcterms:contributor>
     <dcterms:contributor>Dörr, Sebastian, CONWEAVER GmbH</dcterms:contributor>
     <dcterms:contributor>Engelhardt, Joachim, Sodius Willert</dcterms:contributor>
@@ -48,7 +52,7 @@
     <dcterms:contributor>Harms, Manfred, Manfred Harms Consulting</dcterms:contributor>
     <dcterms:contributor>Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency</dcterms:contributor>
     <dcterms:contributor>Kaufmann, Uwe, ModelAlchemy Consulting</dcterms:contributor>
-    <dcterms:contributor>Kendall, Elisa, Thematix Partners</dcterms:contributor>
+    <dcterms:contributor>Kendall, Elisa, Thematix Partners, LLC</dcterms:contributor>
     <dcterms:contributor>Kiehlmann, Karsten, Aumovio SE</dcterms:contributor>
     <dcterms:contributor>Kirsch, Michael, :em engineering methods AG</dcterms:contributor>
     <dcterms:contributor>Kirsch, Michael, PROSTEP Group, PROSTEP AG</dcterms:contributor>
@@ -72,7 +76,7 @@
     <dcterms:contributor>Noguchi, Ryan, Aerospace Corp.</dcterms:contributor>
     <dcterms:contributor>Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE</dcterms:contributor>
     <dcterms:contributor>Rieger, Dr. Viola, Infineon Technologies AG</dcterms:contributor>
-    <dcterms:contributor>Rivett, Pete, Intuitive AI</dcterms:contributor>
+    <dcterms:contributor>Rivett, Pete, Intuitive Technology Partners, Inc.</dcterms:contributor>
     <dcterms:contributor>Sauvage, Michel, Airbus Operations GmbH</dcterms:contributor>
     <dcterms:contributor>Schmied, Torsten, PROSTEP Group, PROSTEP AG</dcterms:contributor>
     <dcterms:contributor>Schopper, Dominik, Mercedes-Benz AG</dcterms:contributor>
@@ -86,71 +90,71 @@
     <dcterms:contributor>Weilkiens, Tim, oose eG</dcterms:contributor>
     <dcterms:contributor>Weimer, Henrik, Airbus Operations GmbH</dcterms:contributor>
     <dcterms:contributor>Williams, Mark, INCOSE</dcterms:contributor>
-    <dcterms:license>CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
-Copyright (c) 2024-2026 :em engineering methods AG
-Copyright (c) 2024-2026 88solutions
-Copyright (c) 2024-2026 Aerospace Corp.
-Copyright (c) 2024-2026 Airbus Operations GmbH
-Copyright (c) 2024-2026 ATLAS Elektronik
-Copyright (c) 2024-2026 The Boeing Company
-Copyright (c) 2024-2026 enso managers GmbH
-Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering
-Copyright (c) 2024-2026 INCOSE
-Copyright (c) 2024-2026 INOMIC Solutions GmbH
-Copyright (c) 2024-2026 Intuitive AI
-Copyright (c) 2024-2026 Manfred Harms Consulting
-Copyright (c) 2024-2026 ModelAlchemy Consulting
-Copyright (c) 2024-2026 Modern Technology Solutions, Inc.
-Copyright (c) 2024-2026 oose eG
-Copyright (c) 2024-2025 PDES, Inc.
-Copyright (c) 2024-2026 PROSTEP AG
-Copyright (c) 2024-2026 prostep ivip Association
-Copyright (c) 2024-2026 PSG Prime Solutions Group
-Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems
-Copyright (c) 2024-2026 Collins Aerospace
-Copyright (c) 2024-2026 Schaeffler Technologies AG &amp; Co. KG
-Copyright (c) 2024-2026 Thematix Partners
-Copyright (c) 2024-2026 TU Hamburg-Harburg
-Copyright (c) 2024-2026 Product and Systems Engineering Group
-Copyright (c) 2024-2026 UC3 Madrid
-Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie
-
-Digital Data Package Working Group: Defines use-cases and domain ontology as a foundation for CASCaRA
-Copyright (c) 2019-2026 :em engineering methods AG
-Copyright (c) 2019-2020 Airbus Operations GmbH
-Copyright (c) 2019-2026 Anark Corporation Inc.
-Copyright (c) 2026-2026 Aumovio SE
-Copyright (c) 2019-2026 AVL List
-Copyright (c) 2022-2026 The Boeing Company
-Copyright (c) 2022-2026 Robert Bosch GmbH
-Copyright (c) 2019-2022 CONWEAVER GmbH
-Copyright (c) 2019-2026 ELYSIUM Inc.
-Copyright (c) 2019-2021 Fraunhofer IESE
-Copyright (c) 2026-2026 Infineon Technologies AG
-Copyright (c) 2025-2026 INOMIC Solutions GmbH
-Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency
-Copyright (c) 2021-2024 John Deere GmbH &amp; Co KG
-Copyright (c) 2019-2021 Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG
-Copyright (c) 2019-2026 Mercedes-Benz AG
-Copyright (c) 2024-2026 MTU Aero Engines AG
-Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG
-Copyright (c) 2019-2026 PROSTEP AG
-Copyright (c) 2025-2026 Collins Aerospace
-Copyright (c) 2019-2024 Schaeffler Technologies AG &amp; Co. KG
-Copyright (c) 2025-2026 Sodius Willert
-Copyright (c) 2019-2020 SSC Services GmbH
-Copyright (c) 2026-2026 T-Systems International GmbH
-Copyright (c) 2022-2026 Volkswagen AG
-Copyright (c) 2019-2026 ZF Friedrichshafen
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
+    <dcterms:license>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label>Domain Ontology</rdfs:label>
     <owl:imports rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/" />
     <owl:imports rdf:resource="https://www.omg.org/spec/CASCaRA/references/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/AboutCommons/" />
-    <owl:version>20261201</owl:version>
+    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/AnnotationVocabulary/" />
+    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Classifiers" />
+    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Designators" />
+    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Identifiers" />
+    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Locations" />
     <owl:versionIRI rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/20261201" />
+    <owl:versionInfo>20261201</owl:versionInfo>
+    <cmns-av:copyright>Copyright (c) 2019-2020 Airbus Operations GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2020 SSC Services GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2021 Fraunhofer IESE</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2021 Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2022 CONWEAVER GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2024 Schaeffler Technologies AG &amp; Co. KG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2026 :em engineering methods AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2026 Anark Corporation Inc.</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2026 AVL List</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2026 ELYSIUM Inc.</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2026 Mercedes-Benz AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2026 PROSTEP AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2026 ZF Friedrichshafen</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2021-2024 John Deere GmbH &amp; Co KG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2022-2026 Robert Bosch GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2022-2026 The Boeing Company</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2022-2026 Volkswagen AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2025 PDES, Inc.</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 :em engineering methods AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 88solutions</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Aerospace Corp.</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Airbus Operations GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 ATLAS Elektronik</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Collins Aerospace</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 enso managers GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 INCOSE</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 INOMIC Solutions GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Intuitive Technology Partners, Inc.</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Manfred Harms Consulting</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 ModelAlchemy Consulting</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Modern Technology Solutions, Inc.</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 MTU Aero Engines AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 oose eG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Product and Systems Engineering Group</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 PROSTEP AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 prostep ivip Association</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 PSG Prime Solutions Group</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Schaeffler Technologies AG &amp; Co. KG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 The Boeing Company</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Thematix Partners, LLC</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 TU Hamburg-Harburg</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 UC3 Madrid</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2025-2026 Collins Aerospace</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2025-2026 INOMIC Solutions GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2025-2026 Sodius Willert</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2026-2026 Aumovio SE</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2026-2026 Infineon Technologies AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2026-2026 T-Systems International GmbH</cmns-av:copyright>
   </owl:Ontology>
   <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/AngularDimension">
     <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-08-13T14:13:35.35Z</dcterms:modified>
@@ -191,9 +195,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Bending Specification</rdfs:label>
     <rdfs:label xml:lang="de">Biegespezifikation</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
     <rdfs:subClassOf>
       <owl:Restriction>
         <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/bendingAngle" />
@@ -201,6 +203,8 @@ https://opensource.org/licenses/MIT</dcterms:license>
         <owl:onClass rdf:resource="http://qudt.org/schema/qudt/QuantityValue" />
       </owl:Restriction>
     </rdfs:subClassOf>
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
     <skos:definition xml:lang="en">Represents a spatial bending specification that applies a bending angle around an axis.</skos:definition>
     <skos:definition xml:lang="de">Stellt eine räumliche Biegespezifikation dar, die einen Biegewinkel um eine Achse anwendet.</skos:definition>
   </owl:Class>
@@ -232,10 +236,10 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Body</rdfs:label>
     <rdfs:label xml:lang="de">Körper</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <rdfs:subClassOf>
       <owl:Restriction>
         <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/volume" />
@@ -319,11 +323,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Cleanliness</rdfs:label>
     <rdfs:label xml:lang="de">Sauberkeit</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3930" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
     <rdfs:subClassOf>
       <owl:Restriction>
         <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/particleSize" />
@@ -338,6 +338,10 @@ https://opensource.org/licenses/MIT</dcterms:license>
         <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#integer" />
       </owl:Restriction>
     </rdfs:subClassOf>
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos4" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <skos:definition xml:lang="en">Technical cleanliness of a set of faces</skos:definition>
     <skos:definition xml:lang="de">Technische Sauberkeit für eine Gruppe von Teilflächen</skos:definition>
   </owl:Class>
@@ -458,9 +462,9 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Edge</rdfs:label>
     <rdfs:label xml:lang="de">Kante</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <skos:definition xml:lang="en">Edge on the geometric representation of the component</skos:definition>
     <skos:definition xml:lang="de">Kante der geometrische Repräsentation einer mechanischen Komponente</skos:definition>
   </owl:Class>
@@ -493,9 +497,9 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Face</rdfs:label>
     <rdfs:label xml:lang="de">Teilfläche</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <skos:definition xml:lang="en">Face on the geometric representation of the component</skos:definition>
     <skos:definition xml:lang="de">Teilfläche der geometrische Repräsentation der mechanischen Komponente</skos:definition>
   </owl:Class>
@@ -528,10 +532,10 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Gearing</rdfs:label>
     <rdfs:label xml:lang="de">Verzahnung</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <rdfs:subClassOf>
       <owl:Restriction>
         <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/spacing" />
@@ -672,11 +676,11 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Geometric Interference</rdfs:label>
     <rdfs:label xml:lang="de">Geometrische Überschneidung</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3930" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos4" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <skos:definition xml:lang="en">Interference (proximity, contact or clash) between two component instances</skos:definition>
     <skos:definition xml:lang="de">Überschneidung (Nähe, Kontakt oder Kollision) zwischen zwei Komponenteninstanzen</skos:definition>
   </owl:Class>
@@ -770,11 +774,11 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Heat-treated Area</rdfs:label>
     <rdfs:label xml:lang="de">Wärmebehandelter Bereich</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3930" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos4" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <rdfs:subClassOf>
       <owl:Restriction>
         <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/hardness" />
@@ -938,14 +942,14 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Relationship" />
     <rdfs:subClassOf>
       <owl:Restriction>
-        <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/linksSource" />
+        <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/linksTarget" />
         <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
         <owl:onClass rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
       </owl:Restriction>
     </rdfs:subClassOf>
     <rdfs:subClassOf>
       <owl:Restriction>
-        <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/linksTarget" />
+        <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/linksSource" />
         <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
         <owl:onClass rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
       </owl:Restriction>
@@ -960,12 +964,12 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="de">Bohrung</rdfs:label>
     <rdfs:label xml:lang="en">Hole</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
-    <rdfs:subClassOf rdf:nodeID="autos4695" />
-    <rdfs:subClassOf rdf:nodeID="autos4696" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
+    <rdfs:subClassOf rdf:nodeID="autos769" />
+    <rdfs:subClassOf rdf:nodeID="autos770" />
     <rdfs:subClassOf>
       <owl:Restriction>
         <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/tipAngle" />
@@ -1497,9 +1501,9 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Kinematic Mechanism</rdfs:label>
     <rdfs:label xml:lang="de">Kinematischer Mechanismus</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3930" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos4" />
     <skos:definition xml:lang="de">Repräsentiert einen kinematischen Mechanismus</skos:definition>
     <skos:definition xml:lang="en">Represents a kinematic mechanism </skos:definition>
   </owl:Class>
@@ -1531,10 +1535,10 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Kinematic Motion</rdfs:label>
     <rdfs:label xml:lang="de">Kinematische Bewegung</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3930" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos4" />
     <skos:definition xml:lang="de">Repräsentiert eine kinematische Bewegung</skos:definition>
     <skos:definition xml:lang="en">Represents a kinematic motion</skos:definition>
   </owl:Class>
@@ -1588,11 +1592,11 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Kinematic Sensor</rdfs:label>
     <rdfs:label xml:lang="de">Kinematischer Sensor</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3930" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos4" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <skos:definition xml:lang="de">Repräsentiert einen kinematischen Sensor</skos:definition>
     <skos:definition xml:lang="en">Represents a kinematic sensor</skos:definition>
   </owl:Class>
@@ -1701,11 +1705,11 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Lubriated Area</rdfs:label>
     <rdfs:label xml:lang="de">Schmierbereich</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3930" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos4" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <skos:definition xml:lang="en">Area where lubrication must be applied</skos:definition>
     <skos:definition xml:lang="de">Bereich, auf den ein Schmiermittel aufgetragen werden muss</skos:definition>
   </owl:Class>
@@ -1839,11 +1843,11 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="de">Markierung &amp; Beschriftung</rdfs:label>
     <rdfs:label xml:lang="en">Marking &amp; Labeling</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3930" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos4" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <skos:definition xml:lang="de">Markierung oder Beschriftung in einem definierten Bereich</skos:definition>
     <skos:definition xml:lang="en">Marking or labeling on a defined area</skos:definition>
   </owl:Class>
@@ -1979,11 +1983,11 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Material</rdfs:label>
     <rdfs:label xml:lang="de">Werkstoff</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3930" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos4" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <rdfs:subClassOf>
       <owl:Restriction>
         <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/density" />
@@ -2161,11 +2165,10 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Model Annotation</rdfs:label>
     <rdfs:label xml:lang="de">Modell-Annotation</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3930" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos4" />
     <rdfs:subClassOf>
       <owl:Restriction>
         <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/parent" />
@@ -2173,6 +2176,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
         <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
       </owl:Restriction>
     </rdfs:subClassOf>
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <rdfs:subClassOf>
       <owl:Restriction>
         <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/classification" />
@@ -2379,11 +2383,11 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Model View</rdfs:label>
     <rdfs:label xml:lang="de">Modellansicht</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3930" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos4" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <skos:definition xml:lang="en">Represents a view of product geometry, including the definition of the viewpoint, and the visibility of components and annotations</skos:definition>
     <skos:definition xml:lang="de">Stellt eine Ansicht der Produktgeometrie dar, einschließlich der Definition des Blickpunkts und der Sichtbarkeit mechanischer Komponenten und Annotationen</skos:definition>
   </owl:Class>
@@ -2415,11 +2419,11 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="de">Lackierter &amp; Beschichteter Bereich</rdfs:label>
     <rdfs:label xml:lang="en">Painted &amp; Coated Area</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3930" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos4" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <rdfs:subClassOf>
       <owl:Restriction>
         <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/thickness" />
@@ -2604,10 +2608,10 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Substance</rdfs:label>
     <rdfs:label xml:lang="de">Substanz</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
     <skos:definition xml:lang="en">Chemical substance a material is composed of</skos:definition>
     <skos:definition xml:lang="de">Chemische Substanz, aus der ein Werkstoff zusammensetzt ist</skos:definition>
   </owl:Class>
@@ -2630,12 +2634,12 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="de">Gewinde</rdfs:label>
     <rdfs:label xml:lang="en">Thread</rdfs:label>
     <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos3927" />
-    <rdfs:subClassOf rdf:nodeID="autos3928" />
-    <rdfs:subClassOf rdf:nodeID="autos3929" />
-    <rdfs:subClassOf rdf:nodeID="autos3987" />
-    <rdfs:subClassOf rdf:nodeID="autos4695" />
-    <rdfs:subClassOf rdf:nodeID="autos4696" />
+    <rdfs:subClassOf rdf:nodeID="autos1" />
+    <rdfs:subClassOf rdf:nodeID="autos2" />
+    <rdfs:subClassOf rdf:nodeID="autos3" />
+    <rdfs:subClassOf rdf:nodeID="autos61" />
+    <rdfs:subClassOf rdf:nodeID="autos769" />
+    <rdfs:subClassOf rdf:nodeID="autos770" />
     <rdfs:subClassOf>
       <owl:Restriction>
         <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/pitch" />
@@ -2987,37 +2991,37 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <skos:definition xml:lang="en">Geometric volumen of the element</skos:definition>
     <skos:definition xml:lang="de">Geometrisches Volumen des Elements</skos:definition>
   </cas:Link>
-  <owl:Restriction rdf:nodeID="autos3927">
+  <owl:Restriction rdf:nodeID="autos1">
     <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
     <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
     <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/identifier" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos3928">
+  <owl:Restriction rdf:nodeID="autos2">
     <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
     <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
     <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/number" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos3929">
+  <owl:Restriction rdf:nodeID="autos3">
     <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
     <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
     <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/title" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos3930">
+  <owl:Restriction rdf:nodeID="autos4">
     <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
     <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
     <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/description" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos3987">
+  <owl:Restriction rdf:nodeID="autos61">
     <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
     <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
     <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/type" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos4695">
+  <owl:Restriction rdf:nodeID="autos769">
     <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
     <owl:onClass rdf:resource="http://qudt.org/schema/qudt/QuantityValue" />
     <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/nominalDiameter" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos4696">
+  <owl:Restriction rdf:nodeID="autos770">
     <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
     <owl:onClass rdf:resource="http://qudt.org/schema/qudt/QuantityValue" />
     <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/length" />

@@ -11,7 +11,11 @@
 	<!ENTITY qudt 'http://qudt.org/schema/qudt/'>
 	<!ENTITY unit 'http://qudt.org/vocab/unit/'>
 	<!ENTITY quantitykind 'http://qudt.org/vocab/quantitykind/'>
-	<!ENTITY cmns-abt 'https://www.omg.org/spec/Commons/AboutCommons/'>
+	<!ENTITY cmns-av 'https://www.omg.org/spec/Commons/AnnotationVocabulary/'>
+	<!ENTITY cmns-id 'https://www.omg.org/spec/Commons/Identifiers'>
+	<!ENTITY cmns-dsg 'https://www.omg.org/spec/Commons/Designators'>
+	<!ENTITY cmns-cls 'https://www.omg.org/spec/Commons/Classifiers'>
+	<!ENTITY cmns-loc 'https://www.omg.org/spec/Commons/Locations'>
 	<!ENTITY cas-ref 'https://www.omg.org/spec/CASCaRA/references/'>
 	<!ENTITY sh 'http://www.w3.org/ns/shacl#'>
 	<!ENTITY cas-ctx 'https://www.omg.org/spec/CASCaRA/ontology/ContextElements/'>
@@ -22,10 +26,10 @@
 	<!ENTITY cas-op 'https://www.omg.org/spec/CASCaRA/ontology/Operation/'>
 	<!ENTITY cas-org 'https://www.omg.org/spec/CASCaRA/ontology/Organization/'>
 ]>
-<rdf:RDF xml:base="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:cas="https://www.omg.org/spec/CASCaRA/metamodel/" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:qudt="http://qudt.org/schema/qudt/" xmlns:unit="http://qudt.org/vocab/unit/" xmlns:quantitykind="http://qudt.org/vocab/quantitykind/" xmlns="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/" xmlns:cmns-abt="https://www.omg.org/spec/Commons/AboutCommons/" xmlns:cas-ref="https://www.omg.org/spec/CASCaRA/references/" xmlns:sh="http://www.w3.org/ns/shacl#" xmlns:cas-ctx="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/" xmlns:cas-arch="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/" xmlns:cas-sys="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/" xmlns:cas-mech="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/" xmlns:cas-proc="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/" xmlns:cas-op="https://www.omg.org/spec/CASCaRA/ontology/Operation/" xmlns:cas-org="https://www.omg.org/spec/CASCaRA/ontology/Organization/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<rdf:RDF xml:base="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:cas="https://www.omg.org/spec/CASCaRA/metamodel/" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:qudt="http://qudt.org/schema/qudt/" xmlns:unit="http://qudt.org/vocab/unit/" xmlns:quantitykind="http://qudt.org/vocab/quantitykind/" xmlns="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/" xmlns:cmns-av="https://www.omg.org/spec/Commons/AnnotationVocabulary/" xmlns:cmns-id="https://www.omg.org/spec/Commons/Identifiers" xmlns:cmns-dsg="https://www.omg.org/spec/Commons/Designators" xmlns:cmns-cls="https://www.omg.org/spec/Commons/Classifiers" xmlns:cmns-loc="https://www.omg.org/spec/Commons/Locations" xmlns:cas-ref="https://www.omg.org/spec/CASCaRA/references/" xmlns:sh="http://www.w3.org/ns/shacl#" xmlns:cas-ctx="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/" xmlns:cas-arch="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/" xmlns:cas-sys="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/" xmlns:cas-mech="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/" xmlns:cas-proc="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/" xmlns:cas-op="https://www.omg.org/spec/CASCaRA/ontology/Operation/" xmlns:cas-org="https://www.omg.org/spec/CASCaRA/ontology/Organization/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
   <owl:Ontology rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/">
     <ns0:abstract xmlns:ns0="dcterms:">The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\nNote that this version of the ontology is in development and may be subject to modifications without notice.</ns0:abstract>
-    <ns1:created xmlns:ns1="dcterms:">2026-12-03T16:06:41.41Z</ns1:created>
+    <ns1:created xmlns:ns1="dcterms:">2026-12-03T19:29:26.26Z</ns1:created>
     <ns2:title xmlns:ns2="dcterms:">CASCaRA Domain Ontology</ns2:title>
     <dcterms:contributor>Alvarez Rodriguez, José Maria, UC3 Madrid</dcterms:contributor>
     <dcterms:contributor>Arslan, Serkan, INOMIC Solutions GmbH</dcterms:contributor>
@@ -36,7 +40,7 @@
     <dcterms:contributor>Bielert, René, Dr.-Ing. h.c. F. Porsche AG</dcterms:contributor>
     <dcterms:contributor>Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE</dcterms:contributor>
     <dcterms:contributor>Bosse, Rolf, Mercedes-Benz AG</dcterms:contributor>
-    <dcterms:contributor>Burkhart, Roger, Thematix Partners</dcterms:contributor>
+    <dcterms:contributor>Burkhart, Roger, Thematix Partners, LLC</dcterms:contributor>
     <dcterms:contributor>Delpeuch, Ghislain, SSC Services GmbH</dcterms:contributor>
     <dcterms:contributor>Dörr, Sebastian, CONWEAVER GmbH</dcterms:contributor>
     <dcterms:contributor>Engelhardt, Joachim, Sodius Willert</dcterms:contributor>
@@ -51,7 +55,7 @@
     <dcterms:contributor>Harms, Manfred, Manfred Harms Consulting</dcterms:contributor>
     <dcterms:contributor>Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency</dcterms:contributor>
     <dcterms:contributor>Kaufmann, Uwe, ModelAlchemy Consulting</dcterms:contributor>
-    <dcterms:contributor>Kendall, Elisa, Thematix Partners</dcterms:contributor>
+    <dcterms:contributor>Kendall, Elisa, Thematix Partners, LLC</dcterms:contributor>
     <dcterms:contributor>Kiehlmann, Karsten, Aumovio SE</dcterms:contributor>
     <dcterms:contributor>Kirsch, Michael, :em engineering methods AG</dcterms:contributor>
     <dcterms:contributor>Kirsch, Michael, PROSTEP Group, PROSTEP AG</dcterms:contributor>
@@ -75,7 +79,7 @@
     <dcterms:contributor>Noguchi, Ryan, Aerospace Corp.</dcterms:contributor>
     <dcterms:contributor>Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE</dcterms:contributor>
     <dcterms:contributor>Rieger, Dr. Viola, Infineon Technologies AG</dcterms:contributor>
-    <dcterms:contributor>Rivett, Pete, Intuitive AI</dcterms:contributor>
+    <dcterms:contributor>Rivett, Pete, Intuitive Technology Partners, Inc.</dcterms:contributor>
     <dcterms:contributor>Sauvage, Michel, Airbus Operations GmbH</dcterms:contributor>
     <dcterms:contributor>Schmied, Torsten, PROSTEP Group, PROSTEP AG</dcterms:contributor>
     <dcterms:contributor>Schopper, Dominik, Mercedes-Benz AG</dcterms:contributor>
@@ -89,71 +93,71 @@
     <dcterms:contributor>Weilkiens, Tim, oose eG</dcterms:contributor>
     <dcterms:contributor>Weimer, Henrik, Airbus Operations GmbH</dcterms:contributor>
     <dcterms:contributor>Williams, Mark, INCOSE</dcterms:contributor>
-    <dcterms:license>CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
-Copyright (c) 2024-2026 :em engineering methods AG
-Copyright (c) 2024-2026 88solutions
-Copyright (c) 2024-2026 Aerospace Corp.
-Copyright (c) 2024-2026 Airbus Operations GmbH
-Copyright (c) 2024-2026 ATLAS Elektronik
-Copyright (c) 2024-2026 The Boeing Company
-Copyright (c) 2024-2026 enso managers GmbH
-Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering
-Copyright (c) 2024-2026 INCOSE
-Copyright (c) 2024-2026 INOMIC Solutions GmbH
-Copyright (c) 2024-2026 Intuitive AI
-Copyright (c) 2024-2026 Manfred Harms Consulting
-Copyright (c) 2024-2026 ModelAlchemy Consulting
-Copyright (c) 2024-2026 Modern Technology Solutions, Inc.
-Copyright (c) 2024-2026 oose eG
-Copyright (c) 2024-2025 PDES, Inc.
-Copyright (c) 2024-2026 PROSTEP AG
-Copyright (c) 2024-2026 prostep ivip Association
-Copyright (c) 2024-2026 PSG Prime Solutions Group
-Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems
-Copyright (c) 2024-2026 Collins Aerospace
-Copyright (c) 2024-2026 Schaeffler Technologies AG &amp; Co. KG
-Copyright (c) 2024-2026 Thematix Partners
-Copyright (c) 2024-2026 TU Hamburg-Harburg
-Copyright (c) 2024-2026 Product and Systems Engineering Group
-Copyright (c) 2024-2026 UC3 Madrid
-Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie
-
-Digital Data Package Working Group: Defines use-cases and domain ontology as a foundation for CASCaRA
-Copyright (c) 2019-2026 :em engineering methods AG
-Copyright (c) 2019-2020 Airbus Operations GmbH
-Copyright (c) 2019-2026 Anark Corporation Inc.
-Copyright (c) 2026-2026 Aumovio SE
-Copyright (c) 2019-2026 AVL List
-Copyright (c) 2022-2026 The Boeing Company
-Copyright (c) 2022-2026 Robert Bosch GmbH
-Copyright (c) 2019-2022 CONWEAVER GmbH
-Copyright (c) 2019-2026 ELYSIUM Inc.
-Copyright (c) 2019-2021 Fraunhofer IESE
-Copyright (c) 2026-2026 Infineon Technologies AG
-Copyright (c) 2025-2026 INOMIC Solutions GmbH
-Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency
-Copyright (c) 2021-2024 John Deere GmbH &amp; Co KG
-Copyright (c) 2019-2021 Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG
-Copyright (c) 2019-2026 Mercedes-Benz AG
-Copyright (c) 2024-2026 MTU Aero Engines AG
-Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG
-Copyright (c) 2019-2026 PROSTEP AG
-Copyright (c) 2025-2026 Collins Aerospace
-Copyright (c) 2019-2024 Schaeffler Technologies AG &amp; Co. KG
-Copyright (c) 2025-2026 Sodius Willert
-Copyright (c) 2019-2020 SSC Services GmbH
-Copyright (c) 2026-2026 T-Systems International GmbH
-Copyright (c) 2022-2026 Volkswagen AG
-Copyright (c) 2019-2026 ZF Friedrichshafen
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
+    <dcterms:license>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label>Domain Ontology</rdfs:label>
+    <cmns-av:copyright>Copyright (c) 2019-2020 Airbus Operations GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2020 SSC Services GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2021 Fraunhofer IESE</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2021 Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2022 CONWEAVER GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2024 Schaeffler Technologies AG &amp; Co. KG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2026 :em engineering methods AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2026 Anark Corporation Inc.</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2026 AVL List</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2026 ELYSIUM Inc.</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2026 Mercedes-Benz AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2026 PROSTEP AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2019-2026 ZF Friedrichshafen</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2021-2024 John Deere GmbH &amp; Co KG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2022-2026 Robert Bosch GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2022-2026 The Boeing Company</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2022-2026 Volkswagen AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2025 PDES, Inc.</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 :em engineering methods AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 88solutions</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Aerospace Corp.</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Airbus Operations GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 ATLAS Elektronik</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Collins Aerospace</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 enso managers GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 INCOSE</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 INOMIC Solutions GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Intuitive Technology Partners, Inc.</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Manfred Harms Consulting</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 ModelAlchemy Consulting</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Modern Technology Solutions, Inc.</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 MTU Aero Engines AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 oose eG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Product and Systems Engineering Group</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 PROSTEP AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 prostep ivip Association</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 PSG Prime Solutions Group</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Schaeffler Technologies AG &amp; Co. KG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 The Boeing Company</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 Thematix Partners, LLC</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 TU Hamburg-Harburg</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 UC3 Madrid</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2025-2026 Collins Aerospace</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2025-2026 INOMIC Solutions GmbH</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2025-2026 Sodius Willert</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2026-2026 Aumovio SE</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2026-2026 Infineon Technologies AG</cmns-av:copyright>
+    <cmns-av:copyright>Copyright (c) 2026-2026 T-Systems International GmbH</cmns-av:copyright>
     <ns3:imports xmlns:ns3="owl:" rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/" />
     <ns4:imports xmlns:ns4="owl:" rdf:resource="https://www.omg.org/spec/CASCaRA/references/" />
-    <ns5:imports xmlns:ns5="owl:" rdf:resource="https://www.omg.org/spec/Commons/AboutCommons/" />
-    <ns6:version xmlns:ns6="owl:">20261201</ns6:version>
-    <ns7:versionIRI xmlns:ns7="owl:" rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/20261201" />
+    <ns5:imports xmlns:ns5="owl:" rdf:resource="https://www.omg.org/spec/Commons/AnnotationVocabulary/" />
+    <ns6:imports xmlns:ns6="owl:" rdf:resource="https://www.omg.org/spec/Commons/Classifiers" />
+    <ns7:imports xmlns:ns7="owl:" rdf:resource="https://www.omg.org/spec/Commons/Designators" />
+    <ns8:imports xmlns:ns8="owl:" rdf:resource="https://www.omg.org/spec/Commons/Identifiers" />
+    <ns9:imports xmlns:ns9="owl:" rdf:resource="https://www.omg.org/spec/Commons/Locations" />
+    <ns10:versionIRI xmlns:ns10="owl:" rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/20261201" />
+    <ns11:versionInfo xmlns:ns11="owl:">20261201</ns11:versionInfo>
   </owl:Ontology>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_Shape">
     <sh:property rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/description_Shape" />
@@ -168,7 +172,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_BendingSpecification_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4390" />
+        <sh:path rdf:nodeID="autos464" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -176,7 +180,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4392" />
+        <sh:path rdf:nodeID="autos466" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/BendingSpecification" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -187,7 +191,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_Body_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4342" />
+        <sh:path rdf:nodeID="autos416" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -195,7 +199,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4344" />
+        <sh:path rdf:nodeID="autos418" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -206,7 +210,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_Cleanliness_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4386" />
+        <sh:path rdf:nodeID="autos460" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -214,7 +218,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4388" />
+        <sh:path rdf:nodeID="autos462" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Cleanliness" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -225,7 +229,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_ComponentConnection_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4338" />
+        <sh:path rdf:nodeID="autos412" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -233,7 +237,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4340" />
+        <sh:path rdf:nodeID="autos414" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentConnection" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -244,7 +248,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_Deviation_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4330" />
+        <sh:path rdf:nodeID="autos404" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -252,7 +256,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4332" />
+        <sh:path rdf:nodeID="autos406" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/Deviation" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -263,7 +267,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_Function_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4326" />
+        <sh:path rdf:nodeID="autos400" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -271,7 +275,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4328" />
+        <sh:path rdf:nodeID="autos402" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -282,7 +286,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_Gearing_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4362" />
+        <sh:path rdf:nodeID="autos436" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -290,7 +294,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4364" />
+        <sh:path rdf:nodeID="autos438" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Gearing" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -301,7 +305,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_HeatTreatedArea_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4382" />
+        <sh:path rdf:nodeID="autos456" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -309,7 +313,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4384" />
+        <sh:path rdf:nodeID="autos458" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -320,7 +324,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_Hole_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4358" />
+        <sh:path rdf:nodeID="autos432" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -328,7 +332,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4360" />
+        <sh:path rdf:nodeID="autos434" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Hole" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -339,7 +343,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_JoiningElement_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4370" />
+        <sh:path rdf:nodeID="autos444" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -347,7 +351,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4372" />
+        <sh:path rdf:nodeID="autos446" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -358,7 +362,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_KinematicJoint_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4366" />
+        <sh:path rdf:nodeID="autos440" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -366,7 +370,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4368" />
+        <sh:path rdf:nodeID="autos442" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicJoint" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -377,7 +381,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_LubriatedArea_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4402" />
+        <sh:path rdf:nodeID="autos476" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -385,7 +389,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4404" />
+        <sh:path rdf:nodeID="autos478" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LubriatedArea" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -396,7 +400,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_ManufacturingOperation_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4394" />
+        <sh:path rdf:nodeID="autos468" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -404,7 +408,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4396" />
+        <sh:path rdf:nodeID="autos470" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/ManufacturingOperation" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -415,7 +419,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_MarkingLabeling_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4378" />
+        <sh:path rdf:nodeID="autos452" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -423,7 +427,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4380" />
+        <sh:path rdf:nodeID="autos454" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MarkingLabeling" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -434,7 +438,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_Material_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4346" />
+        <sh:path rdf:nodeID="autos420" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -442,7 +446,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4348" />
+        <sh:path rdf:nodeID="autos422" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -453,7 +457,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_ModelAnnotation_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4354" />
+        <sh:path rdf:nodeID="autos428" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -461,7 +465,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4356" />
+        <sh:path rdf:nodeID="autos430" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelAnnotation" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -472,7 +476,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_ModelView_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4350" />
+        <sh:path rdf:nodeID="autos424" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -480,7 +484,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4352" />
+        <sh:path rdf:nodeID="autos426" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelView" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -491,7 +495,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_PaintedCoatedArea_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4374" />
+        <sh:path rdf:nodeID="autos448" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -499,7 +503,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4376" />
+        <sh:path rdf:nodeID="autos450" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/PaintedCoatedArea" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -510,7 +514,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_PhysicalComponent_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4398" />
+        <sh:path rdf:nodeID="autos472" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -518,7 +522,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4400" />
+        <sh:path rdf:nodeID="autos474" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/Operation/PhysicalComponent" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -529,7 +533,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_Requirement_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4322" />
+        <sh:path rdf:nodeID="autos396" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -537,7 +541,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4324" />
+        <sh:path rdf:nodeID="autos398" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Requirement" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -548,7 +552,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_SystemComponent_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4334" />
+        <sh:path rdf:nodeID="autos408" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -556,7 +560,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4336" />
+        <sh:path rdf:nodeID="autos410" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/SystemComponent" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -567,7 +571,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_affects_UseCase_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4318" />
+        <sh:path rdf:nodeID="autos392" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -575,7 +579,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4320" />
+        <sh:path rdf:nodeID="autos394" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/UseCase" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -586,7 +590,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_createdBy_Person_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4310" />
+        <sh:path rdf:nodeID="autos384" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -594,7 +598,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4312" />
+        <sh:path rdf:nodeID="autos386" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/Organization/Person" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -605,7 +609,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_ownedBy_Role_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4314" />
+        <sh:path rdf:nodeID="autos388" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -613,7 +617,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4316" />
+        <sh:path rdf:nodeID="autos390" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/Organization/Role" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -624,7 +628,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change_partOf_Change_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4306" />
+        <sh:path rdf:nodeID="autos380" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -632,7 +636,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4308" />
+        <sh:path rdf:nodeID="autos382" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Change" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -653,7 +657,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_BendingSpecification_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4185" />
+        <sh:path rdf:nodeID="autos259" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -661,7 +665,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4187" />
+        <sh:path rdf:nodeID="autos261" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/BendingSpecification" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -672,7 +676,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_Body_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4137" />
+        <sh:path rdf:nodeID="autos211" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -680,7 +684,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4139" />
+        <sh:path rdf:nodeID="autos213" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -691,7 +695,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_Cleanliness_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4181" />
+        <sh:path rdf:nodeID="autos255" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -699,7 +703,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4183" />
+        <sh:path rdf:nodeID="autos257" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Cleanliness" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -710,7 +714,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_ComponentConnection_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4133" />
+        <sh:path rdf:nodeID="autos207" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -718,7 +722,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4135" />
+        <sh:path rdf:nodeID="autos209" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentConnection" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -729,7 +733,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_Deviation_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4125" />
+        <sh:path rdf:nodeID="autos199" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -737,7 +741,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4127" />
+        <sh:path rdf:nodeID="autos201" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/Deviation" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -748,7 +752,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_Function_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4121" />
+        <sh:path rdf:nodeID="autos195" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -756,7 +760,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4123" />
+        <sh:path rdf:nodeID="autos197" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -767,7 +771,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_Gearing_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4157" />
+        <sh:path rdf:nodeID="autos231" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -775,7 +779,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4159" />
+        <sh:path rdf:nodeID="autos233" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Gearing" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -786,7 +790,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_HeatTreatedArea_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4177" />
+        <sh:path rdf:nodeID="autos251" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -794,7 +798,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4179" />
+        <sh:path rdf:nodeID="autos253" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -805,7 +809,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_Hole_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4153" />
+        <sh:path rdf:nodeID="autos227" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -813,7 +817,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4155" />
+        <sh:path rdf:nodeID="autos229" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Hole" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -824,7 +828,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_JoiningElement_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4165" />
+        <sh:path rdf:nodeID="autos239" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -832,7 +836,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4167" />
+        <sh:path rdf:nodeID="autos241" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -843,7 +847,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_KinematicJoint_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4161" />
+        <sh:path rdf:nodeID="autos235" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -851,7 +855,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4163" />
+        <sh:path rdf:nodeID="autos237" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicJoint" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -862,7 +866,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_LubriatedArea_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4197" />
+        <sh:path rdf:nodeID="autos271" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -870,7 +874,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4199" />
+        <sh:path rdf:nodeID="autos273" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LubriatedArea" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -881,7 +885,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_ManufacturingOperation_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4189" />
+        <sh:path rdf:nodeID="autos263" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -889,7 +893,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4191" />
+        <sh:path rdf:nodeID="autos265" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/ManufacturingOperation" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -900,7 +904,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_MarkingLabeling_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4173" />
+        <sh:path rdf:nodeID="autos247" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -908,7 +912,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4175" />
+        <sh:path rdf:nodeID="autos249" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MarkingLabeling" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -919,7 +923,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_Material_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4141" />
+        <sh:path rdf:nodeID="autos215" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -927,7 +931,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4143" />
+        <sh:path rdf:nodeID="autos217" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -938,7 +942,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_ModelAnnotation_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4149" />
+        <sh:path rdf:nodeID="autos223" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -946,7 +950,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4151" />
+        <sh:path rdf:nodeID="autos225" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelAnnotation" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -957,7 +961,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_ModelView_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4145" />
+        <sh:path rdf:nodeID="autos219" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -965,7 +969,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4147" />
+        <sh:path rdf:nodeID="autos221" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelView" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -976,7 +980,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_PaintedCoatedArea_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4169" />
+        <sh:path rdf:nodeID="autos243" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -984,7 +988,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4171" />
+        <sh:path rdf:nodeID="autos245" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/PaintedCoatedArea" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -995,7 +999,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_PhysicalComponent_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4193" />
+        <sh:path rdf:nodeID="autos267" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1003,7 +1007,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4195" />
+        <sh:path rdf:nodeID="autos269" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/Operation/PhysicalComponent" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1014,7 +1018,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_Requirement_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4117" />
+        <sh:path rdf:nodeID="autos191" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1022,7 +1026,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4119" />
+        <sh:path rdf:nodeID="autos193" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Requirement" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1033,7 +1037,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_SystemComponent_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4129" />
+        <sh:path rdf:nodeID="autos203" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1041,7 +1045,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4131" />
+        <sh:path rdf:nodeID="autos205" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/SystemComponent" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1052,7 +1056,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_includes_UseCase_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4113" />
+        <sh:path rdf:nodeID="autos187" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1060,7 +1064,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4115" />
+        <sh:path rdf:nodeID="autos189" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/UseCase" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1071,7 +1075,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_partOf_Configuration_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4105" />
+        <sh:path rdf:nodeID="autos179" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1079,7 +1083,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4107" />
+        <sh:path rdf:nodeID="autos181" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1090,7 +1094,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration_specializes_Configuration_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4109" />
+        <sh:path rdf:nodeID="autos183" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1098,7 +1102,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4111" />
+        <sh:path rdf:nodeID="autos185" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1119,7 +1123,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Reference_partOf_Reference_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4298" />
+        <sh:path rdf:nodeID="autos372" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Reference" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1127,7 +1131,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4300" />
+        <sh:path rdf:nodeID="autos374" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Reference" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1138,7 +1142,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Reference_specializes_Reference_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4302" />
+        <sh:path rdf:nodeID="autos376" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Reference" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1146,7 +1150,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4304" />
+        <sh:path rdf:nodeID="autos378" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Reference" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1165,7 +1169,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_BendingSpecification_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4281" />
+        <sh:path rdf:nodeID="autos355" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1173,7 +1177,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4283" />
+        <sh:path rdf:nodeID="autos357" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/BendingSpecification" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1184,7 +1188,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_Body_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4233" />
+        <sh:path rdf:nodeID="autos307" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1192,7 +1196,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4235" />
+        <sh:path rdf:nodeID="autos309" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1203,7 +1207,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_Cleanliness_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4277" />
+        <sh:path rdf:nodeID="autos351" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1211,7 +1215,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4279" />
+        <sh:path rdf:nodeID="autos353" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Cleanliness" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1222,7 +1226,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_ComponentConnection_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4229" />
+        <sh:path rdf:nodeID="autos303" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1230,7 +1234,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4231" />
+        <sh:path rdf:nodeID="autos305" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentConnection" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1241,7 +1245,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_Deviation_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4221" />
+        <sh:path rdf:nodeID="autos295" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1249,7 +1253,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4223" />
+        <sh:path rdf:nodeID="autos297" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/Deviation" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1260,7 +1264,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_Function_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4217" />
+        <sh:path rdf:nodeID="autos291" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1268,7 +1272,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4219" />
+        <sh:path rdf:nodeID="autos293" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1279,7 +1283,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_Gearing_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4253" />
+        <sh:path rdf:nodeID="autos327" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1287,7 +1291,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4255" />
+        <sh:path rdf:nodeID="autos329" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Gearing" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1298,7 +1302,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_HeatTreatedArea_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4273" />
+        <sh:path rdf:nodeID="autos347" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1306,7 +1310,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4275" />
+        <sh:path rdf:nodeID="autos349" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1317,7 +1321,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_Hole_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4249" />
+        <sh:path rdf:nodeID="autos323" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1325,7 +1329,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4251" />
+        <sh:path rdf:nodeID="autos325" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Hole" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1336,7 +1340,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_JoiningElement_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4261" />
+        <sh:path rdf:nodeID="autos335" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1344,7 +1348,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4263" />
+        <sh:path rdf:nodeID="autos337" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1355,7 +1359,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_KinematicJoint_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4257" />
+        <sh:path rdf:nodeID="autos331" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1363,7 +1367,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4259" />
+        <sh:path rdf:nodeID="autos333" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicJoint" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1374,7 +1378,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_LubriatedArea_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4293" />
+        <sh:path rdf:nodeID="autos367" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1382,7 +1386,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4295" />
+        <sh:path rdf:nodeID="autos369" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LubriatedArea" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1393,7 +1397,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_ManufacturingOperation_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4285" />
+        <sh:path rdf:nodeID="autos359" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1401,7 +1405,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4287" />
+        <sh:path rdf:nodeID="autos361" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/ManufacturingOperation" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1412,7 +1416,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_MarkingLabeling_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4269" />
+        <sh:path rdf:nodeID="autos343" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1420,7 +1424,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4271" />
+        <sh:path rdf:nodeID="autos345" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MarkingLabeling" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1431,7 +1435,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_Material_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4237" />
+        <sh:path rdf:nodeID="autos311" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1439,7 +1443,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4239" />
+        <sh:path rdf:nodeID="autos313" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1450,7 +1454,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_ModelAnnotation_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4245" />
+        <sh:path rdf:nodeID="autos319" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1458,7 +1462,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4247" />
+        <sh:path rdf:nodeID="autos321" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelAnnotation" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1469,7 +1473,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_ModelView_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4241" />
+        <sh:path rdf:nodeID="autos315" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1477,7 +1481,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4243" />
+        <sh:path rdf:nodeID="autos317" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelView" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1488,7 +1492,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_PaintedCoatedArea_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4265" />
+        <sh:path rdf:nodeID="autos339" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1496,7 +1500,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4267" />
+        <sh:path rdf:nodeID="autos341" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/PaintedCoatedArea" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1507,7 +1511,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_PhysicalComponent_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4289" />
+        <sh:path rdf:nodeID="autos363" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1515,7 +1519,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4291" />
+        <sh:path rdf:nodeID="autos365" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/Operation/PhysicalComponent" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1526,7 +1530,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_Requirement_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4213" />
+        <sh:path rdf:nodeID="autos287" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1534,7 +1538,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4215" />
+        <sh:path rdf:nodeID="autos289" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Requirement" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1545,7 +1549,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_SystemComponent_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4225" />
+        <sh:path rdf:nodeID="autos299" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1553,7 +1557,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4227" />
+        <sh:path rdf:nodeID="autos301" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/SystemComponent" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1564,7 +1568,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_includes_UseCase_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4209" />
+        <sh:path rdf:nodeID="autos283" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1572,7 +1576,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4211" />
+        <sh:path rdf:nodeID="autos285" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/UseCase" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1583,7 +1587,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_partOf_Variant_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4201" />
+        <sh:path rdf:nodeID="autos275" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1591,7 +1595,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4203" />
+        <sh:path rdf:nodeID="autos277" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1602,7 +1606,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
   <sh:NodeShape rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant_specializes_Variant_Shape">
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4205" />
+        <sh:path rdf:nodeID="autos279" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
@@ -1610,7 +1614,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     </sh:property>
     <sh:property>
       <sh:PropertyShape>
-        <sh:path rdf:nodeID="autos4207" />
+        <sh:path rdf:nodeID="autos281" />
         <sh:class rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>

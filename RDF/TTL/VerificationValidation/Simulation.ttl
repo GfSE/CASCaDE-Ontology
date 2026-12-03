@@ -1,6 +1,10 @@
 # imports: https://www.omg.org/spec/CASCaRA/metamodel/
 # imports: https://www.omg.org/spec/CASCaRA/references/
-# imports: https://www.omg.org/spec/Commons/AboutCommons/
+# imports: https://www.omg.org/spec/Commons/AnnotationVocabulary/
+# imports: https://www.omg.org/spec/Commons/Classifiers
+# imports: https://www.omg.org/spec/Commons/Designators
+# imports: https://www.omg.org/spec/Commons/Identifiers
+# imports: https://www.omg.org/spec/Commons/Locations
 
 @prefix : <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/Simulation/> .
 @prefix cas: <https://www.omg.org/spec/CASCaRA/metamodel/> .
@@ -8,7 +12,11 @@
 @prefix cas-sim: <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/Simulation/> .
 @prefix cas-sys: <https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/> .
 @prefix cas-ver: <https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/> .
-@prefix cmns-abt: <https://www.omg.org/spec/Commons/AboutCommons/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix cmns-cls: <https://www.omg.org/spec/Commons/Classifiers> .
+@prefix cmns-dsg: <https://www.omg.org/spec/Commons/Designators> .
+@prefix cmns-id: <https://www.omg.org/spec/Commons/Identifiers> .
+@prefix cmns-loc: <https://www.omg.org/spec/Commons/Locations> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -24,7 +32,7 @@
 	a owl:Ontology ;
 	rdfs:label "Domain Ontology" ;
 	dcterms:abstract "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice." ;
-	dcterms:created "2026-12-03T16:03:40.40Z" ;
+	dcterms:created "2026-12-03T19:29:44.44Z" ;
 	dcterms:title "CASCaRA Domain Ontology" ;
 	dcterms:contributor
 		"Alvarez Rodriguez, José Maria, UC3 Madrid" ,
@@ -36,7 +44,7 @@
 		"Bielert, René, Dr.-Ing. h.c. F. Porsche AG" ,
 		"Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE" ,
 		"Bosse, Rolf, Mercedes-Benz AG" ,
-		"Burkhart, Roger, Thematix Partners" ,
+		"Burkhart, Roger, Thematix Partners, LLC" ,
 		"Delpeuch, Ghislain, SSC Services GmbH" ,
 		"Dörr, Sebastian, CONWEAVER GmbH" ,
 		"Engelhardt, Joachim, Sodius Willert" ,
@@ -51,7 +59,7 @@
 		"Harms, Manfred, Manfred Harms Consulting" ,
 		"Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency" ,
 		"Kaufmann, Uwe, ModelAlchemy Consulting" ,
-		"Kendall, Elisa, Thematix Partners" ,
+		"Kendall, Elisa, Thematix Partners, LLC" ,
 		"Kiehlmann, Karsten, Aumovio SE" ,
 		"Kirsch, Michael, :em engineering methods AG" ,
 		"Kirsch, Michael, PROSTEP Group, PROSTEP AG" ,
@@ -75,7 +83,7 @@
 		"Noguchi, Ryan, Aerospace Corp." ,
 		"Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE" ,
 		"Rieger, Dr. Viola, Infineon Technologies AG" ,
-		"Rivett, Pete, Intuitive AI" ,
+		"Rivett, Pete, Intuitive Technology Partners, Inc." ,
 		"Sauvage, Michel, Airbus Operations GmbH" ,
 		"Schmied, Torsten, PROSTEP Group, PROSTEP AG" ,
 		"Schopper, Dominik, Mercedes-Benz AG" ,
@@ -90,72 +98,74 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:license """CASCaRA Submission Team: Defines the metamodel and implements the domain ontology for CASCaRA
-Copyright (c) 2024-2026 :em engineering methods AG
-Copyright (c) 2024-2026 88solutions
-Copyright (c) 2024-2026 Aerospace Corp.
-Copyright (c) 2024-2026 Airbus Operations GmbH
-Copyright (c) 2024-2026 ATLAS Elektronik
-Copyright (c) 2024-2026 The Boeing Company
-Copyright (c) 2024-2026 enso managers GmbH
-Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering
-Copyright (c) 2024-2026 INCOSE
-Copyright (c) 2024-2026 INOMIC Solutions GmbH
-Copyright (c) 2024-2026 Intuitive AI
-Copyright (c) 2024-2026 Manfred Harms Consulting
-Copyright (c) 2024-2026 ModelAlchemy Consulting
-Copyright (c) 2024-2026 Modern Technology Solutions, Inc.
-Copyright (c) 2024-2026 oose eG
-Copyright (c) 2024-2025 PDES, Inc.
-Copyright (c) 2024-2026 PROSTEP AG
-Copyright (c) 2024-2026 prostep ivip Association
-Copyright (c) 2024-2026 PSG Prime Solutions Group
-Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems
-Copyright (c) 2024-2026 Collins Aerospace
-Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG
-Copyright (c) 2024-2026 Thematix Partners
-Copyright (c) 2024-2026 TU Hamburg-Harburg
-Copyright (c) 2024-2026 Product and Systems Engineering Group
-Copyright (c) 2024-2026 UC3 Madrid
-Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie
-
-Digital Data Package Working Group: Defines use-cases and domain ontology as a foundation for CASCaRA
-Copyright (c) 2019-2026 :em engineering methods AG
-Copyright (c) 2019-2020 Airbus Operations GmbH
-Copyright (c) 2019-2026 Anark Corporation Inc.
-Copyright (c) 2026-2026 Aumovio SE
-Copyright (c) 2019-2026 AVL List
-Copyright (c) 2022-2026 The Boeing Company
-Copyright (c) 2022-2026 Robert Bosch GmbH
-Copyright (c) 2019-2022 CONWEAVER GmbH
-Copyright (c) 2019-2026 ELYSIUM Inc.
-Copyright (c) 2019-2021 Fraunhofer IESE
-Copyright (c) 2026-2026 Infineon Technologies AG
-Copyright (c) 2025-2026 INOMIC Solutions GmbH
-Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency
-Copyright (c) 2021-2024 John Deere GmbH & Co KG
-Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG
-Copyright (c) 2019-2026 Mercedes-Benz AG
-Copyright (c) 2024-2026 MTU Aero Engines AG
-Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG
-Copyright (c) 2019-2026 PROSTEP AG
-Copyright (c) 2025-2026 Collins Aerospace
-Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG
-Copyright (c) 2025-2026 Sodius Willert
-Copyright (c) 2019-2020 SSC Services GmbH
-Copyright (c) 2026-2026 T-Systems International GmbH
-Copyright (c) 2022-2026 Volkswagen AG
-Copyright (c) 2019-2026 ZF Friedrichshafen
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
+	dcterms:license """Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT""" ;
 	owl:imports
 		<https://www.omg.org/spec/CASCaRA/metamodel/> ,
 		<https://www.omg.org/spec/CASCaRA/references/> ,
-		<https://www.omg.org/spec/Commons/AboutCommons/>
+		<https://www.omg.org/spec/Commons/AnnotationVocabulary/> ,
+		<https://www.omg.org/spec/Commons/Classifiers> ,
+		<https://www.omg.org/spec/Commons/Designators> ,
+		<https://www.omg.org/spec/Commons/Identifiers> ,
+		<https://www.omg.org/spec/Commons/Locations>
 		;
-	owl:version "20261201" ;
 	owl:versionIRI cas-sim:20261201 ;
+	owl:versionInfo "20261201" ;
+	cmns-av:copyright
+		"Copyright (c) 2019-2020 Airbus Operations GmbH" ,
+		"Copyright (c) 2019-2020 SSC Services GmbH" ,
+		"Copyright (c) 2019-2021 Fraunhofer IESE" ,
+		"Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG" ,
+		"Copyright (c) 2019-2022 CONWEAVER GmbH" ,
+		"Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG" ,
+		"Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG" ,
+		"Copyright (c) 2019-2026 :em engineering methods AG" ,
+		"Copyright (c) 2019-2026 AVL List" ,
+		"Copyright (c) 2019-2026 Anark Corporation Inc." ,
+		"Copyright (c) 2019-2026 ELYSIUM Inc." ,
+		"Copyright (c) 2019-2026 Mercedes-Benz AG" ,
+		"Copyright (c) 2019-2026 PROSTEP AG" ,
+		"Copyright (c) 2019-2026 ZF Friedrichshafen" ,
+		"Copyright (c) 2021-2024 John Deere GmbH & Co KG" ,
+		"Copyright (c) 2022-2026 Robert Bosch GmbH" ,
+		"Copyright (c) 2022-2026 The Boeing Company" ,
+		"Copyright (c) 2022-2026 Volkswagen AG" ,
+		"Copyright (c) 2024-2025 PDES, Inc." ,
+		"Copyright (c) 2024-2026 88solutions" ,
+		"Copyright (c) 2024-2026 :em engineering methods AG" ,
+		"Copyright (c) 2024-2026 ATLAS Elektronik" ,
+		"Copyright (c) 2024-2026 Aerospace Corp." ,
+		"Copyright (c) 2024-2026 Airbus Operations GmbH" ,
+		"Copyright (c) 2024-2026 Collins Aerospace" ,
+		"Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems" ,
+		"Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering" ,
+		"Copyright (c) 2024-2026 INCOSE" ,
+		"Copyright (c) 2024-2026 INOMIC Solutions GmbH" ,
+		"Copyright (c) 2024-2026 Intuitive Technology Partners, Inc." ,
+		"Copyright (c) 2024-2026 MTU Aero Engines AG" ,
+		"Copyright (c) 2024-2026 Manfred Harms Consulting" ,
+		"Copyright (c) 2024-2026 ModelAlchemy Consulting" ,
+		"Copyright (c) 2024-2026 Modern Technology Solutions, Inc." ,
+		"Copyright (c) 2024-2026 PROSTEP AG" ,
+		"Copyright (c) 2024-2026 PSG Prime Solutions Group" ,
+		"Copyright (c) 2024-2026 Product and Systems Engineering Group" ,
+		"Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG" ,
+		"Copyright (c) 2024-2026 TU Hamburg-Harburg" ,
+		"Copyright (c) 2024-2026 The Boeing Company" ,
+		"Copyright (c) 2024-2026 Thematix Partners, LLC" ,
+		"Copyright (c) 2024-2026 UC3 Madrid" ,
+		"Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie" ,
+		"Copyright (c) 2024-2026 enso managers GmbH" ,
+		"Copyright (c) 2024-2026 oose eG" ,
+		"Copyright (c) 2024-2026 prostep ivip Association" ,
+		"Copyright (c) 2025-2026 Collins Aerospace" ,
+		"Copyright (c) 2025-2026 INOMIC Solutions GmbH" ,
+		"Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency" ,
+		"Copyright (c) 2025-2026 Sodius Willert" ,
+		"Copyright (c) 2026-2026 Aumovio SE" ,
+		"Copyright (c) 2026-2026 Infineon Technologies AG" ,
+		"Copyright (c) 2026-2026 T-Systems International GmbH"
+		;
 	.
 
 cas-sim:SimulationComponent

@@ -22,212 +22,206 @@
 	<!ENTITY cas-proc 'https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/'>
 	<!ENTITY cas-mech 'https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/'>
 ]>
-<rdf:RDF xml:base="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:cas="https://www.omg.org/spec/CASCaRA/metamodel/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:qudt="http://qudt.org/schema/qudt/" xmlns:unit="http://qudt.org/vocab/unit/" xmlns:quantitykind="http://qudt.org/vocab/quantitykind/" xmlns="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/" xmlns:cmns-av="https://www.omg.org/spec/Commons/AnnotationVocabulary/" xmlns:cmns-id="https://www.omg.org/spec/Commons/Identifiers/" xmlns:cmns-dsg="https://www.omg.org/spec/Commons/Designators/" xmlns:cmns-col="https://www.omg.org/spec/Commons/Collections/" xmlns:cmns-cls="https://www.omg.org/spec/Commons/Classifiers/" xmlns:cmns-loc="https://www.omg.org/spec/Commons/Locations/" xmlns:cas-ref="https://www.omg.org/spec/CASCaRA/references/" xmlns:cas-man="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/" xmlns:cas-proc="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/" xmlns:cas-mech="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
-  <owl:Ontology rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/">
-    <dcterms:abstract>The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\nNote that this version of the ontology is in development and may be subject to modifications without notice.</dcterms:abstract>
-    <dcterms:contributor>Alvarez Rodriguez, José Maria, UC3 Madrid</dcterms:contributor>
-    <dcterms:contributor>Arslan, Serkan, INOMIC Solutions GmbH</dcterms:contributor>
-    <dcterms:contributor>Balandi, Oguzhan, T-Systems International GmbH</dcterms:contributor>
-    <dcterms:contributor>Baleani, Massimo, RTX Technologies, Collins Aerospace</dcterms:contributor>
-    <dcterms:contributor>Bassam, Hamza, oose eG</dcterms:contributor>
-    <dcterms:contributor>Beavin, William, The Boeing Company</dcterms:contributor>
-    <dcterms:contributor>Bielert, René, Dr.-Ing. h.c. F. Porsche AG</dcterms:contributor>
-    <dcterms:contributor>Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE</dcterms:contributor>
-    <dcterms:contributor>Bosse, Rolf, Mercedes-Benz AG</dcterms:contributor>
-    <dcterms:contributor>Burkhart, Roger, Thematix Partners, LLC</dcterms:contributor>
-    <dcterms:contributor>Delpeuch, Ghislain, SSC Services GmbH</dcterms:contributor>
-    <dcterms:contributor>Dörr, Sebastian, CONWEAVER GmbH</dcterms:contributor>
-    <dcterms:contributor>Engelhardt, Joachim, Sodius Willert</dcterms:contributor>
-    <dcterms:contributor>Esquerra, Fredwilliam, The Boeing Company</dcterms:contributor>
-    <dcterms:contributor>Giese, Sarah, PROSTEP Group, PROSTEP AG</dcterms:contributor>
-    <dcterms:contributor>Gliniorz, Stefan, Robert Bosch GmbH</dcterms:contributor>
-    <dcterms:contributor>Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems</dcterms:contributor>
-    <dcterms:contributor>Grünwald, Dr. Christian, Volkswagen AG</dcterms:contributor>
-    <dcterms:contributor>Haarer, Alexander, TKMS Group, ATLAS Elektronik</dcterms:contributor>
-    <dcterms:contributor>Hahn, Hank, The Boeing Company</dcterms:contributor>
-    <dcterms:contributor>Hall, Kyle, Airbus Operations GmbH</dcterms:contributor>
-    <dcterms:contributor>Harms, Manfred, Manfred Harms Consulting</dcterms:contributor>
-    <dcterms:contributor>Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency</dcterms:contributor>
-    <dcterms:contributor>Kaufmann, Uwe, ModelAlchemy Consulting</dcterms:contributor>
-    <dcterms:contributor>Kendall, Elisa, Thematix Partners, LLC</dcterms:contributor>
-    <dcterms:contributor>Kiehlmann, Karsten, Aumovio SE</dcterms:contributor>
-    <dcterms:contributor>Kirsch, Michael, :em engineering methods AG</dcterms:contributor>
-    <dcterms:contributor>Kirsch, Michael, PROSTEP Group, PROSTEP AG</dcterms:contributor>
-    <dcterms:contributor>Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen</dcterms:contributor>
-    <dcterms:contributor>Kleiner, Dr.-Ing. Sven, :em engineering methods AG</dcterms:contributor>
-    <dcterms:contributor>Klöppner, Robert, MTU Aero Engines AG</dcterms:contributor>
-    <dcterms:contributor>Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering</dcterms:contributor>
-    <dcterms:contributor>Koethe, Manfred, 88solutions</dcterms:contributor>
-    <dcterms:contributor>Krems, Daniel, AVL List</dcterms:contributor>
-    <dcterms:contributor>Lehnen, Johannes, :em engineering methods AG</dcterms:contributor>
-    <dcterms:contributor>Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group</dcterms:contributor>
-    <dcterms:contributor>Martin, James, Anark Corporation Inc.</dcterms:contributor>
-    <dcterms:contributor>Marvin, Joe, PSG Prime Solutions Group</dcterms:contributor>
-    <dcterms:contributor>Mendo, Juan Carlos, The Boeing Company</dcterms:contributor>
-    <dcterms:contributor>Meyer, Nico, Volkswagen AG</dcterms:contributor>
-    <dcterms:contributor>Mogo Nem, Dr. Fabrice, :em engineering methods AG</dcterms:contributor>
-    <dcterms:contributor>Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
-    <dcterms:contributor>Moreland, Clarence Moe, Modern Technology Solutions, Inc.</dcterms:contributor>
-    <dcterms:contributor>Mueller, Andreas, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
-    <dcterms:contributor>Nielsen, Johan, ELYSIUM Inc.</dcterms:contributor>
-    <dcterms:contributor>Noguchi, Ryan, Aerospace Corp.</dcterms:contributor>
-    <dcterms:contributor>Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE</dcterms:contributor>
-    <dcterms:contributor>Rieger, Dr. Viola, Infineon Technologies AG</dcterms:contributor>
-    <dcterms:contributor>Rivett, Pete, Intuitive Technology Partners, Inc.</dcterms:contributor>
-    <dcterms:contributor>Sauvage, Michel, Airbus Operations GmbH</dcterms:contributor>
-    <dcterms:contributor>Schmied, Torsten, PROSTEP Group, PROSTEP AG</dcterms:contributor>
-    <dcterms:contributor>Schopper, Dominik, Mercedes-Benz AG</dcterms:contributor>
-    <dcterms:contributor>Spreier, Phil, ELYSIUM Inc.</dcterms:contributor>
-    <dcterms:contributor>Stoib, Martin, Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG</dcterms:contributor>
-    <dcterms:contributor>Stürken, Dr. Momme, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
-    <dcterms:contributor>Tazir, Nora, prostep ivip Association</dcterms:contributor>
-    <dcterms:contributor>Tonelli, Cecilia, RTX Technologies, Collins Aerospace</dcterms:contributor>
-    <dcterms:contributor>von Dungern, Dr. Oskar, enso managers GmbH</dcterms:contributor>
-    <dcterms:contributor>von Holst, Dr.-Ing. Christian, John Deere GmbH &amp; Co KG</dcterms:contributor>
-    <dcterms:contributor>Weilkiens, Tim, oose eG</dcterms:contributor>
-    <dcterms:contributor>Weimer, Henrik, Airbus Operations GmbH</dcterms:contributor>
-    <dcterms:contributor>Williams, Mark, INCOSE</dcterms:contributor>
-    <dcterms:created>2026-12-03T23:37:24.24Z</dcterms:created>
-    <dcterms:license>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
+<rdf:RDF xml:base="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:cas="https://www.omg.org/spec/CASCaRA/metamodel/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:qudt="http://qudt.org/schema/qudt/" xmlns:unit="http://qudt.org/vocab/unit/" xmlns:quantitykind="http://qudt.org/vocab/quantitykind/" xmlns="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/" xmlns:cmns-av="https://www.omg.org/spec/Commons/AnnotationVocabulary/" xmlns:cmns-id="https://www.omg.org/spec/Commons/Identifiers/" xmlns:cmns-dsg="https://www.omg.org/spec/Commons/Designators/" xmlns:cmns-col="https://www.omg.org/spec/Commons/Collections/" xmlns:cmns-cls="https://www.omg.org/spec/Commons/Classifiers/" xmlns:cmns-loc="https://www.omg.org/spec/Commons/Locations/" xmlns:cas-ref="https://www.omg.org/spec/CASCaRA/references/" xmlns:cas-man="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/" xmlns:cas-proc="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/" xmlns:cas-mech="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <owl:Ontology rdf:about="cas-man:">
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2020 Airbus Operations GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2020 SSC Services GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2021 Fraunhofer IESE</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2021 Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2022 CONWEAVER GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2024 Schaeffler Technologies AG &amp; Co. KG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2026 :em engineering methods AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2026 Anark Corporation Inc.</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2026 AVL List</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2026 ELYSIUM Inc.</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2026 Mercedes-Benz AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2026 PROSTEP AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2026 ZF Friedrichshafen</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2021-2024 John Deere GmbH &amp; Co KG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2022-2026 Robert Bosch GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2022-2026 The Boeing Company</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2022-2026 Volkswagen AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2025 Object Management Group, Inc.</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2025 PDES, Inc.</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 :em engineering methods AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 88solutions</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Aerospace Corp.</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Airbus Operations GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 ATLAS Elektronik</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Collins Aerospace</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 enso managers GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 INCOSE</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 INOMIC Solutions GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Intuitive Technology Partners, Inc.</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Manfred Harms Consulting</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 ModelAlchemy Consulting</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Modern Technology Solutions, Inc.</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 MTU Aero Engines AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 oose eG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Product and Systems Engineering Group</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 PROSTEP AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 prostep ivip Association</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 PSG Prime Solutions Group</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Schaeffler Technologies AG &amp; Co. KG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 The Boeing Company</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Thematix Partners, LLC</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 TU Hamburg-Harburg</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 UC3 Madrid</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2025-2026 Collins Aerospace</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2025-2026 INOMIC Solutions GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2025-2026 Sodius Willert</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2026-2026 Aumovio SE</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2026-2026 Infineon Technologies AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2026-2026 T-Systems International GmbH</cmns-av:copyright>
+    <dc:created rdf:datatype="xsd:string">2026-12-04T09:02:55.55Z</dc:created>
+    <dc:title rdf:datatype="xsd:string">CASCaRA Domain Ontology</dc:title>
+    <dcterms:contributor rdf:datatype="xsd:string">Alvarez Rodriguez, José Maria, UC3 Madrid</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Arslan, Serkan, INOMIC Solutions GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Balandi, Oguzhan, T-Systems International GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Baleani, Massimo, RTX Technologies, Collins Aerospace</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Bassam, Hamza, oose eG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Beavin, William, The Boeing Company</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Bielert, René, Dr.-Ing. h.c. F. Porsche AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Bosse, Rolf, Mercedes-Benz AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Burkhart, Roger, Thematix Partners, LLC</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Delpeuch, Ghislain, SSC Services GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Dörr, Sebastian, CONWEAVER GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Engelhardt, Joachim, Sodius Willert</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Esquerra, Fredwilliam, The Boeing Company</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Giese, Sarah, PROSTEP Group, PROSTEP AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Gliniorz, Stefan, Robert Bosch GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Grünwald, Dr. Christian, Volkswagen AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Haarer, Alexander, TKMS Group, ATLAS Elektronik</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Hahn, Hank, The Boeing Company</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Hall, Kyle, Airbus Operations GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Harms, Manfred, Manfred Harms Consulting</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Kaufmann, Uwe, ModelAlchemy Consulting</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Kendall, Elisa, Thematix Partners, LLC</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Kiehlmann, Karsten, Aumovio SE</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Kirsch, Michael, :em engineering methods AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Kirsch, Michael, PROSTEP Group, PROSTEP AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Kleiner, Dr.-Ing. Sven, :em engineering methods AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Klöppner, Robert, MTU Aero Engines AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Koethe, Manfred, 88solutions</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Krems, Daniel, AVL List</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Lehnen, Johannes, :em engineering methods AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Martin, James, Anark Corporation Inc.</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Marvin, Joe, PSG Prime Solutions Group</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Mendo, Juan Carlos, The Boeing Company</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Meyer, Nico, Volkswagen AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Mogo Nem, Dr. Fabrice, :em engineering methods AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Moreland, Clarence Moe, Modern Technology Solutions, Inc.</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Mueller, Andreas, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Nielsen, Johan, ELYSIUM Inc.</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Noguchi, Ryan, Aerospace Corp.</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Rieger, Dr. Viola, Infineon Technologies AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Rivett, Pete, Intuitive Technology Partners, Inc.</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Sauvage, Michel, Airbus Operations GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Schmied, Torsten, PROSTEP Group, PROSTEP AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Schopper, Dominik, Mercedes-Benz AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Spreier, Phil, ELYSIUM Inc.</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Stoib, Martin, Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Stürken, Dr. Momme, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Tazir, Nora, prostep ivip Association</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Tonelli, Cecilia, RTX Technologies, Collins Aerospace</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">von Dungern, Dr. Oskar, enso managers GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">von Holst, Dr.-Ing. Christian, John Deere GmbH &amp; Co KG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Weilkiens, Tim, oose eG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Weimer, Henrik, Airbus Operations GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Williams, Mark, INCOSE</dcterms:contributor>
+    <dcterms:license rdf:datatype="xsd:string">Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT</dcterms:license>
-    <dcterms:title>CASCaRA Domain Ontology</dcterms:title>
-    <rdfs:label>Domain Ontology</rdfs:label>
-    <owl:imports rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/CASCaRA/references/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/AnnotationVocabulary/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Classifiers/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Collections/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Designators/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Identifiers/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Locations/" />
-    <owl:versionIRI rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/20261201" />
-    <owl:versionInfo>20261201</owl:versionInfo>
-    <cmns-av:copyright>Copyright (c) 2019-2020 Airbus Operations GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2020 SSC Services GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2021 Fraunhofer IESE</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2021 Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2022 CONWEAVER GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2024 Schaeffler Technologies AG &amp; Co. KG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 :em engineering methods AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 Anark Corporation Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 AVL List</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 ELYSIUM Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 Mercedes-Benz AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 PROSTEP AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 ZF Friedrichshafen</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2021-2024 John Deere GmbH &amp; Co KG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2022-2026 Robert Bosch GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2022-2026 The Boeing Company</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2022-2026 Volkswagen AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2025 Object Management Group, Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2025 PDES, Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 :em engineering methods AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 88solutions</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Aerospace Corp.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Airbus Operations GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 ATLAS Elektronik</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Collins Aerospace</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 enso managers GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 INCOSE</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 INOMIC Solutions GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Intuitive Technology Partners, Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Manfred Harms Consulting</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 ModelAlchemy Consulting</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Modern Technology Solutions, Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 MTU Aero Engines AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 oose eG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Product and Systems Engineering Group</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 PROSTEP AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 prostep ivip Association</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 PSG Prime Solutions Group</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Schaeffler Technologies AG &amp; Co. KG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 The Boeing Company</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Thematix Partners, LLC</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 TU Hamburg-Harburg</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 UC3 Madrid</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2025-2026 Collins Aerospace</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2025-2026 INOMIC Solutions GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2025-2026 Sodius Willert</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2026-2026 Aumovio SE</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2026-2026 Infineon Technologies AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2026-2026 T-Systems International GmbH</cmns-av:copyright>
+    <dcterms:abstract rdf:datatype="xsd:string">The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\nNote that this version of the ontology is in development and may be subject to modifications without notice.</dcterms:abstract>
+    <label rdf:datatype="xsd:string" xmlns="http://www.w3.org/2000/01/rdf-schema#">Domain Ontology</label>
+    <owl:imports rdf:resource="cas:"/>
+    <owl:imports rdf:resource="cas-ref:"/>
+    <owl:imports rdf:resource="cmns-av:"/>
+    <owl:imports rdf:resource="cmns-cls:"/>
+    <owl:imports rdf:resource="cmns-col:"/>
+    <owl:imports rdf:resource="cmns-dsg:"/>
+    <owl:imports rdf:resource="cmns-id:"/>
+    <owl:imports rdf:resource="cmns-loc:"/>
+    <owl:versionIRI rdf:resource="cas-man:20261201"/>
+    <owl:versionInfo rdf:datatype="xsd:string">20261201</owl:versionInfo>
   </owl:Ontology>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ControlPlan">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-07-28T22:15:05.05Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/" />
-    <rdfs:label xml:lang="en">Control Plan</rdfs:label>
-    <rdfs:label xml:lang="de">Kontrollplan</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
-    <rdfs:subClassOf>
-      <owl:Restriction>
-        <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/identifier" />
-        <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
-        <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
-      </owl:Restriction>
-    </rdfs:subClassOf>
-    <rdfs:subClassOf>
-      <owl:Restriction>
-        <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/number" />
-        <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
-        <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
-      </owl:Restriction>
-    </rdfs:subClassOf>
-    <rdfs:subClassOf>
-      <owl:Restriction>
-        <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/title" />
-        <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
-        <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
-      </owl:Restriction>
-    </rdfs:subClassOf>
-    <rdfs:subClassOf>
-      <owl:Restriction>
-        <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/description" />
-        <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
-        <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
-      </owl:Restriction>
-    </rdfs:subClassOf>
-    <rdfs:subClassOf>
-      <owl:Restriction>
-        <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/startDateTime" />
-        <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
-        <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime" />
-      </owl:Restriction>
-    </rdfs:subClassOf>
-    <rdfs:subClassOf>
-      <owl:Restriction>
-        <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/endDateTime" />
-        <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
-        <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime" />
-      </owl:Restriction>
-    </rdfs:subClassOf>
+  <owl:Class rdf:about="cas-man:ControlPlan">
+    <dc:modified rdf:datatype="xsd:dateTime">2025-07-28T22:15:05.05Z</dc:modified>
+    <isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Control Plan</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Kontrollplan</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <subClassOf rdf:nodeID="autos1328" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <subClassOf rdf:nodeID="autos1329" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <subClassOf rdf:nodeID="autos1330" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <subClassOf rdf:nodeID="autos1331" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <subClassOf rdf:nodeID="autos1361" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <subClassOf rdf:nodeID="autos1362" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Defines what verification and validation measures are used from product development through ramp-up to series production.</skos:definition>
     <skos:definition xml:lang="de">Legt fest, welche Verifizierungs- und Validierungsmaßnahmen von der Produktentwicklung über den Hochlauf bis zur Serienproduktion verwendet werden.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingEquipmentComponent">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-09-28T17:17:27.27Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/" />
-    <rdfs:label xml:lang="en">Manufacturing Equipment Component</rdfs:label>
-    <rdfs:label xml:lang="de">Produktionsmittel-Komponente</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
+  <owl:Class rdf:about="cas-man:ManufacturingEquipmentComponent">
+    <dc:modified rdf:datatype="xsd:dateTime">2025-09-28T17:17:27.27Z</dc:modified>
+    <isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Manufacturing Equipment Component</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Produktionsmittel-Komponente</label>
+    <subClassOf rdf:resource="cas-mech:MechanicalComponent" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Represents all kinds of tools and equipment used to manufacture parts and assemble the product.</skos:definition>
     <skos:definition xml:lang="de">Steht für alle Arten von Werkzeugen und Ausrüstungen, die zur Herstellung von Teilen und zum Zusammenbau des Produkts verwendet werden.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess">
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/" />
-    <rdfs:label xml:lang="de">Herstellprozess</rdfs:label>
-    <rdfs:label xml:lang="en">Manufacturing Process</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/EntityGroup" />
+  <owl:Class rdf:about="cas-man:ManufacturingProcess">
+    <cmns-col:hasPart rdf:resource="cas-proc:AssemblyOperation"/>
+    <cmns-col:hasPart rdf:resource="cas-proc:HeatTreatment"/>
+    <cmns-col:hasPart rdf:resource="cas-proc:JoiningProcess"/>
+    <cmns-col:hasPart rdf:resource="cas-proc:ManufacturingOperation"/>
+    <isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Herstellprozess</label>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Manufacturing Process</label>
+    <subClassOf rdf:resource="cas:EntityGroup" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Includes all manufacturing process operations</skos:definition>
     <skos:definition xml:lang="de">Umfasst alle Operationen des Herstellprozesses</skos:definition>
-    <cmns-col:hasPart rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/AssemblyOperation" />
-    <cmns-col:hasPart rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/HeatTreatment" />
-    <cmns-col:hasPart rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/JoiningProcess" />
-    <cmns-col:hasPart rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/ManufacturingOperation" />
   </owl:Class>
+  <owl:Restriction rdf:nodeID="autos1328">
+    <owl:maxQualifiedCardinality rdf:datatype="xsd:nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="xsd:string"/>
+    <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/identifier"/>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos1329">
+    <owl:maxQualifiedCardinality rdf:datatype="xsd:nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="xsd:string"/>
+    <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/number"/>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos1330">
+    <owl:maxQualifiedCardinality rdf:datatype="xsd:nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="xsd:string"/>
+    <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/title"/>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos1331">
+    <owl:maxQualifiedCardinality rdf:datatype="xsd:nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="xsd:string"/>
+    <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/description"/>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos1361">
+    <owl:maxQualifiedCardinality rdf:datatype="xsd:nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="xsd:dateTime"/>
+    <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/startDateTime"/>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos1362">
+    <owl:maxQualifiedCardinality rdf:datatype="xsd:nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="xsd:dateTime"/>
+    <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/endDateTime"/>
+  </owl:Restriction>
 </rdf:RDF>

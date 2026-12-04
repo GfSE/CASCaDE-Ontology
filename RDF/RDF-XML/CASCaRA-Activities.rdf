@@ -34,164 +34,164 @@
 	<!ENTITY cas-man 'https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/'>
 	<!ENTITY cas-op 'https://www.omg.org/spec/CASCaRA/ontology/Operation/'>
 ]>
-<rdf:RDF xml:base="https://www.omg.org/spec/CASCaRA/activities/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:cas="https://www.omg.org/spec/CASCaRA/metamodel/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:qudt="http://qudt.org/schema/qudt/" xmlns:unit="http://qudt.org/vocab/unit/" xmlns:quantitykind="http://qudt.org/vocab/quantitykind/" xmlns:cas-act="https://www.omg.org/spec/CASCaRA/activities/" xmlns:cmns-av="https://www.omg.org/spec/Commons/AnnotationVocabulary/" xmlns:cmns-id="https://www.omg.org/spec/Commons/Identifiers/" xmlns:cmns-dsg="https://www.omg.org/spec/Commons/Designators/" xmlns:cmns-col="https://www.omg.org/spec/Commons/Collections/" xmlns:cmns-cls="https://www.omg.org/spec/Commons/Classifiers/" xmlns:cmns-loc="https://www.omg.org/spec/Commons/Locations/" xmlns="https://www.omg.org/spec/CASCaRA/ontology/" xmlns:cas-pro="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/" xmlns:cas-con="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ConceptDefinition/" xmlns:cas-org="https://www.omg.org/spec/CASCaRA/ontology/Organization/" xmlns:cas-arch="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/" xmlns:cas-sys="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/" xmlns:cas-mech="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/" xmlns:cas-fld="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/" xmlns:cas-proc="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/" xmlns:cas-ctx="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/" xmlns:cas-ee="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/" xmlns:cas-sw="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/" xmlns:cas-ver="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/VerificationValidationUsingSimulation/" xmlns:cas-val="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/" xmlns:cas-man="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/" xmlns:cas-op="https://www.omg.org/spec/CASCaRA/ontology/Operation/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
-  <owl:Ontology rdf:about="https://www.omg.org/spec/CASCaRA/activities/">
-    <dcterms:abstract>The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\nNote that this version of the ontology is in development and may be subject to modifications without notice.</dcterms:abstract>
-    <dcterms:contributor>Alvarez Rodriguez, José Maria, UC3 Madrid</dcterms:contributor>
-    <dcterms:contributor>Arslan, Serkan, INOMIC Solutions GmbH</dcterms:contributor>
-    <dcterms:contributor>Balandi, Oguzhan, T-Systems International GmbH</dcterms:contributor>
-    <dcterms:contributor>Baleani, Massimo, RTX Technologies, Collins Aerospace</dcterms:contributor>
-    <dcterms:contributor>Bassam, Hamza, oose eG</dcterms:contributor>
-    <dcterms:contributor>Beavin, William, The Boeing Company</dcterms:contributor>
-    <dcterms:contributor>Bielert, René, Dr.-Ing. h.c. F. Porsche AG</dcterms:contributor>
-    <dcterms:contributor>Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE</dcterms:contributor>
-    <dcterms:contributor>Bosse, Rolf, Mercedes-Benz AG</dcterms:contributor>
-    <dcterms:contributor>Burkhart, Roger, Thematix Partners, LLC</dcterms:contributor>
-    <dcterms:contributor>Delpeuch, Ghislain, SSC Services GmbH</dcterms:contributor>
-    <dcterms:contributor>Dörr, Sebastian, CONWEAVER GmbH</dcterms:contributor>
-    <dcterms:contributor>Engelhardt, Joachim, Sodius Willert</dcterms:contributor>
-    <dcterms:contributor>Esquerra, Fredwilliam, The Boeing Company</dcterms:contributor>
-    <dcterms:contributor>Giese, Sarah, PROSTEP Group, PROSTEP AG</dcterms:contributor>
-    <dcterms:contributor>Gliniorz, Stefan, Robert Bosch GmbH</dcterms:contributor>
-    <dcterms:contributor>Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems</dcterms:contributor>
-    <dcterms:contributor>Grünwald, Dr. Christian, Volkswagen AG</dcterms:contributor>
-    <dcterms:contributor>Haarer, Alexander, TKMS Group, ATLAS Elektronik</dcterms:contributor>
-    <dcterms:contributor>Hahn, Hank, The Boeing Company</dcterms:contributor>
-    <dcterms:contributor>Hall, Kyle, Airbus Operations GmbH</dcterms:contributor>
-    <dcterms:contributor>Harms, Manfred, Manfred Harms Consulting</dcterms:contributor>
-    <dcterms:contributor>Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency</dcterms:contributor>
-    <dcterms:contributor>Kaufmann, Uwe, ModelAlchemy Consulting</dcterms:contributor>
-    <dcterms:contributor>Kendall, Elisa, Thematix Partners, LLC</dcterms:contributor>
-    <dcterms:contributor>Kiehlmann, Karsten, Aumovio SE</dcterms:contributor>
-    <dcterms:contributor>Kirsch, Michael, :em engineering methods AG</dcterms:contributor>
-    <dcterms:contributor>Kirsch, Michael, PROSTEP Group, PROSTEP AG</dcterms:contributor>
-    <dcterms:contributor>Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen</dcterms:contributor>
-    <dcterms:contributor>Kleiner, Dr.-Ing. Sven, :em engineering methods AG</dcterms:contributor>
-    <dcterms:contributor>Klöppner, Robert, MTU Aero Engines AG</dcterms:contributor>
-    <dcterms:contributor>Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering</dcterms:contributor>
-    <dcterms:contributor>Koethe, Manfred, 88solutions</dcterms:contributor>
-    <dcterms:contributor>Krems, Daniel, AVL List</dcterms:contributor>
-    <dcterms:contributor>Lehnen, Johannes, :em engineering methods AG</dcterms:contributor>
-    <dcterms:contributor>Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group</dcterms:contributor>
-    <dcterms:contributor>Martin, James, Anark Corporation Inc.</dcterms:contributor>
-    <dcterms:contributor>Marvin, Joe, PSG Prime Solutions Group</dcterms:contributor>
-    <dcterms:contributor>Mendo, Juan Carlos, The Boeing Company</dcterms:contributor>
-    <dcterms:contributor>Meyer, Nico, Volkswagen AG</dcterms:contributor>
-    <dcterms:contributor>Mogo Nem, Dr. Fabrice, :em engineering methods AG</dcterms:contributor>
-    <dcterms:contributor>Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
-    <dcterms:contributor>Moreland, Clarence Moe, Modern Technology Solutions, Inc.</dcterms:contributor>
-    <dcterms:contributor>Mueller, Andreas, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
-    <dcterms:contributor>Nielsen, Johan, ELYSIUM Inc.</dcterms:contributor>
-    <dcterms:contributor>Noguchi, Ryan, Aerospace Corp.</dcterms:contributor>
-    <dcterms:contributor>Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE</dcterms:contributor>
-    <dcterms:contributor>Rieger, Dr. Viola, Infineon Technologies AG</dcterms:contributor>
-    <dcterms:contributor>Rivett, Pete, Intuitive Technology Partners, Inc.</dcterms:contributor>
-    <dcterms:contributor>Sauvage, Michel, Airbus Operations GmbH</dcterms:contributor>
-    <dcterms:contributor>Schmied, Torsten, PROSTEP Group, PROSTEP AG</dcterms:contributor>
-    <dcterms:contributor>Schopper, Dominik, Mercedes-Benz AG</dcterms:contributor>
-    <dcterms:contributor>Spreier, Phil, ELYSIUM Inc.</dcterms:contributor>
-    <dcterms:contributor>Stoib, Martin, Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG</dcterms:contributor>
-    <dcterms:contributor>Stürken, Dr. Momme, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
-    <dcterms:contributor>Tazir, Nora, prostep ivip Association</dcterms:contributor>
-    <dcterms:contributor>Tonelli, Cecilia, RTX Technologies, Collins Aerospace</dcterms:contributor>
-    <dcterms:contributor>von Dungern, Dr. Oskar, enso managers GmbH</dcterms:contributor>
-    <dcterms:contributor>von Holst, Dr.-Ing. Christian, John Deere GmbH &amp; Co KG</dcterms:contributor>
-    <dcterms:contributor>Weilkiens, Tim, oose eG</dcterms:contributor>
-    <dcterms:contributor>Weimer, Henrik, Airbus Operations GmbH</dcterms:contributor>
-    <dcterms:contributor>Williams, Mark, INCOSE</dcterms:contributor>
-    <dcterms:created>2026-12-03T23:37:24.24Z</dcterms:created>
-    <dcterms:license>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
+<rdf:RDF xml:base="https://www.omg.org/spec/CASCaRA/activities/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:cas="https://www.omg.org/spec/CASCaRA/metamodel/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:qudt="http://qudt.org/schema/qudt/" xmlns:unit="http://qudt.org/vocab/unit/" xmlns:quantitykind="http://qudt.org/vocab/quantitykind/" xmlns:cas-act="https://www.omg.org/spec/CASCaRA/activities/" xmlns:cmns-av="https://www.omg.org/spec/Commons/AnnotationVocabulary/" xmlns:cmns-id="https://www.omg.org/spec/Commons/Identifiers/" xmlns:cmns-dsg="https://www.omg.org/spec/Commons/Designators/" xmlns:cmns-col="https://www.omg.org/spec/Commons/Collections/" xmlns:cmns-cls="https://www.omg.org/spec/Commons/Classifiers/" xmlns:cmns-loc="https://www.omg.org/spec/Commons/Locations/" xmlns="https://www.omg.org/spec/CASCaRA/ontology/" xmlns:cas-pro="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/" xmlns:cas-con="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ConceptDefinition/" xmlns:cas-org="https://www.omg.org/spec/CASCaRA/ontology/Organization/" xmlns:cas-arch="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/" xmlns:cas-sys="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/" xmlns:cas-mech="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/" xmlns:cas-fld="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/" xmlns:cas-proc="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/" xmlns:cas-ctx="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/" xmlns:cas-ee="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/" xmlns:cas-sw="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/" xmlns:cas-ver="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/VerificationValidationUsingSimulation/" xmlns:cas-val="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/" xmlns:cas-man="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/" xmlns:cas-op="https://www.omg.org/spec/CASCaRA/ontology/Operation/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <owl:Ontology rdf:about="cas-act:">
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2020 Airbus Operations GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2020 SSC Services GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2021 Fraunhofer IESE</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2021 Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2022 CONWEAVER GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2024 Schaeffler Technologies AG &amp; Co. KG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2026 :em engineering methods AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2026 Anark Corporation Inc.</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2026 AVL List</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2026 ELYSIUM Inc.</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2026 Mercedes-Benz AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2026 PROSTEP AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2019-2026 ZF Friedrichshafen</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2021-2024 John Deere GmbH &amp; Co KG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2022-2026 Robert Bosch GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2022-2026 The Boeing Company</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2022-2026 Volkswagen AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2025 Object Management Group, Inc.</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2025 PDES, Inc.</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 :em engineering methods AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 88solutions</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Aerospace Corp.</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Airbus Operations GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 ATLAS Elektronik</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Collins Aerospace</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 enso managers GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 INCOSE</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 INOMIC Solutions GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Intuitive Technology Partners, Inc.</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Manfred Harms Consulting</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 ModelAlchemy Consulting</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Modern Technology Solutions, Inc.</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 MTU Aero Engines AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 oose eG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Product and Systems Engineering Group</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 PROSTEP AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 prostep ivip Association</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 PSG Prime Solutions Group</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Schaeffler Technologies AG &amp; Co. KG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 The Boeing Company</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 Thematix Partners, LLC</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 TU Hamburg-Harburg</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 UC3 Madrid</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2025-2026 Collins Aerospace</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2025-2026 INOMIC Solutions GmbH</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2025-2026 Sodius Willert</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2026-2026 Aumovio SE</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2026-2026 Infineon Technologies AG</cmns-av:copyright>
+    <cmns-av:copyright rdf:datatype="xsd:string">Copyright (c) 2026-2026 T-Systems International GmbH</cmns-av:copyright>
+    <dc:created rdf:datatype="xsd:string">2026-12-04T09:02:55.55Z</dc:created>
+    <dc:title rdf:datatype="xsd:string">CASCaRA Process Ontology</dc:title>
+    <dcterms:contributor rdf:datatype="xsd:string">Alvarez Rodriguez, José Maria, UC3 Madrid</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Arslan, Serkan, INOMIC Solutions GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Balandi, Oguzhan, T-Systems International GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Baleani, Massimo, RTX Technologies, Collins Aerospace</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Bassam, Hamza, oose eG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Beavin, William, The Boeing Company</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Bielert, René, Dr.-Ing. h.c. F. Porsche AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Bosse, Rolf, Mercedes-Benz AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Burkhart, Roger, Thematix Partners, LLC</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Delpeuch, Ghislain, SSC Services GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Dörr, Sebastian, CONWEAVER GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Engelhardt, Joachim, Sodius Willert</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Esquerra, Fredwilliam, The Boeing Company</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Giese, Sarah, PROSTEP Group, PROSTEP AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Gliniorz, Stefan, Robert Bosch GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Grünwald, Dr. Christian, Volkswagen AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Haarer, Alexander, TKMS Group, ATLAS Elektronik</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Hahn, Hank, The Boeing Company</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Hall, Kyle, Airbus Operations GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Harms, Manfred, Manfred Harms Consulting</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Kaufmann, Uwe, ModelAlchemy Consulting</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Kendall, Elisa, Thematix Partners, LLC</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Kiehlmann, Karsten, Aumovio SE</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Kirsch, Michael, :em engineering methods AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Kirsch, Michael, PROSTEP Group, PROSTEP AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Kleiner, Dr.-Ing. Sven, :em engineering methods AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Klöppner, Robert, MTU Aero Engines AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Koethe, Manfred, 88solutions</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Krems, Daniel, AVL List</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Lehnen, Johannes, :em engineering methods AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Martin, James, Anark Corporation Inc.</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Marvin, Joe, PSG Prime Solutions Group</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Mendo, Juan Carlos, The Boeing Company</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Meyer, Nico, Volkswagen AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Mogo Nem, Dr. Fabrice, :em engineering methods AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Moreland, Clarence Moe, Modern Technology Solutions, Inc.</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Mueller, Andreas, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Nielsen, Johan, ELYSIUM Inc.</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Noguchi, Ryan, Aerospace Corp.</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Rieger, Dr. Viola, Infineon Technologies AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Rivett, Pete, Intuitive Technology Partners, Inc.</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Sauvage, Michel, Airbus Operations GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Schmied, Torsten, PROSTEP Group, PROSTEP AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Schopper, Dominik, Mercedes-Benz AG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Spreier, Phil, ELYSIUM Inc.</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Stoib, Martin, Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Stürken, Dr. Momme, Schaeffler Technologies AG &amp; Co. KG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Tazir, Nora, prostep ivip Association</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Tonelli, Cecilia, RTX Technologies, Collins Aerospace</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">von Dungern, Dr. Oskar, enso managers GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">von Holst, Dr.-Ing. Christian, John Deere GmbH &amp; Co KG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Weilkiens, Tim, oose eG</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Weimer, Henrik, Airbus Operations GmbH</dcterms:contributor>
+    <dcterms:contributor rdf:datatype="xsd:string">Williams, Mark, INCOSE</dcterms:contributor>
+    <dcterms:license rdf:datatype="xsd:string">Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT</dcterms:license>
-    <dcterms:title>CASCaRA Process Ontology</dcterms:title>
-    <rdfs:label>Process Ontology</rdfs:label>
-    <owl:imports rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/AnnotationVocabulary/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Classifiers/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Collections/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Designators/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Identifiers/" />
-    <owl:imports rdf:resource="https://www.omg.org/spec/Commons/Locations/" />
-    <owl:versionIRI rdf:resource="https://www.omg.org/spec/CASCaRA/activities/20261201" />
-    <owl:versionInfo>20261201</owl:versionInfo>
-    <cmns-av:copyright>Copyright (c) 2019-2020 Airbus Operations GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2020 SSC Services GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2021 Fraunhofer IESE</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2021 Kromberg &amp; Schubert Automotive GmbH &amp; Co. KG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2022 CONWEAVER GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2024 Schaeffler Technologies AG &amp; Co. KG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 :em engineering methods AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 Anark Corporation Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 AVL List</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 ELYSIUM Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 Mercedes-Benz AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 PROSTEP AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2019-2026 ZF Friedrichshafen</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2021-2024 John Deere GmbH &amp; Co KG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2022-2026 Robert Bosch GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2022-2026 The Boeing Company</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2022-2026 Volkswagen AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2025 Object Management Group, Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2025 PDES, Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 :em engineering methods AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 88solutions</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Aerospace Corp.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Airbus Operations GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 ATLAS Elektronik</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Collins Aerospace</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 enso managers GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 INCOSE</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 INOMIC Solutions GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Intuitive Technology Partners, Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Manfred Harms Consulting</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 ModelAlchemy Consulting</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Modern Technology Solutions, Inc.</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 MTU Aero Engines AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 oose eG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Product and Systems Engineering Group</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 PROSTEP AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 prostep ivip Association</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 PSG Prime Solutions Group</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Schaeffler Technologies AG &amp; Co. KG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 The Boeing Company</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 Thematix Partners, LLC</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 TU Hamburg-Harburg</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 UC3 Madrid</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2025-2026 Collins Aerospace</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2025-2026 INOMIC Solutions GmbH</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2025-2026 Sodius Willert</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2026-2026 Aumovio SE</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2026-2026 Infineon Technologies AG</cmns-av:copyright>
-    <cmns-av:copyright>Copyright (c) 2026-2026 T-Systems International GmbH</cmns-av:copyright>
+    <dcterms:abstract rdf:datatype="xsd:string">The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\nNote that this version of the ontology is in development and may be subject to modifications without notice.</dcterms:abstract>
+    <label rdf:datatype="xsd:string" xmlns="http://www.w3.org/2000/01/rdf-schema#">Process Ontology</label>
+    <owl:imports rdf:resource="cas:"/>
+    <owl:imports rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/"/>
+    <owl:imports rdf:resource="cmns-av:"/>
+    <owl:imports rdf:resource="cmns-cls:"/>
+    <owl:imports rdf:resource="cmns-col:"/>
+    <owl:imports rdf:resource="cmns-dsg:"/>
+    <owl:imports rdf:resource="cmns-id:"/>
+    <owl:imports rdf:resource="cmns-loc:"/>
+    <owl:versionIRI rdf:resource="cas-act:20261201"/>
+    <owl:versionInfo rdf:datatype="xsd:string">20261201</owl:versionInfo>
   </owl:Ontology>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/AnalyzeDesignFailureModesAndEffectsDFmea">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-07T16:04:07.07Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Analyze design failure modes and effects (D-FMEA)</rdfs:label>
-    <rdfs:label xml:lang="de">Fehlermöglichkeiten und -einfluss analysieren (D-FMEA)</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:AnalyzeDesignFailureModesAndEffectsDFmea">
+    <dc:modified rdf:datatype="xsd:dateTime">2026-07-07T16:04:07.07Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Analyze design failure modes and effects (D-FMEA)</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Fehlermöglichkeiten und -einfluss analysieren (D-FMEA)</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Design Failure Modes and Effects Analysis (D-FMEA) is performed to systematically identify and evaluate potential failure modes in a product design before implementation. It assesses the impact, causes, and likelihood of failures, enabling teams to prioritize risks and define corrective actions early in the development process. This proactive approach improves product reliability, safety, and overall design quality while reducing development costs and rework.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/AssessFunctionalSafety">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-07T16:03:47.47Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Assess functional safety</rdfs:label>
-    <rdfs:label xml:lang="de">Funktionale Sicherheit bewerten</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:AssessFunctionalSafety">
+    <dc:modified rdf:datatype="xsd:dateTime">2026-07-07T16:03:47.47Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Assess functional safety</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Funktionale Sicherheit bewerten</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">A Functional Safety Assessment (FSA) is conducted to independently evaluate whether a product, system, or process complies with applicable functional safety standards and safety requirements throughout its lifecycle. The assessment verifies the effectiveness of safety activities, identifies potential gaps, and provides evidence that safety objectives have been achieved before release or operation. It supports risk reduction and strengthens confidence in the safety integrity of the overall system.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/BusinessOrMissionAnalysis">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-16T13:43:43.43Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Business or Mission Analysis</rdfs:label>
-    <rdfs:label xml:lang="de">Geschäfts- oder Einsatzanalyse</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:BusinessOrMissionAnalysis">
+    <dc:modified rdf:datatype="xsd:dateTime">2025-08-16T13:43:43.43Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Business or Mission Analysis</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Geschäfts- oder Einsatzanalyse</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Product Planning is the ongoing process of identifying and articulating market requirements that define a product's feature set. Product planning serves as the basis for decisions about price, distribution and promotion.
 Product planning is the process of creating a product idea and following through on it until the product is introduced to the market. Additionally, a small company must have an exit strategy for its product in case the product does not sell.
 Product planning entails managing the product throughout its life using various marketing strategies, including product extensions or improvements, increased distribution, price changes and promotions.
@@ -199,759 +199,759 @@ Product planning entails managing the product throughout its life using various 
 Also includes the identification of relevant legal requirements as well as customs and tax regulations applicable to the product and the respective target markets.
 Description based on: https://en.wikipedia.org/wiki/Product_planning</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ConceptDefinition">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-02-18T11:17:54.54Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Concept definition</rdfs:label>
-    <rdfs:label xml:lang="de">Konzeptdefinition</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:ConceptDefinition">
+    <dc:modified rdf:datatype="xsd:dateTime">2022-02-18T11:17:54.54Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Concept definition</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Konzeptdefinition</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">In conceptual design, new products or systems are defined through requirements and specified through a functional structure in mechanical, electrics/electronics, and software domains. A logical structure specifies the future product architecture in order to implement the specified functions.
 Besides new products, existing products may be changed or modified significantly to better comply with customer needs, or to attract new customers. Eventually, the product may be changed or adopted to comply to new standards, regulations or laws.
 Conceptual design is usually performed at a high abstraction level and low level of detail, using parameter studies, system models, and rough geometry, if any.
 For the Digital Data Package, model-based methods and data for product conceptual design are assumed.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/CostCalculation">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:54:38.38Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Cost Calculation</rdfs:label>
-    <rdfs:label xml:lang="de">Kostenkalkulation</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:CostCalculation">
+    <dc:modified rdf:datatype="xsd:dateTime">2024-01-31T16:54:38.38Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Cost Calculation</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Kostenkalkulation</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Includes the calculation of product cost using relevant information from product and production specifications, including dimensions, material, mass, geometric &amp; topological complexity, surface finish including paint or coatings.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/DefineProductAssetInstance">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:50.50Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Define product asset instance</rdfs:label>
-    <rdfs:label xml:lang="de">Produktausprägung definieren</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:DefineProductAssetInstance">
+    <dc:modified rdf:datatype="xsd:dateTime">2026-07-06T11:54:50.50Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Define product asset instance</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Produktausprägung definieren</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Design of the CU product asset instance, implying the definition of the bill of features: the ultimate goal of this collaboration use case is the specification of the features, selected from the feature catalogue, that define the solution to the specific customer problem within the solution/family portfolio. The bill of feature is basically the set of actual values assigned to the variation point, which fully determine a single specific family instance. Collaboration still happens between product and CU architects, with the former specifying requirements and high level architecture for a specific problem (within their problem domain) and the latter providing a set of potential solutions, all belonging to the same CU family.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/DefineProductAssetInstanceConfigurabilitySpace">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:52.52Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Define product asset instance configurability space</rdfs:label>
-    <rdfs:label xml:lang="de">Konfigurationsraum der Produktinstanz definieren</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:DefineProductAssetInstanceConfigurabilitySpace">
+    <dc:modified rdf:datatype="xsd:dateTime">2026-07-06T11:54:52.52Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Define product asset instance configurability space</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Konfigurationsraum der Produktinstanz definieren</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Definition of the CU product asset instance configurability space: the objective is to define the set of configuration options that will be made available to the CU end user for each CU instance. Typical options available for CU include clock selection, clock speed, caching and cache policy, protocol for external bus interfaces, general purpose I/O configuration (direction, active etc.) as well as dedicated options for peripherals and co-processors. A key aspect is also the definition of the configuration mechanisms that will be made available to the user including configuration protection features to prevent undesired/unauthorized changes. This is a collaborative efforts involving the same actors as Use Case 1, though driven by different criteria. The CU architect must balance the flexibility provided by configurability options with the added complexity it typically brings in terms of hardware design as well as verification effort. The product owner must balance programming complexity, potential higher cost and lower efficiency, with the capability of having their single CU instance capable of covering a broader problem space.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/DefineProductLine">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:49.49Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Define product line</rdfs:label>
-    <rdfs:label xml:lang="de">Produktlinie definieren</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:DefineProductLine">
+    <dc:modified rdf:datatype="xsd:dateTime">2026-07-06T11:54:49.49Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Define product line</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Produktlinie definieren</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Definition of the “shared asset supersets” and feature catalog: this is a collaborative effort typically involving the CU architect, customer product owner and possibly supplier tech marketing team. The goal is eventually to define the product family i.e. to identify all the assets and their potential variations that can be used to provide a solution to any given problem within the target problem domain, rather than building for each problem an ad-hoc solution. The problem domain is specified by the customer/product owner, but can be typically expanded by the tech marketing team who captures requirements from other customers and push for alignment with strategic objectives. In defining the product line the CU architect is driven by objectives as costs, reuse, IPs while the product owner wants the product family to allow for a problem solution as close as possible to an “optimal” ad-hoc architecture.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/DefineSystemsArchitecture">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-04T21:45:52.52Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Define systems Architecture</rdfs:label>
-    <rdfs:label xml:lang="de">Systemarchitektur definieren</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:DefineSystemsArchitecture">
+    <dc:modified rdf:datatype="xsd:dateTime">2026-07-04T21:45:52.52Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Define systems Architecture</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Systemarchitektur definieren</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Systems architecture refers to the cross-domain definition of functions and logical structures at systems level, that will be pursued in detail by the individual domains mechanical design, electric/electronic design and software design.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/DisassemblyRecycling">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:24:37.37Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Disassembly &amp; Recycling</rdfs:label>
-    <rdfs:label xml:lang="de">Zerlegung &amp; Recycling</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:DisassemblyRecycling">
+    <dc:modified rdf:datatype="xsd:dateTime">2024-01-31T16:24:37.37Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Disassembly &amp; Recycling</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Zerlegung &amp; Recycling</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Includes all end-of-life activities required to putting a product or its component to recycling.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ElectricalElectronicalDesign">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:44.44Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Electrical/Electronical Design</rdfs:label>
-    <rdfs:label xml:lang="de">Elektrik-/Elektronikentwicklung</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:ElectricalElectronicalDesign">
+    <dc:modified rdf:datatype="xsd:dateTime">2023-10-22T15:48:44.44Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Electrical/Electronical Design</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Elektrik-/Elektronikentwicklung</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">In Electrical/Electronic Design, all electrical and electronic products functions will be implemented through electrical and electonic components selection and allocation, circuit board design, and wire and harness routing.
 Electrical/Electronic Design is usually performed using an electrical/electronic CAD system.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ElectricalMechanicalDesignCollaboration">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:42.42Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Electrical/Mechanical Design Collaboration</rdfs:label>
-    <rdfs:label xml:lang="de">Zusammenarbeit Elektrik/Mechanik-Konstruktion</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:ElectricalMechanicalDesignCollaboration">
+    <dc:modified rdf:datatype="xsd:dateTime">2023-10-22T15:48:42.42Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Electrical/Mechanical Design Collaboration</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Zusammenarbeit Elektrik/Mechanik-Konstruktion</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">In Electrical/Mechanical Design Collaboration, both design disciplines involved will collaborate in a common 3D space in order to adjust and coordinate allocation, dimensioning and positioning of components.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/InspectionPlanning">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-04T21:50:24.24Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Inspection Planning</rdfs:label>
-    <rdfs:label xml:lang="de">Prüfplanung</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:InspectionPlanning">
+    <dc:modified rdf:datatype="xsd:dateTime">2026-07-04T21:50:24.24Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Inspection Planning</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Prüfplanung</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Includes the selection of relevant inspection criteria from product and production specifications, identification and assignment of appropriate inspection methods and equipment, as well as the allocation of appropriate inspection criteria per inspection event (first-article inspection, re-qualification, inspection in production, etc.)</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/LongTermArchiving">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:58.58Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="de">Langzeitarchivierung</rdfs:label>
-    <rdfs:label xml:lang="en">Long-Term Archiving</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:LongTermArchiving">
+    <dc:modified rdf:datatype="xsd:dateTime">2026-07-06T11:54:58.58Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Langzeitarchivierung</label>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Long-Term Archiving</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">For long-term archiving, all product information must be configured and stored in a retrievable way. Product information includes domain-specifc models, relations between models and model entities, and meta-data about the documents and models.</skos:definition>
   </owl:Class>
-  <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/LongTermArchivingLongTermArchiving">
+  <cas:Activity rdf:about="cas-act:LongTermArchivingLongTermArchiving">
     <dcterms:title xml:lang="de">Langzeitarchivierung</dcterms:title>
     <dcterms:title xml:lang="en">Long-Term Archiving</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/JoiningProcess" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/BendingSpecification" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Cleanliness" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Gearing" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Hole" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicJoint" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicMechanism" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LubriatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MarkingLabeling" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelAnnotation" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/PaintedCoatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Thread" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareClass" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentState" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/Deviation" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/SystemComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/FunctionalInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/ItemFlow" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/StakeholderRequirement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/SystemBehavior" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/SystemRequirement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/Displacement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationResult" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationRun" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResult" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationRun" />
+    <cas:uses rdf:resource="cas-proc:JoiningProcess"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticConnection"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticPort"/>
+    <cas:uses rdf:resource="cas-mech:BendingSpecification"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:Cleanliness"/>
+    <cas:uses rdf:resource="cas-mech:Gearing"/>
+    <cas:uses rdf:resource="cas-mech:HeatTreatedArea"/>
+    <cas:uses rdf:resource="cas-mech:Hole"/>
+    <cas:uses rdf:resource="cas-mech:JoiningElement"/>
+    <cas:uses rdf:resource="cas-mech:KinematicJoint"/>
+    <cas:uses rdf:resource="cas-mech:KinematicMechanism"/>
+    <cas:uses rdf:resource="cas-mech:LubriatedArea"/>
+    <cas:uses rdf:resource="cas-mech:MarkingLabeling"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-mech:ModelAnnotation"/>
+    <cas:uses rdf:resource="cas-mech:PaintedCoatedArea"/>
+    <cas:uses rdf:resource="cas-mech:Thread"/>
+    <cas:uses rdf:resource="cas-sw:SoftwareClass"/>
+    <cas:uses rdf:resource="cas-sw:SoftwareComponent"/>
+    <cas:uses rdf:resource="cas-sw:SoftwareInterface"/>
+    <cas:uses rdf:resource="cas-sys:ComponentConnection"/>
+    <cas:uses rdf:resource="cas-sys:ComponentInterface"/>
+    <cas:uses rdf:resource="cas-sys:ComponentState"/>
+    <cas:uses rdf:resource="cas-sys:Deviation"/>
+    <cas:uses rdf:resource="cas-sys:SystemComponent"/>
+    <cas:uses rdf:resource="cas-arch:Function"/>
+    <cas:uses rdf:resource="cas-arch:FunctionalInterface"/>
+    <cas:uses rdf:resource="cas-arch:ItemFlow"/>
+    <cas:uses rdf:resource="cas-arch:StakeholderRequirement"/>
+    <cas:uses rdf:resource="cas-arch:SystemBehavior"/>
+    <cas:uses rdf:resource="cas-arch:SystemRequirement"/>
+    <cas:uses rdf:resource="cas-val:Displacement"/>
+    <cas:uses rdf:resource="cas-val:ValidationResult"/>
+    <cas:uses rdf:resource="cas-val:ValidationRun"/>
+    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResult"/>
+    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationRun"/>
   </cas:Activity>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/MaintenanceService">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:23:43.43Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Maintenance &amp; Service</rdfs:label>
-    <rdfs:label xml:lang="de">Wartung &amp; Instandhaltung</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:MaintenanceService">
+    <dc:modified rdf:datatype="xsd:dateTime">2024-01-31T16:23:43.43Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Maintenance &amp; Service</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Wartung &amp; Instandhaltung</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Includes all activities performed in order to maintain a product in operation.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ManufacturingSupplyChain">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-11-24T10:35:16.16Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Manufacturing &amp; Supply Chain</rdfs:label>
-    <rdfs:label xml:lang="de">Produktion &amp; Lieferkette</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:ManufacturingSupplyChain">
+    <dc:modified rdf:datatype="xsd:dateTime">2021-11-24T10:35:16.16Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Manufacturing &amp; Supply Chain</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Produktion &amp; Lieferkette</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Includes all activities related to source and manufacture a product in different companies, plants, or locations.</skos:definition>
   </owl:Class>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ManufacturingSupplyChain/PackagingLogisticsPackagingLogistics">
     <dcterms:title xml:lang="en">Packaging &amp; Logistics</dcterms:title>
     <dcterms:title xml:lang="de">Verpackung &amp; Logistik</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/JoiningProcess" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Cleanliness" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Gearing" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Hole" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicMechanism" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LubriatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MarkingLabeling" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelAnnotation" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/PaintedCoatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Thread" />
+    <cas:uses rdf:resource="cas-proc:JoiningProcess"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticConnection"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticPort"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:Cleanliness"/>
+    <cas:uses rdf:resource="cas-mech:Gearing"/>
+    <cas:uses rdf:resource="cas-mech:HeatTreatedArea"/>
+    <cas:uses rdf:resource="cas-mech:Hole"/>
+    <cas:uses rdf:resource="cas-mech:JoiningElement"/>
+    <cas:uses rdf:resource="cas-mech:KinematicMechanism"/>
+    <cas:uses rdf:resource="cas-mech:LubriatedArea"/>
+    <cas:uses rdf:resource="cas-mech:MarkingLabeling"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-mech:ModelAnnotation"/>
+    <cas:uses rdf:resource="cas-mech:PaintedCoatedArea"/>
+    <cas:uses rdf:resource="cas-mech:Thread"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ManufacturingSupplyChain/PartsManufacturingPartsManufacturing">
     <dcterms:title xml:lang="en">Parts Manufacturing</dcterms:title>
     <dcterms:title xml:lang="de">Teilefertigung</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingEquipmentComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/HeatTreatment" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/ManufacturingOperation" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/AngularDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/BendingSpecification" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Cleanliness" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Datum" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Gearing" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/GeometricTolerance" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Hole" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LinearDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LubriatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MarkingLabeling" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelView" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/PaintedCoatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/SurfaceTexture" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Thread" />
+    <cas:uses rdf:resource="cas-man:ManufacturingEquipmentComponent"/>
+    <cas:uses rdf:resource="cas-proc:HeatTreatment"/>
+    <cas:uses rdf:resource="cas-proc:ManufacturingOperation"/>
+    <cas:uses rdf:resource="cas-mech:AngularDimension"/>
+    <cas:uses rdf:resource="cas-mech:BendingSpecification"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:Cleanliness"/>
+    <cas:uses rdf:resource="cas-mech:Datum"/>
+    <cas:uses rdf:resource="cas-mech:Gearing"/>
+    <cas:uses rdf:resource="cas-mech:GeometricTolerance"/>
+    <cas:uses rdf:resource="cas-mech:HeatTreatedArea"/>
+    <cas:uses rdf:resource="cas-mech:Hole"/>
+    <cas:uses rdf:resource="cas-mech:LinearDimension"/>
+    <cas:uses rdf:resource="cas-mech:LubriatedArea"/>
+    <cas:uses rdf:resource="cas-mech:MarkingLabeling"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-mech:ModelView"/>
+    <cas:uses rdf:resource="cas-mech:PaintedCoatedArea"/>
+    <cas:uses rdf:resource="cas-mech:SurfaceTexture"/>
+    <cas:uses rdf:resource="cas-mech:Thread"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ManufacturingSupplyChain/ProductAssemblyProductAssembly">
     <dcterms:title xml:lang="de">Montage</dcterms:title>
     <dcterms:title xml:lang="en">Product Assembly</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingEquipmentComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/AssemblyOperation" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/JoiningProcess" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/ManufacturingOperation" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/AngularDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Cleanliness" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Datum" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/GeometricTolerance" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicJoint" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicMechanism" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LinearDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LubriatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelView" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/SurfaceTexture" />
+    <cas:uses rdf:resource="cas-man:ManufacturingEquipmentComponent"/>
+    <cas:uses rdf:resource="cas-proc:AssemblyOperation"/>
+    <cas:uses rdf:resource="cas-proc:JoiningProcess"/>
+    <cas:uses rdf:resource="cas-proc:ManufacturingOperation"/>
+    <cas:uses rdf:resource="cas-mech:AngularDimension"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:Cleanliness"/>
+    <cas:uses rdf:resource="cas-mech:Datum"/>
+    <cas:uses rdf:resource="cas-mech:GeometricTolerance"/>
+    <cas:uses rdf:resource="cas-mech:JoiningElement"/>
+    <cas:uses rdf:resource="cas-mech:KinematicJoint"/>
+    <cas:uses rdf:resource="cas-mech:KinematicMechanism"/>
+    <cas:uses rdf:resource="cas-mech:LinearDimension"/>
+    <cas:uses rdf:resource="cas-mech:LubriatedArea"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-mech:ModelView"/>
+    <cas:uses rdf:resource="cas-mech:SurfaceTexture"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ManufacturingSupplyChain/QualityInspectionQualityInspection">
     <dcterms:title xml:lang="de">Qualitätskontrolle</dcterms:title>
     <dcterms:title xml:lang="en">Quality Inspection</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ControlPlan" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/JoiningProcess" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationCharacteristic" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationPlan" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResource" />
+    <cas:uses rdf:resource="cas-man:ControlPlan"/>
+    <cas:uses rdf:resource="cas-proc:JoiningProcess"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationCharacteristic"/>
+    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationPlan"/>
+    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResource"/>
   </cas:Activity>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/MechanicalDesign">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:39.39Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Mechanical Design</rdfs:label>
-    <rdfs:label xml:lang="de">Mechanische Konstruktion</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:MechanicalDesign">
+    <dc:modified rdf:datatype="xsd:dateTime">2023-10-22T15:48:39.39Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Mechanical Design</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Mechanische Konstruktion</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">In Mechanical Design, physical product structure, product geometry, as well as all specifications are defined.
 This includes shape, dimensioning and tolerancing, material (including semi-finished parts and treatment), surface and edge specifications.
 Mechanical design is usually conducted using a mechanical CAD system.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PackagingLogistics">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:30:19.19Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Packaging &amp; Logistics</rdfs:label>
-    <rdfs:label xml:lang="de">Verpackung &amp; Logistik</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:PackagingLogistics">
+    <dc:modified rdf:datatype="xsd:dateTime">2025-08-15T23:30:19.19Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Packaging &amp; Logistics</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Verpackung &amp; Logistik</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Includes the definition of all kinds of packaging and transport equipment to ensure a product or its components will be supplied to their destination safely.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PartsManufacturing">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:29:08.08Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Parts Manufacturing</rdfs:label>
-    <rdfs:label xml:lang="de">Teilefertigung</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:PartsManufacturing">
+    <dc:modified rdf:datatype="xsd:dateTime">2025-08-15T23:29:08.08Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Parts Manufacturing</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Teilefertigung</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Manufacturing of single parts using a variety of production processes and methods, each with specific sets of data, such as CNC programs, bending specification, holes specifications, joining features, etc.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PerformAndDocumentSimulation">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:53.53Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Perform and document Simulation</rdfs:label>
-    <rdfs:label xml:lang="de">Simulation durchführen und dokumentieren</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:PerformAndDocumentSimulation">
+    <dc:modified rdf:datatype="xsd:dateTime">2023-10-22T15:48:53.53Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Perform and document Simulation</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Simulation durchführen und dokumentieren</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Simulation execution includes performing the simulation as well as documenting and summarizing the simulation results.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PerformAndDocumentTesting">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:27:17.17Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Perform and document Testing</rdfs:label>
-    <rdfs:label xml:lang="de">Versuch durchführen und dokumentieren</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:PerformAndDocumentTesting">
+    <dc:modified rdf:datatype="xsd:dateTime">2024-01-31T16:27:17.17Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Perform and document Testing</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Versuch durchführen und dokumentieren</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Testing execution includes scheduling tests, allocating the test rig, executing and documenting the test.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PerformProductionFailureModesAndEffectsPFmea">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:54:18.18Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Perform production failure modes and effects (P-FMEA)</rdfs:label>
-    <rdfs:label xml:lang="de">Produktions-Fehlermöglichkeits- und Einflussanalyse durchführen (P-FMEA)</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:PerformProductionFailureModesAndEffectsPFmea">
+    <dc:modified rdf:datatype="xsd:dateTime">2026-07-06T11:54:18.18Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Perform production failure modes and effects (P-FMEA)</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Produktions-Fehlermöglichkeits- und Einflussanalyse durchführen (P-FMEA)</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PlanAndPrepareSimulation">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:48:51.51Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Plan and prepare Simulation</rdfs:label>
-    <rdfs:label xml:lang="de">Simulation planen und vorbereiten</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:PlanAndPrepareSimulation">
+    <dc:modified rdf:datatype="xsd:dateTime">2023-10-22T15:48:51.51Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Plan and prepare Simulation</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Simulation planen und vorbereiten</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="de">Die Planung und Vorbereitung einer Simulation umfasst die Spezifikation der Simulationsziele auf der Grundlage der Produktanforderungen und -funktionen. Es folgt die Definition der Simulationsrandbedingungen und die Erstellung von Simulationsmodellen entsprechend den Simulationszielen.</skos:definition>
     <skos:definition xml:lang="en">Planning and preparation of a simulation includes the specification of the simulation objectives based on product requirements and functions. This is followed by the definition of the simulation boundary conditions and the createion of simulation models according to simulation objectives.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PlantLayout">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-04T21:50:36.36Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="de">Fabriklayout</rdfs:label>
-    <rdfs:label xml:lang="en">Plant Layout</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:PlantLayout">
+    <dc:modified rdf:datatype="xsd:dateTime">2026-07-04T21:50:36.36Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Fabriklayout</label>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Plant Layout</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Defines the logical and physical layout of a production line in a plant or buiding using information from product and production specifications, including production steps, material handling, as well as the physical dimensions of product components, tools, fixtures and equipment within the  topology and systems of the manufacturing site or building.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/PrepareTesting">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:27:15.15Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Prepare Testing</rdfs:label>
-    <rdfs:label xml:lang="de">Versuch vorbereiten</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:PrepareTesting">
+    <dc:modified rdf:datatype="xsd:dateTime">2024-01-31T16:27:15.15Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Prepare Testing</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Versuch vorbereiten</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Testing preparation includes the definition of product requirements and functions to be validated, the specification, design and manufacturing of samples, prototypes and test rigs.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProcessPlanning">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:49:02.02Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Process Planning</rdfs:label>
-    <rdfs:label xml:lang="de">Prozessplanung</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:ProcessPlanning">
+    <dc:modified rdf:datatype="xsd:dateTime">2023-10-22T15:49:02.02Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Process Planning</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Prozessplanung</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">The task in the manufacturing process planning domain is to find a plan to manufacture a set of parts.
 Source: https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume15/ambite01a-html/node23.html</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/Procurement">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:28:39.39Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="de">Beschaffung</rdfs:label>
-    <rdfs:label xml:lang="en">Procurement</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:Procurement">
+    <dc:modified rdf:datatype="xsd:dateTime">2025-08-15T23:28:39.39Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Beschaffung</label>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Procurement</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Communication between procurement and suppliers in the bidding and iquiry phase. Supports the OMG Model-Based Aqcuisition initiative.</skos:definition>
   </owl:Class>
-  <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProcurementProcurement">
+  <cas:Activity rdf:about="cas-act:ProcurementProcurement">
     <dcterms:title xml:lang="de">Beschaffung</dcterms:title>
     <dcterms:title xml:lang="en">Procurement</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/JoiningProcess" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/AngularDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/BendingSpecification" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Cleanliness" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Datum" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Gearing" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/GeometricTolerance" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Hole" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LinearDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LubriatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MarkingLabeling" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/PaintedCoatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/SurfaceTexture" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Thread" />
+    <cas:uses rdf:resource="cas-proc:JoiningProcess"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-mech:AngularDimension"/>
+    <cas:uses rdf:resource="cas-mech:BendingSpecification"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:Cleanliness"/>
+    <cas:uses rdf:resource="cas-mech:Datum"/>
+    <cas:uses rdf:resource="cas-mech:Gearing"/>
+    <cas:uses rdf:resource="cas-mech:GeometricTolerance"/>
+    <cas:uses rdf:resource="cas-mech:HeatTreatedArea"/>
+    <cas:uses rdf:resource="cas-mech:Hole"/>
+    <cas:uses rdf:resource="cas-mech:JoiningElement"/>
+    <cas:uses rdf:resource="cas-mech:LinearDimension"/>
+    <cas:uses rdf:resource="cas-mech:LubriatedArea"/>
+    <cas:uses rdf:resource="cas-mech:MarkingLabeling"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-mech:PaintedCoatedArea"/>
+    <cas:uses rdf:resource="cas-mech:SurfaceTexture"/>
+    <cas:uses rdf:resource="cas-mech:Thread"/>
   </cas:Activity>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductAssembly">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:29:22.22Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="de">Montage</rdfs:label>
-    <rdfs:label xml:lang="en">Product Assembly</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:ProductAssembly">
+    <dc:modified rdf:datatype="xsd:dateTime">2025-08-15T23:29:22.22Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Montage</label>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Product Assembly</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Assembly of components or products from single parts or sub-components according to a production plan, using all kinds of joinig and bonding.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDesign">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-11-29T12:59:20.20Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Product Design</rdfs:label>
-    <rdfs:label xml:lang="de">Produktentwurf</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:ProductDesign">
+    <dc:modified rdf:datatype="xsd:dateTime">2021-11-29T12:59:20.20Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Product Design</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Produktentwurf</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Product Design is the specific synthesis, implentation and documentation of design solutions suggested by systems engineering.
 Product design comprises the domain-specific design processes of mechanical, electrical/electronical design, and software engineering.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-02-18T11:15:52.52Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Product Development</rdfs:label>
-    <rdfs:label xml:lang="de">Produktentwicklung</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:ProductDevelopment">
+    <dc:modified rdf:datatype="xsd:dateTime">2022-02-18T11:15:52.52Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Product Development</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Produktentwicklung</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Product development is the creation of products with new or modified characteristics that offer new or additional benefits to the customer, or comply with new or changed standards, rules and regulations.
 Product development may involve modification of an existing product or its presentation or formulation of an entirely new product that satisfies a newly-defined or changed customer need or market segment.
 Description based on: https://cio-wiki.org/wiki/Product_Development</skos:definition>
   </owl:Class>
-  <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ConceptDefinition/AnalyzeDesignFailureModesAndEffectsDFmeaAnalyzeDesignFailureModesAndEffectsDFmea">
+  <cas:Activity rdf:about="cas-con:AnalyzeDesignFailureModesAndEffectsDFmeaAnalyzeDesignFailureModesAndEffectsDFmea">
     <dcterms:title xml:lang="en">Analyze design failure modes and effects (D-FMEA)</dcterms:title>
     <dcterms:title xml:lang="de">Fehlermöglichkeiten und -einfluss analysieren (D-FMEA)</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/SystemComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/FunctionalInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/ItemFlow" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/UseCase" />
+    <cas:uses rdf:resource="cas-sys:ComponentConnection"/>
+    <cas:uses rdf:resource="cas-sys:ComponentInterface"/>
+    <cas:uses rdf:resource="cas-sys:SystemComponent"/>
+    <cas:uses rdf:resource="cas-arch:Function"/>
+    <cas:uses rdf:resource="cas-arch:FunctionalInterface"/>
+    <cas:uses rdf:resource="cas-arch:ItemFlow"/>
+    <cas:uses rdf:resource="cas-arch:UseCase"/>
   </cas:Activity>
-  <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ConceptDefinition/AssessFunctionalSafetyAssessFunctionalSafety">
+  <cas:Activity rdf:about="cas-con:AssessFunctionalSafetyAssessFunctionalSafety">
     <dcterms:title xml:lang="en">Assess functional safety</dcterms:title>
     <dcterms:title xml:lang="de">Funktionale Sicherheit bewerten</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentConnection" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentInterface" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentState" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/Deviation" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/SystemComponent" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentState" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/SystemComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/FunctionalInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/ItemFlow" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/SystemBehavior" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/UseCase" />
+    <cas:provides rdf:resource="cas-sys:ComponentConnection"/>
+    <cas:provides rdf:resource="cas-sys:ComponentInterface"/>
+    <cas:provides rdf:resource="cas-sys:ComponentState"/>
+    <cas:provides rdf:resource="cas-sys:Deviation"/>
+    <cas:provides rdf:resource="cas-sys:SystemComponent"/>
+    <cas:provides rdf:resource="cas-arch:Function"/>
+    <cas:uses rdf:resource="cas-sys:ComponentConnection"/>
+    <cas:uses rdf:resource="cas-sys:ComponentInterface"/>
+    <cas:uses rdf:resource="cas-sys:ComponentState"/>
+    <cas:uses rdf:resource="cas-sys:SystemComponent"/>
+    <cas:uses rdf:resource="cas-arch:Function"/>
+    <cas:uses rdf:resource="cas-arch:FunctionalInterface"/>
+    <cas:uses rdf:resource="cas-arch:ItemFlow"/>
+    <cas:uses rdf:resource="cas-arch:SystemBehavior"/>
+    <cas:uses rdf:resource="cas-arch:UseCase"/>
   </cas:Activity>
-  <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ConceptDefinition/BusinessOrMissionAnalysisBusinessOrMissionAnalysis">
+  <cas:Activity rdf:about="cas-con:BusinessOrMissionAnalysisBusinessOrMissionAnalysis">
     <dcterms:title xml:lang="en">Business or Mission Analysis</dcterms:title>
     <dcterms:title xml:lang="de">Geschäfts- oder Einsatzanalyse</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/Organization/Role" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/UseCase" />
+    <cas:provides rdf:resource="cas-org:Role"/>
+    <cas:provides rdf:resource="cas-arch:UseCase"/>
   </cas:Activity>
-  <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ConceptDefinition/DefineSystemsArchitectureDefineSystemsArchitecture">
+  <cas:Activity rdf:about="cas-con:DefineSystemsArchitectureDefineSystemsArchitecture">
     <dcterms:title xml:lang="en">Define systems Architecture</dcterms:title>
     <dcterms:title xml:lang="de">Systemarchitektur definieren</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentConnection" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentInterface" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentState" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/Deviation" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/SystemComponent" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/Organization/Role" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/StakeholderRequirement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/UseCase" />
+    <cas:provides rdf:resource="cas-sys:ComponentConnection"/>
+    <cas:provides rdf:resource="cas-sys:ComponentInterface"/>
+    <cas:provides rdf:resource="cas-sys:ComponentState"/>
+    <cas:provides rdf:resource="cas-sys:Deviation"/>
+    <cas:provides rdf:resource="cas-sys:SystemComponent"/>
+    <cas:provides rdf:resource="cas-arch:Function"/>
+    <cas:uses rdf:resource="cas-org:Role"/>
+    <cas:uses rdf:resource="cas-arch:StakeholderRequirement"/>
+    <cas:uses rdf:resource="cas-arch:UseCase"/>
   </cas:Activity>
-  <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ConceptDefinition/RequirementsEngineeringRequirementsEngineering">
+  <cas:Activity rdf:about="cas-con:RequirementsEngineeringRequirementsEngineering">
     <dcterms:title xml:lang="de">Anforderungsmanagement</dcterms:title>
     <dcterms:title xml:lang="en">Requirements Engineering</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Requirement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/Organization/Role" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/UseCase" />
+    <cas:provides rdf:resource="cas-arch:Requirement"/>
+    <cas:uses rdf:resource="cas-org:Role"/>
+    <cas:uses rdf:resource="cas-arch:UseCase"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ProductDesign/ElectricalElectronicalDesignElectricalElectronicalDesign">
     <dcterms:title xml:lang="en">Electrical/Electronical Design</dcterms:title>
     <dcterms:title xml:lang="de">Elektrik-/Elektronikentwicklung</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Reference" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentState" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/SystemComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/EnergyFlow" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/FunctionalInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/ItemFlow" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/SystemRequirement" />
+    <cas:provides rdf:resource="cas-ctx:Configuration"/>
+    <cas:provides rdf:resource="cas-ctx:Reference"/>
+    <cas:provides rdf:resource="cas-ctx:Variant"/>
+    <cas:provides rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:provides rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:provides rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-sys:ComponentConnection"/>
+    <cas:uses rdf:resource="cas-sys:ComponentInterface"/>
+    <cas:uses rdf:resource="cas-sys:ComponentState"/>
+    <cas:uses rdf:resource="cas-sys:SystemComponent"/>
+    <cas:uses rdf:resource="cas-arch:EnergyFlow"/>
+    <cas:uses rdf:resource="cas-arch:Function"/>
+    <cas:uses rdf:resource="cas-arch:FunctionalInterface"/>
+    <cas:uses rdf:resource="cas-arch:ItemFlow"/>
+    <cas:uses rdf:resource="cas-arch:SystemRequirement"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ProductDesign/ElectricalMechanicalDesignCollaborationElectricalMechanicalDesignCollaboration">
     <dcterms:title xml:lang="en">Electrical/Mechanical Design Collaboration</dcterms:title>
     <dcterms:title xml:lang="de">Zusammenarbeit Elektrik/Mechanik-Konstruktion</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ProductDesign/MechanicalDesignMechanicalDesign">
     <dcterms:title xml:lang="en">Mechanical Design</dcterms:title>
     <dcterms:title xml:lang="de">Mechanische Konstruktion</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Reference" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/JoiningProcess" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticConnection" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticPort" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/GeometricInterference" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicJoint" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicMechanism" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicMotion" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicSensor" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelAnnotation" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelView" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentState" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/SystemComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/EnergyFlow" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/FunctionalInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/ItemFlow" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/MaterialFlow" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/SystemBehavior" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/SystemRequirement" />
+    <cas:provides rdf:resource="cas-ctx:Configuration"/>
+    <cas:provides rdf:resource="cas-ctx:Reference"/>
+    <cas:provides rdf:resource="cas-ctx:Variant"/>
+    <cas:provides rdf:resource="cas-proc:JoiningProcess"/>
+    <cas:provides rdf:resource="cas-fld:HydraulicPneumaticConnection"/>
+    <cas:provides rdf:resource="cas-fld:HydraulicPneumaticPort"/>
+    <cas:provides rdf:resource="cas-mech:Body"/>
+    <cas:provides rdf:resource="cas-mech:GeometricInterference"/>
+    <cas:provides rdf:resource="cas-mech:JoiningElement"/>
+    <cas:provides rdf:resource="cas-mech:KinematicJoint"/>
+    <cas:provides rdf:resource="cas-mech:KinematicMechanism"/>
+    <cas:provides rdf:resource="cas-mech:KinematicMotion"/>
+    <cas:provides rdf:resource="cas-mech:KinematicSensor"/>
+    <cas:provides rdf:resource="cas-mech:Material"/>
+    <cas:provides rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:provides rdf:resource="cas-mech:ModelAnnotation"/>
+    <cas:provides rdf:resource="cas-mech:ModelView"/>
+    <cas:uses rdf:resource="cas-sys:ComponentConnection"/>
+    <cas:uses rdf:resource="cas-sys:ComponentInterface"/>
+    <cas:uses rdf:resource="cas-sys:ComponentState"/>
+    <cas:uses rdf:resource="cas-sys:SystemComponent"/>
+    <cas:uses rdf:resource="cas-arch:EnergyFlow"/>
+    <cas:uses rdf:resource="cas-arch:Function"/>
+    <cas:uses rdf:resource="cas-arch:FunctionalInterface"/>
+    <cas:uses rdf:resource="cas-arch:ItemFlow"/>
+    <cas:uses rdf:resource="cas-arch:MaterialFlow"/>
+    <cas:uses rdf:resource="cas-arch:SystemBehavior"/>
+    <cas:uses rdf:resource="cas-arch:SystemRequirement"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/ProductDesign/SoftwareEngineeringSoftwareEngineering">
     <dcterms:title xml:lang="en">Software Engineering</dcterms:title>
     <dcterms:title xml:lang="de">Softwareentwicklung</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Configuration" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Reference" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ContextElements/Variant" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareClass" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareComponent" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentState" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/SystemComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/FunctionalInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/InformationFlow" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/ItemFlow" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/SystemRequirement" />
+    <cas:provides rdf:resource="cas-ctx:Configuration"/>
+    <cas:provides rdf:resource="cas-ctx:Reference"/>
+    <cas:provides rdf:resource="cas-ctx:Variant"/>
+    <cas:provides rdf:resource="cas-sw:SoftwareClass"/>
+    <cas:provides rdf:resource="cas-sw:SoftwareComponent"/>
+    <cas:provides rdf:resource="cas-sw:SoftwareInterface"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-sys:ComponentConnection"/>
+    <cas:uses rdf:resource="cas-sys:ComponentInterface"/>
+    <cas:uses rdf:resource="cas-sys:ComponentState"/>
+    <cas:uses rdf:resource="cas-sys:SystemComponent"/>
+    <cas:uses rdf:resource="cas-arch:Function"/>
+    <cas:uses rdf:resource="cas-arch:FunctionalInterface"/>
+    <cas:uses rdf:resource="cas-arch:InformationFlow"/>
+    <cas:uses rdf:resource="cas-arch:ItemFlow"/>
+    <cas:uses rdf:resource="cas-arch:SystemRequirement"/>
   </cas:Activity>
-  <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/VerificationValidationUsingSimulation/PerformAndDocumentSimulationPerformAndDocumentSimulation">
+  <cas:Activity rdf:about="cas-ver:PerformAndDocumentSimulationPerformAndDocumentSimulation">
     <dcterms:title xml:lang="en">Perform and document Simulation</dcterms:title>
     <dcterms:title xml:lang="de">Simulation durchführen und dokumentieren</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationResult" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationRun" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResult" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationRun" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationBoundaryCondition" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationCriterium" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationPlan" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationRun" />
+    <cas:provides rdf:resource="cas-val:ValidationResult"/>
+    <cas:provides rdf:resource="cas-val:ValidationRun"/>
+    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResult"/>
+    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationRun"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-val:ValidationBoundaryCondition"/>
+    <cas:uses rdf:resource="cas-val:ValidationCriterium"/>
+    <cas:uses rdf:resource="cas-val:ValidationPlan"/>
+    <cas:uses rdf:resource="cas-val:ValidationRun"/>
   </cas:Activity>
-  <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/VerificationValidationUsingSimulation/PlanAndPrepareSimulationPlanAndPrepareSimulation">
+  <cas:Activity rdf:about="cas-ver:PlanAndPrepareSimulationPlanAndPrepareSimulation">
     <dcterms:title xml:lang="en">Plan and prepare Simulation</dcterms:title>
     <dcterms:title xml:lang="de">Simulation planen und vorbereiten</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationBoundaryCondition" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationCriterium" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationPlan" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationCharacteristic" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationPlan" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResource" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/AngularDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/BendingSpecification" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Cleanliness" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Datum" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Gearing" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/GeometricInterference" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/GeometricTolerance" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Hole" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicJoint" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicMechanism" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicMotion" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicSensor" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LinearDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LubriatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MarkingLabeling" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/PaintedCoatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/SurfaceTexture" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Thread" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareClass" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/FunctionalInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/ItemFlow" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/SystemBehavior" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/SystemRequirement" />
+    <cas:provides rdf:resource="cas-val:ValidationBoundaryCondition"/>
+    <cas:provides rdf:resource="cas-val:ValidationCriterium"/>
+    <cas:provides rdf:resource="cas-val:ValidationPlan"/>
+    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationCharacteristic"/>
+    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationPlan"/>
+    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResource"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticConnection"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticPort"/>
+    <cas:uses rdf:resource="cas-mech:AngularDimension"/>
+    <cas:uses rdf:resource="cas-mech:BendingSpecification"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:Cleanliness"/>
+    <cas:uses rdf:resource="cas-mech:Datum"/>
+    <cas:uses rdf:resource="cas-mech:Gearing"/>
+    <cas:uses rdf:resource="cas-mech:GeometricInterference"/>
+    <cas:uses rdf:resource="cas-mech:GeometricTolerance"/>
+    <cas:uses rdf:resource="cas-mech:HeatTreatedArea"/>
+    <cas:uses rdf:resource="cas-mech:Hole"/>
+    <cas:uses rdf:resource="cas-mech:JoiningElement"/>
+    <cas:uses rdf:resource="cas-mech:KinematicJoint"/>
+    <cas:uses rdf:resource="cas-mech:KinematicMechanism"/>
+    <cas:uses rdf:resource="cas-mech:KinematicMotion"/>
+    <cas:uses rdf:resource="cas-mech:KinematicSensor"/>
+    <cas:uses rdf:resource="cas-mech:LinearDimension"/>
+    <cas:uses rdf:resource="cas-mech:LubriatedArea"/>
+    <cas:uses rdf:resource="cas-mech:MarkingLabeling"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-mech:PaintedCoatedArea"/>
+    <cas:uses rdf:resource="cas-mech:SurfaceTexture"/>
+    <cas:uses rdf:resource="cas-mech:Thread"/>
+    <cas:uses rdf:resource="cas-sw:SoftwareClass"/>
+    <cas:uses rdf:resource="cas-sw:SoftwareComponent"/>
+    <cas:uses rdf:resource="cas-sw:SoftwareInterface"/>
+    <cas:uses rdf:resource="cas-arch:Function"/>
+    <cas:uses rdf:resource="cas-arch:FunctionalInterface"/>
+    <cas:uses rdf:resource="cas-arch:ItemFlow"/>
+    <cas:uses rdf:resource="cas-arch:SystemBehavior"/>
+    <cas:uses rdf:resource="cas-arch:SystemRequirement"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/VerificationValidationUsingTest/PerformAndDocumentTestingPerformAndDocumentTesting">
     <dcterms:title xml:lang="en">Perform and document Testing</dcterms:title>
     <dcterms:title xml:lang="de">Versuch durchführen und dokumentieren</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationResult" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationRun" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResult" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationRun" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationBoundaryCondition" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationCriterium" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationPlan" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationRun" />
+    <cas:provides rdf:resource="cas-val:ValidationResult"/>
+    <cas:provides rdf:resource="cas-val:ValidationRun"/>
+    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResult"/>
+    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationRun"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-val:ValidationBoundaryCondition"/>
+    <cas:uses rdf:resource="cas-val:ValidationCriterium"/>
+    <cas:uses rdf:resource="cas-val:ValidationPlan"/>
+    <cas:uses rdf:resource="cas-val:ValidationRun"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductDevelopment/VerificationValidationUsingTest/PrepareTestingPrepareTesting">
     <dcterms:title xml:lang="en">Prepare Testing</dcterms:title>
     <dcterms:title xml:lang="de">Versuch vorbereiten</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationBoundaryCondition" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationCriterium" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductValidation/ValidationPlan" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationCharacteristic" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationPlan" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResource" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/AngularDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/BendingSpecification" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Cleanliness" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Datum" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Gearing" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/GeometricTolerance" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Hole" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicJoint" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicMechanism" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicMotion" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicSensor" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LinearDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LubriatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MarkingLabeling" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/PaintedCoatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/SurfaceTexture" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Thread" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareClass" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/FunctionalInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/ItemFlow" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/SystemBehavior" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/SystemRequirement" />
+    <cas:provides rdf:resource="cas-val:ValidationBoundaryCondition"/>
+    <cas:provides rdf:resource="cas-val:ValidationCriterium"/>
+    <cas:provides rdf:resource="cas-val:ValidationPlan"/>
+    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationCharacteristic"/>
+    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationPlan"/>
+    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResource"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticConnection"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticPort"/>
+    <cas:uses rdf:resource="cas-mech:AngularDimension"/>
+    <cas:uses rdf:resource="cas-mech:BendingSpecification"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:Cleanliness"/>
+    <cas:uses rdf:resource="cas-mech:Datum"/>
+    <cas:uses rdf:resource="cas-mech:Gearing"/>
+    <cas:uses rdf:resource="cas-mech:GeometricTolerance"/>
+    <cas:uses rdf:resource="cas-mech:HeatTreatedArea"/>
+    <cas:uses rdf:resource="cas-mech:Hole"/>
+    <cas:uses rdf:resource="cas-mech:JoiningElement"/>
+    <cas:uses rdf:resource="cas-mech:KinematicJoint"/>
+    <cas:uses rdf:resource="cas-mech:KinematicMechanism"/>
+    <cas:uses rdf:resource="cas-mech:KinematicMotion"/>
+    <cas:uses rdf:resource="cas-mech:KinematicSensor"/>
+    <cas:uses rdf:resource="cas-mech:LinearDimension"/>
+    <cas:uses rdf:resource="cas-mech:LubriatedArea"/>
+    <cas:uses rdf:resource="cas-mech:MarkingLabeling"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-mech:PaintedCoatedArea"/>
+    <cas:uses rdf:resource="cas-mech:SurfaceTexture"/>
+    <cas:uses rdf:resource="cas-mech:Thread"/>
+    <cas:uses rdf:resource="cas-sw:SoftwareClass"/>
+    <cas:uses rdf:resource="cas-sw:SoftwareComponent"/>
+    <cas:uses rdf:resource="cas-sw:SoftwareInterface"/>
+    <cas:uses rdf:resource="cas-arch:Function"/>
+    <cas:uses rdf:resource="cas-arch:FunctionalInterface"/>
+    <cas:uses rdf:resource="cas-arch:ItemFlow"/>
+    <cas:uses rdf:resource="cas-arch:SystemBehavior"/>
+    <cas:uses rdf:resource="cas-arch:SystemRequirement"/>
   </cas:Activity>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductLineEngineering">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-07T16:05:14.14Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Product Line Engineering</rdfs:label>
-    <rdfs:label xml:lang="de">Produktlinienentwicklung</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:ProductLineEngineering">
+    <dc:modified rdf:datatype="xsd:dateTime">2026-07-07T16:05:14.14Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Product Line Engineering</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Produktlinienentwicklung</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Product Line Engineering (PLE) enables the systematic development and management of a family of related products by leveraging shared assets, architectures, and requirements. It helps organizations efficiently handle product variability and customization while maintaining consistency, quality, and compliance across product variants. This approach reduces development effort, accelerates time-to-market, and improves reuse throughout the product lifecycle.</skos:definition>
   </owl:Class>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductLineEngineering/DefineProductAssetInstanceConfigurabilitySpaceDefineProductAssetInstanceConfigurabilitySpace">
     <dcterms:title xml:lang="en">Define product asset instance configurability space</dcterms:title>
     <dcterms:title xml:lang="de">Konfigurationsraum der Produktinstanz definieren</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentState" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/SystemComponent" />
+    <cas:uses rdf:resource="cas-sys:ComponentConnection"/>
+    <cas:uses rdf:resource="cas-sys:ComponentInterface"/>
+    <cas:uses rdf:resource="cas-sys:ComponentState"/>
+    <cas:uses rdf:resource="cas-sys:SystemComponent"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductLineEngineering/DefineProductAssetInstanceDefineProductAssetInstance">
     <dcterms:title xml:lang="en">Define product asset instance</dcterms:title>
     <dcterms:title xml:lang="de">Produktausprägung definieren</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentState" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/SystemComponent" />
+    <cas:uses rdf:resource="cas-sys:ComponentConnection"/>
+    <cas:uses rdf:resource="cas-sys:ComponentInterface"/>
+    <cas:uses rdf:resource="cas-sys:ComponentState"/>
+    <cas:uses rdf:resource="cas-sys:SystemComponent"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductLineEngineering/DefineProductLineDefineProductLine">
     <dcterms:title xml:lang="en">Define product line</dcterms:title>
     <dcterms:title xml:lang="de">Produktlinie definieren</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/ComponentState" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/SystemComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/FunctionalInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/SystemRequirement" />
+    <cas:uses rdf:resource="cas-sys:ComponentConnection"/>
+    <cas:uses rdf:resource="cas-sys:ComponentInterface"/>
+    <cas:uses rdf:resource="cas-sys:ComponentState"/>
+    <cas:uses rdf:resource="cas-sys:SystemComponent"/>
+    <cas:uses rdf:resource="cas-arch:Function"/>
+    <cas:uses rdf:resource="cas-arch:FunctionalInterface"/>
+    <cas:uses rdf:resource="cas-arch:SystemRequirement"/>
   </cas:Activity>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductOperation">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-11-24T10:30:35.35Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Product Operation</rdfs:label>
-    <rdfs:label xml:lang="de">Produktbetrieb</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:ProductOperation">
+    <dc:modified rdf:datatype="xsd:dateTime">2021-11-24T10:30:35.35Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Product Operation</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Produktbetrieb</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Includes all phases and activities in the operation phase of a product.</skos:definition>
   </owl:Class>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductOperation/DisassemblyRecyclingDisassemblyRecycling">
     <dcterms:title xml:lang="en">Disassembly &amp; Recycling</dcterms:title>
     <dcterms:title xml:lang="de">Zerlegung &amp; Recycling</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/JoiningProcess" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/Operation/PhysicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Hole" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/PaintedCoatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Substance" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Thread" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
+    <cas:uses rdf:resource="cas-proc:JoiningProcess"/>
+    <cas:uses rdf:resource="cas-op:PhysicalComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticConnection"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticPort"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:Hole"/>
+    <cas:uses rdf:resource="cas-mech:JoiningElement"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-mech:PaintedCoatedArea"/>
+    <cas:uses rdf:resource="cas-mech:Substance"/>
+    <cas:uses rdf:resource="cas-mech:Thread"/>
+    <cas:uses rdf:resource="cas-arch:Function"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductOperation/MaintenanceServiceMaintenanceService">
     <dcterms:title xml:lang="en">Maintenance &amp; Service</dcterms:title>
     <dcterms:title xml:lang="de">Wartung &amp; Instandhaltung</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/JoiningProcess" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/Operation/PhysicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Substance" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareClass" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/UseCase" />
+    <cas:uses rdf:resource="cas-proc:JoiningProcess"/>
+    <cas:uses rdf:resource="cas-op:PhysicalComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticConnection"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticPort"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:JoiningElement"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-mech:Substance"/>
+    <cas:uses rdf:resource="cas-sw:SoftwareClass"/>
+    <cas:uses rdf:resource="cas-sw:SoftwareComponent"/>
+    <cas:uses rdf:resource="cas-sw:SoftwareInterface"/>
+    <cas:uses rdf:resource="cas-arch:Function"/>
+    <cas:uses rdf:resource="cas-arch:UseCase"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductOperation/ProductUsageProductUsage">
     <dcterms:title xml:lang="en">Product Usage</dcterms:title>
     <dcterms:title xml:lang="de">Produktnutzung</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/Operation/OperationIncident" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/Operation/PhysicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SoftwareDesign/SoftwareInterface" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/UseCase" />
+    <cas:provides rdf:resource="cas-op:OperationIncident"/>
+    <cas:uses rdf:resource="cas-op:PhysicalComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticConnection"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticPort"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-sw:SoftwareComponent"/>
+    <cas:uses rdf:resource="cas-sw:SoftwareInterface"/>
+    <cas:uses rdf:resource="cas-arch:Function"/>
+    <cas:uses rdf:resource="cas-arch:UseCase"/>
   </cas:Activity>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductUsage">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-10-22T15:49:14.14Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Product Usage</rdfs:label>
-    <rdfs:label xml:lang="de">Produktnutzung</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:ProductUsage">
+    <dc:modified rdf:datatype="xsd:dateTime">2023-10-22T15:49:14.14Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Product Usage</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Produktnutzung</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Usage of a product according to the designated purpose and function.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductionDevelopment">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2020-10-29T12:15:18.18Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Production Development</rdfs:label>
-    <rdfs:label xml:lang="de">Produktionsentwicklung</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:ProductionDevelopment">
+    <dc:modified rdf:datatype="xsd:dateTime">2020-10-29T12:15:18.18Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Production Development</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Produktionsentwicklung</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">The manufacturing or production engineer's primary focus is to turn raw material into an updated or new product in the most effective, efficient &amp; economic way possible.
 Manufacturing Engineering is based on core industrial engineering and mechanical engineering skills, adding important elements from mechatronics, commerce, economics and business management.
 Source: https://en.wikipedia.org/wiki/Manufacturing_engineering</skos:definition>
@@ -959,202 +959,202 @@ Source: https://en.wikipedia.org/wiki/Manufacturing_engineering</skos:definition
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductionDevelopment/CostCalculationCostCalculation">
     <dcterms:title xml:lang="en">Cost Calculation</dcterms:title>
     <dcterms:title xml:lang="de">Kostenkalkulation</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ControlPlan" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingEquipmentComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/AssemblyOperation" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/HeatTreatment" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/JoiningProcess" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/ManufacturingOperation" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/AngularDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/BendingSpecification" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Cleanliness" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Datum" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Gearing" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/GeometricTolerance" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Hole" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicJoint" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicMechanism" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LinearDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MarkingLabeling" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelView" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/PaintedCoatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/SurfaceTexture" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Thread" />
+    <cas:uses rdf:resource="cas-man:ControlPlan"/>
+    <cas:uses rdf:resource="cas-man:ManufacturingEquipmentComponent"/>
+    <cas:uses rdf:resource="cas-proc:AssemblyOperation"/>
+    <cas:uses rdf:resource="cas-proc:HeatTreatment"/>
+    <cas:uses rdf:resource="cas-proc:JoiningProcess"/>
+    <cas:uses rdf:resource="cas-proc:ManufacturingOperation"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-mech:AngularDimension"/>
+    <cas:uses rdf:resource="cas-mech:BendingSpecification"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:Cleanliness"/>
+    <cas:uses rdf:resource="cas-mech:Datum"/>
+    <cas:uses rdf:resource="cas-mech:Gearing"/>
+    <cas:uses rdf:resource="cas-mech:GeometricTolerance"/>
+    <cas:uses rdf:resource="cas-mech:HeatTreatedArea"/>
+    <cas:uses rdf:resource="cas-mech:Hole"/>
+    <cas:uses rdf:resource="cas-mech:JoiningElement"/>
+    <cas:uses rdf:resource="cas-mech:KinematicJoint"/>
+    <cas:uses rdf:resource="cas-mech:KinematicMechanism"/>
+    <cas:uses rdf:resource="cas-mech:LinearDimension"/>
+    <cas:uses rdf:resource="cas-mech:MarkingLabeling"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-mech:ModelView"/>
+    <cas:uses rdf:resource="cas-mech:PaintedCoatedArea"/>
+    <cas:uses rdf:resource="cas-mech:SurfaceTexture"/>
+    <cas:uses rdf:resource="cas-mech:Thread"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductionDevelopment/InspectionPlanningInspectionPlanning">
     <dcterms:title xml:lang="en">Inspection Planning</dcterms:title>
     <dcterms:title xml:lang="de">Prüfplanung</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationCharacteristic" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationPlan" />
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResource" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/AngularDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/BendingSpecification" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Cleanliness" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Datum" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Gearing" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/GeometricTolerance" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Hole" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicJoint" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicMechanism" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LinearDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MarkingLabeling" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelView" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/PaintedCoatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/SurfaceTexture" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Thread" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/Deviation" />
+    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationCharacteristic"/>
+    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationPlan"/>
+    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/VerificationValidation/ProductVerification/VerificationResource"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-mech:AngularDimension"/>
+    <cas:uses rdf:resource="cas-mech:BendingSpecification"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:Cleanliness"/>
+    <cas:uses rdf:resource="cas-mech:Datum"/>
+    <cas:uses rdf:resource="cas-mech:Gearing"/>
+    <cas:uses rdf:resource="cas-mech:GeometricTolerance"/>
+    <cas:uses rdf:resource="cas-mech:HeatTreatedArea"/>
+    <cas:uses rdf:resource="cas-mech:Hole"/>
+    <cas:uses rdf:resource="cas-mech:JoiningElement"/>
+    <cas:uses rdf:resource="cas-mech:KinematicJoint"/>
+    <cas:uses rdf:resource="cas-mech:KinematicMechanism"/>
+    <cas:uses rdf:resource="cas-mech:LinearDimension"/>
+    <cas:uses rdf:resource="cas-mech:MarkingLabeling"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-mech:ModelView"/>
+    <cas:uses rdf:resource="cas-mech:PaintedCoatedArea"/>
+    <cas:uses rdf:resource="cas-mech:SurfaceTexture"/>
+    <cas:uses rdf:resource="cas-mech:Thread"/>
+    <cas:uses rdf:resource="cas-sys:Deviation"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductionDevelopment/PerformProductionFailureModesAndEffectsPFmeaPerformProductionFailureModesAndEffectsPFmea">
     <dcterms:title xml:lang="en">Perform production failure modes and effects (P-FMEA)</dcterms:title>
     <dcterms:title xml:lang="de">Produktions-Fehlermöglichkeits- und Einflussanalyse durchführen (P-FMEA)</dcterms:title>
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/Deviation" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/Function" />
+    <cas:uses rdf:resource="cas-sys:Deviation"/>
+    <cas:uses rdf:resource="cas-arch:Function"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductionDevelopment/PlantLayoutPlantLayout">
     <dcterms:title xml:lang="de">Fabriklayout</dcterms:title>
     <dcterms:title xml:lang="en">Plant Layout</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingEquipmentComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/AssemblyOperation" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/HeatTreatment" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/JoiningProcess" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/ManufacturingOperation" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/AngularDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Datum" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/GeometricTolerance" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LinearDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelView" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/SurfaceTexture" />
+    <cas:provides rdf:resource="cas-man:ManufacturingEquipmentComponent"/>
+    <cas:uses rdf:resource="cas-proc:AssemblyOperation"/>
+    <cas:uses rdf:resource="cas-proc:HeatTreatment"/>
+    <cas:uses rdf:resource="cas-proc:JoiningProcess"/>
+    <cas:uses rdf:resource="cas-proc:ManufacturingOperation"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-mech:AngularDimension"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:Datum"/>
+    <cas:uses rdf:resource="cas-mech:GeometricTolerance"/>
+    <cas:uses rdf:resource="cas-mech:LinearDimension"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-mech:ModelView"/>
+    <cas:uses rdf:resource="cas-mech:SurfaceTexture"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductionDevelopment/ProcessPlanningProcessPlanning">
     <dcterms:title xml:lang="en">Process Planning</dcterms:title>
     <dcterms:title xml:lang="de">Prozessplanung</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/ManufacturingOperation" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/Fluids/HydraulicPneumaticPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/AngularDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/BendingSpecification" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Cleanliness" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Datum" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Gearing" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/GeometricTolerance" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Hole" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicJoint" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/KinematicMechanism" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LinearDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MarkingLabeling" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelView" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/PaintedCoatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/SurfaceTexture" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Thread" />
+    <cas:provides rdf:resource="cas-proc:ManufacturingOperation"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticConnection"/>
+    <cas:uses rdf:resource="cas-fld:HydraulicPneumaticPort"/>
+    <cas:uses rdf:resource="cas-mech:AngularDimension"/>
+    <cas:uses rdf:resource="cas-mech:BendingSpecification"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:Cleanliness"/>
+    <cas:uses rdf:resource="cas-mech:Datum"/>
+    <cas:uses rdf:resource="cas-mech:Gearing"/>
+    <cas:uses rdf:resource="cas-mech:GeometricTolerance"/>
+    <cas:uses rdf:resource="cas-mech:HeatTreatedArea"/>
+    <cas:uses rdf:resource="cas-mech:Hole"/>
+    <cas:uses rdf:resource="cas-mech:JoiningElement"/>
+    <cas:uses rdf:resource="cas-mech:KinematicJoint"/>
+    <cas:uses rdf:resource="cas-mech:KinematicMechanism"/>
+    <cas:uses rdf:resource="cas-mech:LinearDimension"/>
+    <cas:uses rdf:resource="cas-mech:MarkingLabeling"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-mech:ModelView"/>
+    <cas:uses rdf:resource="cas-mech:PaintedCoatedArea"/>
+    <cas:uses rdf:resource="cas-mech:SurfaceTexture"/>
+    <cas:uses rdf:resource="cas-mech:Thread"/>
   </cas:Activity>
   <cas:Activity rdf:about="https://www.omg.org/spec/CASCaRA/activities/ProductionDevelopment/ToolsEquipmentDesignToolsEquipmentDesign">
     <dcterms:title xml:lang="en">Tools &amp; Equipment Design</dcterms:title>
     <dcterms:title xml:lang="de">Werkzeug- &amp; Vorrichtungsbau</dcterms:title>
-    <cas:provides rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingEquipmentComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/AssemblyOperation" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/HeatTreatment" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/JoiningProcess" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/ManufacturingOperation" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicConnection" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/ElectricElectronicDesign/ElectricElectronicPort" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/AngularDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/BendingSpecification" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Body" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Cleanliness" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Datum" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/GeometricTolerance" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/HeatTreatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/JoiningElement" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/LinearDimension" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MarkingLabeling" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/Material" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/MechanicalComponent" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/ModelView" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/PaintedCoatedArea" />
-    <cas:uses rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/SurfaceTexture" />
+    <cas:provides rdf:resource="cas-man:ManufacturingEquipmentComponent"/>
+    <cas:uses rdf:resource="cas-proc:AssemblyOperation"/>
+    <cas:uses rdf:resource="cas-proc:HeatTreatment"/>
+    <cas:uses rdf:resource="cas-proc:JoiningProcess"/>
+    <cas:uses rdf:resource="cas-proc:ManufacturingOperation"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicComponent"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicConnection"/>
+    <cas:uses rdf:resource="cas-ee:ElectricElectronicPort"/>
+    <cas:uses rdf:resource="cas-mech:AngularDimension"/>
+    <cas:uses rdf:resource="cas-mech:BendingSpecification"/>
+    <cas:uses rdf:resource="cas-mech:Body"/>
+    <cas:uses rdf:resource="cas-mech:Cleanliness"/>
+    <cas:uses rdf:resource="cas-mech:Datum"/>
+    <cas:uses rdf:resource="cas-mech:GeometricTolerance"/>
+    <cas:uses rdf:resource="cas-mech:HeatTreatedArea"/>
+    <cas:uses rdf:resource="cas-mech:JoiningElement"/>
+    <cas:uses rdf:resource="cas-mech:LinearDimension"/>
+    <cas:uses rdf:resource="cas-mech:MarkingLabeling"/>
+    <cas:uses rdf:resource="cas-mech:Material"/>
+    <cas:uses rdf:resource="cas-mech:MechanicalComponent"/>
+    <cas:uses rdf:resource="cas-mech:ModelView"/>
+    <cas:uses rdf:resource="cas-mech:PaintedCoatedArea"/>
+    <cas:uses rdf:resource="cas-mech:SurfaceTexture"/>
   </cas:Activity>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/QualityInspection">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-15T23:29:56.56Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="de">Qualitätskontrolle</rdfs:label>
-    <rdfs:label xml:lang="en">Quality Inspection</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:QualityInspection">
+    <dc:modified rdf:datatype="xsd:dateTime">2025-08-15T23:29:56.56Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Qualitätskontrolle</label>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Quality Inspection</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Includes the inspection of single parts, components or products during or after the manufacturing process, as well as the documentation of inspection results.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/RequirementsEngineering">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-31T16:47:36.36Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="de">Anforderungsmanagement</rdfs:label>
-    <rdfs:label xml:lang="en">Requirements Engineering</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:RequirementsEngineering">
+    <dc:modified rdf:datatype="xsd:dateTime">2024-01-31T16:47:36.36Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Anforderungsmanagement</label>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Requirements Engineering</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Requirements engineering is the process of defining, eliciting, documenting, and maintaining requirements in the engineering design process.
 Description based on: https://en.wikipedia.org/wiki/Requirements_engineering</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/SoftwareEngineering">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-06T11:53:58.58Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Software Engineering</rdfs:label>
-    <rdfs:label xml:lang="de">Softwareentwicklung</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:SoftwareEngineering">
+    <dc:modified rdf:datatype="xsd:dateTime">2026-07-06T11:53:58.58Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Software Engineering</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Softwareentwicklung</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">In Software Engineering, embedded software is developed that will connect the product to the user, as well as to other products and systems.
 For configuration reasons it may be that software is treated a part to be considered in Bills of Material of products or systems and to be configured related to mechanical or electronic configurations of a system.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/ToolsEquipmentDesign">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-07-04T21:50:45.45Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Tools &amp; Equipment Design</rdfs:label>
-    <rdfs:label xml:lang="de">Werkzeug- &amp; Vorrichtungsbau</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:ToolsEquipmentDesign">
+    <dc:modified rdf:datatype="xsd:dateTime">2026-07-04T21:50:45.45Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Tools &amp; Equipment Design</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Werkzeug- &amp; Vorrichtungsbau</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">The design of tools and equipment aligned with product design, the manufacturing process plan and plant layout.</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/VerificationValidationUsingSimulation">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-03-10T07:09:37.37Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Verification &amp; Validation using Simulation</rdfs:label>
-    <rdfs:label xml:lang="de">Verifikation &amp; Validierung durch Simulation</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:VerificationValidationUsingSimulation">
+    <dc:modified rdf:datatype="xsd:dateTime">2023-03-10T07:09:37.37Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Verification &amp; Validation using Simulation</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Verifikation &amp; Validierung durch Simulation</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">Modeling and simulation (M&amp;S) is the domain-specific use of models (e.g., physical, mathematical, or logical representation of a system, entity, phenomenon, or process) as a basis for simulations to develop data utilized for management or technical decision making.
 Simulation may include finite elements analysis, fluid analysis, DMU simulation, kinematics simulation, as well as simulation based on software prototypes. It also includes X-in-the-Loop (XiL), using integrated design and simulation models and capabilities.
 Verification aims at the demonstration of product compliance to the specified design requirements.
 Validation aims at the demonstration of conformance to stakeholder requirements.
 Description based on: https://en.wikipedia.org/wiki/Modeling_and_simulation, ISO 29148, ISO 15288</skos:definition>
   </owl:Class>
-  <owl:Class rdf:about="https://www.omg.org/spec/CASCaRA/activities/VerificationValidationUsingTest">
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-03-10T07:29:10.10Z</dcterms:modified>
-    <rdfs:isDefinedBy rdf:resource="https://www.omg.org/spec/CASCaRA/activities/" />
-    <rdfs:label xml:lang="en">Verification &amp; Validation using Test</rdfs:label>
-    <rdfs:label xml:lang="de">Verifikation &amp; Validierung durch Test</rdfs:label>
-    <rdfs:subClassOf rdf:resource="https://www.omg.org/spec/CASCaRA/metamodel/Entity" />
+  <owl:Class rdf:about="cas-act:VerificationValidationUsingTest">
+    <dc:modified rdf:datatype="xsd:dateTime">2023-03-10T07:29:10.10Z</dc:modified>
+    <isDefinedBy rdf:resource="cas-act:" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
+    <label xml:lang="en" xmlns="http://www.w3.org/2000/01/rdf-schema#">Verification &amp; Validation using Test</label>
+    <label xml:lang="de" xmlns="http://www.w3.org/2000/01/rdf-schema#">Verifikation &amp; Validierung durch Test</label>
+    <subClassOf rdf:resource="cas:Entity" xmlns="http://www.w3.org/2000/01/rdf-schema#"/>
     <skos:definition xml:lang="en">While simulation is based on virtual models, testing is based on prototypes and samples.
 Verification is to demonstrate product compliance to the specified design requirements. Validation is to demonstrate conformance to stakeholder requirements.
 Description based on ISO 29148, resp. ISO 15288</skos:definition>

@@ -102,7 +102,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-12-03T23:51:08.08Z" ;
+	dcterms:created "2026-12-05T16:31:08.08Z" ;
 	dcterms:license """Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT""" ;
 	dcterms:title "CASCaRA Domain Ontology" ;
@@ -201,25 +201,25 @@ cas-ctx:Change
 		] ,
 		[
 			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -960,25 +960,25 @@ cas-ctx:Configuration
 		] ,
 		[
 			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -988,7 +988,7 @@ cas-ctx:Configuration
 		"Konfiguration"@de
 		;
 	dcterms:modified "2025-11-30T21:02:09.09Z"^^xsd:dateTime ;
-	rdfs:Source cas-ref:ISO-26580 ;
+	dcterms:source cas-ref:ISO-26580 ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"Represents a configuration as a context for other elements to be valid. The datamodel allows selected elements to be related to a revision, i. e. mechanical components"@en ,
@@ -1680,6 +1680,18 @@ cas-ctx:Reference
 		] ,
 		[
 			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/url> ;
 			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
@@ -1692,12 +1704,6 @@ cas-ctx:Reference
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/revision> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
@@ -1705,12 +1711,6 @@ cas-ctx:Reference
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -1795,25 +1795,25 @@ cas-ctx:Variant
 		] ,
 		[
 			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -1823,7 +1823,7 @@ cas-ctx:Variant
 		"Variante"@de
 		;
 	dcterms:modified "2025-11-30T20:52:38.38Z"^^xsd:dateTime ;
-	rdfs:Source cas-ref:ISO-26580 ;
+	dcterms:source cas-ref:ISO-26580 ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"Represents a variant as a context for other elements to be valid. The datamodel allows selected elements to be related to a variant, i. e. mechanical components"@en ,

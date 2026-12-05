@@ -1,4378 +1,2838 @@
-{
-  "@context": {
-    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
-    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
-    "xsd": "http://www.w3.org/2001/XMLSchema#",
-    "cas": "https://www.omg.org/spec/CASCaRA/metamodel/",
-    "owl": "http://www.w3.org/2002/07/owl#",
-    "dc": "http://purl.org/dc/elements/1.1/",
-    "dcterms": "http://purl.org/dc/terms/",
-    "skos": "http://www.w3.org/2004/02/skos/core#",
-    "qudt": "http://qudt.org/schema/qudt/",
-    "unit": "http://qudt.org/vocab/unit/",
-    "quantitykind": "http://qudt.org/vocab/quantitykind/",
-    "": "https://www.omg.org/spec/CASCaRA/ontology/ContextElements/",
-    "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
-    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
-    "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
-    "sh": "http://www.w3.org/ns/shacl#",
-    "cas-ctx": "https://www.omg.org/spec/CASCaRA/ontology/ContextElements/",
-    "cas-arch": "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/",
-    "cas-sys": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/",
-    "cas-mech": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/",
-    "cas-proc": "https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/",
-    "cas-op": "https://www.omg.org/spec/CASCaRA/ontology/Operation/",
-    "cas-org": "https://www.omg.org/spec/CASCaRA/ontology/Organization/"
-  },
-  "@graph": [
-    {
-      "@id": "",
-      "@type": "owl:Ontology",
-      "owl:imports": [
-        {
-          "@id": "cas:"
-        },
-        {
-          "@id": "cmns-av:"
-        },
-        {
-          "@id": "cmns-id:"
-        },
-        {
-          "@id": "cmns-dsg:"
-        },
-        {
-          "@id": "cmns-col:"
-        },
-        {
-          "@id": "cmns-cls:"
-        },
-        {
-          "@id": "cmns-loc:"
-        },
-        {
-          "@id": "cas-ref:"
-        }
-      ],
-      "rdfs:label": {
-        "@value": "Domain Ontology"
-      },
-      "dc:title": {
-        "@value": "CASCaRA Domain Ontology"
-      },
-      "dcterms:abstract": {
-        "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
-      },
-      "dc:created": {
-        "@value": "2026-12-04T01:46:26.26Z"
-      },
-      "owl:versionIRI": {
-        "@id": "20261201"
-      },
-      "owl:versionInfo": {
-        "@value": "20261201"
-      },
-      "cmns-av:copyright": [
-        {
-          "@value": "Copyright (c) 2024-2026 :em engineering methods AG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 88solutions"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Aerospace Corp."
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Airbus Operations GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 ATLAS Elektronik"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 The Boeing Company"
-        },
-        {
-          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 enso managers GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 INCOSE"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 INOMIC Solutions GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Intuitive Technology Partners, Inc."
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Manfred Harms Consulting"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 ModelAlchemy Consulting"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
-        },
-        {
-          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 oose eG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2025 PDES, Inc."
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 PROSTEP AG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 prostep ivip Association"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 PSG Prime Solutions Group"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Collins Aerospace"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Thematix Partners, LLC"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 TU Hamburg-Harburg"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Product and Systems Engineering Group"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 UC3 Madrid"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 :em engineering methods AG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2020 Airbus Operations GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 Anark Corporation Inc."
-        },
-        {
-          "@value": "Copyright (c) 2026-2026 Aumovio SE"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 AVL List"
-        },
-        {
-          "@value": "Copyright (c) 2022-2026 The Boeing Company"
-        },
-        {
-          "@value": "Copyright (c) 2022-2026 Robert Bosch GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2019-2022 CONWEAVER GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 ELYSIUM Inc."
-        },
-        {
-          "@value": "Copyright (c) 2019-2021 Fraunhofer IESE"
-        },
-        {
-          "@value": "Copyright (c) 2026-2026 Infineon Technologies AG"
-        },
-        {
-          "@value": "Copyright (c) 2025-2026 INOMIC Solutions GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency"
-        },
-        {
-          "@value": "Copyright (c) 2021-2024 John Deere GmbH & Co KG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 Mercedes-Benz AG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 MTU Aero Engines AG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 PROSTEP AG"
-        },
-        {
-          "@value": "Copyright (c) 2025-2026 Collins Aerospace"
-        },
-        {
-          "@value": "Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Copyright (c) 2025-2026 Sodius Willert"
-        },
-        {
-          "@value": "Copyright (c) 2019-2020 SSC Services GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2026-2026 T-Systems International GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2022-2026 Volkswagen AG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 ZF Friedrichshafen"
-        }
-      ],
-      "dcterms:license": {
-        "@value": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.\nhttps://opensource.org/licenses/MIT"
-      },
-      "dcterms:contributor": [
-        {
-          "@value": "Alvarez Rodriguez, José Maria, UC3 Madrid"
-        },
-        {
-          "@value": "Arslan, Serkan, INOMIC Solutions GmbH"
-        },
-        {
-          "@value": "Balandi, Oguzhan, T-Systems International GmbH"
-        },
-        {
-          "@value": "Baleani, Massimo, RTX Technologies, Collins Aerospace"
-        },
-        {
-          "@value": "Bassam, Hamza, oose eG"
-        },
-        {
-          "@value": "Beavin, William, The Boeing Company"
-        },
-        {
-          "@value": "Bielert, René, Dr.-Ing. h.c. F. Porsche AG"
-        },
-        {
-          "@value": "Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE"
-        },
-        {
-          "@value": "Bosse, Rolf, Mercedes-Benz AG"
-        },
-        {
-          "@value": "Burkhart, Roger, Thematix Partners, LLC"
-        },
-        {
-          "@value": "Delpeuch, Ghislain, SSC Services GmbH"
-        },
-        {
-          "@value": "Dörr, Sebastian, CONWEAVER GmbH"
-        },
-        {
-          "@value": "Engelhardt, Joachim, Sodius Willert"
-        },
-        {
-          "@value": "Esquerra, Fredwilliam, The Boeing Company"
-        },
-        {
-          "@value": "Giese, Sarah, PROSTEP Group, PROSTEP AG"
-        },
-        {
-          "@value": "Gliniorz, Stefan, Robert Bosch GmbH"
-        },
-        {
-          "@value": "Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems"
-        },
-        {
-          "@value": "Grünwald, Dr. Christian, Volkswagen AG"
-        },
-        {
-          "@value": "Haarer, Alexander, TKMS Group, ATLAS Elektronik"
-        },
-        {
-          "@value": "Hahn, Hank, The Boeing Company"
-        },
-        {
-          "@value": "Hall, Kyle, Airbus Operations GmbH"
-        },
-        {
-          "@value": "Harms, Manfred, Manfred Harms Consulting"
-        },
-        {
-          "@value": "Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency"
-        },
-        {
-          "@value": "Kaufmann, Uwe, ModelAlchemy Consulting"
-        },
-        {
-          "@value": "Kendall, Elisa, Thematix Partners, LLC"
-        },
-        {
-          "@value": "Kiehlmann, Karsten, Aumovio SE"
-        },
-        {
-          "@value": "Kirsch, Michael, :em engineering methods AG"
-        },
-        {
-          "@value": "Kirsch, Michael, PROSTEP Group, PROSTEP AG"
-        },
-        {
-          "@value": "Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen"
-        },
-        {
-          "@value": "Kleiner, Dr.-Ing. Sven, :em engineering methods AG"
-        },
-        {
-          "@value": "Klöppner, Robert, MTU Aero Engines AG"
-        },
-        {
-          "@value": "Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering"
-        },
-        {
-          "@value": "Koethe, Manfred, 88solutions"
-        },
-        {
-          "@value": "Krems, Daniel, AVL List"
-        },
-        {
-          "@value": "Lehnen, Johannes, :em engineering methods AG"
-        },
-        {
-          "@value": "Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group"
-        },
-        {
-          "@value": "Martin, James, Anark Corporation Inc."
-        },
-        {
-          "@value": "Marvin, Joe, PSG Prime Solutions Group"
-        },
-        {
-          "@value": "Mendo, Juan Carlos, The Boeing Company"
-        },
-        {
-          "@value": "Meyer, Nico, Volkswagen AG"
-        },
-        {
-          "@value": "Mogo Nem, Dr. Fabrice, :em engineering methods AG"
-        },
-        {
-          "@value": "Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Moreland, Clarence Moe, Modern Technology Solutions, Inc."
-        },
-        {
-          "@value": "Mueller, Andreas, Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Nielsen, Johan, ELYSIUM Inc."
-        },
-        {
-          "@value": "Noguchi, Ryan, Aerospace Corp."
-        },
-        {
-          "@value": "Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE"
-        },
-        {
-          "@value": "Rieger, Dr. Viola, Infineon Technologies AG"
-        },
-        {
-          "@value": "Rivett, Pete, Intuitive Technology Partners, Inc."
-        },
-        {
-          "@value": "Sauvage, Michel, Airbus Operations GmbH"
-        },
-        {
-          "@value": "Schmied, Torsten, PROSTEP Group, PROSTEP AG"
-        },
-        {
-          "@value": "Schopper, Dominik, Mercedes-Benz AG"
-        },
-        {
-          "@value": "Spreier, Phil, ELYSIUM Inc."
-        },
-        {
-          "@value": "Stoib, Martin, Kromberg & Schubert Automotive GmbH & Co. KG"
-        },
-        {
-          "@value": "Stürken, Dr. Momme, Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Tazir, Nora, prostep ivip Association"
-        },
-        {
-          "@value": "Tonelli, Cecilia, RTX Technologies, Collins Aerospace"
-        },
-        {
-          "@value": "von Dungern, Dr. Oskar, enso managers GmbH"
-        },
-        {
-          "@value": "von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
-        },
-        {
-          "@value": "Weilkiens, Tim, oose eG"
-        },
-        {
-          "@value": "Weimer, Henrik, Airbus Operations GmbH"
-        },
-        {
-          "@value": "Williams, Mark, INCOSE"
-        }
-      ]
-    },
-    {
-      "@id": "Configuration_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "Configuration"
-      },
-      "sh:property": [
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/type_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/startDateTime_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/endDateTime_Shape"
-        }
-      ]
-    },
-    {
-      "@id": "Variant_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "Variant"
-      },
-      "sh:property": [
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/type_Shape"
-        }
-      ]
-    },
-    {
-      "@id": "Reference_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "Reference"
-      },
-      "sh:property": [
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/type_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/revision_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/url_Shape"
-        }
-      ]
-    },
-    {
-      "@id": "Change_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "Change"
-      },
-      "sh:property": [
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/type_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/startDateTime_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/endDateTime_Shape"
-        }
-      ]
-    },
-    {
-      "@id": "Configuration_partOf_Configuration_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos180"
-        },
-        {
-          "@id": "_:autos182"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_partOf_Configuration"
-      }
-    },
-    {
-      "@id": "_:autos180",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos179"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos182",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos181"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_specializes_Configuration_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos184"
-        },
-        {
-          "@id": "_:autos186"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_specializes_Configuration"
-      }
-    },
-    {
-      "@id": "_:autos184",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos183"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos186",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos185"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_UseCase_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos188"
-        },
-        {
-          "@id": "_:autos190"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_UseCase"
-      }
-    },
-    {
-      "@id": "_:autos188",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos187"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos190",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos189"
-      },
-      "sh:class": {
-        "@id": "cas-arch:UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_Requirement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos192"
-        },
-        {
-          "@id": "_:autos194"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_Requirement"
-      }
-    },
-    {
-      "@id": "_:autos192",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos191"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos194",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos193"
-      },
-      "sh:class": {
-        "@id": "cas-arch:Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_Function_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos196"
-        },
-        {
-          "@id": "_:autos198"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_Function"
-      }
-    },
-    {
-      "@id": "_:autos196",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos195"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos198",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos197"
-      },
-      "sh:class": {
-        "@id": "cas-arch:Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_Deviation_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos200"
-        },
-        {
-          "@id": "_:autos202"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_Deviation"
-      }
-    },
-    {
-      "@id": "_:autos200",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos199"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos202",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos201"
-      },
-      "sh:class": {
-        "@id": "cas-sys:Deviation"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_SystemComponent_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos204"
-        },
-        {
-          "@id": "_:autos206"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_SystemComponent"
-      }
-    },
-    {
-      "@id": "_:autos204",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos203"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos206",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos205"
-      },
-      "sh:class": {
-        "@id": "cas-sys:SystemComponent"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_ComponentConnection_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos208"
-        },
-        {
-          "@id": "_:autos210"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_ComponentConnection"
-      }
-    },
-    {
-      "@id": "_:autos208",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos207"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos210",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos209"
-      },
-      "sh:class": {
-        "@id": "cas-sys:ComponentConnection"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_Body_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos212"
-        },
-        {
-          "@id": "_:autos214"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_Body"
-      }
-    },
-    {
-      "@id": "_:autos212",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos211"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos214",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos213"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Body"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_Material_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos216"
-        },
-        {
-          "@id": "_:autos218"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_Material"
-      }
-    },
-    {
-      "@id": "_:autos216",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos215"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos218",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos217"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Material"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_ModelView_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos220"
-        },
-        {
-          "@id": "_:autos222"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_ModelView"
-      }
-    },
-    {
-      "@id": "_:autos220",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos219"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos222",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos221"
-      },
-      "sh:class": {
-        "@id": "cas-mech:ModelView"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_ModelAnnotation_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos224"
-        },
-        {
-          "@id": "_:autos226"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_ModelAnnotation"
-      }
-    },
-    {
-      "@id": "_:autos224",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos223"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos226",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos225"
-      },
-      "sh:class": {
-        "@id": "cas-mech:ModelAnnotation"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_Hole_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos228"
-        },
-        {
-          "@id": "_:autos230"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_Hole"
-      }
-    },
-    {
-      "@id": "_:autos228",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos227"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos230",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos229"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Hole"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_Gearing_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos232"
-        },
-        {
-          "@id": "_:autos234"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_Gearing"
-      }
-    },
-    {
-      "@id": "_:autos232",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos231"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos234",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos233"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Gearing"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_KinematicJoint_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos236"
-        },
-        {
-          "@id": "_:autos238"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_KinematicJoint"
-      }
-    },
-    {
-      "@id": "_:autos236",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos235"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos238",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos237"
-      },
-      "sh:class": {
-        "@id": "cas-mech:KinematicJoint"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_JoiningElement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos240"
-        },
-        {
-          "@id": "_:autos242"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_JoiningElement"
-      }
-    },
-    {
-      "@id": "_:autos240",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos239"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos242",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos241"
-      },
-      "sh:class": {
-        "@id": "cas-mech:JoiningElement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_PaintedCoatedArea_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos244"
-        },
-        {
-          "@id": "_:autos246"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_PaintedCoatedArea"
-      }
-    },
-    {
-      "@id": "_:autos244",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos243"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos246",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos245"
-      },
-      "sh:class": {
-        "@id": "cas-mech:PaintedCoatedArea"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_MarkingLabeling_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos248"
-        },
-        {
-          "@id": "_:autos250"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_MarkingLabeling"
-      }
-    },
-    {
-      "@id": "_:autos248",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos247"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos250",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos249"
-      },
-      "sh:class": {
-        "@id": "cas-mech:MarkingLabeling"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_HeatTreatedArea_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos252"
-        },
-        {
-          "@id": "_:autos254"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_HeatTreatedArea"
-      }
-    },
-    {
-      "@id": "_:autos252",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos251"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos254",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos253"
-      },
-      "sh:class": {
-        "@id": "cas-mech:HeatTreatedArea"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_Cleanliness_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos256"
-        },
-        {
-          "@id": "_:autos258"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_Cleanliness"
-      }
-    },
-    {
-      "@id": "_:autos256",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos255"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos258",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos257"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Cleanliness"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_BendingSpecification_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos260"
-        },
-        {
-          "@id": "_:autos262"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_BendingSpecification"
-      }
-    },
-    {
-      "@id": "_:autos260",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos259"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos262",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos261"
-      },
-      "sh:class": {
-        "@id": "cas-mech:BendingSpecification"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_ManufacturingOperation_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos264"
-        },
-        {
-          "@id": "_:autos266"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_ManufacturingOperation"
-      }
-    },
-    {
-      "@id": "_:autos264",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos263"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos266",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos265"
-      },
-      "sh:class": {
-        "@id": "cas-proc:ManufacturingOperation"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_PhysicalComponent_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos268"
-        },
-        {
-          "@id": "_:autos270"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_PhysicalComponent"
-      }
-    },
-    {
-      "@id": "_:autos268",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos267"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos270",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos269"
-      },
-      "sh:class": {
-        "@id": "cas-op:PhysicalComponent"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Configuration_includes_LubricatedArea_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos272"
-        },
-        {
-          "@id": "_:autos274"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Configuration_includes_LubricatedArea"
-      }
-    },
-    {
-      "@id": "_:autos272",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos271"
-      },
-      "sh:class": {
-        "@id": "Configuration"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos274",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos273"
-      },
-      "sh:class": {
-        "@id": "cas-mech:LubricatedArea"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_partOf_Variant_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos276"
-        },
-        {
-          "@id": "_:autos278"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_partOf_Variant"
-      }
-    },
-    {
-      "@id": "_:autos276",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos275"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos278",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos277"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_specializes_Variant_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos280"
-        },
-        {
-          "@id": "_:autos282"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_specializes_Variant"
-      }
-    },
-    {
-      "@id": "_:autos280",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos279"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos282",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos281"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_UseCase_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos284"
-        },
-        {
-          "@id": "_:autos286"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_UseCase"
-      }
-    },
-    {
-      "@id": "_:autos284",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos283"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos286",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos285"
-      },
-      "sh:class": {
-        "@id": "cas-arch:UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_Requirement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos288"
-        },
-        {
-          "@id": "_:autos290"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_Requirement"
-      }
-    },
-    {
-      "@id": "_:autos288",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos287"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos290",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos289"
-      },
-      "sh:class": {
-        "@id": "cas-arch:Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_Function_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos292"
-        },
-        {
-          "@id": "_:autos294"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_Function"
-      }
-    },
-    {
-      "@id": "_:autos292",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos291"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos294",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos293"
-      },
-      "sh:class": {
-        "@id": "cas-arch:Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_Deviation_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos296"
-        },
-        {
-          "@id": "_:autos298"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_Deviation"
-      }
-    },
-    {
-      "@id": "_:autos296",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos295"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos298",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos297"
-      },
-      "sh:class": {
-        "@id": "cas-sys:Deviation"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_SystemComponent_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos300"
-        },
-        {
-          "@id": "_:autos302"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_SystemComponent"
-      }
-    },
-    {
-      "@id": "_:autos300",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos299"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos302",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos301"
-      },
-      "sh:class": {
-        "@id": "cas-sys:SystemComponent"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_ComponentConnection_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos304"
-        },
-        {
-          "@id": "_:autos306"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_ComponentConnection"
-      }
-    },
-    {
-      "@id": "_:autos304",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos303"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos306",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos305"
-      },
-      "sh:class": {
-        "@id": "cas-sys:ComponentConnection"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_Body_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos308"
-        },
-        {
-          "@id": "_:autos310"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_Body"
-      }
-    },
-    {
-      "@id": "_:autos308",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos307"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos310",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos309"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Body"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_Material_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos312"
-        },
-        {
-          "@id": "_:autos314"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_Material"
-      }
-    },
-    {
-      "@id": "_:autos312",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos311"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos314",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos313"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Material"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_ModelView_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos316"
-        },
-        {
-          "@id": "_:autos318"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_ModelView"
-      }
-    },
-    {
-      "@id": "_:autos316",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos315"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos318",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos317"
-      },
-      "sh:class": {
-        "@id": "cas-mech:ModelView"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_ModelAnnotation_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos320"
-        },
-        {
-          "@id": "_:autos322"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_ModelAnnotation"
-      }
-    },
-    {
-      "@id": "_:autos320",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos319"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos322",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos321"
-      },
-      "sh:class": {
-        "@id": "cas-mech:ModelAnnotation"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_Hole_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos324"
-        },
-        {
-          "@id": "_:autos326"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_Hole"
-      }
-    },
-    {
-      "@id": "_:autos324",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos323"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos326",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos325"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Hole"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_Gearing_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos328"
-        },
-        {
-          "@id": "_:autos330"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_Gearing"
-      }
-    },
-    {
-      "@id": "_:autos328",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos327"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos330",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos329"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Gearing"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_KinematicJoint_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos332"
-        },
-        {
-          "@id": "_:autos334"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_KinematicJoint"
-      }
-    },
-    {
-      "@id": "_:autos332",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos331"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos334",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos333"
-      },
-      "sh:class": {
-        "@id": "cas-mech:KinematicJoint"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_JoiningElement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos336"
-        },
-        {
-          "@id": "_:autos338"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_JoiningElement"
-      }
-    },
-    {
-      "@id": "_:autos336",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos335"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos338",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos337"
-      },
-      "sh:class": {
-        "@id": "cas-mech:JoiningElement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_PaintedCoatedArea_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos340"
-        },
-        {
-          "@id": "_:autos342"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_PaintedCoatedArea"
-      }
-    },
-    {
-      "@id": "_:autos340",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos339"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos342",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos341"
-      },
-      "sh:class": {
-        "@id": "cas-mech:PaintedCoatedArea"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_MarkingLabeling_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos344"
-        },
-        {
-          "@id": "_:autos346"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_MarkingLabeling"
-      }
-    },
-    {
-      "@id": "_:autos344",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos343"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos346",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos345"
-      },
-      "sh:class": {
-        "@id": "cas-mech:MarkingLabeling"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_HeatTreatedArea_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos348"
-        },
-        {
-          "@id": "_:autos350"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_HeatTreatedArea"
-      }
-    },
-    {
-      "@id": "_:autos348",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos347"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos350",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos349"
-      },
-      "sh:class": {
-        "@id": "cas-mech:HeatTreatedArea"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_Cleanliness_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos352"
-        },
-        {
-          "@id": "_:autos354"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_Cleanliness"
-      }
-    },
-    {
-      "@id": "_:autos352",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos351"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos354",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos353"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Cleanliness"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_BendingSpecification_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos356"
-        },
-        {
-          "@id": "_:autos358"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_BendingSpecification"
-      }
-    },
-    {
-      "@id": "_:autos356",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos355"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos358",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos357"
-      },
-      "sh:class": {
-        "@id": "cas-mech:BendingSpecification"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_ManufacturingOperation_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos360"
-        },
-        {
-          "@id": "_:autos362"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_ManufacturingOperation"
-      }
-    },
-    {
-      "@id": "_:autos360",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos359"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos362",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos361"
-      },
-      "sh:class": {
-        "@id": "cas-proc:ManufacturingOperation"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_PhysicalComponent_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos364"
-        },
-        {
-          "@id": "_:autos366"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_PhysicalComponent"
-      }
-    },
-    {
-      "@id": "_:autos364",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos363"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos366",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos365"
-      },
-      "sh:class": {
-        "@id": "cas-op:PhysicalComponent"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Variant_includes_LubricatedArea_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos368"
-        },
-        {
-          "@id": "_:autos370"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Variant_includes_LubricatedArea"
-      }
-    },
-    {
-      "@id": "_:autos368",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos367"
-      },
-      "sh:class": {
-        "@id": "Variant"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos370",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos369"
-      },
-      "sh:class": {
-        "@id": "cas-mech:LubricatedArea"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Reference_partOf_Reference_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos373"
-        },
-        {
-          "@id": "_:autos375"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Reference_partOf_Reference"
-      }
-    },
-    {
-      "@id": "_:autos373",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos372"
-      },
-      "sh:class": {
-        "@id": "Reference"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos375",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos374"
-      },
-      "sh:class": {
-        "@id": "Reference"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Reference_specializes_Reference_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos377"
-        },
-        {
-          "@id": "_:autos379"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Reference_specializes_Reference"
-      }
-    },
-    {
-      "@id": "_:autos377",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos376"
-      },
-      "sh:class": {
-        "@id": "Reference"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos379",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos378"
-      },
-      "sh:class": {
-        "@id": "Reference"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_partOf_Change_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos381"
-        },
-        {
-          "@id": "_:autos383"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_partOf_Change"
-      }
-    },
-    {
-      "@id": "_:autos381",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos380"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos383",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos382"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_createdBy_Person_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos385"
-        },
-        {
-          "@id": "_:autos387"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_createdBy_Person"
-      }
-    },
-    {
-      "@id": "_:autos385",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos384"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos387",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos386"
-      },
-      "sh:class": {
-        "@id": "cas-org:Person"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_ownedBy_Role_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos389"
-        },
-        {
-          "@id": "_:autos391"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_ownedBy_Role"
-      }
-    },
-    {
-      "@id": "_:autos389",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos388"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos391",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos390"
-      },
-      "sh:class": {
-        "@id": "cas-org:Role"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_UseCase_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos393"
-        },
-        {
-          "@id": "_:autos395"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_UseCase"
-      }
-    },
-    {
-      "@id": "_:autos393",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos392"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos395",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos394"
-      },
-      "sh:class": {
-        "@id": "cas-arch:UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_Requirement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos397"
-        },
-        {
-          "@id": "_:autos399"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_Requirement"
-      }
-    },
-    {
-      "@id": "_:autos397",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos396"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos399",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos398"
-      },
-      "sh:class": {
-        "@id": "cas-arch:Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_Function_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos401"
-        },
-        {
-          "@id": "_:autos403"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_Function"
-      }
-    },
-    {
-      "@id": "_:autos401",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos400"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos403",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos402"
-      },
-      "sh:class": {
-        "@id": "cas-arch:Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_Deviation_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos405"
-        },
-        {
-          "@id": "_:autos407"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_Deviation"
-      }
-    },
-    {
-      "@id": "_:autos405",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos404"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos407",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos406"
-      },
-      "sh:class": {
-        "@id": "cas-sys:Deviation"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_SystemComponent_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos409"
-        },
-        {
-          "@id": "_:autos411"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_SystemComponent"
-      }
-    },
-    {
-      "@id": "_:autos409",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos408"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos411",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos410"
-      },
-      "sh:class": {
-        "@id": "cas-sys:SystemComponent"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_ComponentConnection_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos413"
-        },
-        {
-          "@id": "_:autos415"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_ComponentConnection"
-      }
-    },
-    {
-      "@id": "_:autos413",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos412"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos415",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos414"
-      },
-      "sh:class": {
-        "@id": "cas-sys:ComponentConnection"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_Body_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos417"
-        },
-        {
-          "@id": "_:autos419"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_Body"
-      }
-    },
-    {
-      "@id": "_:autos417",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos416"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos419",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos418"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Body"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_Material_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos421"
-        },
-        {
-          "@id": "_:autos423"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_Material"
-      }
-    },
-    {
-      "@id": "_:autos421",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos420"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos423",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos422"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Material"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_ModelView_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos425"
-        },
-        {
-          "@id": "_:autos427"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_ModelView"
-      }
-    },
-    {
-      "@id": "_:autos425",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos424"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos427",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos426"
-      },
-      "sh:class": {
-        "@id": "cas-mech:ModelView"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_ModelAnnotation_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos429"
-        },
-        {
-          "@id": "_:autos431"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_ModelAnnotation"
-      }
-    },
-    {
-      "@id": "_:autos429",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos428"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos431",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos430"
-      },
-      "sh:class": {
-        "@id": "cas-mech:ModelAnnotation"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_Hole_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos433"
-        },
-        {
-          "@id": "_:autos435"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_Hole"
-      }
-    },
-    {
-      "@id": "_:autos433",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos432"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos435",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos434"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Hole"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_Gearing_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos437"
-        },
-        {
-          "@id": "_:autos439"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_Gearing"
-      }
-    },
-    {
-      "@id": "_:autos437",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos436"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos439",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos438"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Gearing"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_KinematicJoint_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos441"
-        },
-        {
-          "@id": "_:autos443"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_KinematicJoint"
-      }
-    },
-    {
-      "@id": "_:autos441",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos440"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos443",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos442"
-      },
-      "sh:class": {
-        "@id": "cas-mech:KinematicJoint"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_JoiningElement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos445"
-        },
-        {
-          "@id": "_:autos447"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_JoiningElement"
-      }
-    },
-    {
-      "@id": "_:autos445",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos444"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos447",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos446"
-      },
-      "sh:class": {
-        "@id": "cas-mech:JoiningElement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_PaintedCoatedArea_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos449"
-        },
-        {
-          "@id": "_:autos451"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_PaintedCoatedArea"
-      }
-    },
-    {
-      "@id": "_:autos449",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos448"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos451",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos450"
-      },
-      "sh:class": {
-        "@id": "cas-mech:PaintedCoatedArea"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_MarkingLabeling_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos453"
-        },
-        {
-          "@id": "_:autos455"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_MarkingLabeling"
-      }
-    },
-    {
-      "@id": "_:autos453",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos452"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos455",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos454"
-      },
-      "sh:class": {
-        "@id": "cas-mech:MarkingLabeling"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_HeatTreatedArea_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos457"
-        },
-        {
-          "@id": "_:autos459"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_HeatTreatedArea"
-      }
-    },
-    {
-      "@id": "_:autos457",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos456"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos459",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos458"
-      },
-      "sh:class": {
-        "@id": "cas-mech:HeatTreatedArea"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_Cleanliness_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos461"
-        },
-        {
-          "@id": "_:autos463"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_Cleanliness"
-      }
-    },
-    {
-      "@id": "_:autos461",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos460"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos463",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos462"
-      },
-      "sh:class": {
-        "@id": "cas-mech:Cleanliness"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_BendingSpecification_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos465"
-        },
-        {
-          "@id": "_:autos467"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_BendingSpecification"
-      }
-    },
-    {
-      "@id": "_:autos465",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos464"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos467",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos466"
-      },
-      "sh:class": {
-        "@id": "cas-mech:BendingSpecification"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_ManufacturingOperation_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos469"
-        },
-        {
-          "@id": "_:autos471"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_ManufacturingOperation"
-      }
-    },
-    {
-      "@id": "_:autos469",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos468"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos471",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos470"
-      },
-      "sh:class": {
-        "@id": "cas-proc:ManufacturingOperation"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_PhysicalComponent_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos473"
-        },
-        {
-          "@id": "_:autos475"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_PhysicalComponent"
-      }
-    },
-    {
-      "@id": "_:autos473",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos472"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos475",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos474"
-      },
-      "sh:class": {
-        "@id": "cas-op:PhysicalComponent"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Change_affects_LubricatedArea_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos477"
-        },
-        {
-          "@id": "_:autos479"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Change_affects_LubricatedArea"
-      }
-    },
-    {
-      "@id": "_:autos477",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos476"
-      },
-      "sh:class": {
-        "@id": "Change"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos479",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos478"
-      },
-      "sh:class": {
-        "@id": "cas-mech:LubricatedArea"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    }
-  ]
-}
+[
+	{
+		"@id" : "_:blank151",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-proc:ManufacturingOperation" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"cas-proc" : "https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank152",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-proc:ManufacturingOperation" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"cas-proc" : "https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank153",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-proc:ManufacturingOperation" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"cas-proc" : "https://www.omg.org/spec/CASCaRA/ontology/ManufacturingSupplyChain/ManufacturingProcess/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank154",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-op:PhysicalComponent" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"cas-op" : "https://www.omg.org/spec/CASCaRA/ontology/Operation/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank155",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-op:PhysicalComponent" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"cas-op" : "https://www.omg.org/spec/CASCaRA/ontology/Operation/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank156",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-op:PhysicalComponent" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"cas-op" : "https://www.omg.org/spec/CASCaRA/ontology/Operation/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank157",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-org:Person" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-org" : "https://www.omg.org/spec/CASCaRA/ontology/Organization/"
+		}
+	},
+	{
+		"@id" : "_:blank158",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-org:Role" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-org" : "https://www.omg.org/spec/CASCaRA/ontology/Organization/"
+		}
+	},
+	{
+		"@id" : "_:blank159",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:BendingSpecification" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank160",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:BendingSpecification" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank161",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:BendingSpecification" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank162",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Body" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank163",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Body" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank164",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Body" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank165",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Cleanliness" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank166",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Cleanliness" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank167",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Cleanliness" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank168",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Gearing" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank169",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Gearing" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank170",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Gearing" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank171",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:HeatTreatedArea" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank172",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:HeatTreatedArea" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank173",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:HeatTreatedArea" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank174",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Hole" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank175",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Hole" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank176",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Hole" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank177",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:JoiningElement" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank178",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:JoiningElement" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank179",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:JoiningElement" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank180",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:KinematicJoint" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank181",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:KinematicJoint" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank182",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:KinematicJoint" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank183",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:LubricatedArea" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank184",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:LubricatedArea" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank185",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:LubricatedArea" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank186",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:MarkingLabeling" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank187",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:MarkingLabeling" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank188",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:MarkingLabeling" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank189",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Material" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank190",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Material" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank191",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:Material" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank192",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:ModelAnnotation" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank193",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:ModelAnnotation" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank194",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:ModelAnnotation" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank195",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:ModelView" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank196",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:ModelView" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank197",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:ModelView" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank198",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:PaintedCoatedArea" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank199",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:PaintedCoatedArea" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank200",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-mech:PaintedCoatedArea" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-mech" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/MechanicalDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank201",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-sys:ComponentConnection" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-sys" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank202",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-sys:ComponentConnection" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-sys" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank203",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-sys:ComponentConnection" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-sys" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank204",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-sys:Deviation" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-sys" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank205",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-sys:Deviation" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-sys" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank206",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-sys:Deviation" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-sys" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank207",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-sys:SystemComponent" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-sys" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank208",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-sys:SystemComponent" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-sys" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank209",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-sys:SystemComponent" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-sys" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank210",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-arch:Function" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-arch" : "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/"
+		}
+	},
+	{
+		"@id" : "_:blank211",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-arch:Function" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-arch" : "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/"
+		}
+	},
+	{
+		"@id" : "_:blank212",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-arch:Function" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-arch" : "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/"
+		}
+	},
+	{
+		"@id" : "_:blank213",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-arch:Requirement" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-arch" : "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/"
+		}
+	},
+	{
+		"@id" : "_:blank214",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-arch:Requirement" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-arch" : "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/"
+		}
+	},
+	{
+		"@id" : "_:blank215",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-arch:Requirement" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-arch" : "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/"
+		}
+	},
+	{
+		"@id" : "_:blank216",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-arch:UseCase" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-arch" : "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/"
+		}
+	},
+	{
+		"@id" : "_:blank217",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-arch:UseCase" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-arch" : "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/"
+		}
+	},
+	{
+		"@id" : "_:blank218",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-arch:UseCase" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-arch" : "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/"
+		}
+	},
+	{
+		"@id" : "_:blank219",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank220",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank221",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank222",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank223",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank224",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank225",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank226",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank227",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank228",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank229",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank230",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank231",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank232",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank233",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank234",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank235",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank236",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank237",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank238",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank239",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank240",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank241",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank242",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank243",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank244",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank245",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank246",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank247",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank248",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank249",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank250",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank251",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank252",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank253",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank254",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank255",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank256",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank257",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank258",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank259",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank260",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank261",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank262",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank263",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank264",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank265",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank266",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank267",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank268",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank269",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank270",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank271",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank272",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank273",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank274",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank275",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank276",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank277",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank278",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank279",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank280",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank281",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank282",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank283",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank284",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank285",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank286",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank287",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank288",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank289",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank290",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank291",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank292",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank293",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank294",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank295",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank296",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank297",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank298",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank299",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank300",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	}
+]

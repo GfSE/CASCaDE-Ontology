@@ -100,7 +100,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-12-03T23:51:08.08Z" ;
+	dcterms:created "2026-12-05T16:31:08.08Z" ;
 	dcterms:license """Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT""" ;
 	dcterms:title "CASCaRA Domain Ontology" ;
@@ -203,7 +203,7 @@ cas-mech:AngularDimension
 		"Winkelgrößenmaß"@de
 		;
 	dcterms:modified "2026-08-13T14:13:35.35Z"^^xsd:dateTime ;
-	rdfs:Source
+	dcterms:source
 		cas-ref:DIN-EN-ISO-14405-1 ,
 		cas-ref:DIN-EN-ISO-14405-2 ,
 		cas-ref:DIN-EN-ISO-14405-3
@@ -234,7 +234,7 @@ cas-mech:BendingSpecification
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
@@ -303,18 +303,18 @@ cas-mech:Body
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -429,11 +429,23 @@ cas-mech:Cleanliness
 			a owl:Restriction ;
 			owl:onProperty cas-mech:particleDensity ;
 			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:integer ;
+			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/identifier> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
@@ -445,19 +457,7 @@ cas-mech:Cleanliness
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -467,7 +467,7 @@ cas-mech:Cleanliness
 		"Sauberkeit"@de
 		;
 	dcterms:modified "2026-08-16T18:38:13.13Z"^^xsd:dateTime ;
-	rdfs:Source cas-ref:ISO-16232 ;
+	dcterms:source cas-ref:ISO-16232 ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"Technical cleanliness of a set of faces"@en ,
@@ -627,13 +627,13 @@ cas-mech:Edge
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
 		;
@@ -690,13 +690,13 @@ cas-mech:Face
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
 		;
@@ -705,7 +705,7 @@ cas-mech:Face
 		"Teilfläche"@de
 		;
 	dcterms:modified "2026-07-23T07:59:45.45Z"^^xsd:dateTime ;
-	rdfs:Source cas-ref:ISO-7499 ;
+	dcterms:source cas-ref:ISO-7499 ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"Face on the geometric representation of the component"@en ,
@@ -760,18 +760,18 @@ cas-mech:Gearing
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -781,7 +781,7 @@ cas-mech:Gearing
 		"Verzahnung"@de
 		;
 	dcterms:modified "2026-08-16T18:38:33.33Z"^^xsd:dateTime ;
-	rdfs:Source cas-ref:DIN-ISO-15786 ;
+	dcterms:source cas-ref:DIN-ISO-15786 ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"Gearing specification"@en ,
@@ -953,25 +953,25 @@ cas-mech:GeometricInterference
 		] ,
 		[
 			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -1060,7 +1060,7 @@ cas-mech:GeometricTolerance
 		"Geometrische Toleranz"@de
 		;
 	dcterms:modified "2025-09-28T14:15:44.44Z"^^xsd:dateTime ;
-	rdfs:Source cas-ref:DIN-EN-ISO-1101 ;
+	dcterms:source cas-ref:DIN-EN-ISO-1101 ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"Represents a geometric tolerance, such as form, position, orientation, or runout"@en ,
@@ -1108,6 +1108,18 @@ cas-mech:HeatTreatedArea
 		] ,
 		[
 			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
 			owl:onProperty cas-mech:hardness ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
@@ -1120,19 +1132,7 @@ cas-mech:HeatTreatedArea
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -1142,7 +1142,7 @@ cas-mech:HeatTreatedArea
 		"Wärmebehandelter Bereich"@de
 		;
 	dcterms:modified "2026-08-16T18:38:22.22Z"^^xsd:dateTime ;
-	rdfs:Source cas-ref:DIN-EN-ISO-4885 ;
+	dcterms:source cas-ref:DIN-EN-ISO-4885 ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"Area where a heat treatment must be applied"@en ,
@@ -1389,18 +1389,18 @@ cas-mech:Hole
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -1410,7 +1410,7 @@ cas-mech:Hole
 		"Hole"@en
 		;
 	dcterms:modified "2026-08-16T18:38:35.35Z"^^xsd:dateTime ;
-	rdfs:Source cas-ref:DIN-ISO-15786 ;
+	dcterms:source cas-ref:DIN-ISO-15786 ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"A cylindrical or conical hole in a part, typically used as a mechanical interface to other mechanical components."@en ,
@@ -2143,13 +2143,13 @@ cas-mech:KinematicMotion
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
@@ -2240,25 +2240,25 @@ cas-mech:KinematicSensor
 		] ,
 		[
 			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -2387,7 +2387,7 @@ cas-mech:LinearDimension
 		"Lineares Größenmaß"@de
 		;
 	dcterms:modified "2026-08-13T14:00:25.25Z"^^xsd:dateTime ;
-	rdfs:Source
+	dcterms:source
 		cas-ref:DIN-EN-ISO-14405-1 ,
 		cas-ref:DIN-EN-ISO-14405-2 ,
 		cas-ref:DIN-EN-ISO-14405-3
@@ -2411,25 +2411,25 @@ cas-mech:LubricatedArea
 		] ,
 		[
 			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -2610,25 +2610,25 @@ cas-mech:MarkingLabeling
 		] ,
 		[
 			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -2839,6 +2839,18 @@ cas-mech:Material
 		] ,
 		[
 			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
 			owl:onProperty cas-mech:flammability ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
@@ -2851,19 +2863,7 @@ cas-mech:Material
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -2873,7 +2873,7 @@ cas-mech:Material
 		"Werkstoff"@de
 		;
 	dcterms:modified "2026-04-12T08:51:55.55Z"^^xsd:dateTime ;
-	rdfs:Source
+	dcterms:source
 		cas-ref:VDA-231-106 ,
 		cas-ref:VDA-231-200
 		;
@@ -3059,6 +3059,18 @@ cas-mech:ModelAnnotation
 		] ,
 		[
 			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
 			owl:onProperty cas-mech:classification ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
@@ -3071,12 +3083,6 @@ cas-mech:ModelAnnotation
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/parent> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
@@ -3084,12 +3090,6 @@ cas-mech:ModelAnnotation
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -3354,25 +3354,25 @@ cas-mech:ModelView
 		] ,
 		[
 			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -3435,25 +3435,25 @@ cas-mech:PaintedCoatedArea
 		] ,
 		[
 			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/description> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -3691,18 +3691,18 @@ cas-mech:Substance
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -3727,7 +3727,7 @@ cas-mech:SurfaceTexture
 		"Surface Texture"@en
 		;
 	dcterms:modified "2025-09-28T14:15:57.57Z"^^xsd:dateTime ;
-	rdfs:Source
+	dcterms:source
 		cas-ref:DIN-EN-ISO-21920-1 ,
 		cas-ref:DIN-EN-ISO-21920-2 ,
 		cas-ref:DIN-EN-ISO-21920-3
@@ -3769,25 +3769,25 @@ cas-mech:Thread
 		] ,
 		[
 			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
+			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
+			owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+			owl:onDataRange xsd:string ;
+		] ,
+		[
+			a owl:Restriction ;
 			owl:onProperty cas-mech:handedness ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		] ,
 		[
 			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/number> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
 			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/title> ;
-			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
-			owl:onDataRange xsd:string ;
-		] ,
-		[
-			a owl:Restriction ;
-			owl:onProperty <https://www.omg.org/spec/CASCaRA/ontology/type> ;
 			owl:maxQualifiedCardinality "2147483647"^^xsd:nonNegativeInteger ;
 			owl:onDataRange xsd:string ;
 		]
@@ -3797,7 +3797,7 @@ cas-mech:Thread
 		"Thread"@en
 		;
 	dcterms:modified "2026-08-16T18:38:34.34Z"^^xsd:dateTime ;
-	rdfs:Source cas-ref:DIN-ISO-15786 ;
+	dcterms:source cas-ref:DIN-ISO-15786 ;
 	rdfs:isDefinedBy <https://www.omg.org/spec/CASCaRA/ontology/> ;
 	skos:definition
 		"A threaded hole or shaft on a part, typically used as a mechanical interface to other mechanical components."@en ,
@@ -4136,7 +4136,7 @@ cas-mech:particleDensity
 		"Partikeldichte"@de
 		;
 	dcterms:modified "2026-03-30T09:19:41.41Z"^^xsd:dateTime ;
-	rdfs:range xsd:integer ;
+	rdfs:range xsd:string ;
 	skos:definition
 		"Anzahl von Partikeln pro Fläche"@de ,
 		"Density of particles per area"@en

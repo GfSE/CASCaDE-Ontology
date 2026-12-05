@@ -1,2086 +1,2717 @@
-{
-  "@context": {
-    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
-    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
-    "xsd": "http://www.w3.org/2001/XMLSchema#",
-    "owl": "http://www.w3.org/2002/07/owl#",
-    "cas": "https://www.omg.org/spec/CASCaRA/metamodel/",
-    "dc": "http://purl.org/dc/elements/1.1/",
-    "dcterms": "http://purl.org/dc/terms/",
-    "skos": "http://www.w3.org/2004/02/skos/core#",
-    "cmns-doc": "https://www.omg.org/spec/Commons/Documents/",
-    "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
-    "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
-    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/"
-  },
-  "@graph": [
-    {
-      "@id": "cas-ref:",
-      "@type": "owl:Ontology",
-      "owl:imports": [
-        {
-          "@id": "cas:"
-        },
-        {
-          "@id": "cmns-av:"
-        },
-        {
-          "@id": "cmns-id:"
-        },
-        {
-          "@id": "cmns-dsg:"
-        },
-        {
-          "@id": "cmns-col:"
-        },
-        {
-          "@id": "cmns-cls:"
-        },
-        {
-          "@id": "cmns-loc:"
-        }
-      ],
-      "rdfs:label": {
-        "@value": "Resources Ontology"
-      },
-      "dc:title": {
-        "@value": "CASCaRA Resources Ontology"
-      },
-      "dcterms:abstract": {
-        "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
-      },
-      "dc:created": {
-        "@value": "2026-12-04T01:46:26.26Z"
-      },
-      "owl:versionIRI": {
-        "@id": "cas-ref:20261201"
-      },
-      "owl:versionInfo": {
-        "@value": "20261201"
-      },
-      "cmns-av:copyright": [
-        {
-          "@value": "Copyright (c) 2024-2026 :em engineering methods AG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 88solutions"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Aerospace Corp."
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Airbus Operations GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 ATLAS Elektronik"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 The Boeing Company"
-        },
-        {
-          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 enso managers GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 INCOSE"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 INOMIC Solutions GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Intuitive Technology Partners, Inc."
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Manfred Harms Consulting"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 ModelAlchemy Consulting"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
-        },
-        {
-          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 oose eG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2025 PDES, Inc."
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 PROSTEP AG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 prostep ivip Association"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 PSG Prime Solutions Group"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Collins Aerospace"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Thematix Partners, LLC"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 TU Hamburg-Harburg"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Product and Systems Engineering Group"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 UC3 Madrid"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 :em engineering methods AG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2020 Airbus Operations GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 Anark Corporation Inc."
-        },
-        {
-          "@value": "Copyright (c) 2026-2026 Aumovio SE"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 AVL List"
-        },
-        {
-          "@value": "Copyright (c) 2022-2026 The Boeing Company"
-        },
-        {
-          "@value": "Copyright (c) 2022-2026 Robert Bosch GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2019-2022 CONWEAVER GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 ELYSIUM Inc."
-        },
-        {
-          "@value": "Copyright (c) 2019-2021 Fraunhofer IESE"
-        },
-        {
-          "@value": "Copyright (c) 2026-2026 Infineon Technologies AG"
-        },
-        {
-          "@value": "Copyright (c) 2025-2026 INOMIC Solutions GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency"
-        },
-        {
-          "@value": "Copyright (c) 2021-2024 John Deere GmbH & Co KG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 Mercedes-Benz AG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 MTU Aero Engines AG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 PROSTEP AG"
-        },
-        {
-          "@value": "Copyright (c) 2025-2026 Collins Aerospace"
-        },
-        {
-          "@value": "Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Copyright (c) 2025-2026 Sodius Willert"
-        },
-        {
-          "@value": "Copyright (c) 2019-2020 SSC Services GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2026-2026 T-Systems International GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2022-2026 Volkswagen AG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 ZF Friedrichshafen"
-        }
-      ],
-      "dcterms:license": {
-        "@value": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.\nhttps://opensource.org/licenses/MIT"
-      },
-      "dcterms:contributor": [
-        {
-          "@value": "Alvarez Rodriguez, José Maria, UC3 Madrid"
-        },
-        {
-          "@value": "Arslan, Serkan, INOMIC Solutions GmbH"
-        },
-        {
-          "@value": "Balandi, Oguzhan, T-Systems International GmbH"
-        },
-        {
-          "@value": "Baleani, Massimo, RTX Technologies, Collins Aerospace"
-        },
-        {
-          "@value": "Bassam, Hamza, oose eG"
-        },
-        {
-          "@value": "Beavin, William, The Boeing Company"
-        },
-        {
-          "@value": "Bielert, René, Dr.-Ing. h.c. F. Porsche AG"
-        },
-        {
-          "@value": "Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE"
-        },
-        {
-          "@value": "Bosse, Rolf, Mercedes-Benz AG"
-        },
-        {
-          "@value": "Burkhart, Roger, Thematix Partners, LLC"
-        },
-        {
-          "@value": "Delpeuch, Ghislain, SSC Services GmbH"
-        },
-        {
-          "@value": "Dörr, Sebastian, CONWEAVER GmbH"
-        },
-        {
-          "@value": "Engelhardt, Joachim, Sodius Willert"
-        },
-        {
-          "@value": "Esquerra, Fredwilliam, The Boeing Company"
-        },
-        {
-          "@value": "Giese, Sarah, PROSTEP Group, PROSTEP AG"
-        },
-        {
-          "@value": "Gliniorz, Stefan, Robert Bosch GmbH"
-        },
-        {
-          "@value": "Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems"
-        },
-        {
-          "@value": "Grünwald, Dr. Christian, Volkswagen AG"
-        },
-        {
-          "@value": "Haarer, Alexander, TKMS Group, ATLAS Elektronik"
-        },
-        {
-          "@value": "Hahn, Hank, The Boeing Company"
-        },
-        {
-          "@value": "Hall, Kyle, Airbus Operations GmbH"
-        },
-        {
-          "@value": "Harms, Manfred, Manfred Harms Consulting"
-        },
-        {
-          "@value": "Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency"
-        },
-        {
-          "@value": "Kaufmann, Uwe, ModelAlchemy Consulting"
-        },
-        {
-          "@value": "Kendall, Elisa, Thematix Partners, LLC"
-        },
-        {
-          "@value": "Kiehlmann, Karsten, Aumovio SE"
-        },
-        {
-          "@value": "Kirsch, Michael, :em engineering methods AG"
-        },
-        {
-          "@value": "Kirsch, Michael, PROSTEP Group, PROSTEP AG"
-        },
-        {
-          "@value": "Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen"
-        },
-        {
-          "@value": "Kleiner, Dr.-Ing. Sven, :em engineering methods AG"
-        },
-        {
-          "@value": "Klöppner, Robert, MTU Aero Engines AG"
-        },
-        {
-          "@value": "Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering"
-        },
-        {
-          "@value": "Koethe, Manfred, 88solutions"
-        },
-        {
-          "@value": "Krems, Daniel, AVL List"
-        },
-        {
-          "@value": "Lehnen, Johannes, :em engineering methods AG"
-        },
-        {
-          "@value": "Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group"
-        },
-        {
-          "@value": "Martin, James, Anark Corporation Inc."
-        },
-        {
-          "@value": "Marvin, Joe, PSG Prime Solutions Group"
-        },
-        {
-          "@value": "Mendo, Juan Carlos, The Boeing Company"
-        },
-        {
-          "@value": "Meyer, Nico, Volkswagen AG"
-        },
-        {
-          "@value": "Mogo Nem, Dr. Fabrice, :em engineering methods AG"
-        },
-        {
-          "@value": "Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Moreland, Clarence Moe, Modern Technology Solutions, Inc."
-        },
-        {
-          "@value": "Mueller, Andreas, Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Nielsen, Johan, ELYSIUM Inc."
-        },
-        {
-          "@value": "Noguchi, Ryan, Aerospace Corp."
-        },
-        {
-          "@value": "Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE"
-        },
-        {
-          "@value": "Rieger, Dr. Viola, Infineon Technologies AG"
-        },
-        {
-          "@value": "Rivett, Pete, Intuitive Technology Partners, Inc."
-        },
-        {
-          "@value": "Sauvage, Michel, Airbus Operations GmbH"
-        },
-        {
-          "@value": "Schmied, Torsten, PROSTEP Group, PROSTEP AG"
-        },
-        {
-          "@value": "Schopper, Dominik, Mercedes-Benz AG"
-        },
-        {
-          "@value": "Spreier, Phil, ELYSIUM Inc."
-        },
-        {
-          "@value": "Stoib, Martin, Kromberg & Schubert Automotive GmbH & Co. KG"
-        },
-        {
-          "@value": "Stürken, Dr. Momme, Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Tazir, Nora, prostep ivip Association"
-        },
-        {
-          "@value": "Tonelli, Cecilia, RTX Technologies, Collins Aerospace"
-        },
-        {
-          "@value": "von Dungern, Dr. Oskar, enso managers GmbH"
-        },
-        {
-          "@value": "von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
-        },
-        {
-          "@value": "Weilkiens, Tim, oose eG"
-        },
-        {
-          "@value": "Weimer, Henrik, Airbus Operations GmbH"
-        },
-        {
-          "@value": "Williams, Mark, INCOSE"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:IPC-2581",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Digital Product Model Exchange"
-      },
-      "dcterms:source": {
-        "@id": "http://www.ipc2581.com/"
-      }
-    },
-    {
-      "@id": "cas-ref:Interfaces",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Interfaces"
-      }
-    },
-    {
-      "@id": "cas-ref:Assembly",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Assembly"
-      }
-    },
-    {
-      "@id": "cas-ref:IPC",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Association Connecting Electronics Industries"
-      },
-      "dcterms:source": {
-        "@id": "https://www.ipc.org/"
-      }
-    },
-    {
-      "@id": "cas-ref:MechML",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Mechanics Modeling Language"
-      },
-      "owl:versionInfo": {
-        "@value": "1"
-      },
-      "dcterms:source": {
-        "@id": "http://fasform.de/content/?ddownload=1431"
-      }
-    },
-    {
-      "@id": "cas-ref:FAS4M",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Functional Architectures of Systems for Mechanical Engineers"
-      },
-      "dcterms:source": {
-        "@id": "http://fasform.de/content/"
-      }
-    },
-    {
-      "@id": "cas-ref:Forschungsprojekte",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Forschungsprojekte"
-      }
-    },
-    {
-      "@id": "cas-ref:SysML",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Systems Modeling Language"
-      },
-      "dcterms:source": {
-        "@id": "http://www.omgsysml.org/index.htm"
-      }
-    },
-    {
-      "@id": "cas-ref:Manufacturing",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Manufacturing"
-      },
-      "dcterms:source": {
-        "@id": "https://www.omg.org/industries/manufacturing.htm"
-      }
-    },
-    {
-      "@id": "cas-ref:OMG",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Object Management Group"
-      },
-      "dcterms:source": {
-        "@id": "https://www.omg.org/"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-IEC-19514",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Object management group systems modeling language (OMG SysML)"
-      },
-      "dcterms:source": {
-        "@id": "https://www.iso.org/standard/65231.html"
-      }
-    },
-    {
-      "@id": "cas-ref:Information-technology",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Informationstechnik"
-        },
-        {
-          "@language": "de",
-          "@value": "Information technology"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:DIN-EN-ISO-Normen",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "DIN/EN/ISO Standards"
-        },
-        {
-          "@language": "de",
-          "@value": "DIN-/EN-/ISO-Normen"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:SpecIF-Vocabulary-v1-1",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "SpecIF Vocabulary v1.1"
-      },
-      "dcterms:source": {
-        "@id": "https://github.com/GfSE/SpecIF/blob/master/documentation/04_SpecIF_Domain_Classes_Github.md"
-      }
-    },
-    {
-      "@id": "cas-ref:SpecIF",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Specification Integration Facility"
-      },
-      "dcterms:source": [
-        {
-          "@id": "https://github.com/GfSE/SpecIF"
-        },
-        {
-          "@id": "https://specif.de/en/"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:GfSE",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Gesellschaft für Systems Engineering e. V."
-      }
-    },
-    {
-      "@id": "cas-ref:sonstige-Industriestandards",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "sonstige Industriestandards"
-      }
-    },
-    {
-      "@id": "cas-ref:VDA-4951",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Datenfernübertragung von CAD/CAM Daten"
-        },
-        {
-          "@language": "de",
-          "@value": "The non-binding VDA Recommendation 4951 describes agreements regarding procedures, formats and contents of files, which standardize the exchange of CAD/CAM data and the associated administrative information and thus make it reliable and secure.  Due to the large number of topics in the field of CAD/CAM data exchange, the recommendation is divided into individual sub-documents, each of which is dedicated to one topic, but some of which also refer to or build on each other.  The numbering of the sub-documents does not indicate any context or a priority, it is simply historical."
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:VDA",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Verband der deutschen Automobilindustrie"
-      }
-    },
-    {
-      "@id": "cas-ref:VDA-4968",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Vehicle Electric Container (VEC)"
-      },
-      "owl:versionInfo": {
-        "@value": "VDA-Empfehlungen, 01. Juli 2014"
-      },
-      "dcterms:source": {
-        "@id": "https://www.vda.de/de/services/Publikationen/vehicle-electric-container-vec.html"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-10303-28",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Teil 28: Implementierungsmethoden: XML Darsellungen von EXPRESS Schemata und Daten unter Verwendung von XML Schemata"
-        },
-        {
-          "@language": "de",
-          "@value": "Part 28: Implementation methods: XML representations of EXPRESS schemas and data, using XML schemas"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2007-10"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-10303-28/103737461"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-10303",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Produktdatendarstellung und -austausch"
-        },
-        {
-          "@language": "de",
-          "@value": "Product data representation and exchange"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:Industrial-automation-systems-and-integration",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Industrielle Automatisierungssysteme und Integration"
-        },
-        {
-          "@language": "de",
-          "@value": "Industrial automation systems and integration"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:Standardization,-Technical-principles,-Metrology",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Normung, Kommunikation, Dokumentation"
-        },
-        {
-          "@language": "de",
-          "@value": "Standardization, Technical principles, Metrology"
-        },
-        {
-          "@language": "en",
-          "@value": "Standardization, Technical principles, Metrology"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:Fachgebiete",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Key Industry Sectors"
-        },
-        {
-          "@language": "de",
-          "@value": "Fachgebiete"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:Recommended-Practices-for-STEP-AP242-Business-Object-Model-XML-Product-&-Assembly-Structure",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Recommended Practices for STEP AP242 Business Object Model XML Product & Assembly Structure"
-      },
-      "owl:versionInfo": {
-        "@value": "Release 1.1, May 20, 2016"
-      },
-      "dcterms:source": {
-        "@id": "https://www.cax-if.org/documents/rec_prac_ap242xml_assy_struct_v1.10.pdf"
-      }
-    },
-    {
-      "@id": "cas-ref:AP242-MIM-Part-21",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "AP242 MIM Part 21"
-      }
-    },
-    {
-      "@id": "cas-ref:CAx-IF-Implementor-Forum",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "CAx-IF Implementor Forum"
-      },
-      "dcterms:source": {
-        "@id": "https://www.mbx-if.org/home/"
-      }
-    },
-    {
-      "@id": "cas-ref:3D-Measurement-Data-Management-with-I++-DMS",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "3D Measurement Data Management with I++ DMS"
-      },
-      "dcterms:source": {
-        "@id": "https://www.prostep.org/fileadmin/downloads/PSI_17_VDA_Recom_3DMDM_06_020_03.pdf"
-      }
-    },
-    {
-      "@id": "cas-ref:QIF",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Quality Information Framework "
-      },
-      "dcterms:source": {
-        "@id": "https://qifstandards.org/"
-      }
-    },
-    {
-      "@id": "cas-ref:DMSC",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Digital Metrology Standards Consortium"
-      }
-    },
-    {
-      "@id": "cas-ref:ASME",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "The American Society of Mechanical Engineers"
-      }
-    },
-    {
-      "@id": "cas-ref:QIFDocument",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "QIFDocument"
-      }
-    },
-    {
-      "@id": "cas-ref:VDI-2519-Sheet-1",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Procedures for the compilation of tender and performance specifications"
-        },
-        {
-          "@language": "de",
-          "@value": "Vorgehensweise bei der Erstellung von Lasten-/Pflichtenheften"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2001-12"
-      },
-      "dcterms:source": {
-        "@id": "https://www.vdi.de/richtlinien/details/vdi-2519-blatt-1-vorgehensweise-bei-der-erstellung-von-lasten-pflichtenheften"
-      }
-    },
-    {
-      "@id": "cas-ref:VDI",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Verein Deutscher Ingenieure"
-      },
-      "dcterms:source": {
-        "@id": "https://www.vdi.de/"
-      }
-    },
-    {
-      "@id": "cas-ref:CSA-ISO-IEC-IEEE-15288",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "System life cycle processes"
-        },
-        {
-          "@language": "de",
-          "@value": "System life cycle processes (Adopted ISO/IEC/IEEE 15288:2015, first edition, 2015-05-15)"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2016-12-0"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/can-csa-iso-iec-ieee-15288/269743351"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-IEC-20246",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Work product reviews"
-        },
-        {
-          "@language": "de",
-          "@value": "Bewertungen von Arbeitsergebnissen"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2017-02"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-iec-20246/271358565"
-      }
-    },
-    {
-      "@id": "cas-ref:Systems-and-software-engineering",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "System-und Software-Engineering"
-        },
-        {
-          "@language": "de",
-          "@value": "Systems and software engineering"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:FMI",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Functional Mockup Interface"
-      },
-      "dcterms:source": {
-        "@id": "https://fmi-standard.org/"
-      }
-    },
-    {
-      "@id": "cas-ref:The-Modelica-Association",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "The Modelica Association"
-      },
-      "dcterms:source": {
-        "@id": "https://www.modelica.org/"
-      }
-    },
-    {
-      "@id": "cas-ref:VDA-5550",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Funktionsdatenaustausch"
-      },
-      "owl:versionInfo": {
-        "@value": "2018-03"
-      },
-      "dcterms:source": {
-        "@id": "http://www.vda.de/dam/vda/publications/2018/Logistik/VDA_5550_T1_DE_V1_0_2018-03/VDA_5550_Funktionsdatenaustausch_T1_V1_0_2018-03.pdf"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-IEC-IEEE-42010",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Software, systems and enterprise - Architecture description"
-        },
-        {
-          "@language": "de",
-          "@value": "Software, Systeme und Unternehmen - Architekturbeschreibung"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2022-11"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-iec-ieee-42010/361506868"
-      }
-    },
-    {
-      "@id": "cas-ref:ReqIF",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Requirements Interchange Format"
-      },
-      "dcterms:source": {
-        "@id": "https://www.omg.org/reqif/"
-      }
-    },
-    {
-      "@id": "cas-ref:DTC",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Domain Technical Committee"
-      }
-    },
-    {
-      "@id": "cas-ref:ReqIF-Implementation-Guide",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "ReqIF Implementation Guide"
-      },
-      "owl:versionInfo": {
-        "@value": "Version 1.4.3, 17 November 2014"
-      }
-    },
-    {
-      "@id": "cas-ref:prostep-ivip-Association-e-V-",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "prostep ivip Association e. V."
-      },
-      "dcterms:source": {
-        "@id": "https://www.prostep.org/"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-IEC-IEEE-29148",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Requirements Engineering"
-        },
-        {
-          "@language": "de",
-          "@value": "Requirements engineering"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2018-11"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-iec-ieee-29148/299567544"
-      }
-    },
-    {
-      "@id": "cas-ref:Life-cycle-processes",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Lebenszyklus-Prozesse"
-        },
-        {
-          "@language": "de",
-          "@value": "Life cycle processes"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:VDA-231-200",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Material record - Specification of materials and finishes in IT systems"
-        },
-        {
-          "@language": "de",
-          "@value": "Werkstoffdatensatz - Spezifikation von Werkstoffen und Oberflächen in IT-Systemen"
-        }
-      ],
-      "dcterms:source": {
-        "@id": "https://webshop.vda.de/VDA/de/vda-231-200-09-2010"
-      }
-    },
-    {
-      "@id": "cas-ref:VDA-231-106",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Material classification in motor vehicle construction: Structure and nomenclature"
-        },
-        {
-          "@language": "de",
-          "@value": "Werkstoff-Klassifizierung im Kraftfahrzeugbau: Aufbau und Nomenklatur"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "01.10.2021 00:00:00"
-      },
-      "dcterms:source": {
-        "@id": "https://webshop.vda.de/VDA/de/vda-231-106-102021"
-      }
-    },
-    {
-      "@id": "cas-ref:3MF-Format-Specification",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "3MF Format Specification"
-      },
-      "dcterms:source": {
-        "@id": "https://3mf.io/specification/"
-      }
-    },
-    {
-      "@id": "cas-ref:DIN-EN-IEC-62714-1",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Deutsche Fassung EN IEC 62714-1:2018"
-        },
-        {
-          "@language": "de",
-          "@value": "German version EN IEC 62714-1:2018"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2019-02"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/din-en-iec-62714-1/297556170"
-      }
-    },
-    {
-      "@id": "cas-ref:DIN-EN-IEC-62714",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Teil 1: Architektur und allgemeine Festlegungen (IEC 62714-1:2018)"
-        },
-        {
-          "@language": "de",
-          "@value": "Part 1: Architecture and general requirements (IEC 62714-1:2018)"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:Automation-markup-language",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Automation markup language"
-        },
-        {
-          "@language": "de",
-          "@value": "Automation markup language"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:Engineering-data-exchange-format-for-use-in-industrial-automation-systems-engineering",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Datenaustauschformat für Planungsdaten industrieller Automatisierungssysteme"
-        },
-        {
-          "@language": "de",
-          "@value": "Engineering data exchange format for use in industrial automation systems engineering"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:AutomationML-Website",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "AutomationML-Website"
-      },
-      "dcterms:source": {
-        "@id": "https://www.automationml.org/about-automationml/specifications/"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-14306",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "JT file format specification for 3D visualization"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-14739-1",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Teil 1: PRC 10001"
-        },
-        {
-          "@language": "de",
-          "@value": "Part 1: PRC 10001"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2014-12"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-14739-1/228879952"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-14739",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Einsatz von 3D Product Representation Compact (PRC) Formaten"
-        },
-        {
-          "@language": "de",
-          "@value": "3D use of Product Representation Compact (PRC) format"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:Document-management",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Dokumenten-Management"
-        },
-        {
-          "@language": "de",
-          "@value": "Document management"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:PLMXML-Documentation",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "PLMXML Documentation"
-      },
-      "dcterms:source": {
-        "@id": "http://media.plm.automation.siemens.com/open/plm-xml/docs/v7.0.3/documentation/plmxml.htm"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-10303-21",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Teil 21: Implementierungsmethoden: Klartext-Kodierung der Austauschstruktur"
-        },
-        {
-          "@language": "de",
-          "@value": "Part 21: Implementation methods: Clear text encoding of the exchange structure"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2016-03"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-10303-21/251313784"
-      }
-    },
-    {
-      "@id": "cas-ref:IGES",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Initial Graphics Exchange Specification"
-      },
-      "owl:versionInfo": {
-        "@value": "5.3, 1996"
-      },
-      "dcterms:source": {
-        "@id": "https://web.archive.org/web/20120821190122/http://www.uspro.org/documents/IGES5-3_forDownload.pdf"
-      }
-    },
-    {
-      "@id": "cas-ref:U-S-Product-Data-Association",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "U.S. Product Data Association"
-      }
-    },
-    {
-      "@id": "cas-ref:Modelica-Language",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Modelica Language"
-      }
-    },
-    {
-      "@id": "cas-ref:FAT-286",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "xMCF A Standard for Describing Connections and Joints in the Automotive Industry"
-      },
-      "dcterms:source": {
-        "@id": "https://www.vda.de/dam/vda/publications/2016/FAT/FAT-Schriftenreihe_286.pdf"
-      }
-    },
-    {
-      "@id": "cas-ref:FAT",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Forschungsvereinigung Automobiltechnik e. V."
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-7499",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Unique integral feature identification (UIFI)"
-        },
-        {
-          "@language": "de",
-          "@value": "Eindeutige Identifikation integraler Geometrieelemente"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2024-11"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-7499/386871932"
-      }
-    },
-    {
-      "@id": "cas-ref:Technical-product-documentation-(TPD)",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Technische Produktdokumentation (TPD)"
-        },
-        {
-          "@language": "de",
-          "@value": "Technical product documentation (TPD)"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:DIN-ISO-15786",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Simplified representation and dimensioning of holes (ISO 15786:2008)"
-        },
-        {
-          "@language": "de",
-          "@value": "Vereinfachte Darstellung und Bemaßung von Löchern (ISO 15786:2008)"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2014-12"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/din-iso-15786/223068266"
-      }
-    },
-    {
-      "@id": "cas-ref:Technical-drawings",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Technische Zeichnungen"
-        },
-        {
-          "@language": "de",
-          "@value": "Technical drawings"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:Maschinenbau-und-Messtechnik",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Mechanical engineering"
-        },
-        {
-          "@language": "de",
-          "@value": "Maschinenbau und Messtechnik"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:DIN-8580",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Begriffe, Einteilung"
-        },
-        {
-          "@language": "de",
-          "@value": "Terms and definitions, division"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2003-09"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/din-8580/65031153"
-      }
-    },
-    {
-      "@id": "cas-ref:Manufacturing-processes",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Fertigungsverfahren"
-        },
-        {
-          "@language": "de",
-          "@value": "Manufacturing processes"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:DIN-EN-ISO-4885",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Ferrous materials - Heat treatments - Vocabulary"
-        },
-        {
-          "@language": "de",
-          "@value": "Eisenwerkstoffe - Wärmebehandlung - Begriffe"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2018-07"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/en/standard/din-en-iso-4885/289121134"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-16232",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Cleanliness of components and systems"
-        },
-        {
-          "@language": "de",
-          "@value": "Sauberkeit von Komponenten für Fluidsysteme"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2018-12"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-16232/300157067"
-      }
-    },
-    {
-      "@id": "cas-ref:Road-vehicles",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Straßenfahrzeuge"
-        },
-        {
-          "@language": "de",
-          "@value": "Road vehicles"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:ISO-21448",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Safety of the intended functionality"
-        },
-        {
-          "@language": "de",
-          "@value": "Sicherheit der beabsichtigten Funktionalität"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2022-06"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-21448/356927331"
-      }
-    },
-    {
-      "@id": "cas-ref:ARP4754B",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Guidelines for Development of Civil Aircraft and Systems"
-      },
-      "dcterms:source": {
-        "@id": "https://www.sae.org/standards/arp4754b-guidelines-development-civil-aircraft-systems"
-      }
-    },
-    {
-      "@id": "cas-ref:SAE",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Society of Automotive Engineers"
-      },
-      "dcterms:source": {
-        "@id": "https://www.sae.org/"
-      }
-    },
-    {
-      "@id": "cas-ref:ARP4761A",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Guidelines for Conducting the Safety Assessment Process on Civil Aircraft, Systems, and Equipment"
-      },
-      "dcterms:source": {
-        "@id": "https://www.sae.org/standards/arp4761a-guidelines-conducting-safety-assessment-process-civil-aircraft-systems-equipment"
-      }
-    },
-    {
-      "@id": "cas-ref:DIN-EN-61508-1",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Part 1: General requirements"
-        },
-        {
-          "@language": "de",
-          "@value": "Teil 1: Allgemeine Anforderungen"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2011-02"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/din-en-61508-1/135302584"
-      }
-    },
-    {
-      "@id": "cas-ref:DIN-EN-61508",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Funktionale Sicherheit sicherheitsbezogener elektrischer/elektronischer/programmierbarer elektronischer Systeme"
-        },
-        {
-          "@language": "de",
-          "@value": "Functional safety of electrical/electronic/programmable electronic safety-related systems"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:ISO-26262-1",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Part 1: Vocabulary"
-        },
-        {
-          "@language": "de",
-          "@value": "Teil 1: Vokabular"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2018-12"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-26262-1/300423910"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-26262",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Funktionale Sicherheit"
-        },
-        {
-          "@language": "de",
-          "@value": "Functional safety"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:DIN-EN-ISO-1101",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Tolerances of form, orientation, location and run-out"
-        },
-        {
-          "@language": "de",
-          "@value": "Tolerierung von Form, Richtung, Ort und Lauf"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2017-09"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/din-en-iso-1101/258479779"
-      }
-    },
-    {
-      "@id": "cas-ref:Geometrical-tolerancing",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Geometrische Tolerierung"
-        },
-        {
-          "@language": "de",
-          "@value": "Geometrical tolerancing"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:ISO-5436",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Geometrische Produktspezifikation (GPS)"
-        },
-        {
-          "@language": "de",
-          "@value": "Geometrical Product Specifications (GPS)"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:DIN-EN-ISO-14405-2",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Part 2: Dimensions other than linear or angular sizes"
-        },
-        {
-          "@language": "de",
-          "@value": "Teil 2: Andere als lineare oder Winkelgrößenmaße"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2019-06"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/din-en-iso-14405-2/300588108"
-      }
-    },
-    {
-      "@id": "cas-ref:Dimensional-tolerancing",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Dimensionelle Tolerierung"
-        },
-        {
-          "@language": "de",
-          "@value": "Dimensional tolerancing"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:Geometrische-Produktspezifikation-(GPS)",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Geometrical product specifications (GPS)"
-        },
-        {
-          "@language": "de",
-          "@value": "Geometrische Produktspezifikation (GPS)"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:DIN-EN-ISO-14405-3",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Part 3: Angular sizes"
-        },
-        {
-          "@language": "de",
-          "@value": "Teil 3: Winkelgrößenmaße"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2017-07"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/din-en-iso-14405-3/255107240"
-      }
-    },
-    {
-      "@id": "cas-ref:Geometrical-Product-Specifications-(GPS)",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Geometrische Produktspezifikationen (GPS)"
-        },
-        {
-          "@language": "de",
-          "@value": "Geometrical Product Specifications (GPS)"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:DIN-EN-ISO-14405-1",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Part 1: Linear sizes"
-        },
-        {
-          "@language": "de",
-          "@value": "Teil 1: Lineare Größenmaße"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2026-05"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/din-en-iso-14405-1/395356021"
-      }
-    },
-    {
-      "@id": "cas-ref:Geometrical-product-specifications-(GPS)",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Geometrische Produktspezifikation (GPS)"
-        },
-        {
-          "@language": "de",
-          "@value": "Geometrical product specifications (GPS)"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:DIN-EN-ISO-21920-1",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Part 1: Indication of surface texture (ISO 21920-1:2021)"
-        },
-        {
-          "@language": "de",
-          "@value": "Teil 1: Angabe der Oberflächenbeschaffenheit (ISO 21920-1:2021)"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2022-12"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/din-en-iso-21920-1/344762052"
-      }
-    },
-    {
-      "@id": "cas-ref:Surface-texture:-Profile",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Oberflächenbeschaffenheit: Profile"
-        },
-        {
-          "@language": "de",
-          "@value": "Surface texture: Profile"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:DIN-EN-ISO-21920-3",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Part 3: Specification operators (ISO 21920-3:2021)"
-        },
-        {
-          "@language": "de",
-          "@value": "Teil 3: Spezifikationsoperatoren (ISO 21920-3:2021)"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2022-12"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/din-en-iso-21920-3/344762552"
-      }
-    },
-    {
-      "@id": "cas-ref:DIN-EN-ISO-21920-2",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Part 2: Terms, definitions and surface texture parameters (ISO 21920-2:2021, Corrected version 2022-06)"
-        },
-        {
-          "@language": "de",
-          "@value": "Teil 2: Begriffe und Kenngrößen für die Oberflächenbeschaffenheit "
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2022-06"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/din-en-iso-21920-2/344762428"
-      }
-    },
-    {
-      "@id": "cas-ref:VDA-4964",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Harness Description List (KBL)"
-      },
-      "owl:versionInfo": {
-        "@value": "V2"
-      },
-      "dcterms:source": {
-        "@id": "https://www.vda.de/de/services/Publikationen/Publikation.~1312~.html"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-IEC-19513",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Information technology - Object Management Group Unified Profile for DoDAF and MODAF (UPDM)"
-        },
-        {
-          "@language": "de",
-          "@value": "Informationstechnologie - Objektmanagement Gruppen einheitliche Profile für DoDAF und MODAF (UPDM)"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2017-10"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-iec-19513/282481275"
-      }
-    },
-    {
-      "@id": "cas-ref:DO-297",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Integrated Modular Avionics (IMA) Development Guidance and Certification Considerations"
-      },
-      "dcterms:source": {
-        "@id": "https://my.rtca.org/productdetails?id=a1B36000001IchGEAS"
-      }
-    },
-    {
-      "@id": "cas-ref:RTCA",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": {
-        "@language": "en",
-        "@value": "Radio Technical Commission for Aeronautics"
-      },
-      "dcterms:source": {
-        "@id": "https://www.rtca.org/"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-IEC-IEEE-29119-1",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Software and systems engineering - Software testing - Part 1: General concepts"
-        },
-        {
-          "@language": "de",
-          "@value": "Software- und Systemengineering - Software-Test - Teil 1: Allgemeine Konzepte"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2022-01"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/en/standard/iso-iec-ieee-29119-1/351489600"
-      }
-    },
-    {
-      "@id": "cas-ref:DIN-23601",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Verification - Requirements for measurements to determine the characteristics for size, form, orientation, location and run-out"
-        },
-        {
-          "@language": "de",
-          "@value": "Verifikation - Anforderungen an Messungen zur Bestimmung der Kenngrößen für Größenmaße, Form, Richtung, Ort und Lauf"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2024-11"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm-entwurf/din-23601/384600863"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-22514-7",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Part 7: Capability of measurement processes"
-        },
-        {
-          "@language": "de",
-          "@value": "Teil 7 : Fähigkeit von Messprozessen"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2021-08"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-22514-7/345140722"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-22514",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Capability and performance"
-        },
-        {
-          "@language": "de",
-          "@value": "Fähigkeit und Leistung"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:Statistische-Verfahren-im-Prozessmanagement",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Statistical methods in process management"
-        },
-        {
-          "@language": "de",
-          "@value": "Statistische Verfahren im Prozessmanagement"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:Management-und-Qualität",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Management and Quality"
-        },
-        {
-          "@language": "de",
-          "@value": "Management und Qualität"
-        }
-      ]
-    },
-    {
-      "@id": "cas-ref:ISO-7533",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Identification of specifications in the technical product documentation (TPD)"
-        },
-        {
-          "@language": "de",
-          "@value": "Identifikation von Spezifikationen in der technischen Produktdokumentation (TPD)"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2025-04"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/din-en-iso-7533/387125251"
-      }
-    },
-    {
-      "@id": "cas-ref:VDA-231-300",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Digital data exchange in material sampling taking into account 3D data"
-        },
-        {
-          "@language": "de",
-          "@value": "Digitaler Datenaustausch in der werkstofflichen Bemusterung unter Berücksichtigung der 3D-Daten"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "01.07.2022 00:00:00"
-      },
-      "dcterms:source": {
-        "@id": "https://webshop.vda.de/VDA/de/vda-231-300-072022"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-20170",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Decomposition of geometrical characteristics for manufacturing control"
-        },
-        {
-          "@language": "de",
-          "@value": "Zerlegung von geometrischen Merkmalen für die Fertigungskontrolle"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2019-11"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/din-en-iso-20170/298742961"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-22514-2",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Part 2: Process capability and performance of time-dependent process models"
-        },
-        {
-          "@language": "de",
-          "@value": "Teil 2: Prozessleistungs- und Prozessfähigkeitskenngrößen von zeitabhängigen Prozessmodellen"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2017-02"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-22514-2/270082896"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-22514-6",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Part 6: Process capability statistics for characteristics following a multivariate normal distribution"
-        },
-        {
-          "@language": "de",
-          "@value": "Teil 6: Prozessfähigkeitskennwerte für mehrdimensional normalverteilte Merkmale"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2013-02"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-22514-6/180368162"
-      }
-    },
-    {
-      "@id": "cas-ref:ISO-26580",
-      "@type": "cmns-doc:ReferenceDocument",
-      "dcterms:title": [
-        {
-          "@language": "en",
-          "@value": "Software and systems engineering - Methods and tools for the feature-based approach to software and systems product line engineering"
-        },
-        {
-          "@language": "de",
-          "@value": "Software- und System-Engineering - Methoden und Werkzeuge für den merkmalbasierten Ansatz zur Entwicklung von Software- und Systemproduktlinien"
-        }
-      ],
-      "owl:versionInfo": {
-        "@value": "2021-04"
-      },
-      "dcterms:source": {
-        "@id": "https://www.dinmedia.de/de/norm/iso-iec-26580/340248389"
-      }
-    }
-  ]
-}
+[
+	{
+		"@id" : "https://www.omg.org/spec/CASCaRA/references/",
+		"@type" : "owl:Ontology",
+		"rdfs:label" : {
+			"@value" : "Resources Ontology"
+		},
+		"dcterms:abstract" : {
+			"@value" : "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
+		},
+		"dcterms:contributor" : [
+			{
+				"@value" : "Alvarez Rodriguez, José Maria, UC3 Madrid"
+			},
+			{
+				"@value" : "Arslan, Serkan, INOMIC Solutions GmbH"
+			},
+			{
+				"@value" : "Balandi, Oguzhan, T-Systems International GmbH"
+			},
+			{
+				"@value" : "Baleani, Massimo, RTX Technologies, Collins Aerospace"
+			},
+			{
+				"@value" : "Bassam, Hamza, oose eG"
+			},
+			{
+				"@value" : "Beavin, William, The Boeing Company"
+			},
+			{
+				"@value" : "Bielert, René, Dr.-Ing. h.c. F. Porsche AG"
+			},
+			{
+				"@value" : "Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE"
+			},
+			{
+				"@value" : "Bosse, Rolf, Mercedes-Benz AG"
+			},
+			{
+				"@value" : "Burkhart, Roger, Thematix Partners, LLC"
+			},
+			{
+				"@value" : "Delpeuch, Ghislain, SSC Services GmbH"
+			},
+			{
+				"@value" : "Dörr, Sebastian, CONWEAVER GmbH"
+			},
+			{
+				"@value" : "Engelhardt, Joachim, Sodius Willert"
+			},
+			{
+				"@value" : "Esquerra, Fredwilliam, The Boeing Company"
+			},
+			{
+				"@value" : "Giese, Sarah, PROSTEP Group, PROSTEP AG"
+			},
+			{
+				"@value" : "Gliniorz, Stefan, Robert Bosch GmbH"
+			},
+			{
+				"@value" : "Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems"
+			},
+			{
+				"@value" : "Grünwald, Dr. Christian, Volkswagen AG"
+			},
+			{
+				"@value" : "Haarer, Alexander, TKMS Group, ATLAS Elektronik"
+			},
+			{
+				"@value" : "Hahn, Hank, The Boeing Company"
+			},
+			{
+				"@value" : "Hall, Kyle, Airbus Operations GmbH"
+			},
+			{
+				"@value" : "Harms, Manfred, Manfred Harms Consulting"
+			},
+			{
+				"@value" : "Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency"
+			},
+			{
+				"@value" : "Kaufmann, Uwe, ModelAlchemy Consulting"
+			},
+			{
+				"@value" : "Kendall, Elisa, Thematix Partners, LLC"
+			},
+			{
+				"@value" : "Kiehlmann, Karsten, Aumovio SE"
+			},
+			{
+				"@value" : "Kirsch, Michael, :em engineering methods AG"
+			},
+			{
+				"@value" : "Kirsch, Michael, PROSTEP Group, PROSTEP AG"
+			},
+			{
+				"@value" : "Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen"
+			},
+			{
+				"@value" : "Kleiner, Dr.-Ing. Sven, :em engineering methods AG"
+			},
+			{
+				"@value" : "Klöppner, Robert, MTU Aero Engines AG"
+			},
+			{
+				"@value" : "Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering"
+			},
+			{
+				"@value" : "Koethe, Manfred, 88solutions"
+			},
+			{
+				"@value" : "Krems, Daniel, AVL List"
+			},
+			{
+				"@value" : "Lehnen, Johannes, :em engineering methods AG"
+			},
+			{
+				"@value" : "Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group"
+			},
+			{
+				"@value" : "Martin, James, Anark Corporation Inc."
+			},
+			{
+				"@value" : "Marvin, Joe, PSG Prime Solutions Group"
+			},
+			{
+				"@value" : "Mendo, Juan Carlos, The Boeing Company"
+			},
+			{
+				"@value" : "Meyer, Nico, Volkswagen AG"
+			},
+			{
+				"@value" : "Mogo Nem, Dr. Fabrice, :em engineering methods AG"
+			},
+			{
+				"@value" : "Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG & Co. KG"
+			},
+			{
+				"@value" : "Moreland, Clarence Moe, Modern Technology Solutions, Inc."
+			},
+			{
+				"@value" : "Mueller, Andreas, Schaeffler Technologies AG & Co. KG"
+			},
+			{
+				"@value" : "Nielsen, Johan, ELYSIUM Inc."
+			},
+			{
+				"@value" : "Noguchi, Ryan, Aerospace Corp."
+			},
+			{
+				"@value" : "Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE"
+			},
+			{
+				"@value" : "Rieger, Dr. Viola, Infineon Technologies AG"
+			},
+			{
+				"@value" : "Rivett, Pete, Intuitive Technology Partners, Inc."
+			},
+			{
+				"@value" : "Sauvage, Michel, Airbus Operations GmbH"
+			},
+			{
+				"@value" : "Schmied, Torsten, PROSTEP Group, PROSTEP AG"
+			},
+			{
+				"@value" : "Schopper, Dominik, Mercedes-Benz AG"
+			},
+			{
+				"@value" : "Spreier, Phil, ELYSIUM Inc."
+			},
+			{
+				"@value" : "Stoib, Martin, Kromberg & Schubert Automotive GmbH & Co. KG"
+			},
+			{
+				"@value" : "Stürken, Dr. Momme, Schaeffler Technologies AG & Co. KG"
+			},
+			{
+				"@value" : "Tazir, Nora, prostep ivip Association"
+			},
+			{
+				"@value" : "Tonelli, Cecilia, RTX Technologies, Collins Aerospace"
+			},
+			{
+				"@value" : "Weilkiens, Tim, oose eG"
+			},
+			{
+				"@value" : "Weimer, Henrik, Airbus Operations GmbH"
+			},
+			{
+				"@value" : "Williams, Mark, INCOSE"
+			},
+			{
+				"@value" : "von Dungern, Dr. Oskar, enso managers GmbH"
+			},
+			{
+				"@value" : "von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
+			}
+			
+		],
+		"dcterms:created" : {
+			"@value" : "2026-12-05T16:31:15.15Z"
+		},
+		"dcterms:license" : {
+			"@value" : "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.\u000ahttps://opensource.org/licenses/MIT"
+		},
+		"dcterms:title" : {
+			"@value" : "CASCaRA Resources Ontology"
+		},
+		"owl:imports" : [
+			{ "@id" : "https://www.omg.org/spec/CASCaRA/metamodel/" },
+			{ "@id" : "https://www.omg.org/spec/Commons/AnnotationVocabulary/" },
+			{ "@id" : "https://www.omg.org/spec/Commons/Classifiers/" },
+			{ "@id" : "https://www.omg.org/spec/Commons/Collections/" },
+			{ "@id" : "https://www.omg.org/spec/Commons/Designators/" },
+			{ "@id" : "https://www.omg.org/spec/Commons/Identifiers/" },
+			{ "@id" : "https://www.omg.org/spec/Commons/Locations/" }
+			
+		],
+		"owl:versionIRI" : { "@id" : "cas-ref:20261201" },
+		"owl:versionInfo" : {
+			"@value" : "20261201"
+		},
+		"cmns-av:copyright" : [
+			{
+				"@value" : "Copyright (c) 2019-2020 Airbus Operations GmbH"
+			},
+			{
+				"@value" : "Copyright (c) 2019-2020 SSC Services GmbH"
+			},
+			{
+				"@value" : "Copyright (c) 2019-2021 Fraunhofer IESE"
+			},
+			{
+				"@value" : "Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG"
+			},
+			{
+				"@value" : "Copyright (c) 2019-2022 CONWEAVER GmbH"
+			},
+			{
+				"@value" : "Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG"
+			},
+			{
+				"@value" : "Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG"
+			},
+			{
+				"@value" : "Copyright (c) 2019-2026 :em engineering methods AG"
+			},
+			{
+				"@value" : "Copyright (c) 2019-2026 AVL List"
+			},
+			{
+				"@value" : "Copyright (c) 2019-2026 Anark Corporation Inc."
+			},
+			{
+				"@value" : "Copyright (c) 2019-2026 ELYSIUM Inc."
+			},
+			{
+				"@value" : "Copyright (c) 2019-2026 Mercedes-Benz AG"
+			},
+			{
+				"@value" : "Copyright (c) 2019-2026 PROSTEP AG"
+			},
+			{
+				"@value" : "Copyright (c) 2019-2026 ZF Friedrichshafen"
+			},
+			{
+				"@value" : "Copyright (c) 2021-2024 John Deere GmbH & Co KG"
+			},
+			{
+				"@value" : "Copyright (c) 2022-2026 Robert Bosch GmbH"
+			},
+			{
+				"@value" : "Copyright (c) 2022-2026 The Boeing Company"
+			},
+			{
+				"@value" : "Copyright (c) 2022-2026 Volkswagen AG"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2025 Object Management Group, Inc."
+			},
+			{
+				"@value" : "Copyright (c) 2024-2025 PDES, Inc."
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 88solutions"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 :em engineering methods AG"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 ATLAS Elektronik"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 Aerospace Corp."
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 Airbus Operations GmbH"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 Collins Aerospace"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 INCOSE"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 INOMIC Solutions GmbH"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 Intuitive Technology Partners, Inc."
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 MTU Aero Engines AG"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 Manfred Harms Consulting"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 ModelAlchemy Consulting"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 PROSTEP AG"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 PSG Prime Solutions Group"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 Product and Systems Engineering Group"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 TU Hamburg-Harburg"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 The Boeing Company"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 Thematix Partners, LLC"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 UC3 Madrid"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 enso managers GmbH"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 oose eG"
+			},
+			{
+				"@value" : "Copyright (c) 2024-2026 prostep ivip Association"
+			},
+			{
+				"@value" : "Copyright (c) 2025-2026 Collins Aerospace"
+			},
+			{
+				"@value" : "Copyright (c) 2025-2026 INOMIC Solutions GmbH"
+			},
+			{
+				"@value" : "Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency"
+			},
+			{
+				"@value" : "Copyright (c) 2025-2026 Sodius Willert"
+			},
+			{
+				"@value" : "Copyright (c) 2026-2026 Aumovio SE"
+			},
+			{
+				"@value" : "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
+			},
+			{
+				"@value" : "Copyright (c) 2026-2026 Infineon Technologies AG"
+			},
+			{
+				"@value" : "Copyright (c) 2026-2026 T-Systems International GmbH"
+			}
+			
+		],
+		"@context" : {
+			
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/",
+			"rdfs" : "http://www.w3.org/2000/01/rdf-schema#",
+			"cmns-av" : "https://www.omg.org/spec/Commons/AnnotationVocabulary/"
+		}
+	},
+	{
+		"@id" : "https://www.omg.org/spec/CASCaRA/references/3D-Measurement-Data-Management-with-I++-DMS",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.prostep.org/fileadmin/downloads/PSI_17_VDA_Recom_3DMDM_06_020_03.pdf" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "3D Measurement Data Management with I++ DMS"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:3MF-Format-Specification",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://3mf.io/specification/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "3MF Format Specification"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:AP242-MIM-Part-21",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "AP242 MIM Part 21"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ARP4754B",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.sae.org/standards/arp4754b-guidelines-development-civil-aircraft-systems" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Guidelines for Development of Civil Aircraft and Systems"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ARP4761A",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.sae.org/standards/arp4761a-guidelines-conducting-safety-assessment-process-civil-aircraft-systems-equipment" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Guidelines for Conducting the Safety Assessment Process on Civil Aircraft, Systems, and Equipment"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ASME",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "The American Society of Mechanical Engineers"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Assembly",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Assembly"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Automation-markup-language",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Automation markup language"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Automation markup language"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:AutomationML-Website",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.automationml.org/about-automationml/specifications/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "AutomationML-Website"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:CAx-IF-Implementor-Forum",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.mbx-if.org/home/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "CAx-IF Implementor Forum"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:CSA-ISO-IEC-IEEE-15288",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/can-csa-iso-iec-ieee-15288/269743351" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "System life cycle processes"
+			},
+			{
+				"@language" : "de",
+				"@value" : "System life cycle processes (Adopted ISO/IEC/IEEE 15288:2015, first edition, 2015-05-15)"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2016-12-0"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-23601",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm-entwurf/din-23601/384600863" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Verification - Requirements for measurements to determine the characteristics for size, form, orientation, location and run-out"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Verifikation - Anforderungen an Messungen zur Bestimmung der Kenngrößen für Größenmaße, Form, Richtung, Ort und Lauf"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2024-11"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-8580",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/din-8580/65031153" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Begriffe, Einteilung"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Terms and definitions, division"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2003-09"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-EN-61508",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Functional safety of electrical/electronic/programmable electronic safety-related systems"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Funktionale Sicherheit sicherheitsbezogener elektrischer/elektronischer/programmierbarer elektronischer Systeme"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-EN-61508-1",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/din-en-61508-1/135302584" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Part 1: General requirements"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Teil 1: Allgemeine Anforderungen"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2011-02"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-EN-IEC-62714",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Part 1: Architecture and general requirements (IEC 62714-1:2018)"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Teil 1: Architektur und allgemeine Festlegungen (IEC 62714-1:2018)"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-EN-IEC-62714-1",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/din-en-iec-62714-1/297556170" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Deutsche Fassung EN IEC 62714-1:2018"
+			},
+			{
+				"@language" : "de",
+				"@value" : "German version EN IEC 62714-1:2018"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2019-02"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-EN-ISO-1101",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/din-en-iso-1101/258479779" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Tolerances of form, orientation, location and run-out"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Tolerierung von Form, Richtung, Ort und Lauf"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2017-09"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-EN-ISO-14405-1",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/din-en-iso-14405-1/395356021" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Part 1: Linear sizes"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Teil 1: Lineare Größenmaße"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2026-05"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-EN-ISO-14405-2",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/din-en-iso-14405-2/300588108" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Part 2: Dimensions other than linear or angular sizes"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Teil 2: Andere als lineare oder Winkelgrößenmaße"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2019-06"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-EN-ISO-14405-3",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/din-en-iso-14405-3/255107240" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Part 3: Angular sizes"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Teil 3: Winkelgrößenmaße"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2017-07"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-EN-ISO-21920-1",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/din-en-iso-21920-1/344762052" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Part 1: Indication of surface texture (ISO 21920-1:2021)"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Teil 1: Angabe der Oberflächenbeschaffenheit (ISO 21920-1:2021)"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2022-12"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-EN-ISO-21920-2",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/din-en-iso-21920-2/344762428" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Part 2: Terms, definitions and surface texture parameters (ISO 21920-2:2021, Corrected version 2022-06)"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Teil 2: Begriffe und Kenngrößen für die Oberflächenbeschaffenheit "
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2022-06"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-EN-ISO-21920-3",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/din-en-iso-21920-3/344762552" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Part 3: Specification operators (ISO 21920-3:2021)"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Teil 3: Spezifikationsoperatoren (ISO 21920-3:2021)"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2022-12"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-EN-ISO-4885",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/en/standard/din-en-iso-4885/289121134" },
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Eisenwerkstoffe - Wärmebehandlung - Begriffe"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Ferrous materials - Heat treatments - Vocabulary"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2018-07"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-EN-ISO-Normen",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "DIN-/EN-/ISO-Normen"
+			},
+			{
+				"@language" : "en",
+				"@value" : "DIN/EN/ISO Standards"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DIN-ISO-15786",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/din-iso-15786/223068266" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Simplified representation and dimensioning of holes (ISO 15786:2008)"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Vereinfachte Darstellung und Bemaßung von Löchern (ISO 15786:2008)"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2014-12"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DMSC",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Digital Metrology Standards Consortium"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DO-297",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://my.rtca.org/productdetails?id=a1B36000001IchGEAS" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Integrated Modular Avionics (IMA) Development Guidance and Certification Considerations"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:DTC",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Domain Technical Committee"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Dimensional-tolerancing",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Dimensional tolerancing"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Dimensionelle Tolerierung"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Document-management",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Document management"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Dokumenten-Management"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Engineering-data-exchange-format-for-use-in-industrial-automation-systems-engineering",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Datenaustauschformat für Planungsdaten industrieller Automatisierungssysteme"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Engineering data exchange format for use in industrial automation systems engineering"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:FAS4M",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "http://fasform.de/content/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Functional Architectures of Systems for Mechanical Engineers"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:FAT",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Forschungsvereinigung Automobiltechnik e. V."
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:FAT-286",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.vda.de/dam/vda/publications/2016/FAT/FAT-Schriftenreihe_286.pdf" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "xMCF A Standard for Describing Connections and Joints in the Automotive Industry"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:FMI",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://fmi-standard.org/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Functional Mockup Interface"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Fachgebiete",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Fachgebiete"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Key Industry Sectors"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Forschungsprojekte",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Forschungsprojekte"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "https://www.omg.org/spec/CASCaRA/references/Geometrical-Product-Specifications-(GPS)",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Geometrical Product Specifications (GPS)"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Geometrische Produktspezifikationen (GPS)"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "https://www.omg.org/spec/CASCaRA/references/Geometrical-product-specifications-(GPS)",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Geometrical product specifications (GPS)"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Geometrische Produktspezifikation (GPS)"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Geometrical-tolerancing",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Geometrical tolerancing"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Geometrische Tolerierung"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "https://www.omg.org/spec/CASCaRA/references/Geometrische-Produktspezifikation-(GPS)",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Geometrical product specifications (GPS)"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Geometrische Produktspezifikation (GPS)"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:GfSE",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Gesellschaft für Systems Engineering e. V."
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:IGES",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://web.archive.org/web/20120821190122/http://www.uspro.org/documents/IGES5-3_forDownload.pdf" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Initial Graphics Exchange Specification"
+		},
+		"owl:versionInfo" : {
+			"@value" : "5.3, 1996"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:IPC",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.ipc.org/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Association Connecting Electronics Industries"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:IPC-2581",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "http://www.ipc2581.com/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Digital Product Model Exchange"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-10303",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Product data representation and exchange"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Produktdatendarstellung und -austausch"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-10303-21",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-10303-21/251313784" },
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Part 21: Implementation methods: Clear text encoding of the exchange structure"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Teil 21: Implementierungsmethoden: Klartext-Kodierung der Austauschstruktur"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2016-03"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-10303-28",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-10303-28/103737461" },
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Part 28: Implementation methods: XML representations of EXPRESS schemas and data, using XML schemas"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Teil 28: Implementierungsmethoden: XML Darsellungen von EXPRESS Schemata und Daten unter Verwendung von XML Schemata"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2007-10"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-14306",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "JT file format specification for 3D visualization"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-14739",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "3D use of Product Representation Compact (PRC) format"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Einsatz von 3D Product Representation Compact (PRC) Formaten"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-14739-1",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-14739-1/228879952" },
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Part 1: PRC 10001"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Teil 1: PRC 10001"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2014-12"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-16232",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-16232/300157067" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Cleanliness of components and systems"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Sauberkeit von Komponenten für Fluidsysteme"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2018-12"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-20170",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/din-en-iso-20170/298742961" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Decomposition of geometrical characteristics for manufacturing control"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Zerlegung von geometrischen Merkmalen für die Fertigungskontrolle"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2019-11"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-21448",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-21448/356927331" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Safety of the intended functionality"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Sicherheit der beabsichtigten Funktionalität"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2022-06"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-22514",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Capability and performance"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Fähigkeit und Leistung"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-22514-2",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-22514-2/270082896" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Part 2: Process capability and performance of time-dependent process models"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Teil 2: Prozessleistungs- und Prozessfähigkeitskenngrößen von zeitabhängigen Prozessmodellen"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2017-02"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-22514-6",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-22514-6/180368162" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Part 6: Process capability statistics for characteristics following a multivariate normal distribution"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Teil 6: Prozessfähigkeitskennwerte für mehrdimensional normalverteilte Merkmale"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2013-02"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-22514-7",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-22514-7/345140722" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Part 7: Capability of measurement processes"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Teil 7 : Fähigkeit von Messprozessen"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2021-08"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-26262",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Functional safety"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Funktionale Sicherheit"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-26262-1",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-26262-1/300423910" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Part 1: Vocabulary"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Teil 1: Vokabular"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2018-12"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-26580",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-iec-26580/340248389" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Software and systems engineering - Methods and tools for the feature-based approach to software and systems product line engineering"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Software- und System-Engineering - Methoden und Werkzeuge für den merkmalbasierten Ansatz zur Entwicklung von Software- und Systemproduktlinien"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2021-04"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-5436",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Geometrical Product Specifications (GPS)"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Geometrische Produktspezifikation (GPS)"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-7499",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-7499/386871932" },
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Eindeutige Identifikation integraler Geometrieelemente"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Unique integral feature identification (UIFI)"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2024-11"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-7533",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/din-en-iso-7533/387125251" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Identification of specifications in the technical product documentation (TPD)"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Identifikation von Spezifikationen in der technischen Produktdokumentation (TPD)"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2025-04"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-IEC-19513",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-iec-19513/282481275" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Information technology - Object Management Group Unified Profile for DoDAF and MODAF (UPDM)"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Informationstechnologie - Objektmanagement Gruppen einheitliche Profile für DoDAF und MODAF (UPDM)"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2017-10"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-IEC-19514",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.iso.org/standard/65231.html" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Object management group systems modeling language (OMG SysML)"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-IEC-20246",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-iec-20246/271358565" },
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Bewertungen von Arbeitsergebnissen"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Work product reviews"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2017-02"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-IEC-IEEE-29119-1",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/en/standard/iso-iec-ieee-29119-1/351489600" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Software and systems engineering - Software testing - Part 1: General concepts"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Software- und Systemengineering - Software-Test - Teil 1: Allgemeine Konzepte"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2022-01"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-IEC-IEEE-29148",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-iec-ieee-29148/299567544" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Requirements Engineering"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Requirements engineering"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2018-11"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ISO-IEC-IEEE-42010",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.dinmedia.de/de/norm/iso-iec-ieee-42010/361506868" },
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Software, Systeme und Unternehmen - Architekturbeschreibung"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Software, systems and enterprise - Architecture description"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2022-11"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Industrial-automation-systems-and-integration",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Industrial automation systems and integration"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Industrielle Automatisierungssysteme und Integration"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Information-technology",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Information technology"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Informationstechnik"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Interfaces",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Interfaces"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Life-cycle-processes",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Lebenszyklus-Prozesse"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Life cycle processes"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Management-und-Qualität",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Management and Quality"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Management und Qualität"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Manufacturing",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.omg.org/industries/manufacturing.htm" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Manufacturing"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Manufacturing-processes",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Fertigungsverfahren"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Manufacturing processes"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Maschinenbau-und-Messtechnik",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Maschinenbau und Messtechnik"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Mechanical engineering"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:MechML",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "http://fasform.de/content/?ddownload=1431" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Mechanics Modeling Language"
+		},
+		"owl:versionInfo" : {
+			"@value" : "1"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Modelica-Language",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Modelica Language"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:OMG",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.omg.org/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Object Management Group"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:PLMXML-Documentation",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "http://media.plm.automation.siemens.com/open/plm-xml/docs/v7.0.3/documentation/plmxml.htm" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "PLMXML Documentation"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:QIF",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://qifstandards.org/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Quality Information Framework "
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:QIFDocument",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "QIFDocument"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:RTCA",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.rtca.org/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Radio Technical Commission for Aeronautics"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "https://www.omg.org/spec/CASCaRA/references/Recommended-Practices-for-STEP-AP242-Business-Object-Model-XML-Product-&-Assembly-Structure",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.cax-if.org/documents/rec_prac_ap242xml_assy_struct_v1.10.pdf" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Recommended Practices for STEP AP242 Business Object Model XML Product & Assembly Structure"
+		},
+		"owl:versionInfo" : {
+			"@value" : "Release 1.1, May 20, 2016"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ReqIF",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.omg.org/reqif/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Requirements Interchange Format"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:ReqIF-Implementation-Guide",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "ReqIF Implementation Guide"
+		},
+		"owl:versionInfo" : {
+			"@value" : "Version 1.4.3, 17 November 2014"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Road-vehicles",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Road vehicles"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Straßenfahrzeuge"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:SAE",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.sae.org/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Society of Automotive Engineers"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:SpecIF",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : [
+			{ "@id" : "https://github.com/GfSE/SpecIF" },
+			{ "@id" : "https://specif.de/en/" }
+			
+		],
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Specification Integration Facility"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:SpecIF-Vocabulary-v1-1",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://github.com/GfSE/SpecIF/blob/master/documentation/04_SpecIF_Domain_Classes_Github.md" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "SpecIF Vocabulary v1.1"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "https://www.omg.org/spec/CASCaRA/references/Standardization,-Technical-principles,-Metrology",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Normung, Kommunikation, Dokumentation"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Standardization, Technical principles, Metrology"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Standardization, Technical principles, Metrology"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Statistische-Verfahren-im-Prozessmanagement",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Statistical methods in process management"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Statistische Verfahren im Prozessmanagement"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Surface-texture:-Profile",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Oberflächenbeschaffenheit: Profile"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Surface texture: Profile"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:SysML",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "http://www.omgsysml.org/index.htm" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Systems Modeling Language"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Systems-and-software-engineering",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "System-und Software-Engineering"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Systems and software engineering"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:Technical-drawings",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Technical drawings"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Technische Zeichnungen"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "https://www.omg.org/spec/CASCaRA/references/Technical-product-documentation-(TPD)",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "de",
+				"@value" : "Technical product documentation (TPD)"
+			},
+			{
+				"@language" : "en",
+				"@value" : "Technische Produktdokumentation (TPD)"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:The-Modelica-Association",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.modelica.org/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "The Modelica Association"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:U-S-Product-Data-Association",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "U.S. Product Data Association"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:VDA",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Verband der deutschen Automobilindustrie"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:VDA-231-106",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://webshop.vda.de/VDA/de/vda-231-106-102021" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Material classification in motor vehicle construction: Structure and nomenclature"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Werkstoff-Klassifizierung im Kraftfahrzeugbau: Aufbau und Nomenklatur"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "01.10.2021 00:00:00"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:VDA-231-200",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://webshop.vda.de/VDA/de/vda-231-200-09-2010" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Material record - Specification of materials and finishes in IT systems"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Werkstoffdatensatz - Spezifikation von Werkstoffen und Oberflächen in IT-Systemen"
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:VDA-231-300",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://webshop.vda.de/VDA/de/vda-231-300-072022" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Digital data exchange in material sampling taking into account 3D data"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Digitaler Datenaustausch in der werkstofflichen Bemusterung unter Berücksichtigung der 3D-Daten"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "01.07.2022 00:00:00"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:VDA-4951",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Datenfernübertragung von CAD/CAM Daten"
+			},
+			{
+				"@language" : "de",
+				"@value" : "The non-binding VDA Recommendation 4951 describes agreements regarding procedures, formats and contents of files, which standardize the exchange of CAD/CAM data and the associated administrative information and thus make it reliable and secure.  Due to the large number of topics in the field of CAD/CAM data exchange, the recommendation is divided into individual sub-documents, each of which is dedicated to one topic, but some of which also refer to or build on each other.  The numbering of the sub-documents does not indicate any context or a priority, it is simply historical."
+			}
+			
+		],
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:VDA-4964",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.vda.de/de/services/Publikationen/Publikation.~1312~.html" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Harness Description List (KBL)"
+		},
+		"owl:versionInfo" : {
+			"@value" : "V2"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:VDA-4968",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.vda.de/de/services/Publikationen/vehicle-electric-container-vec.html" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Vehicle Electric Container (VEC)"
+		},
+		"owl:versionInfo" : {
+			"@value" : "VDA-Empfehlungen, 01. Juli 2014"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:VDA-5550",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "http://www.vda.de/dam/vda/publications/2018/Logistik/VDA_5550_T1_DE_V1_0_2018-03/VDA_5550_Funktionsdatenaustausch_T1_V1_0_2018-03.pdf" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Funktionsdatenaustausch"
+		},
+		"owl:versionInfo" : {
+			"@value" : "2018-03"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:VDI",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.vdi.de/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "Verein Deutscher Ingenieure"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:VDI-2519-Sheet-1",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.vdi.de/richtlinien/details/vdi-2519-blatt-1-vorgehensweise-bei-der-erstellung-von-lasten-pflichtenheften" },
+		"dcterms:title" : [
+			{
+				"@language" : "en",
+				"@value" : "Procedures for the compilation of tender and performance specifications"
+			},
+			{
+				"@language" : "de",
+				"@value" : "Vorgehensweise bei der Erstellung von Lasten-/Pflichtenheften"
+			}
+			
+		],
+		"owl:versionInfo" : {
+			"@value" : "2001-12"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"owl" : "http://www.w3.org/2002/07/owl#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:prostep-ivip-Association-e-V-",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:source" : { "@id" : "https://www.prostep.org/" },
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "prostep ivip Association e. V."
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	},
+	{
+		"@id" : "cas-ref:sonstige-Industriestandards",
+		"@type" : "cmns-doc:ReferenceDocument",
+		"dcterms:title" : {
+			"@language" : "en",
+			"@value" : "sonstige Industriestandards"
+		},
+		"@context" : {
+			"cmns-doc" : "https://www.omg.org/spec/Commons/Documents/",
+			"cas-ref" : "https://www.omg.org/spec/CASCaRA/references/",
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"dcterms" : "http://purl.org/dc/terms/"
+		}
+	}
+]

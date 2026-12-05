@@ -1,2097 +1,1060 @@
-{
-  "@context": {
-    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
-    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
-    "xsd": "http://www.w3.org/2001/XMLSchema#",
-    "cas": "https://www.omg.org/spec/CASCaRA/metamodel/",
-    "owl": "http://www.w3.org/2002/07/owl#",
-    "dc": "http://purl.org/dc/elements/1.1/",
-    "dcterms": "http://purl.org/dc/terms/",
-    "skos": "http://www.w3.org/2004/02/skos/core#",
-    "qudt": "http://qudt.org/schema/qudt/",
-    "unit": "http://qudt.org/vocab/unit/",
-    "quantitykind": "http://qudt.org/vocab/quantitykind/",
-    "": "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/",
-    "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
-    "cmns-id": "https://www.omg.org/spec/Commons/Identifiers/",
-    "cmns-dsg": "https://www.omg.org/spec/Commons/Designators/",
-    "cmns-col": "https://www.omg.org/spec/Commons/Collections/",
-    "cmns-cls": "https://www.omg.org/spec/Commons/Classifiers/",
-    "cmns-loc": "https://www.omg.org/spec/Commons/Locations/",
-    "cas-ref": "https://www.omg.org/spec/CASCaRA/references/",
-    "sh": "http://www.w3.org/ns/shacl#",
-    "cas-arch": "https://www.omg.org/spec/CASCaRA/ontology/SystemsArchitecture/",
-    "cas-org": "https://www.omg.org/spec/CASCaRA/ontology/Organization/",
-    "cas-ctx": "https://www.omg.org/spec/CASCaRA/ontology/ContextElements/",
-    "cas-sys": "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/"
-  },
-  "@graph": [
-    {
-      "@id": "",
-      "@type": "owl:Ontology",
-      "owl:imports": [
-        {
-          "@id": "cas:"
-        },
-        {
-          "@id": "cmns-av:"
-        },
-        {
-          "@id": "cmns-id:"
-        },
-        {
-          "@id": "cmns-dsg:"
-        },
-        {
-          "@id": "cmns-col:"
-        },
-        {
-          "@id": "cmns-cls:"
-        },
-        {
-          "@id": "cmns-loc:"
-        },
-        {
-          "@id": "cas-ref:"
-        }
-      ],
-      "rdfs:label": {
-        "@value": "Domain Ontology"
-      },
-      "dc:title": {
-        "@value": "CASCaRA Domain Ontology"
-      },
-      "dcterms:abstract": {
-        "@value": "The CASCaRA ontology provides a definition of data entities, attributes and relationships representing the Digital Thread.\\nNote that this version of the ontology is in development and may be subject to modifications without notice."
-      },
-      "dc:created": {
-        "@value": "2026-12-04T01:46:26.26Z"
-      },
-      "owl:versionIRI": {
-        "@id": "20261201"
-      },
-      "owl:versionInfo": {
-        "@value": "20261201"
-      },
-      "cmns-av:copyright": [
-        {
-          "@value": "Copyright (c) 2024-2026 :em engineering methods AG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 88solutions"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Aerospace Corp."
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Airbus Operations GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 ATLAS Elektronik"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 The Boeing Company"
-        },
-        {
-          "@value": "Copyright (c) 2026-2026 EDM Council, Inc. dba EDM Association"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 enso managers GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 GfSE Gesellschaft für Systems Engineering"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 INCOSE"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 INOMIC Solutions GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Intuitive Technology Partners, Inc."
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Manfred Harms Consulting"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 ModelAlchemy Consulting"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Modern Technology Solutions, Inc."
-        },
-        {
-          "@value": "Copyright (c) 2024-2025 Object Management Group, Inc."
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 oose eG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2025 PDES, Inc."
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 PROSTEP AG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 prostep ivip Association"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 PSG Prime Solutions Group"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Division of Design of Cyber-Physical Systems"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Collins Aerospace"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Thematix Partners, LLC"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 TU Hamburg-Harburg"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 Product and Systems Engineering Group"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 UC3 Madrid"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 VDA Verband der deutschen Automobilindustrie"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 :em engineering methods AG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2020 Airbus Operations GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 Anark Corporation Inc."
-        },
-        {
-          "@value": "Copyright (c) 2026-2026 Aumovio SE"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 AVL List"
-        },
-        {
-          "@value": "Copyright (c) 2022-2026 The Boeing Company"
-        },
-        {
-          "@value": "Copyright (c) 2022-2026 Robert Bosch GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2019-2022 CONWEAVER GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 ELYSIUM Inc."
-        },
-        {
-          "@value": "Copyright (c) 2019-2021 Fraunhofer IESE"
-        },
-        {
-          "@value": "Copyright (c) 2026-2026 Infineon Technologies AG"
-        },
-        {
-          "@value": "Copyright (c) 2025-2026 INOMIC Solutions GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2025-2026 JAXA Japan Aerospace Exploration Agency"
-        },
-        {
-          "@value": "Copyright (c) 2021-2024 John Deere GmbH & Co KG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2021 Kromberg & Schubert Automotive GmbH & Co. KG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 Mercedes-Benz AG"
-        },
-        {
-          "@value": "Copyright (c) 2024-2026 MTU Aero Engines AG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2023 Dr.-Ing. h.c. F. Porsche AG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 PROSTEP AG"
-        },
-        {
-          "@value": "Copyright (c) 2025-2026 Collins Aerospace"
-        },
-        {
-          "@value": "Copyright (c) 2019-2024 Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Copyright (c) 2025-2026 Sodius Willert"
-        },
-        {
-          "@value": "Copyright (c) 2019-2020 SSC Services GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2026-2026 T-Systems International GmbH"
-        },
-        {
-          "@value": "Copyright (c) 2022-2026 Volkswagen AG"
-        },
-        {
-          "@value": "Copyright (c) 2019-2026 ZF Friedrichshafen"
-        }
-      ],
-      "dcterms:license": {
-        "@value": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.\nhttps://opensource.org/licenses/MIT"
-      },
-      "dcterms:contributor": [
-        {
-          "@value": "Alvarez Rodriguez, José Maria, UC3 Madrid"
-        },
-        {
-          "@value": "Arslan, Serkan, INOMIC Solutions GmbH"
-        },
-        {
-          "@value": "Balandi, Oguzhan, T-Systems International GmbH"
-        },
-        {
-          "@value": "Baleani, Massimo, RTX Technologies, Collins Aerospace"
-        },
-        {
-          "@value": "Bassam, Hamza, oose eG"
-        },
-        {
-          "@value": "Beavin, William, The Boeing Company"
-        },
-        {
-          "@value": "Bielert, René, Dr.-Ing. h.c. F. Porsche AG"
-        },
-        {
-          "@value": "Bleisinger, Oliver, Fraunhofer Gesellschaft, Fraunhofer IESE"
-        },
-        {
-          "@value": "Bosse, Rolf, Mercedes-Benz AG"
-        },
-        {
-          "@value": "Burkhart, Roger, Thematix Partners, LLC"
-        },
-        {
-          "@value": "Delpeuch, Ghislain, SSC Services GmbH"
-        },
-        {
-          "@value": "Dörr, Sebastian, CONWEAVER GmbH"
-        },
-        {
-          "@value": "Engelhardt, Joachim, Sodius Willert"
-        },
-        {
-          "@value": "Esquerra, Fredwilliam, The Boeing Company"
-        },
-        {
-          "@value": "Giese, Sarah, PROSTEP Group, PROSTEP AG"
-        },
-        {
-          "@value": "Gliniorz, Stefan, Robert Bosch GmbH"
-        },
-        {
-          "@value": "Grimm, Prof. Dr. Christoph, RPTU Rheinland-Pfälzische Technische Universität, Department of Computer Science in Kaiserslautern, Division of Design of Cyber-Physical Systems"
-        },
-        {
-          "@value": "Grünwald, Dr. Christian, Volkswagen AG"
-        },
-        {
-          "@value": "Haarer, Alexander, TKMS Group, ATLAS Elektronik"
-        },
-        {
-          "@value": "Hahn, Hank, The Boeing Company"
-        },
-        {
-          "@value": "Hall, Kyle, Airbus Operations GmbH"
-        },
-        {
-          "@value": "Harms, Manfred, Manfred Harms Consulting"
-        },
-        {
-          "@value": "Hashimoto, Atsushi, JAXA Japan Aerospace Exploration Agency"
-        },
-        {
-          "@value": "Kaufmann, Uwe, ModelAlchemy Consulting"
-        },
-        {
-          "@value": "Kendall, Elisa, Thematix Partners, LLC"
-        },
-        {
-          "@value": "Kiehlmann, Karsten, Aumovio SE"
-        },
-        {
-          "@value": "Kirsch, Michael, :em engineering methods AG"
-        },
-        {
-          "@value": "Kirsch, Michael, PROSTEP Group, PROSTEP AG"
-        },
-        {
-          "@value": "Klaar, Dr. Oliver, ZF Group, ZF Friedrichshafen"
-        },
-        {
-          "@value": "Kleiner, Dr.-Ing. Sven, :em engineering methods AG"
-        },
-        {
-          "@value": "Klöppner, Robert, MTU Aero Engines AG"
-        },
-        {
-          "@value": "Koch, Dr. Walter, GfSE Gesellschaft für Systems Engineering"
-        },
-        {
-          "@value": "Koethe, Manfred, 88solutions"
-        },
-        {
-          "@value": "Krems, Daniel, AVL List"
-        },
-        {
-          "@value": "Lehnen, Johannes, :em engineering methods AG"
-        },
-        {
-          "@value": "Li, Zirui, TU Ilmenau, Department of Mechanical Engineering, Product and Systems Engineering Group"
-        },
-        {
-          "@value": "Martin, James, Anark Corporation Inc."
-        },
-        {
-          "@value": "Marvin, Joe, PSG Prime Solutions Group"
-        },
-        {
-          "@value": "Mendo, Juan Carlos, The Boeing Company"
-        },
-        {
-          "@value": "Meyer, Nico, Volkswagen AG"
-        },
-        {
-          "@value": "Mogo Nem, Dr. Fabrice, :em engineering methods AG"
-        },
-        {
-          "@value": "Mogo Nem, Dr. Fabrice, Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Moreland, Clarence Moe, Modern Technology Solutions, Inc."
-        },
-        {
-          "@value": "Mueller, Andreas, Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Nielsen, Johan, ELYSIUM Inc."
-        },
-        {
-          "@value": "Noguchi, Ryan, Aerospace Corp."
-        },
-        {
-          "@value": "Psota, Thomas, Fraunhofer Gesellschaft, Fraunhofer IESE"
-        },
-        {
-          "@value": "Rieger, Dr. Viola, Infineon Technologies AG"
-        },
-        {
-          "@value": "Rivett, Pete, Intuitive Technology Partners, Inc."
-        },
-        {
-          "@value": "Sauvage, Michel, Airbus Operations GmbH"
-        },
-        {
-          "@value": "Schmied, Torsten, PROSTEP Group, PROSTEP AG"
-        },
-        {
-          "@value": "Schopper, Dominik, Mercedes-Benz AG"
-        },
-        {
-          "@value": "Spreier, Phil, ELYSIUM Inc."
-        },
-        {
-          "@value": "Stoib, Martin, Kromberg & Schubert Automotive GmbH & Co. KG"
-        },
-        {
-          "@value": "Stürken, Dr. Momme, Schaeffler Technologies AG & Co. KG"
-        },
-        {
-          "@value": "Tazir, Nora, prostep ivip Association"
-        },
-        {
-          "@value": "Tonelli, Cecilia, RTX Technologies, Collins Aerospace"
-        },
-        {
-          "@value": "von Dungern, Dr. Oskar, enso managers GmbH"
-        },
-        {
-          "@value": "von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
-        },
-        {
-          "@value": "Weilkiens, Tim, oose eG"
-        },
-        {
-          "@value": "Weimer, Henrik, Airbus Operations GmbH"
-        },
-        {
-          "@value": "Williams, Mark, INCOSE"
-        }
-      ]
-    },
-    {
-      "@id": "UseCase_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "UseCase"
-      },
-      "sh:property": [
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/type_Shape"
-        }
-      ]
-    },
-    {
-      "@id": "Requirement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "Requirement"
-      },
-      "sh:property": [
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/type_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/revision_Shape"
-        }
-      ]
-    },
-    {
-      "@id": "StakeholderRequirement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "StakeholderRequirement"
-      }
-    },
-    {
-      "@id": "SystemRequirement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "SystemRequirement"
-      }
-    },
-    {
-      "@id": "Function_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "Function"
-      },
-      "sh:property": [
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/type_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/revision_Shape"
-        }
-      ]
-    },
-    {
-      "@id": "FunctionalInterface_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "FunctionalInterface"
-      },
-      "sh:property": [
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/type_Shape"
-        }
-      ]
-    },
-    {
-      "@id": "ItemFlow_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "ItemFlow"
-      },
-      "sh:property": [
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/type_Shape"
-        }
-      ]
-    },
-    {
-      "@id": "InformationFlow_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "InformationFlow"
-      }
-    },
-    {
-      "@id": "EnergyFlow_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "EnergyFlow"
-      }
-    },
-    {
-      "@id": "MaterialFlow_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "MaterialFlow"
-      }
-    },
-    {
-      "@id": "SystemBehavior_Shape",
-      "@type": "sh:NodeShape",
-      "sh:targetClass": {
-        "@id": "SystemBehavior"
-      },
-      "sh:property": [
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/identifier_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/number_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/title_Shape"
-        },
-        {
-          "@id": "https://www.omg.org/spec/CASCaRA/ontology/description_Shape"
-        }
-      ]
-    },
-    {
-      "@id": "UseCase_partOf_UseCase_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos63"
-        },
-        {
-          "@id": "_:autos65"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "UseCase_partOf_UseCase"
-      }
-    },
-    {
-      "@id": "_:autos63",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos62"
-      },
-      "sh:class": {
-        "@id": "UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos65",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos64"
-      },
-      "sh:class": {
-        "@id": "UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "UseCase_specializes_UseCase_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos67"
-        },
-        {
-          "@id": "_:autos69"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "UseCase_specializes_UseCase"
-      }
-    },
-    {
-      "@id": "_:autos67",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos66"
-      },
-      "sh:class": {
-        "@id": "UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos69",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos68"
-      },
-      "sh:class": {
-        "@id": "UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "UseCase_createdBy_Person_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos71"
-        },
-        {
-          "@id": "_:autos73"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "UseCase_createdBy_Person"
-      }
-    },
-    {
-      "@id": "_:autos71",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos70"
-      },
-      "sh:class": {
-        "@id": "UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos73",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos72"
-      },
-      "sh:class": {
-        "@id": "cas-org:Person"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "UseCase_ownedBy_Role_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos75"
-        },
-        {
-          "@id": "_:autos77"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "UseCase_ownedBy_Role"
-      }
-    },
-    {
-      "@id": "_:autos75",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos74"
-      },
-      "sh:class": {
-        "@id": "UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos77",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos76"
-      },
-      "sh:class": {
-        "@id": "cas-org:Role"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "UseCase_requires_UseCase_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos79"
-        },
-        {
-          "@id": "_:autos81"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "UseCase_requires_UseCase"
-      }
-    },
-    {
-      "@id": "_:autos79",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos78"
-      },
-      "sh:class": {
-        "@id": "UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos81",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos80"
-      },
-      "sh:class": {
-        "@id": "UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "UseCase_derivedFrom_UseCase_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos83"
-        },
-        {
-          "@id": "_:autos85"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "UseCase_derivedFrom_UseCase"
-      }
-    },
-    {
-      "@id": "_:autos83",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos82"
-      },
-      "sh:class": {
-        "@id": "UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos85",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos84"
-      },
-      "sh:class": {
-        "@id": "UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Requirement_partOf_Requirement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos88"
-        },
-        {
-          "@id": "_:autos90"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Requirement_partOf_Requirement"
-      }
-    },
-    {
-      "@id": "_:autos88",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos87"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos90",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos89"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Requirement_specializes_Requirement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos92"
-        },
-        {
-          "@id": "_:autos94"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Requirement_specializes_Requirement"
-      }
-    },
-    {
-      "@id": "_:autos92",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos91"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos94",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos93"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Requirement_createdBy_Person_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos96"
-        },
-        {
-          "@id": "_:autos98"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Requirement_createdBy_Person"
-      }
-    },
-    {
-      "@id": "_:autos96",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos95"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos98",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos97"
-      },
-      "sh:class": {
-        "@id": "cas-org:Person"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Requirement_ownedBy_Role_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos100"
-        },
-        {
-          "@id": "_:autos102"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Requirement_ownedBy_Role"
-      }
-    },
-    {
-      "@id": "_:autos100",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos99"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos102",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos101"
-      },
-      "sh:class": {
-        "@id": "cas-org:Role"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Requirement_specifiedBy_Reference_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos104"
-        },
-        {
-          "@id": "_:autos106"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Requirement_specifiedBy_Reference"
-      }
-    },
-    {
-      "@id": "_:autos104",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos103"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos106",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos105"
-      },
-      "sh:class": {
-        "@id": "cas-ctx:Reference"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Requirement_satisfies_Requirement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos108"
-        },
-        {
-          "@id": "_:autos110"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Requirement_satisfies_Requirement"
-      }
-    },
-    {
-      "@id": "_:autos108",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos107"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos110",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos109"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Requirement_relatedTo_Requirement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos112"
-        },
-        {
-          "@id": "_:autos114"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Requirement_relatedTo_Requirement"
-      }
-    },
-    {
-      "@id": "_:autos112",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos111"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos114",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos113"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Requirement_relatedTo_SystemComponent_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos116"
-        },
-        {
-          "@id": "_:autos118"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Requirement_relatedTo_SystemComponent"
-      }
-    },
-    {
-      "@id": "_:autos116",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos115"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos118",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos117"
-      },
-      "sh:class": {
-        "@id": "cas-sys:SystemComponent"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Requirement_derivedFrom_Requirement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos120"
-        },
-        {
-          "@id": "_:autos122"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Requirement_derivedFrom_Requirement"
-      }
-    },
-    {
-      "@id": "_:autos120",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos119"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos122",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos121"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Function_partOf_Function_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos124"
-        },
-        {
-          "@id": "_:autos126"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Function_partOf_Function"
-      }
-    },
-    {
-      "@id": "_:autos124",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos123"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos126",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos125"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Function_usedIn_Function_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos128"
-        },
-        {
-          "@id": "_:autos130"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Function_usedIn_Function"
-      }
-    },
-    {
-      "@id": "_:autos128",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos127"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos130",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos129"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Function_specializes_Function_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos132"
-        },
-        {
-          "@id": "_:autos134"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Function_specializes_Function"
-      }
-    },
-    {
-      "@id": "_:autos132",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos131"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos134",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos133"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Function_ownedBy_Role_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos136"
-        },
-        {
-          "@id": "_:autos138"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Function_ownedBy_Role"
-      }
-    },
-    {
-      "@id": "_:autos136",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos135"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos138",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos137"
-      },
-      "sh:class": {
-        "@id": "cas-org:Role"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Function_satisfies_Requirement_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos140"
-        },
-        {
-          "@id": "_:autos142"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Function_satisfies_Requirement"
-      }
-    },
-    {
-      "@id": "_:autos140",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos139"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos142",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos141"
-      },
-      "sh:class": {
-        "@id": "Requirement"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Function_follows_Function_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos144"
-        },
-        {
-          "@id": "_:autos146"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Function_follows_Function"
-      }
-    },
-    {
-      "@id": "_:autos144",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos143"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos146",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos145"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Function_uses_Function_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos148"
-        },
-        {
-          "@id": "_:autos150"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Function_uses_Function"
-      }
-    },
-    {
-      "@id": "_:autos148",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos147"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos150",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos149"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Function_realizes_UseCase_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos152"
-        },
-        {
-          "@id": "_:autos154"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Function_realizes_UseCase"
-      }
-    },
-    {
-      "@id": "_:autos152",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos151"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos154",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos153"
-      },
-      "sh:class": {
-        "@id": "UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "Function_ownedBy_UseCase_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos156"
-        },
-        {
-          "@id": "_:autos158"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "Function_ownedBy_UseCase"
-      }
-    },
-    {
-      "@id": "_:autos156",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos155"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos158",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos157"
-      },
-      "sh:class": {
-        "@id": "UseCase"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "FunctionalInterface_partOf_Function_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos160"
-        },
-        {
-          "@id": "_:autos162"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "FunctionalInterface_partOf_Function"
-      }
-    },
-    {
-      "@id": "_:autos160",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos159"
-      },
-      "sh:class": {
-        "@id": "FunctionalInterface"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos162",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos161"
-      },
-      "sh:class": {
-        "@id": "Function"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "ItemFlow_flowsFrom_FunctionalInterface_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos164"
-        },
-        {
-          "@id": "_:autos166"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "ItemFlow_flowsFrom_FunctionalInterface"
-      }
-    },
-    {
-      "@id": "_:autos164",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos163"
-      },
-      "sh:class": {
-        "@id": "ItemFlow"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos166",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos165"
-      },
-      "sh:class": {
-        "@id": "FunctionalInterface"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "ItemFlow_flowsTo_FunctionalInterface_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos168"
-        },
-        {
-          "@id": "_:autos170"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "ItemFlow_flowsTo_FunctionalInterface"
-      }
-    },
-    {
-      "@id": "_:autos168",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos167"
-      },
-      "sh:class": {
-        "@id": "ItemFlow"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos170",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos169"
-      },
-      "sh:class": {
-        "@id": "FunctionalInterface"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "SystemBehavior_partOf_SystemBehavior_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos172"
-        },
-        {
-          "@id": "_:autos174"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "SystemBehavior_partOf_SystemBehavior"
-      }
-    },
-    {
-      "@id": "_:autos172",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos171"
-      },
-      "sh:class": {
-        "@id": "SystemBehavior"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos174",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos173"
-      },
-      "sh:class": {
-        "@id": "SystemBehavior"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "SystemBehavior_usedIn_SystemBehavior_Shape",
-      "@type": "sh:NodeShape",
-      "sh:property": [
-        {
-          "@id": "_:autos176"
-        },
-        {
-          "@id": "_:autos178"
-        }
-      ],
-      "sh:targetClass": {
-        "@id": "SystemBehavior_usedIn_SystemBehavior"
-      }
-    },
-    {
-      "@id": "_:autos176",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos175"
-      },
-      "sh:class": {
-        "@id": "SystemBehavior"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    },
-    {
-      "@id": "_:autos178",
-      "@type": "sh:PropertyShape",
-      "sh:path": {
-        "@id": "_:autos177"
-      },
-      "sh:class": {
-        "@id": "SystemBehavior"
-      },
-      "sh:minCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      },
-      "sh:maxCount": {
-        "@value": "1",
-        "@type": "xsd:integer"
-      }
-    }
-  ]
-}
+[
+	{
+		"@id" : "_:blank059",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-ctx:Reference" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-ctx" : "https://www.omg.org/spec/CASCaRA/ontology/ContextElements/"
+		}
+	},
+	{
+		"@id" : "_:blank060",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-org:Person" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-org" : "https://www.omg.org/spec/CASCaRA/ontology/Organization/"
+		}
+	},
+	{
+		"@id" : "_:blank061",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-org:Person" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-org" : "https://www.omg.org/spec/CASCaRA/ontology/Organization/"
+		}
+	},
+	{
+		"@id" : "_:blank062",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-org:Role" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-org" : "https://www.omg.org/spec/CASCaRA/ontology/Organization/"
+		}
+	},
+	{
+		"@id" : "_:blank063",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-org:Role" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-org" : "https://www.omg.org/spec/CASCaRA/ontology/Organization/"
+		}
+	},
+	{
+		"@id" : "_:blank064",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-org:Role" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-org" : "https://www.omg.org/spec/CASCaRA/ontology/Organization/"
+		}
+	},
+	{
+		"@id" : "_:blank065",
+		"@type" : "sh:PropertyShape",
+		"sh:class" : { "@id" : "cas-sys:SystemComponent" },
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#",
+			"cas-sys" : "https://www.omg.org/spec/CASCaRA/ontology/ProductDesign/SystemsDesign/"
+		}
+	},
+	{
+		"@id" : "_:blank066",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank067",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank068",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank069",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank070",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank071",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank072",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank073",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank074",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank075",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank076",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank077",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank078",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank079",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank080",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank081",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank082",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank083",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank084",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank085",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank086",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank087",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank088",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank089",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank090",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank091",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank092",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank093",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank094",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank095",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank096",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank097",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank098",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank099",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank100",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank101",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank102",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank103",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank104",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank105",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank106",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank107",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank108",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank109",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank110",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank111",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank112",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank113",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank114",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank115",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	},
+	{
+		"@id" : "_:blank116",
+		"@type" : "sh:PropertyShape",
+		"sh:maxCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:minCount" : {
+			"@type" : "xsd:integer",
+			"@value" : "1"
+		},
+		"sh:path" : {
+		},
+		"@context" : {
+			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"sh" : "http://www.w3.org/ns/shacl#"
+		}
+	}
+]

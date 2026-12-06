@@ -87,7 +87,7 @@
     <dcterms:contributor rdf:datatype="&xsd;string">Weilkiens, Tim, oose eG</dcterms:contributor>
     <dcterms:contributor rdf:datatype="&xsd;string">Weimer, Henrik, Airbus Operations GmbH</dcterms:contributor>
     <dcterms:contributor rdf:datatype="&xsd;string">Williams, Mark, INCOSE</dcterms:contributor>
-    <dcterms:created rdf:datatype="&xsd;string">2026-12-05T16:29:40.40Z</dcterms:created>
+    <dcterms:created rdf:datatype="&xsd;string">2026-12-06T17:49:01.01Z</dcterms:created>
     <dcterms:license rdf:datatype="&xsd;string">Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT</dcterms:license>
     <dcterms:title rdf:datatype="&xsd;string">CASCaRA Domain Ontology</dcterms:title>
@@ -168,13 +168,13 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <sh:targetClass rdf:resource="&cas-op;OperationIncident" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-op;OperationIncident_createdBy_Person_Shape">
-    <sh:property rdf:nodeID="autos1321" />
-    <sh:property rdf:nodeID="autos1323" />
+    <sh:property rdf:nodeID="autos9919" />
+    <sh:property rdf:nodeID="autos9921" />
     <sh:targetClass rdf:resource="&cas-op;OperationIncident_createdBy_Person" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-op;OperationIncident_ownedBy_Actor_Shape">
-    <sh:property rdf:nodeID="autos1325" />
-    <sh:property rdf:nodeID="autos1327" />
+    <sh:property rdf:nodeID="autos9923" />
+    <sh:property rdf:nodeID="autos9925" />
     <sh:targetClass rdf:resource="&cas-op;OperationIncident_ownedBy_Actor" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-op;PhysicalComponent_Shape">
@@ -189,112 +189,112 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <sh:targetClass rdf:resource="&cas-op;PhysicalComponent" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-op;PhysicalComponent_createdBy_Person_Shape">
-    <sh:property rdf:nodeID="autos1313" />
-    <sh:property rdf:nodeID="autos1315" />
+    <sh:property rdf:nodeID="autos9911" />
+    <sh:property rdf:nodeID="autos9913" />
     <sh:targetClass rdf:resource="&cas-op;PhysicalComponent_createdBy_Person" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-op;PhysicalComponent_ownedBy_Actor_Shape">
-    <sh:property rdf:nodeID="autos1317" />
-    <sh:property rdf:nodeID="autos1319" />
+    <sh:property rdf:nodeID="autos9915" />
+    <sh:property rdf:nodeID="autos9917" />
     <sh:targetClass rdf:resource="&cas-op;PhysicalComponent_ownedBy_Actor" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-op;PhysicalComponent_partOf_PhysicalComponent_Shape">
-    <sh:property rdf:nodeID="autos1301" />
-    <sh:property rdf:nodeID="autos1303" />
+    <sh:property rdf:nodeID="autos9899" />
+    <sh:property rdf:nodeID="autos9901" />
     <sh:targetClass rdf:resource="&cas-op;PhysicalComponent_partOf_PhysicalComponent" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-op;PhysicalComponent_specializes_PhysicalComponent_Shape">
-    <sh:property rdf:nodeID="autos1309" />
-    <sh:property rdf:nodeID="autos1311" />
+    <sh:property rdf:nodeID="autos9907" />
+    <sh:property rdf:nodeID="autos9909" />
     <sh:targetClass rdf:resource="&cas-op;PhysicalComponent_specializes_PhysicalComponent" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-op;PhysicalComponent_usedIn_PhysicalComponent_Shape">
-    <sh:property rdf:nodeID="autos1305" />
-    <sh:property rdf:nodeID="autos1307" />
+    <sh:property rdf:nodeID="autos9903" />
+    <sh:property rdf:nodeID="autos9905" />
     <sh:targetClass rdf:resource="&cas-op;PhysicalComponent_usedIn_PhysicalComponent" />
   </sh:NodeShape>
-  <sh:PropertyShape rdf:nodeID="autos1301">
+  <sh:PropertyShape rdf:nodeID="autos9899">
     <sh:class rdf:resource="&cas-op;PhysicalComponent" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1300" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1303">
+  <sh:PropertyShape rdf:nodeID="autos9901">
     <sh:class rdf:resource="&cas-op;PhysicalComponent" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1302" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1305">
+  <sh:PropertyShape rdf:nodeID="autos9903">
     <sh:class rdf:resource="&cas-op;PhysicalComponent" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1304" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1307">
+  <sh:PropertyShape rdf:nodeID="autos9905">
     <sh:class rdf:resource="&cas-op;PhysicalComponent" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1306" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1309">
+  <sh:PropertyShape rdf:nodeID="autos9907">
     <sh:class rdf:resource="&cas-op;PhysicalComponent" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1308" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1311">
+  <sh:PropertyShape rdf:nodeID="autos9909">
     <sh:class rdf:resource="&cas-op;PhysicalComponent" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1310" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1313">
+  <sh:PropertyShape rdf:nodeID="autos9911">
     <sh:class rdf:resource="&cas-op;PhysicalComponent" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1312" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1315">
+  <sh:PropertyShape rdf:nodeID="autos9913">
     <sh:class rdf:resource="&cas-org;Person" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1314" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1317">
+  <sh:PropertyShape rdf:nodeID="autos9915">
     <sh:class rdf:resource="&cas-op;PhysicalComponent" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1316" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1319">
+  <sh:PropertyShape rdf:nodeID="autos9917">
     <sh:class rdf:resource="&cas-org;Actor" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1318" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1321">
+  <sh:PropertyShape rdf:nodeID="autos9919">
     <sh:class rdf:resource="&cas-op;OperationIncident" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1320" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1323">
+  <sh:PropertyShape rdf:nodeID="autos9921">
     <sh:class rdf:resource="&cas-org;Person" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1322" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1325">
+  <sh:PropertyShape rdf:nodeID="autos9923">
     <sh:class rdf:resource="&cas-op;OperationIncident" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1324" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1327">
+  <sh:PropertyShape rdf:nodeID="autos9925">
     <sh:class rdf:resource="&cas-org;Actor" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1326" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
 </rdf:RDF>

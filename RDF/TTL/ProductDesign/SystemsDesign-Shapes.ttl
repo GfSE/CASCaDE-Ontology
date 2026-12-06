@@ -100,7 +100,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-12-05T16:31:08.08Z" ;
+	dcterms:created "2026-12-06T17:48:47.47Z" ;
 	dcterms:license """Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT""" ;
 	dcterms:title "CASCaRA Domain Ontology" ;
@@ -196,16 +196,14 @@ cas-sys:ComponentConnection_connects_ComponentInterface_Shape
 			sh:class cas-sys:ComponentConnection ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:ComponentInterface ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentConnection_connects_ComponentInterface ;
@@ -219,16 +217,14 @@ cas-sys:ComponentConnection_connects_SystemComponent_Shape
 			sh:class cas-sys:ComponentConnection ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentConnection_connects_SystemComponent ;
@@ -242,16 +238,14 @@ cas-sys:ComponentConnection_partOf_SystemComponent_Shape
 			sh:class cas-sys:ComponentConnection ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentConnection_partOf_SystemComponent ;
@@ -265,16 +259,14 @@ cas-sys:ComponentConnection_provides_ComponentInterface_Shape
 			sh:class cas-sys:ComponentConnection ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:ComponentInterface ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentConnection_provides_ComponentInterface ;
@@ -288,16 +280,14 @@ cas-sys:ComponentConnection_specializes_ComponentConnection_Shape
 			sh:class cas-sys:ComponentConnection ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:ComponentConnection ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentConnection_specializes_ComponentConnection ;
@@ -311,16 +301,14 @@ cas-sys:ComponentConnection_usedIn_SystemComponent_Shape
 			sh:class cas-sys:ComponentConnection ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentConnection_usedIn_SystemComponent ;
@@ -348,16 +336,14 @@ cas-sys:ComponentInterface_operatedBy_Role_Shape
 			sh:class cas-org:Role ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:ComponentInterface ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentInterface_operatedBy_Role ;
@@ -371,16 +357,14 @@ cas-sys:ComponentInterface_partOf_ComponentInterface_Shape
 			sh:class cas-sys:ComponentInterface ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:ComponentInterface ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentInterface_partOf_ComponentInterface ;
@@ -394,16 +378,14 @@ cas-sys:ComponentInterface_partOf_SystemComponent_Shape
 			sh:class cas-sys:ComponentInterface ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentInterface_partOf_SystemComponent ;
@@ -417,16 +399,14 @@ cas-sys:ComponentInterface_specializes_ComponentInterface_Shape
 			sh:class cas-sys:ComponentInterface ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:ComponentInterface ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentInterface_specializes_ComponentInterface ;
@@ -440,16 +420,14 @@ cas-sys:ComponentInterface_typeOf_ComponentConnection_Shape
 			sh:class cas-sys:ComponentConnection ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:ComponentInterface ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentInterface_typeOf_ComponentConnection ;
@@ -463,16 +441,14 @@ cas-sys:ComponentInterface_usedIn_SystemComponent_Shape
 			sh:class cas-sys:ComponentInterface ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentInterface_usedIn_SystemComponent ;
@@ -499,16 +475,14 @@ cas-sys:ComponentState_changesTo_ComponentState_Shape
 			sh:class cas-sys:ComponentState ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:ComponentState ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentState_changesTo_ComponentState ;
@@ -522,16 +496,14 @@ cas-sys:ComponentState_partOf_ComponentState_Shape
 			sh:class cas-sys:ComponentState ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:ComponentState ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentState_partOf_ComponentState ;
@@ -545,16 +517,14 @@ cas-sys:ComponentState_partOf_SystemComponent_Shape
 			sh:class cas-sys:ComponentState ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentState_partOf_SystemComponent ;
@@ -568,16 +538,14 @@ cas-sys:ComponentState_usedIn_SystemComponent_Shape
 			sh:class cas-sys:ComponentState ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:ComponentState_usedIn_SystemComponent ;
@@ -607,16 +575,14 @@ cas-sys:Deviation_affects_Function_Shape
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_affects_Function ;
@@ -630,16 +596,14 @@ cas-sys:Deviation_appliesTo_BendingSpecification_Shape
 			sh:class cas-mech:BendingSpecification ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_appliesTo_BendingSpecification ;
@@ -653,16 +617,14 @@ cas-sys:Deviation_appliesTo_Cleanliness_Shape
 			sh:class cas-mech:Cleanliness ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_appliesTo_Cleanliness ;
@@ -676,16 +638,14 @@ cas-sys:Deviation_appliesTo_Gearing_Shape
 			sh:class cas-mech:Gearing ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_appliesTo_Gearing ;
@@ -699,16 +659,14 @@ cas-sys:Deviation_appliesTo_HeatTreatedArea_Shape
 			sh:class cas-mech:HeatTreatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_appliesTo_HeatTreatedArea ;
@@ -722,16 +680,14 @@ cas-sys:Deviation_appliesTo_Hole_Shape
 			sh:class cas-mech:Hole ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_appliesTo_Hole ;
@@ -745,16 +701,14 @@ cas-sys:Deviation_appliesTo_JoiningElement_Shape
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_appliesTo_JoiningElement ;
@@ -768,16 +722,14 @@ cas-sys:Deviation_appliesTo_KinematicJoint_Shape
 			sh:class cas-mech:KinematicJoint ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_appliesTo_KinematicJoint ;
@@ -791,16 +743,14 @@ cas-sys:Deviation_appliesTo_LubricatedArea_Shape
 			sh:class cas-mech:LubricatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_appliesTo_LubricatedArea ;
@@ -814,16 +764,14 @@ cas-sys:Deviation_appliesTo_MarkingLabeling_Shape
 			sh:class cas-mech:MarkingLabeling ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_appliesTo_MarkingLabeling ;
@@ -837,16 +785,14 @@ cas-sys:Deviation_appliesTo_ModelAnnotation_Shape
 			sh:class cas-mech:ModelAnnotation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_appliesTo_ModelAnnotation ;
@@ -860,16 +806,14 @@ cas-sys:Deviation_appliesTo_PaintedCoatedArea_Shape
 			sh:class cas-mech:PaintedCoatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_appliesTo_PaintedCoatedArea ;
@@ -883,16 +827,14 @@ cas-sys:Deviation_appliesTo_SystemComponent_Shape
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_appliesTo_SystemComponent ;
@@ -906,16 +848,14 @@ cas-sys:Deviation_appliesTo_Thread_Shape
 			sh:class cas-mech:Thread ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_appliesTo_Thread ;
@@ -929,16 +869,14 @@ cas-sys:Deviation_causedBy_Event_Shape
 			sh:class cas-org:Event ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_causedBy_Event ;
@@ -952,16 +890,14 @@ cas-sys:Deviation_causes_Deviation_Shape
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_causes_Deviation ;
@@ -975,16 +911,14 @@ cas-sys:Deviation_detectedBy_Task_Shape
 			sh:class cas-org:Task ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_detectedBy_Task ;
@@ -998,16 +932,14 @@ cas-sys:Deviation_partOf_Deviation_Shape
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_partOf_Deviation ;
@@ -1021,16 +953,14 @@ cas-sys:Deviation_preventedBy_Task_Shape
 			sh:class cas-org:Task ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_preventedBy_Task ;
@@ -1044,16 +974,14 @@ cas-sys:Deviation_specializes_Deviation_Shape
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_specializes_Deviation ;
@@ -1067,16 +995,14 @@ cas-sys:Deviation_usedIn_Deviation_Shape
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:Deviation_usedIn_Deviation ;
@@ -1104,16 +1030,14 @@ cas-sys:SystemComponent_fulfils_Requirement_Shape
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:SystemComponent_fulfils_Requirement ;
@@ -1127,16 +1051,14 @@ cas-sys:SystemComponent_implements_Function_Shape
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:SystemComponent_implements_Function ;
@@ -1150,16 +1072,14 @@ cas-sys:SystemComponent_ownedBy_Actor_Shape
 			sh:class cas-org:Actor ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:SystemComponent_ownedBy_Actor ;
@@ -1173,16 +1093,14 @@ cas-sys:SystemComponent_partOf_SystemComponent_Shape
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:SystemComponent_partOf_SystemComponent ;
@@ -1196,16 +1114,14 @@ cas-sys:SystemComponent_provides_ComponentInterface_Shape
 			sh:class cas-sys:ComponentInterface ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-sys:SystemComponent_provides_ComponentInterface ;
@@ -1219,16 +1135,14 @@ cas-sys:SystemComponent_specializes_SystemComponent_Shape
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:SystemComponent_specializes_SystemComponent ;
@@ -1242,16 +1156,14 @@ cas-sys:SystemComponent_usedIn_SystemComponent_Shape
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-sys:SystemComponent_usedIn_SystemComponent ;

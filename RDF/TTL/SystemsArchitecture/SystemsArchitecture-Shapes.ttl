@@ -100,7 +100,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-12-05T16:31:08.08Z" ;
+	dcterms:created "2026-12-06T17:48:47.47Z" ;
 	dcterms:license """Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT""" ;
 	dcterms:title "CASCaRA Domain Ontology" ;
@@ -201,16 +201,14 @@ cas-arch:Function_follows_Function_Shape
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:Function_follows_Function ;
@@ -224,16 +222,14 @@ cas-arch:Function_ownedBy_Role_Shape
 			sh:class cas-org:Role ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-arch:Function_ownedBy_Role ;
@@ -247,16 +243,14 @@ cas-arch:Function_ownedBy_UseCase_Shape
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:Function_ownedBy_UseCase ;
@@ -270,16 +264,14 @@ cas-arch:Function_partOf_Function_Shape
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:Function_partOf_Function ;
@@ -293,16 +285,14 @@ cas-arch:Function_realizes_UseCase_Shape
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:Function_realizes_UseCase ;
@@ -316,16 +306,14 @@ cas-arch:Function_satisfies_Requirement_Shape
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:Function_satisfies_Requirement ;
@@ -339,16 +327,14 @@ cas-arch:Function_specializes_Function_Shape
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:Function_specializes_Function ;
@@ -362,16 +348,14 @@ cas-arch:Function_usedIn_Function_Shape
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:Function_usedIn_Function ;
@@ -385,16 +369,14 @@ cas-arch:Function_uses_Function_Shape
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:Function_uses_Function ;
@@ -420,16 +402,14 @@ cas-arch:FunctionalInterface_partOf_Function_Shape
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:FunctionalInterface ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-arch:FunctionalInterface_partOf_Function ;
@@ -460,16 +440,14 @@ cas-arch:ItemFlow_flowsFrom_FunctionalInterface_Shape
 			sh:class cas-arch:FunctionalInterface ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:ItemFlow ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-arch:ItemFlow_flowsFrom_FunctionalInterface ;
@@ -483,16 +461,14 @@ cas-arch:ItemFlow_flowsTo_FunctionalInterface_Shape
 			sh:class cas-arch:FunctionalInterface ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:ItemFlow ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-arch:ItemFlow_flowsTo_FunctionalInterface ;
@@ -524,16 +500,14 @@ cas-arch:Requirement_createdBy_Person_Shape
 			sh:class cas-org:Person ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-arch:Requirement_createdBy_Person ;
@@ -547,16 +521,14 @@ cas-arch:Requirement_derivedFrom_Requirement_Shape
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:Requirement_derivedFrom_Requirement ;
@@ -570,16 +542,14 @@ cas-arch:Requirement_ownedBy_Role_Shape
 			sh:class cas-org:Role ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-arch:Requirement_ownedBy_Role ;
@@ -593,16 +563,14 @@ cas-arch:Requirement_partOf_Requirement_Shape
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:Requirement_partOf_Requirement ;
@@ -616,16 +584,14 @@ cas-arch:Requirement_relatedTo_Requirement_Shape
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:Requirement_relatedTo_Requirement ;
@@ -639,16 +605,14 @@ cas-arch:Requirement_relatedTo_SystemComponent_Shape
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-arch:Requirement_relatedTo_SystemComponent ;
@@ -662,16 +626,14 @@ cas-arch:Requirement_satisfies_Requirement_Shape
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:Requirement_satisfies_Requirement ;
@@ -685,16 +647,14 @@ cas-arch:Requirement_specializes_Requirement_Shape
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:Requirement_specializes_Requirement ;
@@ -708,16 +668,14 @@ cas-arch:Requirement_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-arch:Requirement_specifiedBy_Reference ;
@@ -747,16 +705,14 @@ cas-arch:SystemBehavior_partOf_SystemBehavior_Shape
 			sh:class cas-arch:SystemBehavior ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:SystemBehavior ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:SystemBehavior_partOf_SystemBehavior ;
@@ -770,16 +726,14 @@ cas-arch:SystemBehavior_usedIn_SystemBehavior_Shape
 			sh:class cas-arch:SystemBehavior ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:SystemBehavior ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:SystemBehavior_usedIn_SystemBehavior ;
@@ -810,16 +764,14 @@ cas-arch:UseCase_createdBy_Person_Shape
 			sh:class cas-org:Person ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-arch:UseCase_createdBy_Person ;
@@ -833,16 +785,14 @@ cas-arch:UseCase_derivedFrom_UseCase_Shape
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:UseCase_derivedFrom_UseCase ;
@@ -856,16 +806,14 @@ cas-arch:UseCase_ownedBy_Role_Shape
 			sh:class cas-org:Role ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-arch:UseCase_ownedBy_Role ;
@@ -879,16 +827,14 @@ cas-arch:UseCase_partOf_UseCase_Shape
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:UseCase_partOf_UseCase ;
@@ -902,16 +848,14 @@ cas-arch:UseCase_requires_UseCase_Shape
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:UseCase_requires_UseCase ;
@@ -925,16 +869,14 @@ cas-arch:UseCase_specializes_UseCase_Shape
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-arch:UseCase_specializes_UseCase ;

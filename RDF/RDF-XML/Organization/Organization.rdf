@@ -85,7 +85,7 @@
     <dcterms:contributor rdf:datatype="&xsd;string">Weilkiens, Tim, oose eG</dcterms:contributor>
     <dcterms:contributor rdf:datatype="&xsd;string">Weimer, Henrik, Airbus Operations GmbH</dcterms:contributor>
     <dcterms:contributor rdf:datatype="&xsd;string">Williams, Mark, INCOSE</dcterms:contributor>
-    <dcterms:created rdf:datatype="&xsd;string">2026-12-05T16:29:40.40Z</dcterms:created>
+    <dcterms:created rdf:datatype="&xsd;string">2026-12-06T17:49:01.01Z</dcterms:created>
     <dcterms:license rdf:datatype="&xsd;string">Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT</dcterms:license>
     <dcterms:title rdf:datatype="&xsd;string">CASCaRA Domain Ontology</dcterms:title>
@@ -162,9 +162,9 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Actor</rdfs:label>
     <rdfs:label xml:lang="de">Akteur</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos1" />
-    <rdfs:subClassOf rdf:nodeID="autos17" />
-    <rdfs:subClassOf rdf:nodeID="autos18" />
+    <rdfs:subClassOf rdf:nodeID="autos8599" />
+    <rdfs:subClassOf rdf:nodeID="autos8615" />
+    <rdfs:subClassOf rdf:nodeID="autos8616" />
     <skos:definition xml:lang="en">Abstract class for an actor. Derived, specific classes are person and organization unit.</skos:definition>
     <skos:definition xml:lang="de">Abstrakte Klasse für einen Akteur. Abgeleitete konkrete Ausprägungen sind Person und Organisationseinheit.</skos:definition>
   </owl:Class>
@@ -173,8 +173,8 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Actor located in Place</rdfs:label>
     <rdfs:label xml:lang="de">Akteur befindet sich in Ort</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Relationship" />
-    <rdfs:subClassOf rdf:nodeID="autos19" />
-    <rdfs:subClassOf rdf:nodeID="autos21" />
+    <rdfs:subClassOf rdf:nodeID="autos8617" />
+    <rdfs:subClassOf rdf:nodeID="autos8619" />
     <skos:definition xml:lang="de">Ort, an dem sich dieses Element befindet</skos:definition>
     <skos:definition xml:lang="en">Place this element is located in</skos:definition>
   </owl:Class>
@@ -184,20 +184,20 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="de">Ereignis</rdfs:label>
     <rdfs:label xml:lang="en">Event</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos1" />
-    <rdfs:subClassOf rdf:nodeID="autos2" />
-    <rdfs:subClassOf rdf:nodeID="autos3" />
-    <rdfs:subClassOf rdf:nodeID="autos34" />
-    <rdfs:subClassOf rdf:nodeID="autos35" />
-    <rdfs:subClassOf rdf:nodeID="autos4" />
+    <rdfs:subClassOf rdf:nodeID="autos8599" />
+    <rdfs:subClassOf rdf:nodeID="autos8600" />
+    <rdfs:subClassOf rdf:nodeID="autos8601" />
+    <rdfs:subClassOf rdf:nodeID="autos8602" />
+    <rdfs:subClassOf rdf:nodeID="autos8632" />
+    <rdfs:subClassOf rdf:nodeID="autos8633" />
   </owl:Class>
   <owl:Class rdf:about="&cas-org;Event_locatedIn_Place">
     <dcterms:modified rdf:datatype="&xsd;dateTime">2026-12-03T13:42:26.26Z</dcterms:modified>
     <rdfs:label xml:lang="de">Ereignis befindet sich in Ort</rdfs:label>
     <rdfs:label xml:lang="en">Event located in Place</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Relationship" />
-    <rdfs:subClassOf rdf:nodeID="autos40" />
-    <rdfs:subClassOf rdf:nodeID="autos42" />
+    <rdfs:subClassOf rdf:nodeID="autos8638" />
+    <rdfs:subClassOf rdf:nodeID="autos8640" />
     <skos:definition xml:lang="de">Ort, an dem sich dieses Element befindet</skos:definition>
     <skos:definition xml:lang="en">Place this element is located in</skos:definition>
   </owl:Class>
@@ -206,8 +206,8 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="de">Ereignis gehört Akteur</rdfs:label>
     <rdfs:label xml:lang="en">Event owned by Actor</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Relationship" />
-    <rdfs:subClassOf rdf:nodeID="autos44" />
-    <rdfs:subClassOf rdf:nodeID="autos46" />
+    <rdfs:subClassOf rdf:nodeID="autos8642" />
+    <rdfs:subClassOf rdf:nodeID="autos8644" />
     <skos:definition xml:lang="en">Actor owning this element</skos:definition>
     <skos:definition xml:lang="de">Akteur, dem dieses Element gehört</skos:definition>
   </owl:Class>
@@ -216,8 +216,8 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="de">Ereignis Bestandteil von Ereignis</rdfs:label>
     <rdfs:label xml:lang="en">Event part of Event</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Relationship" />
-    <rdfs:subClassOf rdf:nodeID="autos36" />
-    <rdfs:subClassOf rdf:nodeID="autos38" />
+    <rdfs:subClassOf rdf:nodeID="autos8634" />
+    <rdfs:subClassOf rdf:nodeID="autos8636" />
     <skos:definition xml:lang="en">Parent element</skos:definition>
     <skos:definition xml:lang="de">Übergeordnetes Element</skos:definition>
   </owl:Class>
@@ -227,9 +227,9 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="de">Organisationseinheit</rdfs:label>
     <rdfs:label xml:lang="en">Organization Unit</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas-org;Actor" />
-    <rdfs:subClassOf rdf:nodeID="autos2" />
-    <rdfs:subClassOf rdf:nodeID="autos3" />
-    <rdfs:subClassOf rdf:nodeID="autos4" />
+    <rdfs:subClassOf rdf:nodeID="autos8600" />
+    <rdfs:subClassOf rdf:nodeID="autos8601" />
+    <rdfs:subClassOf rdf:nodeID="autos8602" />
     <skos:definition xml:lang="en">An organization unit is part of a corporate structure. It comprises persons as well as sub-organization units.</skos:definition>
     <skos:definition xml:lang="de">Eine Organisationseinheit ist Teil einer Unternehmensstruktur. Sie umfasst sowohl Personen als auch untergeordnete Organisationseinheiten.</skos:definition>
   </owl:Class>
@@ -238,8 +238,8 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="de">Organisationseinheit Bestandteil von Organisationseinheit</rdfs:label>
     <rdfs:label xml:lang="en">Organization Unit part of Organization Unit</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Relationship" />
-    <rdfs:subClassOf rdf:nodeID="autos30" />
-    <rdfs:subClassOf rdf:nodeID="autos32" />
+    <rdfs:subClassOf rdf:nodeID="autos8628" />
+    <rdfs:subClassOf rdf:nodeID="autos8630" />
     <skos:definition xml:lang="en">Parent element</skos:definition>
     <skos:definition xml:lang="de">Übergeordnetes Element</skos:definition>
   </owl:Class>
@@ -249,11 +249,11 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="de">Person</rdfs:label>
     <rdfs:label xml:lang="en">Person</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas-org;Actor" />
-    <rdfs:subClassOf rdf:nodeID="autos2" />
-    <rdfs:subClassOf rdf:nodeID="autos23" />
-    <rdfs:subClassOf rdf:nodeID="autos24" />
-    <rdfs:subClassOf rdf:nodeID="autos25" />
-    <rdfs:subClassOf rdf:nodeID="autos4" />
+    <rdfs:subClassOf rdf:nodeID="autos8600" />
+    <rdfs:subClassOf rdf:nodeID="autos8602" />
+    <rdfs:subClassOf rdf:nodeID="autos8621" />
+    <rdfs:subClassOf rdf:nodeID="autos8622" />
+    <rdfs:subClassOf rdf:nodeID="autos8623" />
     <skos:definition xml:lang="de">Repräsentiert eine natürliche Person, kann aber auch einen System-User repräsentieren, der in Quelldaten erscheint.</skos:definition>
     <skos:definition xml:lang="en">Represents a real person, but may also be a system user that appears in source data.</skos:definition>
   </owl:Class>
@@ -262,8 +262,8 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Person member of Organization Unit</rdfs:label>
     <rdfs:label xml:lang="de">Person zugeordnet zu Organisationseinheit</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Relationship" />
-    <rdfs:subClassOf rdf:nodeID="autos26" />
-    <rdfs:subClassOf rdf:nodeID="autos28" />
+    <rdfs:subClassOf rdf:nodeID="autos8624" />
+    <rdfs:subClassOf rdf:nodeID="autos8626" />
     <skos:definition xml:lang="en">Parent organization unit</skos:definition>
     <skos:definition xml:lang="de">Übergeordnete Organisationseinheit</skos:definition>
   </owl:Class>
@@ -273,21 +273,21 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="de">Ort</rdfs:label>
     <rdfs:label xml:lang="en">Place</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos1" />
-    <rdfs:subClassOf rdf:nodeID="autos2" />
-    <rdfs:subClassOf rdf:nodeID="autos3" />
-    <rdfs:subClassOf rdf:nodeID="autos53" />
-    <rdfs:subClassOf rdf:nodeID="autos54" />
-    <rdfs:subClassOf rdf:nodeID="autos55" />
-    <rdfs:subClassOf rdf:nodeID="autos56" />
+    <rdfs:subClassOf rdf:nodeID="autos8599" />
+    <rdfs:subClassOf rdf:nodeID="autos8600" />
+    <rdfs:subClassOf rdf:nodeID="autos8601" />
+    <rdfs:subClassOf rdf:nodeID="autos8651" />
+    <rdfs:subClassOf rdf:nodeID="autos8652" />
+    <rdfs:subClassOf rdf:nodeID="autos8653" />
+    <rdfs:subClassOf rdf:nodeID="autos8654" />
   </owl:Class>
   <owl:Class rdf:about="&cas-org;Place_partOf_Place">
     <dcterms:modified rdf:datatype="&xsd;dateTime">2026-04-01T20:29:10.10Z</dcterms:modified>
     <rdfs:label xml:lang="de">Ort Bestandteil von Ort</rdfs:label>
     <rdfs:label xml:lang="en">Place part of Place</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Relationship" />
-    <rdfs:subClassOf rdf:nodeID="autos57" />
-    <rdfs:subClassOf rdf:nodeID="autos59" />
+    <rdfs:subClassOf rdf:nodeID="autos8655" />
+    <rdfs:subClassOf rdf:nodeID="autos8657" />
     <skos:definition xml:lang="en">Parent element</skos:definition>
     <skos:definition xml:lang="de">Übergeordnetes Element</skos:definition>
   </owl:Class>
@@ -306,7 +306,7 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Project</rdfs:label>
     <rdfs:label xml:lang="de">Projekt</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas-org;Task" />
-    <rdfs:subClassOf rdf:nodeID="autos52" />
+    <rdfs:subClassOf rdf:nodeID="autos8650" />
     <skos:definition xml:lang="de">Repräsentiert ein Projekt oder Teilprojekt</skos:definition>
     <skos:definition xml:lang="en">Represents a project or sub-project</skos:definition>
   </owl:Class>
@@ -316,10 +316,10 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <rdfs:label xml:lang="en">Role</rdfs:label>
     <rdfs:label xml:lang="de">Rolle</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Entity" />
-    <rdfs:subClassOf rdf:nodeID="autos1" />
-    <rdfs:subClassOf rdf:nodeID="autos2" />
-    <rdfs:subClassOf rdf:nodeID="autos3" />
-    <rdfs:subClassOf rdf:nodeID="autos4" />
+    <rdfs:subClassOf rdf:nodeID="autos8599" />
+    <rdfs:subClassOf rdf:nodeID="autos8600" />
+    <rdfs:subClassOf rdf:nodeID="autos8601" />
+    <rdfs:subClassOf rdf:nodeID="autos8602" />
     <skos:definition xml:lang="en">A defined function to be performed by a project team member, such as testing, filing, inspecting, coding.
 https://intranet.prostep.org/display/PROJ/Glossary</skos:definition>
     <skos:definition xml:lang="de">Eine definierte Funktion, die von einem Mitglied des Projektteams auszuführen ist, z. B. Testen, Ablegen, Prüfen, Codieren.
@@ -330,8 +330,8 @@ https://intranet.prostep.org/display/PROJ/Glossary</skos:definition>
     <rdfs:label xml:lang="en">Role part of Role</rdfs:label>
     <rdfs:label xml:lang="de">Rolle Bestandteil von Rolle</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Relationship" />
-    <rdfs:subClassOf rdf:nodeID="autos5" />
-    <rdfs:subClassOf rdf:nodeID="autos7" />
+    <rdfs:subClassOf rdf:nodeID="autos8603" />
+    <rdfs:subClassOf rdf:nodeID="autos8605" />
     <skos:definition xml:lang="en">Parent element</skos:definition>
     <skos:definition xml:lang="de">Übergeordnetes Element</skos:definition>
   </owl:Class>
@@ -340,8 +340,8 @@ https://intranet.prostep.org/display/PROJ/Glossary</skos:definition>
     <rdfs:label xml:lang="en">Role specializes Role</rdfs:label>
     <rdfs:label xml:lang="de">Rolle spezialisiert Rolle</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Relationship" />
-    <rdfs:subClassOf rdf:nodeID="autos13" />
-    <rdfs:subClassOf rdf:nodeID="autos15" />
+    <rdfs:subClassOf rdf:nodeID="autos8611" />
+    <rdfs:subClassOf rdf:nodeID="autos8613" />
     <skos:definition xml:lang="en">More generic item</skos:definition>
     <skos:definition xml:lang="de">Verallgemeinertes Element</skos:definition>
   </owl:Class>
@@ -350,8 +350,8 @@ https://intranet.prostep.org/display/PROJ/Glossary</skos:definition>
     <rdfs:label xml:lang="en">Role used in Role</rdfs:label>
     <rdfs:label xml:lang="de">Rolle verwendet in Rolle</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Relationship" />
-    <rdfs:subClassOf rdf:nodeID="autos11" />
-    <rdfs:subClassOf rdf:nodeID="autos9" />
+    <rdfs:subClassOf rdf:nodeID="autos8607" />
+    <rdfs:subClassOf rdf:nodeID="autos8609" />
     <skos:definition xml:lang="en">Context element of the usage</skos:definition>
     <skos:definition xml:lang="de">Kontext-Element der Verwendung</skos:definition>
   </owl:Class>
@@ -369,8 +369,8 @@ https://intranet.prostep.org/display/PROJ/Glossary</skos:definition>
     <rdfs:label xml:lang="de">Aufgabe erstellt von Person</rdfs:label>
     <rdfs:label xml:lang="en">Task created by Person</rdfs:label>
     <rdfs:subClassOf rdf:resource="&cas;Relationship" />
-    <rdfs:subClassOf rdf:nodeID="autos48" />
-    <rdfs:subClassOf rdf:nodeID="autos50" />
+    <rdfs:subClassOf rdf:nodeID="autos8646" />
+    <rdfs:subClassOf rdf:nodeID="autos8648" />
     <skos:definition xml:lang="de">Die Person, die dieses Element erstellt hat</skos:definition>
     <skos:definition xml:lang="en">The person who created this element</skos:definition>
   </owl:Class>
@@ -464,194 +464,194 @@ https://intranet.prostep.org/display/PROJ/Glossary</skos:definition>
     <skos:definition xml:lang="de">Postleitzahl des Akteurs</skos:definition>
     <skos:definition xml:lang="en">ZIP code number of the actor</skos:definition>
   </owl:DatatypeProperty>
-  <owl:Restriction rdf:nodeID="autos1">
+  <owl:Restriction rdf:nodeID="autos8599">
     <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxQualifiedCardinality>
     <owl:onDataRange rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/identifier" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos11">
-    <owl:onClass rdf:resource="&cas-org;Role" />
-    <owl:onProperty rdf:resource="&cas;linksTarget" />
-    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos13">
-    <owl:onClass rdf:resource="&cas-org;Role" />
-    <owl:onProperty rdf:resource="&cas;linksSource" />
-    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos15">
-    <owl:onClass rdf:resource="&cas-org;Role" />
-    <owl:onProperty rdf:resource="&cas;linksTarget" />
-    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos17">
-    <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
-    <owl:onDataRange rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&cas-org;mail" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos18">
-    <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
-    <owl:onDataRange rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&cas-org;phone" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos19">
-    <owl:onClass rdf:resource="&cas-org;Actor" />
-    <owl:onProperty rdf:resource="&cas;linksSource" />
-    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos2">
+  <owl:Restriction rdf:nodeID="autos8600">
     <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxQualifiedCardinality>
     <owl:onDataRange rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/number" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos21">
-    <owl:onClass rdf:resource="&cas-org;Place" />
-    <owl:onProperty rdf:resource="&cas;linksTarget" />
-    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos23">
-    <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
-    <owl:onDataRange rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&cas-org;title" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos24">
-    <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
-    <owl:onDataRange rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&cas-org;firstname" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos25">
-    <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
-    <owl:onDataRange rdf:resource="&xsd;string" />
-    <owl:onProperty rdf:resource="&cas-org;lastname" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos26">
-    <owl:onClass rdf:resource="&cas-org;Person" />
-    <owl:onProperty rdf:resource="&cas;linksSource" />
-    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos28">
-    <owl:onClass rdf:resource="&cas-org;OrganizationUnit" />
-    <owl:onProperty rdf:resource="&cas;linksTarget" />
-    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos3">
+  <owl:Restriction rdf:nodeID="autos8601">
     <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
     <owl:onDataRange rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/title" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos30">
-    <owl:onClass rdf:resource="&cas-org;OrganizationUnit" />
-    <owl:onProperty rdf:resource="&cas;linksSource" />
-    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos32">
-    <owl:onClass rdf:resource="&cas-org;OrganizationUnit" />
-    <owl:onProperty rdf:resource="&cas;linksTarget" />
-    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos34">
-    <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxQualifiedCardinality>
-    <owl:onDataRange rdf:resource="&xsd;dateTime" />
-    <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/startDateTime" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos35">
-    <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxQualifiedCardinality>
-    <owl:onDataRange rdf:resource="&xsd;dateTime" />
-    <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/endDateTime" />
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos36">
-    <owl:onClass rdf:resource="&cas-org;Event" />
-    <owl:onProperty rdf:resource="&cas;linksSource" />
-    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos38">
-    <owl:onClass rdf:resource="&cas-org;Event" />
-    <owl:onProperty rdf:resource="&cas;linksTarget" />
-    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos4">
+  <owl:Restriction rdf:nodeID="autos8602">
     <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
     <owl:onDataRange rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/description" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos40">
-    <owl:onClass rdf:resource="&cas-org;Event" />
+  <owl:Restriction rdf:nodeID="autos8603">
+    <owl:onClass rdf:resource="&cas-org;Role" />
     <owl:onProperty rdf:resource="&cas;linksSource" />
     <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos42">
+  <owl:Restriction rdf:nodeID="autos8605">
+    <owl:onClass rdf:resource="&cas-org;Role" />
+    <owl:onProperty rdf:resource="&cas;linksTarget" />
+    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8607">
+    <owl:onClass rdf:resource="&cas-org;Role" />
+    <owl:onProperty rdf:resource="&cas;linksSource" />
+    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8609">
+    <owl:onClass rdf:resource="&cas-org;Role" />
+    <owl:onProperty rdf:resource="&cas;linksTarget" />
+    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8611">
+    <owl:onClass rdf:resource="&cas-org;Role" />
+    <owl:onProperty rdf:resource="&cas;linksSource" />
+    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8613">
+    <owl:onClass rdf:resource="&cas-org;Role" />
+    <owl:onProperty rdf:resource="&cas;linksTarget" />
+    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8615">
+    <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="&xsd;string" />
+    <owl:onProperty rdf:resource="&cas-org;mail" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8616">
+    <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="&xsd;string" />
+    <owl:onProperty rdf:resource="&cas-org;phone" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8617">
+    <owl:onClass rdf:resource="&cas-org;Actor" />
+    <owl:onProperty rdf:resource="&cas;linksSource" />
+    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8619">
     <owl:onClass rdf:resource="&cas-org;Place" />
     <owl:onProperty rdf:resource="&cas;linksTarget" />
     <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos44">
+  <owl:Restriction rdf:nodeID="autos8621">
+    <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="&xsd;string" />
+    <owl:onProperty rdf:resource="&cas-org;title" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8622">
+    <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="&xsd;string" />
+    <owl:onProperty rdf:resource="&cas-org;firstname" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8623">
+    <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="&xsd;string" />
+    <owl:onProperty rdf:resource="&cas-org;lastname" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8624">
+    <owl:onClass rdf:resource="&cas-org;Person" />
+    <owl:onProperty rdf:resource="&cas;linksSource" />
+    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8626">
+    <owl:onClass rdf:resource="&cas-org;OrganizationUnit" />
+    <owl:onProperty rdf:resource="&cas;linksTarget" />
+    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8628">
+    <owl:onClass rdf:resource="&cas-org;OrganizationUnit" />
+    <owl:onProperty rdf:resource="&cas;linksSource" />
+    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8630">
+    <owl:onClass rdf:resource="&cas-org;OrganizationUnit" />
+    <owl:onProperty rdf:resource="&cas;linksTarget" />
+    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8632">
+    <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="&xsd;dateTime" />
+    <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/startDateTime" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8633">
+    <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:maxQualifiedCardinality>
+    <owl:onDataRange rdf:resource="&xsd;dateTime" />
+    <owl:onProperty rdf:resource="https://www.omg.org/spec/CASCaRA/ontology/endDateTime" />
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8634">
     <owl:onClass rdf:resource="&cas-org;Event" />
     <owl:onProperty rdf:resource="&cas;linksSource" />
     <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos46">
+  <owl:Restriction rdf:nodeID="autos8636">
+    <owl:onClass rdf:resource="&cas-org;Event" />
+    <owl:onProperty rdf:resource="&cas;linksTarget" />
+    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8638">
+    <owl:onClass rdf:resource="&cas-org;Event" />
+    <owl:onProperty rdf:resource="&cas;linksSource" />
+    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8640">
+    <owl:onClass rdf:resource="&cas-org;Place" />
+    <owl:onProperty rdf:resource="&cas;linksTarget" />
+    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8642">
+    <owl:onClass rdf:resource="&cas-org;Event" />
+    <owl:onProperty rdf:resource="&cas;linksSource" />
+    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
+  </owl:Restriction>
+  <owl:Restriction rdf:nodeID="autos8644">
     <owl:onClass rdf:resource="&cas-org;Actor" />
     <owl:onProperty rdf:resource="&cas;linksTarget" />
     <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos48">
+  <owl:Restriction rdf:nodeID="autos8646">
     <owl:onClass rdf:resource="&cas-org;Task" />
     <owl:onProperty rdf:resource="&cas;linksSource" />
     <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos5">
-    <owl:onClass rdf:resource="&cas-org;Role" />
-    <owl:onProperty rdf:resource="&cas;linksSource" />
-    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos50">
+  <owl:Restriction rdf:nodeID="autos8648">
     <owl:onClass rdf:resource="&cas-org;Person" />
     <owl:onProperty rdf:resource="&cas;linksTarget" />
     <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos52">
+  <owl:Restriction rdf:nodeID="autos8650">
     <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
     <owl:onDataRange rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="&cas-org;costCenter" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos53">
+  <owl:Restriction rdf:nodeID="autos8651">
     <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
     <owl:onDataRange rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="&cas-org;street" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos54">
+  <owl:Restriction rdf:nodeID="autos8652">
     <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
     <owl:onDataRange rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="&cas-org;zipCode" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos55">
+  <owl:Restriction rdf:nodeID="autos8653">
     <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
     <owl:onDataRange rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="&cas-org;city" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos56">
+  <owl:Restriction rdf:nodeID="autos8654">
     <owl:maxQualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">2147483647</owl:maxQualifiedCardinality>
     <owl:onDataRange rdf:resource="&xsd;string" />
     <owl:onProperty rdf:resource="&cas-org;country" />
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos57">
+  <owl:Restriction rdf:nodeID="autos8655">
     <owl:onClass rdf:resource="&cas-org;Place" />
     <owl:onProperty rdf:resource="&cas;linksSource" />
     <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
   </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos59">
+  <owl:Restriction rdf:nodeID="autos8657">
     <owl:onClass rdf:resource="&cas-org;Place" />
     <owl:onProperty rdf:resource="&cas;linksTarget" />
-    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos7">
-    <owl:onClass rdf:resource="&cas-org;Role" />
-    <owl:onProperty rdf:resource="&cas;linksTarget" />
-    <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
-  </owl:Restriction>
-  <owl:Restriction rdf:nodeID="autos9">
-    <owl:onClass rdf:resource="&cas-org;Role" />
-    <owl:onProperty rdf:resource="&cas;linksSource" />
     <owl:qualifiedCardinality rdf:datatype="&xsd;nonNegativeInteger">1</owl:qualifiedCardinality>
   </owl:Restriction>
 </rdf:RDF>

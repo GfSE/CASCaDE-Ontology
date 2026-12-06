@@ -101,7 +101,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-12-05T16:31:08.08Z" ;
+	dcterms:created "2026-12-06T17:48:47.47Z" ;
 	dcterms:license """Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT""" ;
 	dcterms:title "CASCaRA Domain Ontology" ;
@@ -196,16 +196,14 @@ cas-ver:VerificationCharacteristic_partOf_VerificationPlan_Shape
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationPlan ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_partOf_VerificationPlan ;
@@ -219,16 +217,14 @@ cas-ver:VerificationCharacteristic_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_specifiedBy_Reference ;
@@ -242,16 +238,14 @@ cas-ver:VerificationCharacteristic_usedIn_VerificationCharacteristic_Shape
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_usedIn_VerificationCharacteristic ;
@@ -265,16 +259,14 @@ cas-ver:VerificationCharacteristic_uses_VerificationResource_Shape
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationResource ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_uses_VerificationResource ;
@@ -288,16 +280,14 @@ cas-ver:VerificationCharacteristic_verifies_AngularDimension_Shape
 			sh:class cas-mech:AngularDimension ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_AngularDimension ;
@@ -311,16 +301,14 @@ cas-ver:VerificationCharacteristic_verifies_BendingSpecification_Shape
 			sh:class cas-mech:BendingSpecification ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_BendingSpecification ;
@@ -334,16 +322,14 @@ cas-ver:VerificationCharacteristic_verifies_Cleanliness_Shape
 			sh:class cas-mech:Cleanliness ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_Cleanliness ;
@@ -357,16 +343,14 @@ cas-ver:VerificationCharacteristic_verifies_Datum_Shape
 			sh:class cas-mech:Datum ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_Datum ;
@@ -380,16 +364,14 @@ cas-ver:VerificationCharacteristic_verifies_Gearing_Shape
 			sh:class cas-mech:Gearing ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_Gearing ;
@@ -403,16 +385,14 @@ cas-ver:VerificationCharacteristic_verifies_GeometricTolerance_Shape
 			sh:class cas-mech:GeometricTolerance ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_GeometricTolerance ;
@@ -426,16 +406,14 @@ cas-ver:VerificationCharacteristic_verifies_HeatTreatedArea_Shape
 			sh:class cas-mech:HeatTreatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_HeatTreatedArea ;
@@ -449,16 +427,14 @@ cas-ver:VerificationCharacteristic_verifies_Hole_Shape
 			sh:class cas-mech:Hole ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_Hole ;
@@ -472,16 +448,14 @@ cas-ver:VerificationCharacteristic_verifies_JoiningElement_Shape
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_JoiningElement ;
@@ -495,16 +469,14 @@ cas-ver:VerificationCharacteristic_verifies_KinematicJoint_Shape
 			sh:class cas-mech:KinematicJoint ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_KinematicJoint ;
@@ -518,16 +490,14 @@ cas-ver:VerificationCharacteristic_verifies_KinematicMechanism_Shape
 			sh:class cas-mech:KinematicMechanism ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_KinematicMechanism ;
@@ -541,16 +511,14 @@ cas-ver:VerificationCharacteristic_verifies_KinematicSensor_Shape
 			sh:class cas-mech:KinematicSensor ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_KinematicSensor ;
@@ -564,16 +532,14 @@ cas-ver:VerificationCharacteristic_verifies_LinearDimension_Shape
 			sh:class cas-mech:LinearDimension ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_LinearDimension ;
@@ -587,16 +553,14 @@ cas-ver:VerificationCharacteristic_verifies_LubricatedArea_Shape
 			sh:class cas-mech:LubricatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_LubricatedArea ;
@@ -610,16 +574,14 @@ cas-ver:VerificationCharacteristic_verifies_MarkingLabeling_Shape
 			sh:class cas-mech:MarkingLabeling ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_MarkingLabeling ;
@@ -633,16 +595,14 @@ cas-ver:VerificationCharacteristic_verifies_PaintedCoatedArea_Shape
 			sh:class cas-mech:PaintedCoatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_PaintedCoatedArea ;
@@ -656,16 +616,14 @@ cas-ver:VerificationCharacteristic_verifies_SurfaceTexture_Shape
 			sh:class cas-mech:SurfaceTexture ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_SurfaceTexture ;
@@ -679,16 +637,14 @@ cas-ver:VerificationCharacteristic_verifies_Thread_Shape
 			sh:class cas-mech:Thread ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationCharacteristic ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationCharacteristic_verifies_Thread ;
@@ -715,16 +671,14 @@ cas-ver:VerificationPlan_partOf_VerificationPlan_Shape
 			sh:class cas-ver:VerificationPlan ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationPlan ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationPlan_partOf_VerificationPlan ;
@@ -738,16 +692,14 @@ cas-ver:VerificationPlan_usedIn_ControlPlan_Shape
 			sh:class cas-man:ControlPlan ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationPlan ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationPlan_usedIn_ControlPlan ;
@@ -761,16 +713,14 @@ cas-ver:VerificationPlan_usedIn_VerificationPlan_Shape
 			sh:class cas-ver:VerificationPlan ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationPlan ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationPlan_usedIn_VerificationPlan ;
@@ -789,16 +739,14 @@ cas-ver:VerificationResource_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationResource ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationResource_specifiedBy_Reference ;
@@ -825,16 +773,14 @@ cas-ver:VerificationResult_partOf_VerificationRun_Shape
 			sh:class cas-ver:VerificationResult ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationRun ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationResult_partOf_VerificationRun ;
@@ -861,16 +807,14 @@ cas-ver:VerificationRun_executes_VerificationPlan_Shape
 			sh:class cas-ver:VerificationPlan ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationRun ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationRun_executes_VerificationPlan ;
@@ -884,16 +828,14 @@ cas-ver:VerificationRun_ownedBy_Actor_Shape
 			sh:class cas-org:Actor ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ver:VerificationRun ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-ver:VerificationRun_ownedBy_Actor ;

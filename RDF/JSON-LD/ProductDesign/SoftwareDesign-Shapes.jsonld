@@ -1,6 +1,6 @@
 [
 	{
-		"@id" : "_:blank3",
+		"@id" : "_:blank1",
 		"@type" : "sh:PropertyShape",
 		"sh:maxCount" : {
 			"@type" : "xsd:integer",
@@ -10,15 +10,15 @@
 			"@type" : "xsd:integer",
 			"@value" : "1"
 		},
-		"sh:path" : {
-		},
+		"sh:path" : { "@id" : "cas:linksSource" },
 		"@context" : {
+			"cas" : "https://www.omg.org/spec/CASCaRA/metamodel/",
 			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
 			"sh" : "http://www.w3.org/ns/shacl#"
 		}
 	},
 	{
-		"@id" : "_:blank4",
+		"@id" : "_:blank2",
 		"@type" : "sh:PropertyShape",
 		"sh:maxCount" : {
 			"@type" : "xsd:integer",
@@ -28,9 +28,9 @@
 			"@type" : "xsd:integer",
 			"@value" : "1"
 		},
-		"sh:path" : {
-		},
+		"sh:path" : { "@id" : "cas:linksTarget" },
 		"@context" : {
+			"cas" : "https://www.omg.org/spec/CASCaRA/metamodel/",
 			"rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
 			"sh" : "http://www.w3.org/ns/shacl#"
 		}

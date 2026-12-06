@@ -100,7 +100,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-12-05T16:31:08.08Z" ;
+	dcterms:created "2026-12-06T17:48:47.47Z" ;
 	dcterms:license """Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT""" ;
 	dcterms:title "CASCaRA Domain Ontology" ;
@@ -204,16 +204,14 @@ cas-mech:BendingSpecification_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:BendingSpecification ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:BendingSpecification_specifiedBy_Reference ;
@@ -239,16 +237,14 @@ cas-mech:Body_dependsOn_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:Body_dependsOn_Body ;
@@ -262,16 +258,14 @@ cas-mech:Body_madeOf_Material_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Material ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:Body_madeOf_Material ;
@@ -285,16 +279,14 @@ cas-mech:Body_partOf_MechanicalComponent_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:Body_partOf_MechanicalComponent ;
@@ -322,16 +314,14 @@ cas-mech:Cleanliness_appliesTo_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Cleanliness ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Cleanliness_appliesTo_Body ;
@@ -345,16 +335,14 @@ cas-mech:Cleanliness_appliesTo_Edge_Shape
 			sh:class cas-mech:Cleanliness ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Edge ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:Cleanliness_appliesTo_Edge ;
@@ -368,16 +356,14 @@ cas-mech:Cleanliness_appliesTo_Face_Shape
 			sh:class cas-mech:Cleanliness ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Face ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:Cleanliness_appliesTo_Face ;
@@ -391,16 +377,14 @@ cas-mech:Cleanliness_appliesTo_MechanicalComponent_Shape
 			sh:class cas-mech:Cleanliness ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:Cleanliness_appliesTo_MechanicalComponent ;
@@ -414,16 +398,14 @@ cas-mech:Cleanliness_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Cleanliness ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Cleanliness_specifiedBy_Reference ;
@@ -452,16 +434,14 @@ cas-mech:Edge_partOf_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Edge ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Edge_partOf_Body ;
@@ -485,16 +465,14 @@ cas-mech:Face_partOf_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Face ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Face_partOf_Body ;
@@ -520,16 +498,14 @@ cas-mech:Gearing_appliesTo_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Gearing ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Gearing_appliesTo_Body ;
@@ -543,16 +519,14 @@ cas-mech:Gearing_appliesTo_Edge_Shape
 			sh:class cas-mech:Edge ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Gearing ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Gearing_appliesTo_Edge ;
@@ -566,16 +540,14 @@ cas-mech:Gearing_appliesTo_Face_Shape
 			sh:class cas-mech:Face ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Gearing ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Gearing_appliesTo_Face ;
@@ -589,16 +561,14 @@ cas-mech:Gearing_appliesTo_MechanicalComponent_Shape
 			sh:class cas-mech:Gearing ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:Gearing_appliesTo_MechanicalComponent ;
@@ -612,16 +582,14 @@ cas-mech:Gearing_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Gearing ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Gearing_specifiedBy_Reference ;
@@ -635,16 +603,14 @@ cas-mech:Gearing_usedAtLocationIn_MechanicalComponent_Shape
 			sh:class cas-mech:Gearing ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:Gearing_usedAtLocationIn_MechanicalComponent ;
@@ -670,16 +636,14 @@ cas-mech:GeometricInterference_interferesWith_MechanicalComponent_Shape
 			sh:class cas-mech:GeometricInterference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:GeometricInterference_interferesWith_MechanicalComponent ;
@@ -693,16 +657,14 @@ cas-mech:GeometricInterference_partOf_MechanicalComponent_Shape
 			sh:class cas-mech:GeometricInterference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:GeometricInterference_partOf_MechanicalComponent ;
@@ -722,16 +684,14 @@ cas-mech:GeometricTolerance_relatesTo_Datum_Shape
 			sh:class cas-mech:Datum ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:GeometricTolerance ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:GeometricTolerance_relatesTo_Datum ;
@@ -758,16 +718,14 @@ cas-mech:HeatTreatedArea_appliesTo_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:HeatTreatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:HeatTreatedArea_appliesTo_Body ;
@@ -781,16 +739,14 @@ cas-mech:HeatTreatedArea_appliesTo_Edge_Shape
 			sh:class cas-mech:Edge ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:HeatTreatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:HeatTreatedArea_appliesTo_Edge ;
@@ -804,16 +760,14 @@ cas-mech:HeatTreatedArea_appliesTo_Face_Shape
 			sh:class cas-mech:Face ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:HeatTreatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:HeatTreatedArea_appliesTo_Face ;
@@ -827,16 +781,14 @@ cas-mech:HeatTreatedArea_appliesTo_MechanicalComponent_Shape
 			sh:class cas-mech:HeatTreatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:HeatTreatedArea_appliesTo_MechanicalComponent ;
@@ -850,16 +802,14 @@ cas-mech:HeatTreatedArea_applies_HeatTreatment_Shape
 			sh:class cas-proc:HeatTreatment ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:HeatTreatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:HeatTreatedArea_applies_HeatTreatment ;
@@ -873,16 +823,14 @@ cas-mech:HeatTreatedArea_implements_Function_Shape
 			sh:class cas-mech:HeatTreatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:HeatTreatedArea_implements_Function ;
@@ -896,16 +844,14 @@ cas-mech:HeatTreatedArea_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:HeatTreatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:HeatTreatedArea_specifiedBy_Reference ;
@@ -919,16 +865,14 @@ cas-mech:HeatTreatedArea_usedIn_HeatTreatedArea_Shape
 			sh:class cas-mech:HeatTreatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:HeatTreatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:HeatTreatedArea_usedIn_HeatTreatedArea ;
@@ -956,16 +900,14 @@ cas-mech:Hole_implements_Function_Shape
 			sh:class cas-mech:Hole ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:Hole_implements_Function ;
@@ -979,16 +921,14 @@ cas-mech:Hole_partOf_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Hole ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Hole_partOf_Body ;
@@ -1002,16 +942,14 @@ cas-mech:Hole_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Hole ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Hole_specifiedBy_Reference ;
@@ -1025,16 +963,14 @@ cas-mech:Hole_usedAtLocationIn_MechanicalComponent_Shape
 			sh:class cas-mech:Hole ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:Hole_usedAtLocationIn_MechanicalComponent ;
@@ -1054,16 +990,14 @@ cas-mech:JoiningElement_appliesTo_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:JoiningElement_appliesTo_Body ;
@@ -1077,16 +1011,14 @@ cas-mech:JoiningElement_appliesTo_Edge_Shape
 			sh:class cas-mech:Edge ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:JoiningElement_appliesTo_Edge ;
@@ -1100,16 +1032,14 @@ cas-mech:JoiningElement_appliesTo_Face_Shape
 			sh:class cas-mech:Face ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:JoiningElement_appliesTo_Face ;
@@ -1123,16 +1053,14 @@ cas-mech:JoiningElement_appliesTo_MechanicalComponent_Shape
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:JoiningElement_appliesTo_MechanicalComponent ;
@@ -1146,16 +1074,14 @@ cas-mech:JoiningElement_applies_JoiningProcess_Shape
 			sh:class cas-proc:JoiningProcess ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:JoiningElement_applies_JoiningProcess ;
@@ -1169,16 +1095,14 @@ cas-mech:JoiningElement_connects_MechanicalComponent_Shape
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:JoiningElement_connects_MechanicalComponent ;
@@ -1192,16 +1116,14 @@ cas-mech:JoiningElement_implements_Function_Shape
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:JoiningElement_implements_Function ;
@@ -1215,16 +1137,14 @@ cas-mech:JoiningElement_madeOf_Material_Shape
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Material ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:JoiningElement_madeOf_Material ;
@@ -1238,16 +1158,14 @@ cas-mech:JoiningElement_partOf_MechanicalComponent_Shape
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:JoiningElement_partOf_MechanicalComponent ;
@@ -1261,16 +1179,14 @@ cas-mech:JoiningElement_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:JoiningElement_specifiedBy_Reference ;
@@ -1284,16 +1200,14 @@ cas-mech:JoiningElement_usedAtLocationIn_MechanicalComponent_Shape
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:JoiningElement_usedAtLocationIn_MechanicalComponent ;
@@ -1312,16 +1226,14 @@ cas-mech:KinematicJoint_appliesTo_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:KinematicJoint ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:KinematicJoint_appliesTo_Body ;
@@ -1335,16 +1247,14 @@ cas-mech:KinematicJoint_appliesTo_Edge_Shape
 			sh:class cas-mech:Edge ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:KinematicJoint ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:KinematicJoint_appliesTo_Edge ;
@@ -1358,16 +1268,14 @@ cas-mech:KinematicJoint_appliesTo_Face_Shape
 			sh:class cas-mech:Face ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:KinematicJoint ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:KinematicJoint_appliesTo_Face ;
@@ -1381,16 +1289,14 @@ cas-mech:KinematicJoint_appliesTo_MechanicalComponent_Shape
 			sh:class cas-mech:KinematicJoint ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:KinematicJoint_appliesTo_MechanicalComponent ;
@@ -1404,16 +1310,14 @@ cas-mech:KinematicJoint_connects_MechanicalComponent_Shape
 			sh:class cas-mech:KinematicJoint ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:KinematicJoint_connects_MechanicalComponent ;
@@ -1427,16 +1331,14 @@ cas-mech:KinematicJoint_implements_Function_Shape
 			sh:class cas-mech:KinematicJoint ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:KinematicJoint_implements_Function ;
@@ -1450,16 +1352,14 @@ cas-mech:KinematicJoint_partOf_MechanicalComponent_Shape
 			sh:class cas-mech:KinematicJoint ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:KinematicJoint_partOf_MechanicalComponent ;
@@ -1473,16 +1373,14 @@ cas-mech:KinematicJoint_usedAtLocationIn_MechanicalComponent_Shape
 			sh:class cas-mech:KinematicJoint ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:KinematicJoint_usedAtLocationIn_MechanicalComponent ;
@@ -1506,16 +1404,14 @@ cas-mech:KinematicMechanism_partOf_MechanicalComponent_Shape
 			sh:class cas-mech:KinematicMechanism ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:KinematicMechanism_partOf_MechanicalComponent ;
@@ -1540,16 +1436,14 @@ cas-mech:KinematicMotion_involves_MechanicalComponent_Shape
 			sh:class cas-mech:KinematicMotion ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:KinematicMotion_involves_MechanicalComponent ;
@@ -1563,16 +1457,14 @@ cas-mech:KinematicMotion_partOf_KinematicMechanism_Shape
 			sh:class cas-mech:KinematicMechanism ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:KinematicMotion ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:KinematicMotion_partOf_KinematicMechanism ;
@@ -1598,16 +1490,14 @@ cas-mech:KinematicSensor_observes_KinematicJoint_Shape
 			sh:class cas-mech:KinematicJoint ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:KinematicSensor ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:KinematicSensor_observes_KinematicJoint ;
@@ -1621,16 +1511,14 @@ cas-mech:KinematicSensor_partOf_KinematicMechanism_Shape
 			sh:class cas-mech:KinematicMechanism ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:KinematicSensor ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:KinematicSensor_partOf_KinematicMechanism ;
@@ -1644,16 +1532,14 @@ cas-mech:KinematicSensor_usedAtLocationIn_MechanicalComponent_Shape
 			sh:class cas-mech:KinematicSensor ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:KinematicSensor_usedAtLocationIn_MechanicalComponent ;
@@ -1689,16 +1575,14 @@ cas-mech:LubricatedArea_appliesTo_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:LubricatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:LubricatedArea_appliesTo_Body ;
@@ -1712,16 +1596,14 @@ cas-mech:LubricatedArea_appliesTo_Edge_Shape
 			sh:class cas-mech:Edge ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:LubricatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:LubricatedArea_appliesTo_Edge ;
@@ -1735,16 +1617,14 @@ cas-mech:LubricatedArea_appliesTo_Face_Shape
 			sh:class cas-mech:Face ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:LubricatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:LubricatedArea_appliesTo_Face ;
@@ -1758,16 +1638,14 @@ cas-mech:LubricatedArea_appliesTo_MechanicalComponent_Shape
 			sh:class cas-mech:LubricatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:LubricatedArea_appliesTo_MechanicalComponent ;
@@ -1781,16 +1659,14 @@ cas-mech:LubricatedArea_madeOf_Material_Shape
 			sh:class cas-mech:LubricatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Material ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:LubricatedArea_madeOf_Material ;
@@ -1804,16 +1680,14 @@ cas-mech:LubricatedArea_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:LubricatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:LubricatedArea_specifiedBy_Reference ;
@@ -1839,16 +1713,14 @@ cas-mech:MarkingLabeling_appliesTo_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MarkingLabeling ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:MarkingLabeling_appliesTo_Body ;
@@ -1862,16 +1734,14 @@ cas-mech:MarkingLabeling_appliesTo_Edge_Shape
 			sh:class cas-mech:Edge ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MarkingLabeling ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:MarkingLabeling_appliesTo_Edge ;
@@ -1885,16 +1755,14 @@ cas-mech:MarkingLabeling_appliesTo_Face_Shape
 			sh:class cas-mech:Face ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MarkingLabeling ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:MarkingLabeling_appliesTo_Face ;
@@ -1908,16 +1776,14 @@ cas-mech:MarkingLabeling_appliesTo_MechanicalComponent_Shape
 			sh:class cas-mech:MarkingLabeling ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:MarkingLabeling_appliesTo_MechanicalComponent ;
@@ -1931,16 +1797,14 @@ cas-mech:MarkingLabeling_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MarkingLabeling ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:MarkingLabeling_specifiedBy_Reference ;
@@ -1954,16 +1818,14 @@ cas-mech:MarkingLabeling_usedIn_MarkingLabeling_Shape
 			sh:class cas-mech:MarkingLabeling ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MarkingLabeling ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:MarkingLabeling_usedIn_MarkingLabeling ;
@@ -1995,16 +1857,14 @@ cas-mech:Material_composedOf_Substance_Shape
 			sh:class cas-mech:Material ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Substance ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:Material_composedOf_Substance ;
@@ -2018,16 +1878,14 @@ cas-mech:Material_specializes_Material_Shape
 			sh:class cas-mech:Material ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Material ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:Material_specializes_Material ;
@@ -2041,16 +1899,14 @@ cas-mech:Material_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Material ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Material_specifiedBy_Reference ;
@@ -2070,16 +1926,14 @@ cas-mech:MechanicalComponent_madeOf_Material_Shape
 			sh:class cas-mech:Material ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:MechanicalComponent_madeOf_Material ;
@@ -2093,16 +1947,14 @@ cas-mech:MechanicalComponent_usedAtLocationIn_MechanicalComponent_Shape
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:MechanicalComponent_usedAtLocationIn_MechanicalComponent ;
@@ -2130,16 +1982,14 @@ cas-mech:ModelAnnotation_appliesTo_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelAnnotation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:ModelAnnotation_appliesTo_Body ;
@@ -2153,16 +2003,14 @@ cas-mech:ModelAnnotation_appliesTo_Edge_Shape
 			sh:class cas-mech:Edge ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelAnnotation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:ModelAnnotation_appliesTo_Edge ;
@@ -2176,16 +2024,14 @@ cas-mech:ModelAnnotation_appliesTo_Face_Shape
 			sh:class cas-mech:Face ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelAnnotation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:ModelAnnotation_appliesTo_Face ;
@@ -2199,16 +2045,14 @@ cas-mech:ModelAnnotation_appliesTo_MechanicalComponent_Shape
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelAnnotation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:ModelAnnotation_appliesTo_MechanicalComponent ;
@@ -2222,16 +2066,14 @@ cas-mech:ModelAnnotation_implements_Function_Shape
 			sh:class cas-mech:ModelAnnotation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:ModelAnnotation_implements_Function ;
@@ -2245,16 +2087,14 @@ cas-mech:ModelAnnotation_partOf_MechanicalComponent_Shape
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelAnnotation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:ModelAnnotation_partOf_MechanicalComponent ;
@@ -2268,16 +2108,14 @@ cas-mech:ModelAnnotation_relatesTo_ModelAnnotation_Shape
 			sh:class cas-mech:ModelAnnotation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelAnnotation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:ModelAnnotation_relatesTo_ModelAnnotation ;
@@ -2291,16 +2129,14 @@ cas-mech:ModelAnnotation_shownIn_ModelView_Shape
 			sh:class cas-mech:ModelAnnotation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelView ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:ModelAnnotation_shownIn_ModelView ;
@@ -2314,16 +2150,14 @@ cas-mech:ModelAnnotation_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelAnnotation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:ModelAnnotation_specifiedBy_Reference ;
@@ -2349,16 +2183,14 @@ cas-mech:ModelView_partOf_MechanicalComponent_Shape
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelView ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:ModelView_partOf_MechanicalComponent ;
@@ -2385,16 +2217,14 @@ cas-mech:PaintedCoatedArea_appliesTo_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:PaintedCoatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:PaintedCoatedArea_appliesTo_Body ;
@@ -2408,16 +2238,14 @@ cas-mech:PaintedCoatedArea_appliesTo_Edge_Shape
 			sh:class cas-mech:Edge ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:PaintedCoatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:PaintedCoatedArea_appliesTo_Edge ;
@@ -2431,16 +2259,14 @@ cas-mech:PaintedCoatedArea_appliesTo_Face_Shape
 			sh:class cas-mech:Face ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:PaintedCoatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:PaintedCoatedArea_appliesTo_Face ;
@@ -2454,16 +2280,14 @@ cas-mech:PaintedCoatedArea_appliesTo_MechanicalComponent_Shape
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:PaintedCoatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:PaintedCoatedArea_appliesTo_MechanicalComponent ;
@@ -2477,16 +2301,14 @@ cas-mech:PaintedCoatedArea_implements_Function_Shape
 			sh:class cas-mech:PaintedCoatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:PaintedCoatedArea_implements_Function ;
@@ -2500,16 +2322,14 @@ cas-mech:PaintedCoatedArea_madeOf_Material_Shape
 			sh:class cas-mech:Material ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:PaintedCoatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:PaintedCoatedArea_madeOf_Material ;
@@ -2523,16 +2343,14 @@ cas-mech:PaintedCoatedArea_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:PaintedCoatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:PaintedCoatedArea_specifiedBy_Reference ;
@@ -2546,16 +2364,14 @@ cas-mech:PaintedCoatedArea_usedIn_PaintedCoatedArea_Shape
 			sh:class cas-mech:PaintedCoatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:PaintedCoatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-mech:PaintedCoatedArea_usedIn_PaintedCoatedArea ;
@@ -2600,16 +2416,14 @@ cas-mech:Thread_appliesTo_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Thread ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Thread_appliesTo_Body ;
@@ -2623,16 +2437,14 @@ cas-mech:Thread_appliesTo_Edge_Shape
 			sh:class cas-mech:Edge ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Thread ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Thread_appliesTo_Edge ;
@@ -2646,16 +2458,14 @@ cas-mech:Thread_appliesTo_Face_Shape
 			sh:class cas-mech:Face ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Thread ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Thread_appliesTo_Face ;
@@ -2669,16 +2479,14 @@ cas-mech:Thread_appliesTo_MechanicalComponent_Shape
 			sh:class cas-mech:MechanicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Thread ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Thread_appliesTo_MechanicalComponent ;
@@ -2692,16 +2500,14 @@ cas-mech:Thread_partOf_Body_Shape
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Thread ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Thread_partOf_Body ;
@@ -2715,16 +2521,14 @@ cas-mech:Thread_specifiedBy_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Thread ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		]
 		;
 	sh:targetClass cas-mech:Thread_specifiedBy_Reference ;

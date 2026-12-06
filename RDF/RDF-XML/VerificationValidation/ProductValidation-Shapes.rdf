@@ -89,7 +89,7 @@
     <dcterms:contributor rdf:datatype="&xsd;string">Weilkiens, Tim, oose eG</dcterms:contributor>
     <dcterms:contributor rdf:datatype="&xsd;string">Weimer, Henrik, Airbus Operations GmbH</dcterms:contributor>
     <dcterms:contributor rdf:datatype="&xsd;string">Williams, Mark, INCOSE</dcterms:contributor>
-    <dcterms:created rdf:datatype="&xsd;string">2026-12-05T16:29:40.40Z</dcterms:created>
+    <dcterms:created rdf:datatype="&xsd;string">2026-12-06T17:49:01.01Z</dcterms:created>
     <dcterms:license rdf:datatype="&xsd;string">Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT</dcterms:license>
     <dcterms:title rdf:datatype="&xsd;string">CASCaRA Domain Ontology</dcterms:title>
@@ -182,18 +182,18 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <sh:targetClass rdf:resource="&cas-val;ValidationCriterium" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-val;ValidationCriterium_specifiedBy_Reference_Shape">
-    <sh:property rdf:nodeID="autos1281" />
-    <sh:property rdf:nodeID="autos1283" />
+    <sh:property rdf:nodeID="autos9879" />
+    <sh:property rdf:nodeID="autos9881" />
     <sh:targetClass rdf:resource="&cas-val;ValidationCriterium_specifiedBy_Reference" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-val;ValidationCriterium_validates_Function_Shape">
-    <sh:property rdf:nodeID="autos1289" />
-    <sh:property rdf:nodeID="autos1291" />
+    <sh:property rdf:nodeID="autos9887" />
+    <sh:property rdf:nodeID="autos9889" />
     <sh:targetClass rdf:resource="&cas-val;ValidationCriterium_validates_Function" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-val;ValidationCriterium_validates_Requirement_Shape">
-    <sh:property rdf:nodeID="autos1285" />
-    <sh:property rdf:nodeID="autos1287" />
+    <sh:property rdf:nodeID="autos9883" />
+    <sh:property rdf:nodeID="autos9885" />
     <sh:targetClass rdf:resource="&cas-val;ValidationCriterium_validates_Requirement" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-val;ValidationPlan_Shape">
@@ -222,73 +222,73 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <sh:targetClass rdf:resource="&cas-val;ValidationRun" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-val;ValidationRun_executes_ValidationPlan_Shape">
-    <sh:property rdf:nodeID="autos1297" />
-    <sh:property rdf:nodeID="autos1299" />
+    <sh:property rdf:nodeID="autos9895" />
+    <sh:property rdf:nodeID="autos9897" />
     <sh:targetClass rdf:resource="&cas-val;ValidationRun_executes_ValidationPlan" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-val;ValidationRun_ownedBy_Actor_Shape">
-    <sh:property rdf:nodeID="autos1293" />
-    <sh:property rdf:nodeID="autos1295" />
+    <sh:property rdf:nodeID="autos9891" />
+    <sh:property rdf:nodeID="autos9893" />
     <sh:targetClass rdf:resource="&cas-val;ValidationRun_ownedBy_Actor" />
   </sh:NodeShape>
-  <sh:PropertyShape rdf:nodeID="autos1281">
+  <sh:PropertyShape rdf:nodeID="autos9879">
     <sh:class rdf:resource="&cas-val;ValidationCriterium" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1280" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1283">
+  <sh:PropertyShape rdf:nodeID="autos9881">
     <sh:class rdf:resource="&cas-ctx;Reference" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1282" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1285">
+  <sh:PropertyShape rdf:nodeID="autos9883">
     <sh:class rdf:resource="&cas-val;ValidationCriterium" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1284" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1287">
+  <sh:PropertyShape rdf:nodeID="autos9885">
     <sh:class rdf:resource="&cas-arch;Requirement" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1286" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1289">
+  <sh:PropertyShape rdf:nodeID="autos9887">
     <sh:class rdf:resource="&cas-val;ValidationCriterium" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1288" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1291">
+  <sh:PropertyShape rdf:nodeID="autos9889">
     <sh:class rdf:resource="&cas-arch;Function" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1290" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1293">
+  <sh:PropertyShape rdf:nodeID="autos9891">
     <sh:class rdf:resource="&cas-val;ValidationRun" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1292" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1295">
+  <sh:PropertyShape rdf:nodeID="autos9893">
     <sh:class rdf:resource="&cas-org;Actor" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1294" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1297">
+  <sh:PropertyShape rdf:nodeID="autos9895">
     <sh:class rdf:resource="&cas-val;ValidationRun" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1296" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1299">
+  <sh:PropertyShape rdf:nodeID="autos9897">
     <sh:class rdf:resource="&cas-val;ValidationPlan" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1298" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
 </rdf:RDF>

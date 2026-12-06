@@ -103,7 +103,7 @@
 		"von Dungern, Dr. Oskar, enso managers GmbH" ,
 		"von Holst, Dr.-Ing. Christian, John Deere GmbH & Co KG"
 		;
-	dcterms:created "2026-12-05T16:31:08.08Z" ;
+	dcterms:created "2026-12-06T17:48:47.47Z" ;
 	dcterms:license """Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT""" ;
 	dcterms:title "CASCaRA Domain Ontology" ;
@@ -200,16 +200,14 @@ cas-ctx:Change_affects_BendingSpecification_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:BendingSpecification ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_BendingSpecification ;
@@ -223,16 +221,14 @@ cas-ctx:Change_affects_Body_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_Body ;
@@ -246,16 +242,14 @@ cas-ctx:Change_affects_Cleanliness_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Cleanliness ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_Cleanliness ;
@@ -269,16 +263,14 @@ cas-ctx:Change_affects_ComponentConnection_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:ComponentConnection ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_ComponentConnection ;
@@ -292,16 +284,14 @@ cas-ctx:Change_affects_Deviation_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_Deviation ;
@@ -315,16 +305,14 @@ cas-ctx:Change_affects_Function_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_Function ;
@@ -338,16 +326,14 @@ cas-ctx:Change_affects_Gearing_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Gearing ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_Gearing ;
@@ -361,16 +347,14 @@ cas-ctx:Change_affects_HeatTreatedArea_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:HeatTreatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_HeatTreatedArea ;
@@ -384,16 +368,14 @@ cas-ctx:Change_affects_Hole_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Hole ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_Hole ;
@@ -407,16 +389,14 @@ cas-ctx:Change_affects_JoiningElement_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_JoiningElement ;
@@ -430,16 +410,14 @@ cas-ctx:Change_affects_KinematicJoint_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:KinematicJoint ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_KinematicJoint ;
@@ -453,16 +431,14 @@ cas-ctx:Change_affects_LubricatedArea_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:LubricatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_LubricatedArea ;
@@ -476,16 +452,14 @@ cas-ctx:Change_affects_ManufacturingOperation_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-proc:ManufacturingOperation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_ManufacturingOperation ;
@@ -499,16 +473,14 @@ cas-ctx:Change_affects_MarkingLabeling_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MarkingLabeling ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_MarkingLabeling ;
@@ -522,16 +494,14 @@ cas-ctx:Change_affects_Material_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Material ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_Material ;
@@ -545,16 +515,14 @@ cas-ctx:Change_affects_ModelAnnotation_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelAnnotation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_ModelAnnotation ;
@@ -568,16 +536,14 @@ cas-ctx:Change_affects_ModelView_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelView ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_ModelView ;
@@ -591,16 +557,14 @@ cas-ctx:Change_affects_PaintedCoatedArea_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:PaintedCoatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_PaintedCoatedArea ;
@@ -614,16 +578,14 @@ cas-ctx:Change_affects_PhysicalComponent_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-op:PhysicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_PhysicalComponent ;
@@ -637,16 +599,14 @@ cas-ctx:Change_affects_Requirement_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_Requirement ;
@@ -660,16 +620,14 @@ cas-ctx:Change_affects_SystemComponent_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_SystemComponent ;
@@ -683,16 +641,14 @@ cas-ctx:Change_affects_UseCase_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_affects_UseCase ;
@@ -706,16 +662,14 @@ cas-ctx:Change_createdBy_Person_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-org:Person ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_createdBy_Person ;
@@ -729,16 +683,14 @@ cas-ctx:Change_ownedBy_Role_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-org:Role ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_ownedBy_Role ;
@@ -752,16 +704,14 @@ cas-ctx:Change_partOf_Change_Shape
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ctx:Change ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Change_partOf_Change ;
@@ -789,16 +739,14 @@ cas-ctx:Configuration_includes_BendingSpecification_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:BendingSpecification ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_BendingSpecification ;
@@ -812,16 +760,14 @@ cas-ctx:Configuration_includes_Body_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_Body ;
@@ -835,16 +781,14 @@ cas-ctx:Configuration_includes_Cleanliness_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Cleanliness ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_Cleanliness ;
@@ -858,16 +802,14 @@ cas-ctx:Configuration_includes_ComponentConnection_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:ComponentConnection ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_ComponentConnection ;
@@ -881,16 +823,14 @@ cas-ctx:Configuration_includes_Deviation_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_Deviation ;
@@ -904,16 +844,14 @@ cas-ctx:Configuration_includes_Function_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_Function ;
@@ -927,16 +865,14 @@ cas-ctx:Configuration_includes_Gearing_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Gearing ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_Gearing ;
@@ -950,16 +886,14 @@ cas-ctx:Configuration_includes_HeatTreatedArea_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:HeatTreatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_HeatTreatedArea ;
@@ -973,16 +907,14 @@ cas-ctx:Configuration_includes_Hole_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Hole ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_Hole ;
@@ -996,16 +928,14 @@ cas-ctx:Configuration_includes_JoiningElement_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_JoiningElement ;
@@ -1019,16 +949,14 @@ cas-ctx:Configuration_includes_KinematicJoint_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:KinematicJoint ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_KinematicJoint ;
@@ -1042,16 +970,14 @@ cas-ctx:Configuration_includes_LubricatedArea_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:LubricatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_LubricatedArea ;
@@ -1065,16 +991,14 @@ cas-ctx:Configuration_includes_ManufacturingOperation_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-proc:ManufacturingOperation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_ManufacturingOperation ;
@@ -1088,16 +1012,14 @@ cas-ctx:Configuration_includes_MarkingLabeling_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MarkingLabeling ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_MarkingLabeling ;
@@ -1111,16 +1033,14 @@ cas-ctx:Configuration_includes_Material_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Material ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_Material ;
@@ -1134,16 +1054,14 @@ cas-ctx:Configuration_includes_ModelAnnotation_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelAnnotation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_ModelAnnotation ;
@@ -1157,16 +1075,14 @@ cas-ctx:Configuration_includes_ModelView_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelView ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_ModelView ;
@@ -1180,16 +1096,14 @@ cas-ctx:Configuration_includes_PaintedCoatedArea_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:PaintedCoatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_PaintedCoatedArea ;
@@ -1203,16 +1117,14 @@ cas-ctx:Configuration_includes_PhysicalComponent_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-op:PhysicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_PhysicalComponent ;
@@ -1226,16 +1138,14 @@ cas-ctx:Configuration_includes_Requirement_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_Requirement ;
@@ -1249,16 +1159,14 @@ cas-ctx:Configuration_includes_SystemComponent_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_SystemComponent ;
@@ -1272,16 +1180,14 @@ cas-ctx:Configuration_includes_UseCase_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_includes_UseCase ;
@@ -1295,16 +1201,14 @@ cas-ctx:Configuration_partOf_Configuration_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_partOf_Configuration ;
@@ -1318,16 +1222,14 @@ cas-ctx:Configuration_specializes_Configuration_Shape
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ctx:Configuration ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Configuration_specializes_Configuration ;
@@ -1355,16 +1257,14 @@ cas-ctx:Reference_partOf_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Reference_partOf_Reference ;
@@ -1378,16 +1278,14 @@ cas-ctx:Reference_specializes_Reference_Shape
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ctx:Reference ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Reference_specializes_Reference ;
@@ -1413,16 +1311,14 @@ cas-ctx:Variant_includes_BendingSpecification_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:BendingSpecification ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_BendingSpecification ;
@@ -1436,16 +1332,14 @@ cas-ctx:Variant_includes_Body_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Body ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_Body ;
@@ -1459,16 +1353,14 @@ cas-ctx:Variant_includes_Cleanliness_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Cleanliness ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_Cleanliness ;
@@ -1482,16 +1374,14 @@ cas-ctx:Variant_includes_ComponentConnection_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:ComponentConnection ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_ComponentConnection ;
@@ -1505,16 +1395,14 @@ cas-ctx:Variant_includes_Deviation_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:Deviation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_Deviation ;
@@ -1528,16 +1416,14 @@ cas-ctx:Variant_includes_Function_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Function ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_Function ;
@@ -1551,16 +1437,14 @@ cas-ctx:Variant_includes_Gearing_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Gearing ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_Gearing ;
@@ -1574,16 +1458,14 @@ cas-ctx:Variant_includes_HeatTreatedArea_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:HeatTreatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_HeatTreatedArea ;
@@ -1597,16 +1479,14 @@ cas-ctx:Variant_includes_Hole_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Hole ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_Hole ;
@@ -1620,16 +1500,14 @@ cas-ctx:Variant_includes_JoiningElement_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:JoiningElement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_JoiningElement ;
@@ -1643,16 +1521,14 @@ cas-ctx:Variant_includes_KinematicJoint_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:KinematicJoint ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_KinematicJoint ;
@@ -1666,16 +1542,14 @@ cas-ctx:Variant_includes_LubricatedArea_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:LubricatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_LubricatedArea ;
@@ -1689,16 +1563,14 @@ cas-ctx:Variant_includes_ManufacturingOperation_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-proc:ManufacturingOperation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_ManufacturingOperation ;
@@ -1712,16 +1584,14 @@ cas-ctx:Variant_includes_MarkingLabeling_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:MarkingLabeling ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_MarkingLabeling ;
@@ -1735,16 +1605,14 @@ cas-ctx:Variant_includes_Material_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:Material ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_Material ;
@@ -1758,16 +1626,14 @@ cas-ctx:Variant_includes_ModelAnnotation_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelAnnotation ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_ModelAnnotation ;
@@ -1781,16 +1647,14 @@ cas-ctx:Variant_includes_ModelView_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:ModelView ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_ModelView ;
@@ -1804,16 +1668,14 @@ cas-ctx:Variant_includes_PaintedCoatedArea_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-mech:PaintedCoatedArea ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_PaintedCoatedArea ;
@@ -1827,16 +1689,14 @@ cas-ctx:Variant_includes_PhysicalComponent_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-op:PhysicalComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_PhysicalComponent ;
@@ -1850,16 +1710,14 @@ cas-ctx:Variant_includes_Requirement_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:Requirement ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_Requirement ;
@@ -1873,16 +1731,14 @@ cas-ctx:Variant_includes_SystemComponent_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-sys:SystemComponent ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_SystemComponent ;
@@ -1896,16 +1752,14 @@ cas-ctx:Variant_includes_UseCase_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-arch:UseCase ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_includes_UseCase ;
@@ -1919,16 +1773,14 @@ cas-ctx:Variant_partOf_Variant_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_partOf_Variant ;
@@ -1942,16 +1794,14 @@ cas-ctx:Variant_specializes_Variant_Shape
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksSource ;
 		] ,
 		[
 			a sh:PropertyShape ;
 			sh:class cas-ctx:Variant ;
 			sh:maxCount "1"^^xsd:integer ;
 			sh:minCount "1"^^xsd:integer ;
-			sh:path [
-			] ;
+			sh:path cas:linksTarget ;
 		]
 		;
 	sh:targetClass cas-ctx:Variant_specializes_Variant ;

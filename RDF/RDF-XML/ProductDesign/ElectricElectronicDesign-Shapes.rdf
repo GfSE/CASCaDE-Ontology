@@ -87,7 +87,7 @@
     <dcterms:contributor rdf:datatype="&xsd;string">Weilkiens, Tim, oose eG</dcterms:contributor>
     <dcterms:contributor rdf:datatype="&xsd;string">Weimer, Henrik, Airbus Operations GmbH</dcterms:contributor>
     <dcterms:contributor rdf:datatype="&xsd;string">Williams, Mark, INCOSE</dcterms:contributor>
-    <dcterms:created rdf:datatype="&xsd;string">2026-12-05T16:29:40.40Z</dcterms:created>
+    <dcterms:created rdf:datatype="&xsd;string">2026-12-06T17:49:01.01Z</dcterms:created>
     <dcterms:license rdf:datatype="&xsd;string">Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nThe software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
 https://opensource.org/licenses/MIT</dcterms:license>
     <dcterms:title rdf:datatype="&xsd;string">CASCaRA Domain Ontology</dcterms:title>
@@ -162,77 +162,77 @@ https://opensource.org/licenses/MIT</dcterms:license>
     <sh:targetClass rdf:resource="&cas-ee;ElectricElectronicComponent" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-ee;ElectricElectronicComponent_relatesTo_MechanicalComponent_Shape">
-    <sh:property rdf:nodeID="autos1086" />
-    <sh:property rdf:nodeID="autos1088" />
+    <sh:property rdf:nodeID="autos9684" />
+    <sh:property rdf:nodeID="autos9686" />
     <sh:targetClass rdf:resource="&cas-ee;ElectricElectronicComponent_relatesTo_MechanicalComponent" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-ee;ElectricElectronicComponent_usedAtLocationIn_MechanicalComponent_Shape">
-    <sh:property rdf:nodeID="autos1082" />
-    <sh:property rdf:nodeID="autos1084" />
+    <sh:property rdf:nodeID="autos9680" />
+    <sh:property rdf:nodeID="autos9682" />
     <sh:targetClass rdf:resource="&cas-ee;ElectricElectronicComponent_usedAtLocationIn_MechanicalComponent" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-ee;ElectricElectronicConnection_Shape">
     <sh:targetClass rdf:resource="&cas-ee;ElectricElectronicConnection" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-ee;ElectricElectronicConnection_connects_ElectricElectronicComponent_Shape">
-    <sh:property rdf:nodeID="autos1094" />
-    <sh:property rdf:nodeID="autos1096" />
+    <sh:property rdf:nodeID="autos9692" />
+    <sh:property rdf:nodeID="autos9694" />
     <sh:targetClass rdf:resource="&cas-ee;ElectricElectronicConnection_connects_ElectricElectronicComponent" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-ee;ElectricElectronicPort_Shape">
     <sh:targetClass rdf:resource="&cas-ee;ElectricElectronicPort" />
   </sh:NodeShape>
   <sh:NodeShape rdf:about="&cas-ee;ElectricElectronicPort_usedAtLocationIn_MechanicalComponent_Shape">
-    <sh:property rdf:nodeID="autos1090" />
-    <sh:property rdf:nodeID="autos1092" />
+    <sh:property rdf:nodeID="autos9688" />
+    <sh:property rdf:nodeID="autos9690" />
     <sh:targetClass rdf:resource="&cas-ee;ElectricElectronicPort_usedAtLocationIn_MechanicalComponent" />
   </sh:NodeShape>
-  <sh:PropertyShape rdf:nodeID="autos1082">
+  <sh:PropertyShape rdf:nodeID="autos9680">
     <sh:class rdf:resource="&cas-ee;ElectricElectronicComponent" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1081" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1084">
+  <sh:PropertyShape rdf:nodeID="autos9682">
     <sh:class rdf:resource="&cas-mech;MechanicalComponent" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1083" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1086">
+  <sh:PropertyShape rdf:nodeID="autos9684">
     <sh:class rdf:resource="&cas-ee;ElectricElectronicComponent" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1085" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1088">
+  <sh:PropertyShape rdf:nodeID="autos9686">
     <sh:class rdf:resource="&cas-mech;MechanicalComponent" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1087" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1090">
+  <sh:PropertyShape rdf:nodeID="autos9688">
     <sh:class rdf:resource="&cas-ee;ElectricElectronicPort" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1089" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1092">
+  <sh:PropertyShape rdf:nodeID="autos9690">
     <sh:class rdf:resource="&cas-mech;MechanicalComponent" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1091" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1094">
+  <sh:PropertyShape rdf:nodeID="autos9692">
     <sh:class rdf:resource="&cas-ee;ElectricElectronicConnection" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1093" />
+    <sh:path rdf:resource="&cas;linksSource" />
   </sh:PropertyShape>
-  <sh:PropertyShape rdf:nodeID="autos1096">
+  <sh:PropertyShape rdf:nodeID="autos9694">
     <sh:class rdf:resource="&cas-ee;ElectricElectronicComponent" />
     <sh:maxCount rdf:datatype="&xsd;integer">1</sh:maxCount>
     <sh:minCount rdf:datatype="&xsd;integer">1</sh:minCount>
-    <sh:path rdf:nodeID="autos1095" />
+    <sh:path rdf:resource="&cas;linksTarget" />
   </sh:PropertyShape>
 </rdf:RDF>
